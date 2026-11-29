@@ -198,7 +198,7 @@ The following settings are available:
 
 ## Permissions
 
-To work with webhooks, users need the [`webhook` policies](permissions/policies.md#webhooks):
+To work with webhooks, users need the [`webhook` policies](policies.md#webhooks):
 
 | Function | Grants access to |
 |---|---|

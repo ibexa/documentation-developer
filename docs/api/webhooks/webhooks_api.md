@@ -6,7 +6,7 @@ month_change: false
 # Webhooks API
 
 You can manage webhooks, browse their delivery log, send test deliveries, and re-send deliveries with the [PHP API](#php-api) and the [REST API](#rest-api).
-Both APIs check the [`webhook` policies](permissions/policies.md#webhooks) of the current user.
+Both APIs check the [`webhook` policies](policies.md#webhooks) of the current user.
 
 !!! note
 

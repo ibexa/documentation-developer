@@ -34,7 +34,7 @@ A webhook is a subscription that consists of:
 The user who creates the webhook becomes its owner and receives a notification if the webhook is disabled automatically.
 
 You can manage webhooks [in the back office]([[= user_doc =]]/webhooks/work_with_webhooks/), through the [REST API](webhooks_api.md#rest-api), or with the [PHP API](webhooks_api.md#php-api).
-Access to all these operations is controlled by the [`webhook` policies](permissions/policies.md#webhooks).
+Access to all these operations is controlled by the [`webhook` policies](policies.md#webhooks).
 
 ### Event types
 
