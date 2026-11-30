@@ -23,7 +23,7 @@ ibexa_site_context:
 
 | Setting | Description |
 |---|---|
-| `enabled` | When set to `false`, AI actions don't use brand context guidelines, the content tree doesn't show brand context badges, the content editing form doesn't show the message about the selected brand context, and [location previews]() of the selected website don't use a headless front end, even if it's configured. |
+| `enabled` | When set to `false`, AI actions don't use brand context guidelines, the content tree doesn't show brand context badges, the content editing form doesn't show the message about the selected brand context, and [location previews](site_context_twig_functions.md#ibexa_location_preview_url) of the selected website don't use a headless front end, even if it's configured. |
 | `ui.show_brand_indicator` | When set to `false`, the **Context** drop-down list in the back office top bar doesn't group websites by brand context. |
 | `api.expose_ai_context` | When set to `true`, the [MCP tools](mcp_config.md#built-in-tools) return the values of AI Context attributes. AI guidelines may contain sensitive information, so enable this setting only for MCP servers that you trust. |
 | `templates.attributes` | Templates that render attribute values on the brand context screen in the back office. For more information, see [Customize attribute rendering](#customize-attribute-rendering). |
