@@ -28,7 +28,7 @@ Several tools have been moved or renamed in the [MCP package](https://doc.ibexa.
     - `create_content_type_draft`
     - `get_content_type_draft`
     - `publish_content_type_draft`
-- Class `TranslationTools` is removed and its tool`s merged into `LanguageTools`
+- Class `TranslationTools` is removed and its tool's merged into `LanguageTools`
     - `list_languages`
     - `list_non_translated_content_ids`
 - `get_content_type_groups` → `list_content_type_groups`
