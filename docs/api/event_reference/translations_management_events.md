@@ -8,6 +8,8 @@ page_type: reference
 
 The [Translations management](translations_management_guide.md) package dispatches events at two levels.
 
+<***>Update the intro: there are now also bulk translation job events.</***>
+
 ## Translation events
 
 Translation events are dispatched for every field in each selected target language.
@@ -27,3 +29,7 @@ Side-by-side creation events are dispatched when preparing a new translation dra
 |---|---|---|
 | [`OnContentSideBySideTranslationCreateEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnContentSideBySideTranslationCreateEvent.html) | `ContentTranslationCreateController` | When creating a draft side-by-side translation of a content item |
 | [`OnProductSideBySideTranslationCreateEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnProductSideBySideTranslationCreateEvent.html) | `ProductTranslationViewController` | When creating a draft side-by-side translation of a product |
+
+## Bulk translation events
+
+<***>Table of `BulkTranslationJobStartedEvent`, `BulkTranslationJobFinishedEvent`, and `BulkTranslationJobRemovedEvent` (namespace `Ibexa\Contracts\TranslationsManagement\BulkTranslations\Event`): when each is dispatched, and whether it's read-only. Verify in code.</***>
