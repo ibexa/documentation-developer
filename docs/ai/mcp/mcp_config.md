@@ -153,7 +153,6 @@ MCP Servers LTS Update comes with the following **experimental** built-in tools:
     - `list_non_seo_content_ids` - returns IDs of content items that are missing SEO optimization (no meta title tag). You can use it to identify content that needs SEO attention
 - `Ibexa\Mcp\Tool\TranslationTools`
     - `list_languages` - lists all languages in the current SiteAccess
-    - `list_content_languages` - lists languages which have translations for a given content item
     - `list_non_translated_content_ids` - lists IDs of content which have missing translations for a given language code
 - `Ibexa\Mcp\Tool\User\UserTools`
     - `list_user_groups` - lists user groups, paginated
