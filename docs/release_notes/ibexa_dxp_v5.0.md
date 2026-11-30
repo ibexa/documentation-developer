@@ -10,6 +10,19 @@ month_change: false
 
 <div class="release-notes" markdown="1">
 
+[[% set version = 'v5.0.12' %]]
+[[% set date = '2026-12-TODO' %]]
+
+[[= release_note_entry_begin(
+    'Webhooks ' + version,
+    date,
+    ['Headless', 'Experience', 'Commerce', 'LTS Update', 'New feature', 'First release']
+) =]]
+
+[Webhooks](webhooks_guide.md) allow to send notifications to external systems when some selected repository events occur.
+
+[[= release_note_entry_end() =]]
+
 [[% set version = 'v5.0.11' %]]
 [[% set date = '2026-10-27' %]]
 
