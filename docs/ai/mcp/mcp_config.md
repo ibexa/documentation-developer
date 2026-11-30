@@ -127,7 +127,7 @@ MCP Servers LTS Update comes with the following **experimental** built-in tools:
     - `update_content` - sets field values on a draft, in the draft's initial language (unless `initialLanguageCode` is given)
     - `publish_version` - publishes a draft
 - `Ibexa\Mcp\Tool\ContentType\ContentTypeGroupTools`
-    - `get_content_type_groups` - gets all content type groups
+    - `list_content_type_groups` - lists content type groups
 - `Ibexa\Mcp\Tool\ContentType\ContentTypeTools`
     - `get_content_type` - gets a content type by its ID or identifier
     - `list_content_types` - lists available content types
