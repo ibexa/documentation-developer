@@ -137,7 +137,7 @@ MCP Servers LTS Update comes with the following **experimental** built-in tools:
     - `get_content_type_draft` - gets a content type draft by content type ID
     - `publish_content_type_draft` - publishes a content type draft by content type ID
 - `Ibexa\Mcp\Tool\ContentType\FieldDefinitionTools`
-    - `add_field_definition` - adds a field definition to a content type draft
+    - `create_field_definition` - adds a field definition to a content type draft
     - `update_field_definition` - updates a field definition in a content type draft
     - `remove_field_definition` - removes a field definition from a content type draft
     - `list_field_types` - lists available field types with identifiers, empty value structure, settings, and validator configuration
