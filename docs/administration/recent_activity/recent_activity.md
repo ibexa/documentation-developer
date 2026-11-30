@@ -220,7 +220,7 @@ In the following example, several actions are logged into one context group, eve
     - `complete`
 
 ``` php
-[[= include_code('code_samples/recent_activity/src/Command/ActivityLogContextTestCommand.php', 47, 66, remove_indent=True) =]]
+[[= include_code('code_samples/recent_activity/src/Command/ActivityLogContextTestCommand.php', 48, 67, remove_indent=True) =]]
 ```
 
 Context groups can't be nested.

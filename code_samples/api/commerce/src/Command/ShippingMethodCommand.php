@@ -32,6 +32,7 @@ final class ShippingMethodCommand extends Command
         parent::__construct();
     }
 
+    #[\Override]
     protected function execute(
         InputInterface $input,
         OutputInterface $output
