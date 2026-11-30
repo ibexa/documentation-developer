@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>UserServiceDecorator | PHP API Reference (Ibexa Documentation)</title>
+            <title>UserServiceDecorator | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="" />
@@ -42,7 +42,7 @@
    aria-label="PHP API Reference"
    class="md-header__button md-logo"
 >
-    <img src="./images/ibexa-dxp-logo.png">
+    <img src="./images/cohesivo-logo.svg">
 </a>
         <div class="md-header__switcher push">
     <div class="md-flex__ellipsis md-header__title switcher docs-switcher" data-md-component="title">
@@ -958,7 +958,7 @@ The returned version is published.</li>
     <section class="phpdocumentor-description">
         <p>Location criteria of the filter are evaluated on the main Location of a user group, so e.g. <a href="classes/Ibexa-Contracts-Core-Repository-Values-Content-Query-Criterion-ParentLocationId.html"><abbr title="\Ibexa\Contracts\Core\Repository\Values\Content\Query\Criterion\ParentLocationId">ParentLocationId</abbr></a>
 with the main Location of a user group matches its subgroups, consistently with <a href="classes/Ibexa-Contracts-Core-Repository-Values-User-UserGroup.html#property_parentId"><abbr title="\Ibexa\Contracts\Core\Repository\Values\User\UserGroup::$parentId">UserGroup::$parentId</abbr></a>.</p>
-<p>The filter is limited to the user group content type, and the content ID is added as the last sort clause.
+<p>The filter is limited to the content types of the <code class="prettyprint">user_group_content_type_identifier</code> setting, and the content ID is added as the last sort clause.
 Only user groups the current user is allowed to read are returned and counted. User groups without a main
 Location (e.g. trashed ones) are neither returned nor counted. As in <a href="classes/Ibexa-Contracts-Core-Repository-ContentService.html#method_find"><abbr title="\Ibexa\Contracts\Core\Repository\ContentService::find()">ContentService::find()</abbr></a>, a filter limit of 0 means no limit.</p>
 <p>With a user, only the user groups it is directly assigned to are matched: the content items holding the parent
@@ -1285,7 +1285,7 @@ are neither returned nor counted.</p>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
-    <p>Checks if Content is a user group.</p>
+    <p>Checks if Content is a user group, i.e. its content type is listed in the `user_group_content_type_identifier` setting.</p>
 
 <div class="highlight">
     <table class="highlighttable">
@@ -2576,7 +2576,8 @@ several users having same email in the past (by means of a configuration option)
                                                                         </td>
                     <td>
                                                         <section class="phpdocumentor-description">
-        <p>5.x the content type for the underlying content object. In 4.x it is ignored and taken from the configuration</p>
+        <p>the content type for the underlying content object, defaults to the first
+content type of the <code class="prettyprint">user_group_content_type_identifier</code> setting</p>
 
     </section>
 

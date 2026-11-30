@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>BrandContextInterface | PHP API Reference (Ibexa Documentation)</title>
+            <title>BrandContextInterface | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="" />
@@ -42,7 +42,7 @@
    aria-label="PHP API Reference"
    class="md-header__button md-logo"
 >
-    <img src="./images/ibexa-dxp-logo.png">
+    <img src="./images/cohesivo-logo.svg">
 </a>
         <div class="md-header__switcher push">
     <div class="md-flex__ellipsis md-header__title switcher docs-switcher" data-md-component="title">
@@ -241,7 +241,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 15">15</span>
+        <span title="at line 17">17</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
             <div class="content-header__subheader">Interface</div>
@@ -272,7 +272,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 57">57</span>
+        <span title="at line 66">66</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -340,7 +340,28 @@
     </table>
     <h4>Return values</h4>
     <p class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-SiteContext-Values-BrandContextAttributeValueInterface.html"><abbr title="\Ibexa\Contracts\SiteContext\Values\BrandContextAttributeValueInterface">BrandContextAttributeValueInterface</abbr></a>|null</p>
-                        
+                                                    
+    <h5 class="phpdocumentor-tag-list__heading">
+        Tags
+        <a href="classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getAttributeValue_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                                <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-Core-Repository-Exceptions-InvalidArgumentException.html"><abbr title="\Ibexa\Contracts\Core\Repository\Exceptions\InvalidArgumentException">InvalidArgumentException</abbr></a></span>
+                                                                                     
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-Core-Repository-Exceptions-NotFoundException.html"><abbr title="\Ibexa\Contracts\Core\Repository\Exceptions\NotFoundException">NotFoundException</abbr></a></span>
+                                                                                     
+                                    </dd>
+                                                                                    </dl>
     
                 <div class="content-header">
         <h3 id="method_getAttributeValues">
@@ -350,12 +371,12 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 55">55</span>
+        <span title="at line 60">60</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
-    <p>Returns all attribute values grouped by definition, with each definition&#039;s
-fallback-language value (per the prioritized languages the brand context was
+    <p>Returns all attribute values grouped by definition, in definition position order, with each
+definition&#039;s fallback-language value (per the prioritized languages the brand context was
 loaded with) coming first within its group.</p>
 
 <div class="highlight">
@@ -380,7 +401,28 @@ loaded with) coming first within its group.</p>
     </div>
     <h4>Return values</h4>
     <p class="phpdocumentor-signature__response_type">array&lt;int, <a href="classes/Ibexa-Contracts-SiteContext-Values-BrandContextAttributeValueInterface.html"><abbr title="\Ibexa\Contracts\SiteContext\Values\BrandContextAttributeValueInterface">BrandContextAttributeValueInterface</abbr></a>&gt;</p>
-                        
+                                                    
+    <h5 class="phpdocumentor-tag-list__heading">
+        Tags
+        <a href="classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getAttributeValues_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                                <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-Core-Repository-Exceptions-InvalidArgumentException.html"><abbr title="\Ibexa\Contracts\Core\Repository\Exceptions\InvalidArgumentException">InvalidArgumentException</abbr></a></span>
+                                                                                     
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-Core-Repository-Exceptions-NotFoundException.html"><abbr title="\Ibexa\Contracts\Core\Repository\Exceptions\NotFoundException">NotFoundException</abbr></a></span>
+                                                                                     
+                                    </dd>
+                                                                                    </dl>
     
                 <div class="content-header">
         <h3 id="method_getColor">
@@ -390,7 +432,7 @@ loaded with) coming first within its group.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 25">25</span>
+        <span title="at line 27">27</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -427,7 +469,7 @@ loaded with) coming first within its group.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 62">62</span>
+        <span title="at line 71">71</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -464,7 +506,7 @@ loaded with) coming first within its group.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 66">66</span>
+        <span title="at line 75">75</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -501,7 +543,7 @@ loaded with) coming first within its group.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 31">31</span>
+        <span title="at line 33">33</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -565,7 +607,7 @@ loaded with) coming first within its group.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 46">46</span>
+        <span title="at line 48">48</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -602,7 +644,7 @@ loaded with) coming first within its group.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 17">17</span>
+        <span title="at line 19">19</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -639,7 +681,7 @@ loaded with) coming first within its group.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 19">19</span>
+        <span title="at line 21">21</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -676,7 +718,7 @@ loaded with) coming first within its group.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 36">36</span>
+        <span title="at line 38">38</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -713,7 +755,7 @@ loaded with) coming first within its group.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 21">21</span>
+        <span title="at line 23">23</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -750,7 +792,7 @@ loaded with) coming first within its group.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 23">23</span>
+        <span title="at line 25">25</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -787,7 +829,7 @@ loaded with) coming first within its group.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 64">64</span>
+        <span title="at line 73">73</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -824,7 +866,7 @@ loaded with) coming first within its group.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 68">68</span>
+        <span title="at line 77">77</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -861,7 +903,7 @@ loaded with) coming first within its group.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 29">29</span>
+        <span title="at line 31">31</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -925,7 +967,7 @@ loaded with) coming first within its group.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 41">41</span>
+        <span title="at line 43">43</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -962,7 +1004,7 @@ loaded with) coming first within its group.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">
         <abbr title="vendor/ibexa/site-context/src/contracts/Values/BrandContextInterface.php">BrandContextInterface.php</abbr>
                 :
-        <span title="at line 27">27</span>
+        <span title="at line 29">29</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
