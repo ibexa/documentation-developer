@@ -2,10 +2,11 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>JobCreatorCriterion | PHP API Reference (Ibexa Documentation)</title>
+            <title>JobCreatorCriterion | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Matches translations belonging to bulk jobs created by the given user, so individual translations are excluded." />
+        <meta name="description" content="Matches translations belonging to bulk jobs created by any of the given users, so individual
+translations are excluded." />
         
     <base href="../">
     <link rel="icon" href="images/favicon.png"/>
@@ -42,7 +43,7 @@
    aria-label="PHP API Reference"
    class="md-header__button md-logo"
 >
-    <img src="./images/ibexa-dxp-logo.png">
+    <img src="./images/cohesivo-logo.svg">
 </a>
         <div class="md-header__switcher push">
     <div class="md-flex__ellipsis md-header__title switcher docs-switcher" data-md-component="title">
@@ -250,31 +251,22 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/ReviewQueue/Values/Criterion/JobCreatorCriterion.php">
         <abbr title="vendor/ibexa/translations-management/src/contracts/ReviewQueue/Values/Criterion/JobCreatorCriterion.php">JobCreatorCriterion.php</abbr>
                 :
-        <span title="at line 24">24</span>
+        <span title="at line 17">17</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
-                                <div class="content-header__subheader">Final</div>
+                        <div class="content-header__subheader">Read-only</div>
+                            <div class="content-header__subheader">Final</div>
                 
-                    <div class="content-header__subheader">
-                Extends <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html"><abbr title="\Ibexa\Contracts\CoreSearch\Values\Query\Criterion\FieldValueCriterion">FieldValueCriterion</abbr></a>
-            </div>
         
                     <div class="content-header__subheader">
                 Implements
                                     <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-CriterionInterface.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\ReviewQueue\Values\Criterion\CriterionInterface">CriterionInterface</abbr></a>                            </div>
         
                 </div>
-        <p>Matches translations belonging to bulk jobs created by the given user, so individual translations are excluded.</p>
+        <p>Matches translations belonging to bulk jobs created by any of the given users, so individual
+translations are excluded.</p>
 
 
-    <section class="phpdocumentor-description">
-        <p>The value is a creator ID; the persistence mapper resolves it into the IDs of that user's jobs, because
-core-persistence does not expand a two-level relationship path such as jobItem.job.creator_id.</p>
-<p>Matching is always by equality: a single value matches it, an array matches any of them.
-Comparison operators are not supported, because this criterion targets a sub-select relationship field,
-which is always resolved with an IN clause.</p>
-
-    </section>
 
                     
 
@@ -285,426 +277,7 @@ which is always resolved with an IN clause.</p>
 
 
     
-    <h2 id="constants">
-        Constants<a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobCreatorCriterion.html#constants" title="Permanent link">¶</a>
-</h2>
-            <div class="content-header">
-        <h3 id="constant_COMPARISON_CONTAINS">
-                <img src="./images/public.svg" alt="public" title="public" />COMPARISON_CONTAINS        <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_CONTAINS" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 30">30</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">string </span><span class="phpdocumentor-signature__name">COMPARISON_CONTAINS</span> = <span class="phpdocumentor-signature__default-value">&#039;CONTAINS&#039;</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-                    
     
-                <div class="content-header">
-        <h3 id="constant_COMPARISON_ENDS_WITH">
-                <img src="./images/public.svg" alt="public" title="public" />COMPARISON_ENDS_WITH        <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_ENDS_WITH" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 36">36</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">string </span><span class="phpdocumentor-signature__name">COMPARISON_ENDS_WITH</span> = <span class="phpdocumentor-signature__default-value">&#039;ENDS_WITH&#039;</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-                    
-    
-                <div class="content-header">
-        <h3 id="constant_COMPARISON_EQ">
-                <img src="./images/public.svg" alt="public" title="public" />COMPARISON_EQ        <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_EQ" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 14">14</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">string </span><span class="phpdocumentor-signature__name">COMPARISON_EQ</span> = <span class="phpdocumentor-signature__default-value">&#039;=&#039;</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-                    
-    
-                <div class="content-header">
-        <h3 id="constant_COMPARISON_GT">
-                <img src="./images/public.svg" alt="public" title="public" />COMPARISON_GT        <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_GT" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 22">22</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">string </span><span class="phpdocumentor-signature__name">COMPARISON_GT</span> = <span class="phpdocumentor-signature__default-value">&#039;&gt;&#039;</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-                    
-    
-                <div class="content-header">
-        <h3 id="constant_COMPARISON_GTE">
-                <img src="./images/public.svg" alt="public" title="public" />COMPARISON_GTE        <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_GTE" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 24">24</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">string </span><span class="phpdocumentor-signature__name">COMPARISON_GTE</span> = <span class="phpdocumentor-signature__default-value">&#039;&gt;=&#039;</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-                    
-    
-                <div class="content-header">
-        <h3 id="constant_COMPARISON_IN">
-                <img src="./images/public.svg" alt="public" title="public" />COMPARISON_IN        <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_IN" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 26">26</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">string </span><span class="phpdocumentor-signature__name">COMPARISON_IN</span> = <span class="phpdocumentor-signature__default-value">&#039;IN&#039;</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-                    
-    
-                <div class="content-header">
-        <h3 id="constant_COMPARISON_LT">
-                <img src="./images/public.svg" alt="public" title="public" />COMPARISON_LT        <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_LT" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 18">18</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">string </span><span class="phpdocumentor-signature__name">COMPARISON_LT</span> = <span class="phpdocumentor-signature__default-value">&#039;&lt;&#039;</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-                    
-    
-                <div class="content-header">
-        <h3 id="constant_COMPARISON_LTE">
-                <img src="./images/public.svg" alt="public" title="public" />COMPARISON_LTE        <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_LTE" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 20">20</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">string </span><span class="phpdocumentor-signature__name">COMPARISON_LTE</span> = <span class="phpdocumentor-signature__default-value">&#039;&lt;=&#039;</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-                    
-    
-                <div class="content-header">
-        <h3 id="constant_COMPARISON_MEMBER_OF">
-                <img src="./images/public.svg" alt="public" title="public" />COMPARISON_MEMBER_OF        <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_MEMBER_OF" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 32">32</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">string </span><span class="phpdocumentor-signature__name">COMPARISON_MEMBER_OF</span> = <span class="phpdocumentor-signature__default-value">&#039;MEMBER_OF&#039;</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-                    
-    
-                <div class="content-header">
-        <h3 id="constant_COMPARISON_NEQ">
-                <img src="./images/public.svg" alt="public" title="public" />COMPARISON_NEQ        <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_NEQ" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 16">16</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">string </span><span class="phpdocumentor-signature__name">COMPARISON_NEQ</span> = <span class="phpdocumentor-signature__default-value">&#039;&lt;&gt;&#039;</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-                    
-    
-                <div class="content-header">
-        <h3 id="constant_COMPARISON_NIN">
-                <img src="./images/public.svg" alt="public" title="public" />COMPARISON_NIN        <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_NIN" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 28">28</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">string </span><span class="phpdocumentor-signature__name">COMPARISON_NIN</span> = <span class="phpdocumentor-signature__default-value">&#039;NIN&#039;</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-                    
-    
-                <div class="content-header">
-        <h3 id="constant_COMPARISON_STARTS_WITH">
-                <img src="./images/public.svg" alt="public" title="public" />COMPARISON_STARTS_WITH        <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_STARTS_WITH" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 34">34</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">string </span><span class="phpdocumentor-signature__name">COMPARISON_STARTS_WITH</span> = <span class="phpdocumentor-signature__default-value">&#039;STARTS_WITH&#039;</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-                    
-    
-                <div class="content-header">
-        <h3 id="constant_FIELD">
-                <img src="./images/public.svg" alt="public" title="public" />FIELD        <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobCreatorCriterion.html#constant_FIELD" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/ReviewQueue/Values/Criterion/JobCreatorCriterion.php">
-        <abbr title="vendor/ibexa/translations-management/src/contracts/ReviewQueue/Values/Criterion/JobCreatorCriterion.php">JobCreatorCriterion.php</abbr>
-                :
-        <span title="at line 26">26</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">string </span><span class="phpdocumentor-signature__name">FIELD</span> = <span class="phpdocumentor-signature__default-value">&#039;jobItem.job_id&#039;</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-                    
-    
-            
     
     <h2 id="methods">
         Methods<a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobCreatorCriterion.html#methods" title="Permanent link">¶</a>
@@ -718,7 +291,7 @@ which is always resolved with an IN clause.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/ReviewQueue/Values/Criterion/JobCreatorCriterion.php">
         <abbr title="vendor/ibexa/translations-management/src/contracts/ReviewQueue/Values/Criterion/JobCreatorCriterion.php">JobCreatorCriterion.php</abbr>
                 :
-        <span title="at line 33">33</span>
+        <span title="at line 25">25</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -734,7 +307,7 @@ which is always resolved with an IN clause.</p>
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int|array&lt;string|int, int&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$value</span></span><span>)</span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__variadic-operator">...</span><span class="phpdocumentor-signature__argument__name">$creatorIds</span></span><span>)</span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -756,10 +329,10 @@ which is always resolved with an IN clause.</p>
         <tbody>
                             <tr>
                     <td>
-                        $value
+                        $creatorIds
                     </td>
                     <td>
-                        int|array&lt;string|int, int&gt;
+                        int
                     </td>
                     <td class="empty">
                                                     -
@@ -787,123 +360,14 @@ which is always resolved with an IN clause.</p>
                                                                                     </dl>
     
                 <div class="content-header">
-        <h3 id="method_getField">
-                <img src="./images/public.svg" alt="public" title="public" />getField()
-            <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#method_getField" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 48">48</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getField</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-<div class="phpdocumentor-label-line">
-    </div>
-    <h4>Return values</h4>
-    <p class="phpdocumentor-signature__response_type">string</p>
-                        
-    
-                <div class="content-header">
-        <h3 id="method_getOperator">
-                <img src="./images/public.svg" alt="public" title="public" />getOperator()
-            <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#method_getOperator" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 68">68</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getOperator</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-<div class="phpdocumentor-label-line">
-    </div>
-    <h4>Return values</h4>
-    <p class="phpdocumentor-signature__response_type">string</p>
-                        
-    
-                <div class="content-header">
-        <h3 id="method_getValue">
-                <img src="./images/public.svg" alt="public" title="public" />getValue()
-            <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#method_getValue" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 58">58</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getValue</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-<div class="phpdocumentor-label-line">
-    </div>
-                    
-    
-                <div class="content-header">
-        <h3 id="method_setOperator">
-                <img src="./images/public.svg" alt="public" title="public" />setOperator()
-            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobCreatorCriterion.html#method_setOperator" title="Permanent link">¶</a>
+        <h3 id="method_getCreatorIds">
+                <img src="./images/public.svg" alt="public" title="public" />getCreatorIds()
+            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobCreatorCriterion.html#method_getCreatorIds" title="Permanent link">¶</a>
     </h3>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/ReviewQueue/Values/Criterion/JobCreatorCriterion.php">
         <abbr title="vendor/ibexa/translations-management/src/contracts/ReviewQueue/Values/Criterion/JobCreatorCriterion.php">JobCreatorCriterion.php</abbr>
                 :
-        <span title="at line 45">45</span>
+        <span title="at line 37">37</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -919,7 +383,7 @@ which is always resolved with an IN clause.</p>
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">setOperator</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$operator</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getCreatorIds</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, int&gt;</span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -928,110 +392,9 @@ which is always resolved with an IN clause.</p>
 </div>
 <div class="phpdocumentor-label-line">
     </div>
-    <h4>Parameters</h4>
-    <table class="method-parameters">
-        <thead>
-            <tr>
-                <th scope="col">Name</th>
-                <th scope="col">Type</th>
-                <th scope="col">Default value</th>
-                <th scope="col">Description</th>
-            </tr>
-        </thead>
-        <tbody>
-                            <tr>
-                    <td>
-                        $operator
-                    </td>
-                    <td>
-                        string
-                    </td>
-                    <td class="empty">
-                                                    -
-                                            </td>
-                    <td class="empty">
-                                                    -
-                                            </td>
-                </tr>
-                    </tbody>
-    </table>
-                                                
-    <h5 class="phpdocumentor-tag-list__heading">
-        Tags
-        <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobCreatorCriterion.html#method_setOperator_tags" class="headerlink"><i class="fas fa-link"></i></a>
-
-    </h5>
-    <dl class="phpdocumentor-tag-list">
-                                                <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">Throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-Core-Repository-Exceptions-InvalidArgumentException.html"><abbr title="\Ibexa\Contracts\Core\Repository\Exceptions\InvalidArgumentException">InvalidArgumentException</abbr></a></span>
-                                                                                     
-                                    </dd>
-                                                                                    </dl>
-    
-                <div class="content-header">
-        <h3 id="method_setValue">
-                <img src="./images/public.svg" alt="public" title="public" />setValue()
-            <a class="headerlink" href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#method_setValue" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">
-        <abbr title="vendor/ibexa/core-search/src/contracts/Values/Query/Criterion/FieldValueCriterion.php">FieldValueCriterion.php</abbr>
-                :
-        <span title="at line 53">53</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">setValue</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$value</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-<div class="phpdocumentor-label-line">
-    </div>
-    <h4>Parameters</h4>
-    <table class="method-parameters">
-        <thead>
-            <tr>
-                <th scope="col">Name</th>
-                <th scope="col">Type</th>
-                <th scope="col">Default value</th>
-                <th scope="col">Description</th>
-            </tr>
-        </thead>
-        <tbody>
-                            <tr>
-                    <td>
-                        $value
-                    </td>
-                    <td>
-                        mixed
-                    </td>
-                    <td class="empty">
-                                                    -
-                                            </td>
-                    <td class="empty">
-                                                    -
-                                            </td>
-                </tr>
-                    </tbody>
-    </table>
-                    
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type">array&lt;int, int&gt;</p>
+                        
     
                                 </div>
                     </article>
@@ -1047,80 +410,6 @@ which is always resolved with an IN clause.</p>
         </label>
     
     <ul class="md-nav__list">
-                    <li class="md-nav__item level-1 with-children">
-                <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobCreatorCriterion.html#constants" title="Constants" class="md-nav__link">
-                    Constants
-                </a>
-                <nav class="md-nav">
-                    <ul class="md-nav__list">
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_CONTAINS" title="COMPARISON_CONTAINS" class="md-nav__link">
-                                    COMPARISON_CONTAINS
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_ENDS_WITH" title="COMPARISON_ENDS_WITH" class="md-nav__link">
-                                    COMPARISON_ENDS_WITH
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_EQ" title="COMPARISON_EQ" class="md-nav__link">
-                                    COMPARISON_EQ
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_GT" title="COMPARISON_GT" class="md-nav__link">
-                                    COMPARISON_GT
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_GTE" title="COMPARISON_GTE" class="md-nav__link">
-                                    COMPARISON_GTE
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_IN" title="COMPARISON_IN" class="md-nav__link">
-                                    COMPARISON_IN
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_LT" title="COMPARISON_LT" class="md-nav__link">
-                                    COMPARISON_LT
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_LTE" title="COMPARISON_LTE" class="md-nav__link">
-                                    COMPARISON_LTE
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_MEMBER_OF" title="COMPARISON_MEMBER_OF" class="md-nav__link">
-                                    COMPARISON_MEMBER_OF
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_NEQ" title="COMPARISON_NEQ" class="md-nav__link">
-                                    COMPARISON_NEQ
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_NIN" title="COMPARISON_NIN" class="md-nav__link">
-                                    COMPARISON_NIN
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#constant_COMPARISON_STARTS_WITH" title="COMPARISON_STARTS_WITH" class="md-nav__link">
-                                    COMPARISON_STARTS_WITH
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobCreatorCriterion.html#constant_FIELD" title="FIELD" class="md-nav__link">
-                                    FIELD
-                                </a>
-                            </li>
-                                            </ul>
-                </nav>
-            </li>
                                     <li class="md-nav__item level-1 with-children">
                 <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobCreatorCriterion.html#methods" title="Methods" class="md-nav__link">
                     Methods
@@ -1133,28 +422,8 @@ which is always resolved with an IN clause.</p>
                                 </a>
                             </li>
                                                     <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#method_getField" title="getField" class="md-nav__link">
-                                    getField()
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#method_getOperator" title="getOperator" class="md-nav__link">
-                                    getOperator()
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#method_getValue" title="getValue" class="md-nav__link">
-                                    getValue()
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobCreatorCriterion.html#method_setOperator" title="setOperator" class="md-nav__link">
-                                    setOperator()
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-CoreSearch-Values-Query-Criterion-FieldValueCriterion.html#method_setValue" title="setValue" class="md-nav__link">
-                                    setValue()
+                                <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobCreatorCriterion.html#method_getCreatorIds" title="getCreatorIds" class="md-nav__link">
+                                    getCreatorIds()
                                 </a>
                             </li>
                                             </ul>

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>Criterion | PHP API Reference (Ibexa Documentation)</title>
+            <title>Criterion | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
             <base href="../">
@@ -40,7 +40,7 @@
    aria-label="PHP API Reference"
    class="md-header__button md-logo"
 >
-    <img src="./images/ibexa-dxp-logo.png">
+    <img src="./images/cohesivo-logo.svg">
 </a>
         <div class="md-header__switcher push">
     <div class="md-flex__ellipsis md-header__title switcher docs-switcher" data-md-component="title">
@@ -235,7 +235,7 @@
 <div class="content-header">
             <div class="pills">
                     
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
             <div class="pill optional-pill" title="Included in the optional package&#x000A;ibexa/translations-management"></div>
             </div>
         <h1>
@@ -254,31 +254,60 @@
                     <li>
                 <span>
                     <img src="./images/arrow-right.svg" class="arrow" />
+                    <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-AbstractCompositeCriterion.html">
+                        AbstractCompositeCriterion
+                    </a>
+                </span></li>
+                    <li>
+                <span>
+                    <img src="./images/arrow-right.svg" class="arrow" />
+                    <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ContentNameCriterion.html">
+                        ContentNameCriterion
+                    </a>
+                </span><p>Matches translations whose content name contains the given phrase, case-insensitively. The name
+is the one a review item displays, that is the source-language name of the published version
+with a fallback to the main-language name; deleted content has no name and never matches.</p></li>
+                    <li>
+                <span>
+                    <img src="./images/arrow-right.svg" class="arrow" />
                     <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ContentTypeCriterion.html">
                         ContentTypeCriterion
                     </a>
-                </span><p>Matches translations of the given content types. Content type is only known for bulk job items, so individual translations are excluded.</p></li>
+                </span><p>Matches translations of content of the given content types, identified by content type
+identifier. Covers bulk and individual translations alike; translations of deleted content
+never match.</p></li>
                     <li>
                 <span>
                     <img src="./images/arrow-right.svg" class="arrow" />
                     <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-CriterionInterface.html">
                         CriterionInterface
                     </a>
-                </span></li>
+                </span><p>Sealed: only the criteria shipped in this namespace are supported. The review queue rejects any
+other implementation with a LogicException.</p></li>
                     <li>
                 <span>
                     <img src="./images/arrow-right.svg" class="arrow" />
                     <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobCreatorCriterion.html">
                         JobCreatorCriterion
                     </a>
-                </span><p>Matches translations belonging to bulk jobs created by the given user, so individual translations are excluded.</p></li>
+                </span><p>Matches translations belonging to bulk jobs created by any of the given users, so individual
+translations are excluded.</p></li>
                     <li>
                 <span>
                     <img src="./images/arrow-right.svg" class="arrow" />
                     <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobIdCriterion.html">
                         JobIdCriterion
                     </a>
-                </span><p>Matches translations belonging to the given bulk translation job, so individual translations are excluded.</p></li>
+                </span><p>Matches translations belonging to any of the given bulk translation jobs, so individual translations
+are excluded.</p></li>
+                    <li>
+                <span>
+                    <img src="./images/arrow-right.svg" class="arrow" />
+                    <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobItemStatusCriterion.html">
+                        JobItemStatusCriterion
+                    </a>
+                </span><p>Matches translations linked to bulk job items with any of the given execution statuses. Job item
+status is only known for bulk translations, so individual ones are excluded.</p></li>
                     <li>
                 <span>
                     <img src="./images/arrow-right.svg" class="arrow" />
@@ -296,24 +325,59 @@
                     <li>
                 <span>
                     <img src="./images/arrow-right.svg" class="arrow" />
+                    <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-NeverReviewedCriterion.html">
+                        NeverReviewedCriterion
+                    </a>
+                </span><p>Matches translations still waiting for acceptance that no reviewer has ever touched, meaning no
+approve or reject operation exists in their review history.</p></li>
+                    <li>
+                <span>
+                    <img src="./images/arrow-right.svg" class="arrow" />
+                    <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-NoReviewActivitySinceCriterion.html">
+                        NoReviewActivitySinceCriterion
+                    </a>
+                </span><p>Matches translations still waiting for acceptance with no review activity after the given
+moment. The translation&#039;s own creation counts as the first activity, so an item created after
+the moment never matches. Later activity means review log operations only, including a
+rejection, which restarts the waiting; content edits and new versions do not count.</p></li>
+                    <li>
+                <span>
+                    <img src="./images/arrow-right.svg" class="arrow" />
+                    <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-NotApprovedLongerThanCriterion.html">
+                        NotApprovedLongerThanCriterion
+                    </a>
+                </span><p>Matches translations that entered the queue at or before the given moment and are still waiting
+for acceptance. Rejections along the way do not matter: a rejected translation stays in the
+queue, so it keeps waiting since its creation.</p></li>
+                    <li>
+                <span>
+                    <img src="./images/arrow-right.svg" class="arrow" />
                     <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ProviderCriterion.html">
                         ProviderCriterion
                     </a>
-                </span></li>
+                </span><p>Matches translations produced by any of the given providers.</p></li>
                     <li>
                 <span>
                     <img src="./images/arrow-right.svg" class="arrow" />
                     <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ReviewStatusCriterion.html">
                         ReviewStatusCriterion
                     </a>
-                </span></li>
+                </span><p>Matches translations holding any of the given review statuses.</p></li>
+                    <li>
+                <span>
+                    <img src="./images/arrow-right.svg" class="arrow" />
+                    <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-SubtreeCriterion.html">
+                        SubtreeCriterion
+                    </a>
+                </span><p>Matches translations of content with a location in any of the given subtrees, identified by
+location path string. Location visibility is not taken into account.</p></li>
                     <li>
                 <span>
                     <img src="./images/arrow-right.svg" class="arrow" />
                     <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-TargetLanguageCriterion.html">
                         TargetLanguageCriterion
                     </a>
-                </span></li>
+                </span><p>Matches translations into any of the given target languages, identified by language code.</p></li>
             </ul>
     
                             </div>
