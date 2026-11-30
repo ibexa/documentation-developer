@@ -189,7 +189,7 @@ See [Elasticsearch REST API reference](https://www.elastic.co/docs/reference/ela
 
 - [`_count`](https://www.elastic.co/docs/api/elasticsearch/operation/operation-count), as seen above
 - [`_cluster/health`](https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-health) (don't mind the "yellow" status which is normal in the absence of replicas in the DDEV container)
-- [`_search?size=0"`](https://www.elastic.co/docs/api/elasticsearch/operation/operation-search), which is another way to get document count
+- [`_search?size=0`](https://www.elastic.co/docs/api/elasticsearch/operation/operation-search), which is another way to get document count
 
 !!! tip
 
