@@ -20,7 +20,7 @@ The services check the [brand context policies](policies.md#brand-context) of th
 To create a brand context, get a [`BrandContextCreateStruct`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html) from `BrandContextServiceInterface::newBrandContextCreateStruct()`, and pass it to `BrandContextServiceInterface::createBrandContext()`:
 
 ``` php hl_lines="11"
-[[= include_code('code_samples/brand_context/src/Command/ManageBrandContextCommand.php', 37, 47, remove_indent=True) =]]
+[[= include_code('code_samples/brand_context/src/Command/ManageBrandContextCommand.php', 38, 48, remove_indent=True) =]]
 ```
 
 The struct accepts the following values:
@@ -36,7 +36,7 @@ The struct accepts the following values:
 To assign websites to a brand context, pass the brand context ID and a list of [`AssignmentCreateStruct`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Assignment-AssignmentCreateStruct.html) objects with SiteAccess names to `BrandContextAssignmentServiceInterface::setAssignments()`:
 
 ``` php
-[[= include_code('code_samples/brand_context/src/Command/ManageBrandContextCommand.php', 49, 53, remove_indent=True) =]]
+[[= include_code('code_samples/brand_context/src/Command/ManageBrandContextCommand.php', 50, 54, remove_indent=True) =]]
 ```
 
 `setAssignments()` replaces all existing assignments of the brand context.
@@ -45,7 +45,7 @@ To remove a single website from a brand context, use `BrandContextAssignmentServ
 To check which brand context a website belongs to, use `BrandContextAssignmentServiceInterface::resolveContextForSiteAccess()`:
 
 ``` php
-[[= include_code('code_samples/brand_context/src/Command/ManageBrandContextCommand.php', 75, 79, remove_indent=True) =]]
+[[= include_code('code_samples/brand_context/src/Command/ManageBrandContextCommand.php', 76, 80, remove_indent=True) =]]
 ```
 
 ## Update brand context
@@ -53,7 +53,7 @@ To check which brand context a website belongs to, use `BrandContextAssignmentSe
 To update a brand context, get a [`BrandContextUpdateStruct`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html) from `BrandContextServiceInterface::newBrandContextUpdateStruct()`, set the values that you want to change, and pass it to `BrandContextServiceInterface::updateBrandContext()`:
 
 ``` php
-[[= include_code('code_samples/brand_context/src/Command/ManageBrandContextCommand.php', 55, 59, remove_indent=True) =]]
+[[= include_code('code_samples/brand_context/src/Command/ManageBrandContextCommand.php', 56, 60, remove_indent=True) =]]
 ```
 
 To delete a brand context, use `BrandContextServiceInterface::deleteBrandContext()`.
@@ -65,13 +65,13 @@ To get a single brand context by its identifier, use `BrandContextServiceInterfa
 You can pass a list of prioritized languages to get the names, descriptions, and attribute values in a specific language:
 
 ``` php
-[[= include_code('code_samples/brand_context/src/Command/ManageBrandContextCommand.php', 70, 73, remove_indent=True) =]]
+[[= include_code('code_samples/brand_context/src/Command/ManageBrandContextCommand.php', 71, 74, remove_indent=True) =]]
 ```
 
 To find brand contexts, pass a [`BrandContextQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextQuery.html) to `BrandContextServiceInterface::findBrandContexts()`:
 
 ``` php
-[[= include_code('code_samples/brand_context/src/Command/ManageBrandContextCommand.php', 61, 68, remove_indent=True) =]]
+[[= include_code('code_samples/brand_context/src/Command/ManageBrandContextCommand.php', 62, 69, remove_indent=True) =]]
 ```
 
 The query takes a criterion, an offset, and a limit.
@@ -110,7 +110,7 @@ Both methods take an optional language code, and return a `BrandContextAiContext
 Each entry of the AI context contains the attribute identifier, the attribute description, and the attribute value converted to text:
 
 ``` php
-[[= include_code('code_samples/brand_context/src/Command/BrandContextAiGuidelinesCommand.php', 27, 32, remove_indent=True) =]]
+[[= include_code('code_samples/brand_context/src/Command/BrandContextAiGuidelinesCommand.php', 28, 33, remove_indent=True) =]]
 ```
 
 ## Run code in website context
@@ -119,7 +119,7 @@ Some features, for example, AI guidelines, depend on the website that the user s
 To run code as if a specific website was selected, for example, in a CLI command or a background task, use `SiteContextServiceInterface::runInContext()`:
 
 ``` php
-[[= include_code('code_samples/brand_context/src/Command/BrandContextAiGuidelinesCommand.php', 34, 38, remove_indent=True) =]]
+[[= include_code('code_samples/brand_context/src/Command/BrandContextAiGuidelinesCommand.php', 35, 39, remove_indent=True) =]]
 ```
 
 The method passes the return value of the callback, and restores the previous context when the callback finishes.
