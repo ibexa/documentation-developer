@@ -31,6 +31,7 @@ class ViewCommand extends Command
             ->addOption('view-type', 't', InputOption::VALUE_OPTIONAL, 'View Type', 'line');
     }
 
+    #[\Override]
     protected function execute(
         InputInterface $input,
         OutputInterface $output

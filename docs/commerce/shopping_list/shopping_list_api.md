@@ -83,13 +83,13 @@ The following example adds products to a shopping list while avoiding error on d
 In this example the duplicates are ignored, but you could extend it to, for example, notify the user about each found duplicate.
 
 ``` php
-[[= include_code('code_samples/shopping_list/php_api/src/Command/ShoppingListFilterCommand.php', 40, 50, remove_indent=True) =]]
+[[= include_code('code_samples/shopping_list/php_api/src/Command/ShoppingListFilterCommand.php', 41, 51, remove_indent=True) =]]
 ```
 
 The following example moves products from a source shopping list to a target shopping list after filtering out products already in the target list:
 
 ``` php
-[[= include_code('code_samples/shopping_list/php_api/src/Command/ShoppingListMoveCommand.php', 43, 54, remove_indent=True) =]]
+[[= include_code('code_samples/shopping_list/php_api/src/Command/ShoppingListMoveCommand.php', 44, 55, remove_indent=True) =]]
 ```
 
 ### Transfer between shopping list and cart

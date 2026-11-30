@@ -25,6 +25,7 @@ class TaxonomyCommand extends Command
         parent::__construct();
     }
 
+    #[\Override]
     public function execute(
         InputInterface $input,
         OutputInterface $output
