@@ -140,7 +140,7 @@ MCP Servers LTS Update comes with the following **experimental** built-in tools:
     - `add_field_definition` - adds a field definition to a content type draft
     - `update_field_definition` - updates a field definition in a content type draft
     - `remove_field_definition` - removes a field definition from a content type draft
-    - `get_field_type_list` - lists all available field types with identifiers, empty value structure, settings, and validator configuration
+    - `list_field_types` - lists available field types with identifiers, empty value structure, settings, and validator configuration
 - `Ibexa\Mcp\Tool\Language\LanguageTools`
     - `get_language` - gets a language by its language code, together with information whether it is enabled
     - `get_default_language_code` - gets the first configured language of the current SiteAccess
