@@ -26,7 +26,7 @@ Compare all features available in [[= product_name_headless =]], [[= product_nam
 | [Image editor]([[= user_doc =]]/image_management/edit_images/) | &#10004; | &#10004; | &#10004; |
 | [Content scheduler]([[= user_doc =]]/content_management/schedule_publishing/) | &#10004; | &#10004; | &#10004; |
 | [SEO]([[= user_doc =]]/search_engine_optimization/seo/) | &#10004; | &#10004; | &#10004; |
-| [Content translation]([[= user_doc =]]/content_management/translate_content/) | &#10004; | &#10004; | &#10004; |
+| [Content translation]([[= user_doc =]]/translations/translate_content/) | &#10004; | &#10004; | &#10004; |
 | [Search]([[= user_doc =]]/search/search_for_content/) | &#10004; | &#10004; | &#10004; |
 | [Editorial workflow]([[= user_doc =]]/content_management/workflow_management/editorial_workflow/) | &#10004; | &#10004; | &#10004; |
 | [Digital Asset Management]([[= user_doc =]]/dam/ibexa_dam/) | &#10004; | &#10004; | &#10004; |
