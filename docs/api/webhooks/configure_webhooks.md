@@ -9,56 +9,7 @@ Webhooks are provided by the `ibexa/webhooks` package.
 The package requires the `ibexa/rest` and `ibexa/messenger` packages, which are part of every [[= product_name =]] edition.
 The back office screens additionally require `ibexa/admin-ui`.
 
-## Installation
-
-### Install package
-
-Run the following command to install the package:
-
-``` bash
-composer require ibexa/webhooks
-```
-
-### Modify the bundles file
-
-Then, if not using Symfony Flex, add the following code to the `config/bundles.php` file:
-
-``` php
-<?php
-
-return [
-    // A lot of bundles…
-    Ibexa\Bundle\Webhooks\IbexaWebhooksBundle::class => ['all' => true],
-];
-```
-
-Make sure that `Ibexa\Bundle\Messenger\IbexaMessengerBundle` is registered as well.
-
-### Import routes
-
-Create the `config/routes/ibexa_webhooks.yaml` file with the following content, to register the back office screens and the REST API endpoints:
-
-``` yaml
-ibexa.webhooks:
-    resource: '@IbexaWebhooksBundle/Resources/config/routing.yaml'
-
-ibexa.webhooks.rest:
-    resource: '@IbexaWebhooksBundle/Resources/config/routing_rest.yaml'
-    prefix: '%ibexa.rest.path_prefix%'
-```
-
-### Add tables to the database
-
-Webhooks store their configuration in the `ibexa_webhook` table and the delivery log in the `ibexa_webhook_delivery` table.
-Both tables are defined in the [[= product_name =]] database schema, so they're created when you install a new project.
-
-To add them to an existing database, generate the SQL statements for your database engine and run them:
-
-``` bash
-php bin/console ibexa:doctrine:schema:dump-sql
-```
-
-### Generate encryption key
+## Generate encryption key
 
 Signing secrets of webhooks are encrypted in the database with a key that you must provide.
 The key must be exactly 32 bytes long.
