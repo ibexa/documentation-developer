@@ -132,6 +132,7 @@ MCP Servers LTS Update comes with the following **experimental** built-in tools:
     - `get_content_type` - gets a content type by its ID or identifier
     - `list_content_types` - lists available content types
     - `create_content_type` - creates a draft for a new content type
+- `Ibexa\Mcp\Tool\ContentType\ContentTypeDraftTools`
     - `create_content_type_draft` - creates a draft for an existing content type
     - `get_content_type_draft` - gets a content type draft by content type ID
     - `publish_content_type_draft` - publishes a content type draft by content type ID
