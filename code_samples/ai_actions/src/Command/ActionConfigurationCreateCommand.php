@@ -39,6 +39,7 @@ final class ActionConfigurationCreateCommand extends Command
         $this->addArgument('user', InputArgument::OPTIONAL, 'Login of the user executing the actions', 'admin');
     }
 
+    #[\Override]
     protected function execute(
         InputInterface $input,
         OutputInterface $output

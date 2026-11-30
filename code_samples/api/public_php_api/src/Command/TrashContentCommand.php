@@ -36,6 +36,7 @@ class TrashContentCommand extends Command
             ->addOption('restore', 'r', InputOption::VALUE_NONE, 'Do you want to restore the content item?');
     }
 
+    #[\Override]
     protected function execute(
         InputInterface $input,
         OutputInterface $output

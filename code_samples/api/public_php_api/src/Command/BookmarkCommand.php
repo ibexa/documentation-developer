@@ -32,6 +32,7 @@ class BookmarkCommand extends Command
             ->addOption('delete', 'd', InputOption::VALUE_NONE, 'Delete the created Favourites entry?', null);
     }
 
+    #[\Override]
     protected function execute(
         InputInterface $input,
         OutputInterface $output
