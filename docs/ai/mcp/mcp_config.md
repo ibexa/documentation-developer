@@ -158,8 +158,10 @@ MCP Servers LTS Update comes with the following **experimental** built-in tools:
     - `list_users` - lists user accounts, paginated
     - `get_user` - gets one user account by `id` or `login`
 
-The following tools are included with their respective packages, [Taxonomy](taxonomy.md) and [Workflow](workflow.md):
+The following tools are included with their respective packages, [Page Builder](pages.md), [Taxonomy](taxonomy.md), and [Workflow](workflow.md):
 
+- `Ibexa\PageBuilder\Tool\PageStructureTools`
+    - `page_builder_get_page_structure` - lists the available layouts and block types
 - `Ibexa\Taxonomy\Mcp\Tool\TaxonomyTools`
     - `list_taxonomies` - lists the taxonomies
     - `list_taxonomy_entries` - lists entries of a taxonomy, paginated and ordered by entry ID
