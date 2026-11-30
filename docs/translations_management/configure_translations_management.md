@@ -205,17 +205,17 @@ The `supportedLanguageCodes` setting controls which languages are available when
 
 Language pair definitions decide which provider handles each source-to-target language combination by default.
 For example, you can decide that English to French translations should use DeepL.
-When an editor [opens the translation modal]([[= user_doc =]]/content_management/translate_content/#add-translations) and selects a matching language combination, the provider that you chose is pre-selected in the dropdown.
+When an editor [opens the translation modal]([[= user_doc =]]/translations/translate_content/#add-translations) and selects a matching language combination, the provider that you chose is pre-selected in the dropdown.
 The editor can override the pre-selection.
 
 The list of languages available when creating a language pair is determined by what each provider supports.
 You can only select the languages that are present in a provider's [supported list](#advanced-translation-provider-options) for that provider's pairs.
 
-You [manage language pairs in the back office]([[= user_doc =]]/content_management/translate_content/#manage-translation-services-and-language-pairs).
+You [manage language pairs in the back office]([[= user_doc =]]/translations/translate_content/#manage-translation-services-and-language-pairs).
 
 ## Side-by-side translation view
 
-The [side-by-side translation view]([[= user_doc =]]/content_management/translate_content/#side-by-side-translation-view) is a two-column content editing interface where the source column is read-only and the target column is an editable form.
+The [side-by-side translation view]([[= user_doc =]]/translations/translate_content/#side-by-side-translation-view) is a two-column content editing interface where the source column is read-only and the target column is an editable form.
 
 Content types that contain the `ibexa_landing_page` or `ibexa_form` fields can't be opened in the side-by-side translation view.
 Editors can open them in the standard single-language editor.
@@ -227,7 +227,7 @@ To do it, [define custom exclusion rules](extend_translations_management.md#defi
 
     Fields marked with [`meta: true`](content_tab_switcher.md#add-meta-tab) and fields that belong to groups listed in [`admin_ui_forms.content_edit.meta_field_groups_list`](content_tab_switcher.md#configure-field-groups-for-meta-tab) aren't rendered in the side-by-side translation view.
 
-For a description of the side-by-side view and its functions from the editor's perspective, see [User Documentation]([[= user_doc =]]/content_management/translate_content/#side-by-side-translation-view).
+For a description of the side-by-side view and its functions from the editor's perspective, see [User Documentation]([[= user_doc =]]/translations/translate_content/#side-by-side-translation-view).
 
 ### User settings
 
