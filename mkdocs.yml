@@ -462,11 +462,11 @@ nav:
         - Create Customer Portal: customer_management/cp_page_builder.md
         - Customer Portal Applications: customer_management/cp_applications.md
         - Create registration form: customer_management/create_user_registration_form.md
-    - Ibexa Engage:
-        - Ibexa Engage: ibexa_engage/ibexa_engage.md
-        - Install Ibexa Engage: ibexa_engage/install_ibexa_engage.md
-        - Create campaign with Ibexa Engage: ibexa_engage/create_campaign.md
-        - Integrate Ibexa Engage with Ibexa Connect: ibexa_engage/integrate_ibexa_connect.md
+    - Engagement:
+        - Engagement: engagement/engagement.md
+        - Install Engagement: engagement/install_engagement.md
+        - Create campaign with Engagement: engagement/create_campaign.md
+        - Integrate Engagement with Ibexa Connect: engagement/integrate_ibexa_connect.md
     - Multisite:
         - Multisite: multisite/multisite.md
         - Multisite configuration: multisite/multisite_configuration.md
@@ -1023,7 +1023,7 @@ extra:
   product_name_connect: 'Ibexa Connect'
   product_name_cloud: 'Ibexa Cloud'
   product_name_oss: 'Ibexa OSS'
-  product_name_engage: 'Ibexa Engage'
+  product_name_engage: 'Engagement'
   pim_product_name: 'Quable'
 
   eol_versions: ['2.5', '3.3']

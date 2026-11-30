@@ -92,8 +92,9 @@ Using this tool, your customers can change their organization details, invite an
 
 #### Personalization
 
+Personalization is powered by Raptor.
 The **Personalization** section contains **Overview** and **Audiences**.
-The Overview page shows Raptor's status as **Activated** or **Non active** and links to [Recommendations](raptor_connector_guide.md) and the [Targeting block documentation](../content_management/pages/page_builder_guide.md#increase-sales-with-highly-personalized-campaigns).
+The Overview page shows the Raptor subscription status as **Activated** or **Non active** and links to [Recommendations](raptor_connector_guide.md) and the [Targeting block documentation](../content_management/pages/page_builder_guide.md#increase-sales-with-highly-personalized-campaigns).
 Use **Visit Raptor** to open the [Raptor website](https://raptorservices.com/en) or **Manage personalisation** to open the [Raptor Control Panel](https://controlpanel.raptorsmartadvisor.com/).
 
 In [**Audiences**](../administration/admin_panel/segments_admin_panel.md), you can manage audiences groups and use them to display specific content to selected users.
@@ -116,15 +117,16 @@ This central data storage supports business growth with a scalable infrastructur
 
 #### Engagement
 
-The **Engagement** area and shows whether connection with Raptor is set up and Engagement feature status is **Activated** or **Non active**.
-Another add-on available for Experience and [Commerce](ibexa_commerce.md) editions is [Ibexa Engage](ibexa_engage.md).
-To use it, you must make arrangements with [[= product_name_base =]] to define the initial configuration, and then get and set up a user account.
-[[= product_name_engage =]] is a data collection tool.
-It gives you the ability to use the [Qualifio](https://qualifio.com/en) tools to engage your audiences. You can use Qualifio's existing templates and interactive elements, such as quizzes, pools, and forms, to create visually appealing, customized campaigns and collect important data.
+Engagement, powered by Qualifio, is an add-on available for Experience edition.
+The **Engagement** area shows whether you have an active Qualifio subscription (**Activated** or **Non active**).
+Without a subscription, the page presents the feature and a request form to get access.
+With an active subscription, the page offers the same layout with actions to manage your campaigns.
+It gives you the ability to engage your audiences with interactive campaigns.
+You can use Qualifio's existing templates and interactive elements, such as quizzes, pools, and forms, to create visually appealing, customized campaigns and collect important data.
 Use **Manage campaigns** to open Qualifio Manager or **Visit Qualifio** to open the [Qualifio website](https://qualifio.com/en).
-To promote your campaign, use the [Campaign block](../ibexa_engage/create_campaign.md#use-campaign-block-in-page-builder) in Page Builder or embed it in Rich Text with a [Campaign custom tag](../ibexa_engage/create_campaign.md#embed-campaign-in-the-rich-text-field).
+To promote your campaign, use the [Campaign block](../engagement/create_campaign.md#use-campaign-block-in-page-builder) in Page Builder or embed it in Rich Text with a [Campaign custom tag](../engagement/create_campaign.md#embed-campaign-in-the-rich-text-field).
 
-![Ibexa Engage](ibexa_engage.png)
+![Engagement](engagement.png)
 
 ### Use cases
 

@@ -1,5 +1,5 @@
 ---
-description: Integrate Ibexa Engage with Ibexa Connect.
+description: Integrate Engagement with Ibexa Connect.
 edition: experience
 ---
 
@@ -52,7 +52,7 @@ To do it, perform the following actions::
 
 3\. Paste the URL from the clipboard into **Webhook Host** field and click **Save**.
 
-![Configure Ibexa Engage](configure_ibexa_engage.png "Configure Ibexa Engage")
+![Configure Engagement](configure_engagement.png "Configure Engagement")
 
 4\. Then, go to **Engage** -> **Integrations** -> **Push rules** to define the default or specific rules for new campaign or website.
 Select the created webhook.
