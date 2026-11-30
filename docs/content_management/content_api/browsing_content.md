@@ -215,7 +215,7 @@ $contentService->loadContent($content->id, Language::ALL);
 
 To go through all the content items contained in a subtree, you need to use the [`LocationService`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-LocationService.html).
 
-``` php hl_lines="5 15"
+``` php hl_lines="5 16"
 [[= include_code('code_samples/api/public_php_api/src/Command/BrowseLocationsCommand.php', 32, 51, remove_indent=True) =]]
 ```
 

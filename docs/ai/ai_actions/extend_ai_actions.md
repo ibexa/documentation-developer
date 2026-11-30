@@ -43,7 +43,7 @@ You can influence the execution of an Action with two events:
 Below you can find the full example of a Symfony Command, together with a matching service definition.
 The command finds the images modified in the last 24 hours, and adds the alternative text to them if it's missing.
 
-``` php hl_lines="75 88-115"
+``` php hl_lines="76 89-116"
 [[= include_code('code_samples/ai_actions/src/Command/AddMissingAltTextCommand.php') =]]
 ```
 
