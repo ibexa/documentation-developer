@@ -84,7 +84,7 @@ Handshake and core messages are mandatory and don't depend on optional capabilit
 | `blocks.reveal`    | [`PB:SCROLL_INTO_BLOCK`](#block-reveal-blocksreveal)                                        | Scrolls a block into view.                        |
 | `blocks.select`    | `APP:BLOCK_CLICKED`                                                                         | Informs that block is clicked.                    |
 | `pointer.tracking` | [`APP:MOUSE_POSITION`](#geometry-and-pointer-tracking-blocksgeometry-and-pointertracking)   | Reports mouse position.                           |
-| `preview.params`   | [`PB:UPDATE_PREVIEW_PARAMS`](#preview-parameters-update-previewparams)                      | Additional parameters about the preview.          |
+| `preview.params`   | [`PB:UPDATE_PREVIEW_PARAMS`](#preview-parameters-update-previewparams)                      | Informs about previewed audience or future.       |
 
 ### Communication initialization
 
@@ -485,10 +485,30 @@ The Page Builder responds with a `PB:UPDATE_FIELD_DATA` message.
 
 ### Preview parameters update (`preview.params`)
 
-`PB:UPDATE_PREVIEW_PARAMS` message is sent from the Page Builder to the front-end preview when the timeline is set in the future.
+`PB:UPDATE_PREVIEW_PARAMS` message is sent from the Page Builder to the front-end preview when the **timeline** is set in the future or when audience is changed in **Visibility** menu.
 
-referenceTimestamp
+Message data may contain:
 
+- the `referenceTimestamp` property contains the timestamp in seconds of the previewed future
+- The `segmentId` property contains the numeral ID of the audience segment
+
+```js
+window.addEventListener('message', (messageEvent) => {
+    switch (messageEvent.data.type) {
+        case 'PB:UPDATE_PREVIEW_PARAMS':
+            if (messageEvent.data.data.referenceTimestamp) {
+                let datetime = new Date(messageEvent.data.data.referenceTimestamp * 1000);
+                console.log('Preview ' + datetime.toString());
+            }
+            if (messageEvent.data.data.segmentId) {
+                console.log('Preview for segment ID ' + messageEvent.data.data.segmentId);
+            } else {
+                console.log('Preview for default audience');
+            }
+            break;
+    }
+});
+```
 
 ## Guidelines for frontend implementation
 
