@@ -487,17 +487,10 @@
         let response;
         let contentTypeHrefIdentifierMap = {};
 
-        // contentId -> mainLocationId
-        response = await fetch(`${apiBaseUrl}/api/ibexa/v2/content/objects/${contentId}`, {
-            method: 'GET',
-            headers: {
-                'Accept': 'application/vnd.ibexa.api.ContentInfo+json',
-            },
-        });
+        // contentId -> ContentInfo
+        const parent = await getContentInfo(contentId);
 
-        const parent = await response.json();
-
-        // mainLocationId -> children
+        // ContentInfo -> MainLocation -> children
         response = await fetch(`${apiBaseUrl}${parent.Content.MainLocation._href}/children`, {
             method: 'GET',
             headers: {
