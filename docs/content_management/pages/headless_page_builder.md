@@ -10,9 +10,7 @@ The Page Builder can preview landing pages rendered by your frontend application
 
 You provide a single URL for the frontend page and let it communicate with the Page Builder using the JavaScript message API.
 
-## Configuration (on-prem)
-
-TODO: on-premise only, remove from SaaS documentation
+## Configuration
 
 First, set up the feature, for example, in `config/packages/ibexa_page_builder.yaml`, per front-end SiteAccesses or SiteAccess groups:
 
@@ -25,16 +23,6 @@ ibexa:
                   page_builder:
                       preview_url: 'https://frontend.example.com/page-builder-preview' # The front-end URL loaded by the Page Builder's iframe
 ```
-
-## Configuration (SaaS)
-
-1. In the left panel, go to **Administration** -> **SiteAccess Configuration**
-1. Choose the SiteAccess that you want to set up a preview for. Do not choose a SiteAccess if you want to set up a default preview for the SiteAccesses that don't have a specific preview.
-1. In **Available configurations** list, click **Headless**.
-1. In **Edit configuration** section, expand the **Headless mode** drop-down list and select **Enabled**.
-1. Populate the **Page Builder preview URL** field and click **Save**.
-
-![Headless mode enabled with Page Builder preview URL](headless-saas-siteaccess-config.png)
 
 ## Communication protocol
 
