@@ -262,7 +262,7 @@
                         }
                         if (pageBuilderConfig) {
                             blockElement.classList.add('c-pb-block-preview');
-                            if (window.referenceTimestamp !== null) {
+                            if (null !== window.referenceTimestamp) {
                                 let visible = null !== block.visible ? block.visible : false;
                                 if (null !== block.since && block.since <= window.referenceTimestamp) {
                                     visible = true;

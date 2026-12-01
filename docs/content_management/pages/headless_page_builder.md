@@ -655,3 +655,9 @@ Inject the RichText to HTML converter service `ibexa.richtext.converter.output.x
 ``` yaml hl_lines="5"
 [[= include_code('code_samples/page/headless/config/services.yaml') =]]
 ```
+
+!!! caution
+
+    As said, this example is provided as-is for study before working on your own solution.
+
+    For example, `window.addEventListener('ibexa-post-update-blocks-preview', (customEvent) => { /* … */ }` is redundant with other message types in this example but shows how it could be alternatively used.
