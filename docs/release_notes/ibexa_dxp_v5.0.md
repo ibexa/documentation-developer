@@ -37,6 +37,10 @@ Several tools have been moved or renamed in the [MCP package](https://doc.ibexa.
 - `get_field_type_list` → `list_field_types`
 - `get_non_seo_content_ids` → `list_non_seo_content_ids`
 
+And in the [Page Builder](https://doc.ibexa.co/en/5.0/content_management/pages/pages/) package:
+
+- `page_builder_get_page_structure` → `get_page_builder_structure`
+
 ### Removed tools
 
 - `list_content_languages` is removed. Use `get_content_version_info` (`languageCodes`, `initialLanguageCode`) instead - maybe combined with `get_language` to get language names from language codes.
