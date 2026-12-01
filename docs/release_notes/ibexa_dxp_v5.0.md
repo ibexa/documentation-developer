@@ -20,7 +20,7 @@ month_change: false
 ) =]]
 
 <!-- markdownlint-disable-next-line heading-increment -->
-### Renamed Tools
+### Renamed tools
 
 Several tools have been moved or renamed in the [MCP package](https://doc.ibexa.co/en/5.0/ai/mcp/mcp_config/#built-in-tools):
 
@@ -28,7 +28,7 @@ Several tools have been moved or renamed in the [MCP package](https://doc.ibexa.
     - `create_content_type_draft`
     - `get_content_type_draft`
     - `publish_content_type_draft`
-- Class `TranslationTools` is removed and its tool's merged into `LanguageTools`
+- Class `TranslationTools` is removed and its tools are merged into `LanguageTools`
     - `list_languages`
     - `list_non_translated_content_ids`
 - `get_content_type_groups` → `list_content_type_groups`
@@ -83,6 +83,7 @@ The following tools were added to their respective packages: [Page Builder](http
 
 - `page_builder_get_page_structure`
 - `list_taxonomies`
+- `list_taxonomy_entries`
 - `assign_to_taxonomy_entry`
 - `list_taxonomy_entry_content`
 - `unassign_from_taxonomy_entry`
