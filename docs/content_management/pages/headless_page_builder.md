@@ -599,7 +599,7 @@ In summary:
 
 ??? note "`page.html`"
 
-    ``` html hl_lines="175 580 845"
+    ``` html hl_lines="181 586 851"
     [[= include_code('code_samples/page/headless/page.html', indent_level=1) =]]
     ```
 
