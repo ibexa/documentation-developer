@@ -423,12 +423,52 @@
                     });
                 return '<p class="' + (pb ? 'c-pb-block-preview__inner ' : '') + 'loader">Converting XML to HTML…</p>';
                 break;
+            case 'targeting': // ◎ Audience targeting
+                (async () => {
+                    let targetingBlockContent = '';
+                    let contentMap = JSON.parse(getBlockAttributeValue(block, 'content_map'));
+                    for (const locationSegments of contentMap) {
+                        let locationInfo = await getLocationInfo(locationSegments.locationId);
+                        targetingBlockContent += '<div class="segment-' + locationSegments.segmentIds.join(' segment-') + '" style="display:none">';
+                        targetingBlockContent += locationInfo.Location.ContentInfo.Content.Name;
+                        targetingBlockContent += '</div>';
+                    }
+                    let defaultContentInfo = await getContentInfo(getBlockAttributeValue(block, 'default_content_id'));
+                    targetingBlockContent += '<div class="segment-default">';
+                    targetingBlockContent += defaultContentInfo.Content.Name;
+                    targetingBlockContent += '</div>';
+                    let innerHTML = '<div' + (pb ? ' class="c-pb-block-preview__inner"' : '') + '>' + targetingBlockContent + '</div>';
+                    const blockElement = document.querySelector(`[data-ibexa-block-id="${block.id}"]`);
+                    if (blockElement) {
+                        blockElement.innerHTML = innerHTML;
+                    }
+                    setSegment(window.segmentId);
+                })();
+
+                return '<p class="' + (pb ? 'c-pb-block-preview__inner ' : '') + 'loader">Loading audience content…</p>';
             default:
                 console.error('No rendering for block type "' + block.type + '".');
                 if (pb) {
                     return '<p' + (pb ? ' class="c-pb-block-preview__inner"' : '') + '>Block &ldquo;' + block.name + '&rdquo; (' + block.id + ') [' + block.type + ']</p>';
                 }
                 return null;
+        }
+    };
+
+    const setSegment = (segmentId = null) => {
+        for (const defaultSegmentElement of document.getElementsByClassName('segment-default')) {
+            for (element of defaultSegmentElement.parentElement.children) {
+                element.style.display = 'none';
+            }
+            let segmentElement = null;
+            if (segmentId !== null) {
+                segmentElement = defaultSegmentElement.parentElement.getElementsByClassName('segment-' + segmentId);
+            }
+            if (segmentId !== null && segmentElement.length) {
+                segmentElement[0].style.display = 'block';
+            } else {
+                defaultSegmentElement.style.display = 'block';
+            }
         }
     };
 
@@ -511,6 +551,26 @@
         return contentInfoList;
     };
 
+    const getContentInfo = async (contentId) => {
+        const response = await fetch(`${apiBaseUrl}/api/ibexa/v2/content/objects/${contentId}`, {
+            method: 'GET',
+            headers: {
+                'Accept': 'application/vnd.ibexa.api.Location+json',
+            },
+        });
+        return await response.json();
+    };
+
+    const getLocationInfo = async (locationId) => {
+        const response = await fetch(`${apiBaseUrl}/api/ibexa/v2/content/locations?id=${locationId}`, {
+            method: 'GET',
+            headers: {
+                'Accept': 'application/vnd.ibexa.api.Location+json',
+            },
+        });
+        return await response.json();
+    };
+
     /**
      * @param {string} docBook - the RichText DocBook XML string to convert to HTML5
      * @returns {Promise<string>} - a promise that resolves to the converted HTML5 string
@@ -526,13 +586,13 @@
     if (window.parent !== window) { // Inside the Page Builder iframe
         const pbOrigin = 'https://admin.example.com';
         const capabilities = [
-            'blocks.dnd',       // 100%
-            'blocks.geometry',  // 100%
-            'blocks.remove',    // 100%
-            'blocks.reveal',    // 100%
-            'blocks.select',    // 100%
-            'pointer.tracking', // 100%
-            'preview.params',   //   0%
+            'blocks.dnd',
+            'blocks.geometry',
+            'blocks.remove',
+            'blocks.reveal',
+            'blocks.select',
+            'pointer.tracking',
+            'preview.params',
         ];
         const initInterval = 1500; // ms
         const initRetries = -1; // -1 = infinite, 0 = no retry, 1 = 1 retry, etc.
@@ -703,6 +763,15 @@
                     if (messageEvent.data.data.referenceTimestamp) {
                         let datetime = new Date(messageEvent.data.data.referenceTimestamp * 1000);
                         console.log('Preview ' + datetime.toString());
+                    }
+                    if (messageEvent.data.data.segmentId) {
+                        console.log('Preview for segment ID ' + messageEvent.data.data.segmentId);
+                        window.segmentId = messageEvent.data.data.segmentId;
+                        setSegment(window.segmentId);
+                    } else {
+                        console.log('Preview for default audience');
+                        window.segmentId = null;
+                        setSegment(window.segmentId);
                     }
                     break;
                 default:
