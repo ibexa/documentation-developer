@@ -262,7 +262,16 @@
                         }
                         if (pageBuilderConfig) {
                             blockElement.classList.add('c-pb-block-preview');
-                            if (null !== block.visible && false === block.visible) {
+                            if (window.referenceTimestamp !== null) {
+                                let visible = null !== block.visible ? block.visible : false;
+                                if (null !== block.since && block.since <= window.referenceTimestamp) {
+                                    visible = true;
+                                }
+                                if (null !== block.till && block.till <= window.referenceTimestamp) {
+                                    visible = false;
+                                }
+                                blockElement.classList.toggle('ibexa-mark-invisible', !visible);
+                            } else if (null !== block.visible && false === block.visible) {
                                 blockElement.classList.add('ibexa-mark-invisible');
                             }
                             if (pageBuilderConfig.blockClickedEventHandler) {
@@ -762,6 +771,9 @@
                     if (messageEvent.data.data.referenceTimestamp) {
                         let datetime = new Date(messageEvent.data.data.referenceTimestamp * 1000);
                         console.log('Preview ' + datetime.toString());
+                        window.referenceTimestamp = messageEvent.data.data.referenceTimestamp;
+                    } else {
+                        window.referenceTimestamp = null;
                     }
                     if (messageEvent.data.data.segmentId) {
                         console.log('Preview for segment ID ' + messageEvent.data.data.segmentId);
