@@ -348,8 +348,6 @@ window.addEventListener('message', (messageEvent) => {
 });
 ```
 
-TODO: Is there other events that should trigger a positions update?
-
 ### Dragging and dropping (`blocks.dnd`)
 
 The Page Builder sends the `PB:DRAG_OVER` message to the frontend preview to report the mouse position while a new or existing block is being dragged.
@@ -500,9 +498,6 @@ For example, you could use the same controller, called in different ways, to det
 
 Each block type view should be implemented as a component so you can easily add new block types and new views.
 
-TODO: Text block type (`richtext`) need a conversion from [RichText DocBook XML](richtextfield.md#custom-docbook-format) to HTML.
-TODO: You shouldn't implement this conversion fully on your own. Use Ibexa library, extend a DocBook library, use the XSL files, . For more information see [RichText to HTML helpers](#richtext-to-html-conversion)
-
 You can name CSS classes as you wish, but following these conventions can make existing stylesheets easier to reuse.
 
 ### CSS classes and data attribute conventions
@@ -564,15 +559,18 @@ It doesn't support all block types or views.
   It works both as a standalone page and as a Page Builder preview.
 - `RichTextController.php` contains a controller that converts RichText to HTML.
 
-This example needs some setup on a development installation:
+This example needs some setup on a development installation.
+In summary:
 
-- RichText to HTML conversion controller service TODO: on SaaS, how to do this?
-- Declaration of DXP URLs in `page.html` itself
-- Declaration of content types having a Landing Page `ibexa_landing_page` type field
-- Being served by a web server
-- Headless Page Builder setup in the DXP
-- Optionally, an additional layout `2-columns`
-- Optionally, an additional `source_code` block type view for Code (`tag`) block type
+- `page.html`
+    - Declaration of Cohesivo URLs
+    - Declaration of content types having a Landing Page `ibexa_landing_page` type field
+    - Being served by a web server
+- Cohesivo:
+    - Headless Page Builder setup
+    - Optionally, an additional layout `2-columns`
+    - Optionally, an additional `source_code` block type view for Code (`tag`) block type
+    - RichText to HTML conversion controller service
 
 ??? note "`page.html`"
 
@@ -598,7 +596,7 @@ The demo supports the following block types and views:
 - Content List (`contentlist`) block type with `default` view
 
 For local test, it can simply be served by [PHP built-in server](https://www.php.net/manual/en/features.commandline.webserver.php).
-For example, by running the following command in the directory where `page.html` is located and a free port:
+For example, by running the following command in the directory where `page.html` is located and with a free port:
 
 ```bash
 php -S localhost:8081
@@ -616,7 +614,7 @@ Optionally, declare additional layout `2-columns`, and a `source_code` view for 
 [[= include_code('code_samples/page/headless/config/packages/ibexa_page_builder.yaml', 18, 37) =]]
 ```
 
-Optionally, create two template files, even empty, to avoid errors when reaching a landing page through DXP front site. TODO: won't happen on SaaS.
+Optionally, create two template files, even empty, to avoid errors when reaching a landing page through Cohesivo front site.
 
 `page.html`'s `richTextToHtml5(docBook)` function use `RichTextController.php`. You can modify this function if you don't want to use this controller.
 
