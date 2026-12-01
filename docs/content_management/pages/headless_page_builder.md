@@ -543,6 +543,8 @@ TODO: keep up-to-date, incoming npm packages, their installation process, maybe 
 
 TODO: On ibexa/frontend-kit, packages for several frameworks: [React](https://react.dev/), [Angular](https://angular.dev/), and [Vue](https://vuejs.org/). What do they provide exactly?
 
+TODO: `npm install @ibexa/cohesivo-sdk-react-headless`
+
 ### RichText to HTML conversion
 
 TODO: The frontend kits provide converters. Here way to implement your own:
