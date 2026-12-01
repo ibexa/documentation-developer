@@ -619,6 +619,7 @@ The demo supports the following block types and views:
 - Text (`richtext`) block type with `default` view
 - Code (`tag`) block type with `default` and `source_code` views
 - Content List (`contentlist`) block type with `default` view
+- Audience targeting (`targeting`) block type with `default` view
 
 For local test, it can simply be served by [PHP built-in server](https://www.php.net/manual/en/features.commandline.webserver.php).
 For example, by running the following command in the directory where `page.html` is located and with a free port:
