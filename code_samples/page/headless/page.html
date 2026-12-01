@@ -700,7 +700,10 @@
                     }
                     break;
                 case 'PB:UPDATE_PREVIEW_PARAMS':
-                    //TODO?
+                    if (messageEvent.data.data.referenceTimestamp) {
+                        let datetime = new Date(messageEvent.data.data.referenceTimestamp * 1000);
+                        console.log('Preview ' + datetime.toString());
+                    }
                     break;
                 default:
                     // As you can't receive an optional message from undeclared capabilities, to receive an unsupported one has to be an error.
@@ -715,15 +718,17 @@
         });
         window.addEventListener('ibexa-post-update-blocks-preview', (customEvent) => {
             console.log(customEvent);
-            setLayout(customEvent.detail.fieldValue.layout);
-            renderZones(customEvent.detail.fieldValue.zones, {
-                pbOrigin: pbOrigin,
-                blocksConfig: window.blocksConfig,
-                blockClickedEventHandler: blockClicked,
-                unavailableBlockClickedEventHandler: blockRemoveRequest,
-                highlightedBlockIds: [],
-                init: false,
-            });
+            if (customEvent.detail && customEvent.detail.fieldValue) {
+                setLayout(customEvent.detail.fieldValue.layout);
+                renderZones(customEvent.detail.fieldValue.zones, {
+                    pbOrigin: pbOrigin,
+                    blocksConfig: window.blocksConfig,
+                    blockClickedEventHandler: blockClicked,
+                    unavailableBlockClickedEventHandler: blockRemoveRequest,
+                    highlightedBlockIds: [],
+                    init: false,
+                });
+            }
         });
 
         let initRetry = 0;

@@ -84,7 +84,7 @@ Handshake and core messages are mandatory and don't depend on optional capabilit
 | `blocks.reveal`    | [`PB:SCROLL_INTO_BLOCK`](#block-reveal-blocksreveal)                                        | Scrolls a block into view.                        |
 | `blocks.select`    | `APP:BLOCK_CLICKED`                                                                         | Informs that block is clicked.                    |
 | `pointer.tracking` | [`APP:MOUSE_POSITION`](#geometry-and-pointer-tracking-blocksgeometry-and-pointertracking)   | Reports mouse position.                           |
-| `preview.params`   | [`PB:UPDATE_PREVIEW_PARAMS`](#preview-parameters-update-previewparams)                      | TODO: Update preview params.         |
+| `preview.params`   | [`PB:UPDATE_PREVIEW_PARAMS`](#preview-parameters-update-previewparams)                      | Additional parameters about the preview.          |
 
 ### Communication initialization
 
@@ -485,7 +485,10 @@ The Page Builder responds with a `PB:UPDATE_FIELD_DATA` message.
 
 ### Preview parameters update (`preview.params`)
 
-`PB:UPDATE_PREVIEW_PARAMS` message is sent from the Page Builder to the front-end preview when TODO: it's sent on several occasions without data. It seems also (if not mainly) used by segmentation.
+`PB:UPDATE_PREVIEW_PARAMS` message is sent from the Page Builder to the front-end preview when the timeline is set in the future.
+
+referenceTimestamp
+
 
 ## Guidelines for frontend implementation
 
