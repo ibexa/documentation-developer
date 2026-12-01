@@ -537,19 +537,19 @@ The always present `data-ibexa-block-id` attribute (`blockElement.dataset.ibexaB
 
 ## Implementation helpers
 
-### Frontend kit(s)
+### Frontend kit
 
-TODO: keep up-to-date, incoming npm packages, their installation process, maybe usage examples and integration guidelines
+The following NPM package provides a [React](https://react.dev/) SDK to create an app consuming pages:
 
-TODO: On ibexa/frontend-kit, packages for several frameworks: [React](https://react.dev/), [Angular](https://angular.dev/), and [Vue](https://vuejs.org/). What do they provide exactly?
-
-TODO: `npm install @ibexa/cohesivo-sdk-react-headless`
+```bash
+npm install @ibexa/cohesivo-sdk-react-headless
+```
 
 ### RichText to HTML conversion
 
-TODO: The frontend kits provide converters. Here way to implement your own:
-
-TODO: To provide the .xsl files is enough to implement own converter.
+If you allow the usage of the [Text block]([[= user_doc =]]/content_management/block_reference/#text-block), for [RichText DocBook](richtextfield.md#custom-docbook-format) to HTML conversion, you'll have to build your own solution.
+It can naturally be done by the frontend.
+Or you can develop a hybrid solution where Cohesivo platform do the conversion like in the example below.
 
 ### Static example
 
