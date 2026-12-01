@@ -631,7 +631,8 @@ To use the [latest features](https://doc.ibexa.co/en/5.0/release_notes/ibexa_dxp
 
     Between v5.0.8 and v5.0.9, the following changes were made to the MCP Servers feature:
 
-    - An [`allowed_hosts`](https://doc.ibexa.co/en/5.0/ai/mcp/mcp_config/#allowed-hosts) setting has been added, restricting usage to localhost by default. Customize this value to allow more hosts.
+    - An [`allowed_hosts`](https://doc.ibexa.co/en/5.0/ai/mcp/mcp_config/#allowed-hosts) setting has been added, restricting usage to localhost by default.
+      <br/>**Customize this value to allow more hosts**.
     - The [built-in tools](https://doc.ibexa.co/en/5.0/ai/mcp/mcp_config/#built-in-tools) `list_content_translations` is now renamed to `list_content_languages`.
     - Several built-in tools are added, see [the release note](https://doc.ibexa.co/en/5.0/release_notes/ibexa_dxp_v5.0/#mcp-servers-v509) for details.
 
