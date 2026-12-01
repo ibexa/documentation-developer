@@ -562,7 +562,7 @@ The always present `data-ibexa-block-id` attribute (`blockElement.dataset.ibexaB
 
 ### Frontend kit
 
-The following NPM package provides a [React](https://react.dev/) SDK to create an app consuming pages:
+The following NPM package provides a [React](https://react.dev/) SDK to create an application rendering pages:
 
 ```bash
 npm install @ibexa/cohesivo-sdk-react-headless
