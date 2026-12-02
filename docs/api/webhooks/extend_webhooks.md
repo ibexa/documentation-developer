@@ -165,9 +165,11 @@ final readonly class ProductExtractor implements ExtractorInterface
                 'productCode' => $product->getCode(),
                 'contentId' => $product->getContent()->getId(),
             ],
-            matchContext: new MatchContext(
-                contentTypeIdentifier: $product->getProductType()->getIdentifier(),
-            ),
+            matchContexts: [
+                new MatchContext(
+                    contentTypeIdentifier: $product->getProductType()->getIdentifier(),
+                ),
+            ],
         );
     }
 }
