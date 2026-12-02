@@ -90,10 +90,9 @@ jobs:
                     exit 1
                   fi
 
-            - name: Set up PHP
+            - name: Disable PHP coverage
               uses: shivammathur/setup-php@v2
               with:
-                  php-version: "8.4"
                   coverage: none
 
             - name: Set up node
