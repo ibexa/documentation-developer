@@ -44,7 +44,7 @@ jobs:
                       # Scheduled runs always execute in the default branch's context, so they must
                       # explicitly check out each maintained version branch instead of relying on
                       # GITHUB_REF. Extend this list as new branches become active / drop EOL ones.
-                      branches='["5.0", "6.0"]'
+                      branches='["6.0", "5.0"]'
                       devdoc_branch=""
                       userdoc_branch=""
                   fi
@@ -73,7 +73,7 @@ jobs:
                   ref: ${{ needs.determine-branches.outputs.devdoc_branch || matrix.branch }}
 
             - name: Check out user documentation
-              uses: actions/checkout@v4
+              uses: actions/checkout@v7
               with:
                   repository: ibexa/documentation-user
                   ref: ${{ needs.determine-branches.outputs.userdoc_branch || matrix.branch }}
@@ -104,7 +104,7 @@ jobs:
               id: generate_token
               uses: actions/create-github-app-token@v3
               with:
-                  app-id: ${{ secrets.AUTOMATION_CLIENT_ID }}
+                  client-id: ${{ secrets.AUTOMATION_CLIENT_ID }}
                   private-key: ${{ secrets.AUTOMATION_CLIENT_SECRET }}
                   owner: ${{ github.repository_owner }}
 
