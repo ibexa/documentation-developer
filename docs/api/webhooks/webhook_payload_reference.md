@@ -244,6 +244,8 @@ $isValid = verifyWebhookSignature(
     $webhookSecret,
 );
 
+use Symfony\Component\HttpFoundation\Response;
+
 if (!$isValid) {
     return new Response('Invalid signature', Response::HTTP_FORBIDDEN);
 }
