@@ -10,6 +10,22 @@ Run the following command:
 composer require --dev ibexa/documentation-developer:~6.0 --no-scripts
 ```
 
+## Update
+
+To update the documentation, run:
+
+```bash
+composer update ibexa/documentation-developer --no-scripts
+```
+
+Or run the installation `require` with another version constraint.
+
+If the SKILL.md is not up-to-date, run:
+
+```bash
+composer sync-recipes ibexa/documentation-developer --force --reset
+```
+
 ## Content
 
 This package contains two documentation sets:
