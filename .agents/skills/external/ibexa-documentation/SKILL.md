@@ -1,9 +1,12 @@
 ---
 name: ibexa-documentation
-description: Look up features, concepts, configuration, extension points, and back office workflows in the locally installed Cohesivo documentation. Use whenever working on an Cohesivo project and you need to know how something in Ibexa works before writing code, configuration, or answers.
+description: Look up features, concepts, configuration, extension points, and back office workflows in the locally installed Cohesivo documentation. Use whenever working on a Cohesivo project and you need to know how something in Cohesivo works before writing code, configuration, or answers.
 ---
 
 # Cohesivo documentation
+
+Cohesivo is the CMS product by Ibexa, the successor of Ibexa DXP: Cohesivo 6 follows Ibexa DXP 5.
+Technical names still use `ibexa`: Composer packages (`ibexa/*`), PHP namespaces (`Ibexa\`), configuration keys (`ibexa:`), and service and route identifiers (`ibexa.*`).
 
 The official Cohesivo documentation is installed as Markdown files in `vendor/ibexa/documentation-developer/`.
 It matches this project's Cohesivo release line (e.g. 6.0).
