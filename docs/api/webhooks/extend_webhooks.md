@@ -143,11 +143,11 @@ use Ibexa\Contracts\Webhooks\Value\MatchContext;
 use Ibexa\Webhooks\Event\Extractor\ExtractorInterface;
 use Psr\Clock\ClockInterface;
 
-final class ProductExtractor implements ExtractorInterface
+final readonly class ProductExtractor implements ExtractorInterface
 {
     public function __construct(
-        private readonly PermissionResolver $permissionResolver,
-        private readonly ClockInterface $clock,
+        private PermissionResolver $permissionResolver,
+        private ClockInterface $clock,
     ) {}
 
     public function extract(
