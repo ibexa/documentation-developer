@@ -73,7 +73,7 @@ jobs:
                   ref: ${{ needs.determine-branches.outputs.devdoc_branch || matrix.branch }}
 
             - name: Check out user documentation
-              uses: actions/checkout@v4
+              uses: actions/checkout@v7
               with:
                   repository: ibexa/documentation-user
                   ref: ${{ needs.determine-branches.outputs.userdoc_branch || matrix.branch }}
