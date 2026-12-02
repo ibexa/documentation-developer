@@ -1,6 +1,6 @@
-# Ibexa DXP documentation
+# Cohesivo documentation
 
-Official Ibexa DXP documentation as plain Markdown files.
+Official Cohesivo documentation as plain Markdown files.
 
 ## Installation
 
@@ -27,5 +27,5 @@ To use the documentation with AI agents, you can:
 - instruct the agent manually, by mentioning in the prompt:
 
 ``` text
-Ibexa DXP documentation is installed locally in vendor/ibexa/documentation-developer/
+Cohesivo documentation is installed locally in vendor/ibexa/documentation-developer/
 ```
