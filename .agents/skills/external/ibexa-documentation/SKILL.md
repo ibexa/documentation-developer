@@ -37,7 +37,7 @@ When the documentation and the installed code don't match, the code is right.
 
 ## Keep documentation up to date
 
-The package is versioned as `MAJOR_DXP_VERSION.MINOR_DXP_VERSION.DATE_OF_TAGGING_YYYYMMDD` and must be used with the matching Cohesivo release line.
+The package is versioned as `MAJOR_CMS_VERSION.MINOR_CMS_VERSION.DATE_OF_TAGGING_YYYYMMDD` and must be used with the matching Cohesivo release line.
 For example, `6.0.20270101` is for Cohesivo 6.0.x releases.
 New version is released when the documentation content is updated.
 
