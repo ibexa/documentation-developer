@@ -41,7 +41,6 @@ If validation fails, the service throws an `InvalidWebhookException`.
 The following example creates a webhook that notifies an external system when articles in a specific subtree are published or deleted:
 
 ``` php
-use Ibexa\Contracts\Webhooks\Service\WebhookServiceInterface;
 use Ibexa\Contracts\Webhooks\Value\WebhookCreateStruct;
 use Ibexa\Contracts\Webhooks\Value\WebhookFilters;
 

@@ -148,11 +148,12 @@ final class ProductExtractor implements ExtractorInterface
     public function __construct(
         private readonly PermissionResolver $permissionResolver,
         private readonly ClockInterface $clock,
-    ) {
-    }
+    ) {}
 
-    public function extract(object $event, string $type): DomainEvent
-    {
+    public function extract(
+        object $event,
+        string $type
+    ): DomainEvent {
         assert($event instanceof ProductPublishedEvent);
 
         $product = $event->getProduct();
