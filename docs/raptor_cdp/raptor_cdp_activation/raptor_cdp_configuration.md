@@ -45,7 +45,7 @@ ibexa:
 - `segment_group_identifier` - a [location](#segment-group) to which CDP data is imported
 - `membership` - configuration that enables support for [anonymous user segmentation](#anonymous-user-segmentation)
 - `membership.activation_id` and `membership.api_key` - credentials for the CDP Membership API, required for [anonymous user segmentation](#anonymous-user-segmentation)
-- `membership.base_url` - base URL of the CDP Membership API (default: `https://cdp-api.raptorsmartadvisor.com`)
+- `membership.api_base_url` - base URL of the CDP Membership API (default: `https://cdp-api.raptorsmartadvisor.com`)
 - `membership.timeout` - timeout in seconds for Membership API requests (default: `5`)
 
 ## Account number
