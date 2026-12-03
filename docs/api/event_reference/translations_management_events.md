@@ -51,7 +51,7 @@ The event's context identifies the content item or product when the update conce
 
 ## Bulk translation events
 
-Bulk translation events are dispatched by the worker that [processes bulk translation jobs](configure_translations_management.md#process-bulk-translation-jobs-in-the-background).
+Bulk translation events are dispatched by the worker that [processes bulk translation jobs](configure_translations_management.md#process-bulk-translation-jobs-in-background).
 They're informative: you can't use them to change the job.
 
 | Event | Dispatched when |

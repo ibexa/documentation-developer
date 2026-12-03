@@ -31,7 +31,7 @@ Editors and localization managers can translate many content items in one job, a
 Translations management, including Translations hub, is part of [[= product_name =]].
 
 Machine translation requires at least one [configured translation provider](configure_translations_management.md#configure-translation-providers).
-Bulk translation jobs run in the background, so a [worker process must be running](configure_translations_management.md#process-bulk-translation-jobs-in-the-background).
+Bulk translation jobs run in the background, so a [worker process must be running](configure_translations_management.md#process-bulk-translation-jobs-in-background).
 
 ## How it works
 

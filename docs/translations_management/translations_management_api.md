@@ -67,7 +67,7 @@ The following example prints the translation coverage of a language and the firs
 - `retranslateJobItem()` translates a single item of a finished job again, and removes its previous draft
 - `removeBulkTranslationJob()` removes a job together with the drafts that it created, or cancels it first if it's pending or in progress
 
-Retrying, translating again, and removing happen in the [background](configure_translations_management.md#process-bulk-translation-jobs-in-the-background).
+Retrying, translating again, and removing happen in the [background](configure_translations_management.md#process-bulk-translation-jobs-in-background).
 
 The following example lists the jobs that wait for review or failed, together with their failed items, and can retry the failed items or approve all translations of a job:
 
