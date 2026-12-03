@@ -222,7 +222,7 @@ You can also adjust list pagination and notifications.
 Translation analytics has no settings of its own.
 Translation coverage is updated when content is published, and recalculated in the background when languages change.
 
-### Process bulk translation jobs in the background
+### Process bulk translation jobs in background
 
 Translations hub uses [[= product_name_base =]] Messenger to process work as [background tasks](background_tasks.md).
 The worker handles the following tasks:
@@ -240,7 +240,8 @@ To process these tasks, make sure that the transport is [configured](background_
 php bin/console messenger:consume ibexa.messenger.transport --bus=ibexa.messenger.bus
 ```
 
-If the worker doesn't run, new jobs stay in the "Pending" state, and because only one job per target language can be pending or in progress, editors can't start another job for that language.
+If the worker doesn't run, new jobs stay in the "Pending" state.
+Only one job per target language can be pending or in progress, therefore editors can't start another job for that language.
 Jobs and drafts that editors delete stay marked for removal.
 If removals don't finish, use the [maintenance commands](translations_management_api.md#reset-stuck-removals).
 

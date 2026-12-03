@@ -26,7 +26,7 @@ For more information, see [Translations hub permissions]([[= user_doc =]]/transl
 
 To start bulk translation jobs, use the [REST API](#rest-api).
 
-### Find content that misses a translation
+### Find content that misses translation
 
 [`ContentDiscoveryServiceInterface::findMissingTranslations()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryServiceInterface.html#method_findMissingTranslations) returns the content items that don't have a published version in the target language, and that the current user can translate into it.
 Like the **Missing** tab, it searches the content structure and leaves out products.
@@ -177,7 +177,7 @@ Without the `--draft-only` option, the translation generated with a CLI command 
 [[= product_name =]] records every attempt to translate a content item with a translation provider, including attempts that failed.
 Provider statistics in analytics use these records to calculate how often requests to each provider fail.
 
-To remove attempts older than a number of days, run the `ibexa:translations:purge-translation-attempts` command.
+To remove attempts older than a specific number of days, run the `ibexa:translations:purge-translation-attempts` command.
 By default, it removes attempts older than 365 days.
 First, list the attempts that the command would remove:
 
