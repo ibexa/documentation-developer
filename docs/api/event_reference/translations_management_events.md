@@ -8,6 +8,8 @@ page_type: reference
 
 The [Translations management](translations_management_guide.md) package dispatches events when it translates content, creates side-by-side translation drafts, records translation attempts and review decisions, and runs [bulk translation jobs](configure_translations_management.md#configure-translations-hub).
 
+<***>Update the intro: there are now also bulk translation job events.</***>
+
 ## Translation events
 
 Translation events are dispatched for every field in each selected target language.
