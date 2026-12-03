@@ -31,7 +31,7 @@ Editors and localization managers can translate many content items in one job, a
 Translations management, including Translations hub, is part of [[= product_name =]].
 
 Machine translation requires at least one [configured translation provider](configure_translations_management.md#configure-translation-providers).
-Bulk translation jobs run in the background, so a [worker process must be running](configure_translations_hub.md#process-bulk-translation-jobs-in-the-background).
+Bulk translation jobs run in the background, so a [worker process must be running](configure_translations_management.md#process-bulk-translation-jobs-in-background).
 
 ## How it works
 
@@ -178,7 +178,7 @@ The overview, coverage, jobs, and provider statistics are also available as bloc
 
 ### Command-line translation
 
-The Translations management package exposes a [console command](translate_with_cli.md) for translating content items from the command line.
+The Translations management package exposes a [console command](translations_management_api.md#translate-content-items) for translating content items from the command line.
 You can use it for batch processing or automated workflows.
 
 ### Extensibility
