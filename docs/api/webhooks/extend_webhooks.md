@@ -1,6 +1,6 @@
 ---
 description: Add custom webhook event types and control the data included in webhook payloads.
-month_change: false
+month_change: true
 ---
 
 # Extend webhooks
