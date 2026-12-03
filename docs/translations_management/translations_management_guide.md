@@ -50,19 +50,21 @@ Product translations are published when the editor closes the view without rejec
 
 ### Bulk translation jobs
 
-In Translations hub, the **Missing** tab lists content items from the content structure, including pages built with Page Builder, that don't have a version in a selected target language.
+In Translations hub, the **Missing** tab lists content items from the content structure, including pages built with Page Builder, that don't have a published version in a selected target language.
 An editor selects the items, chooses the source and target language, and starts a bulk translation job.
 The provider assigned to the language pair is pre-selected, and the editor can choose another one.
+If no language pair matches, the default provider is pre-selected.
+If no provider supports the language pair, the job can still start: it creates empty drafts for editors to translate.
 If some of the selected items already have a version in the target language, the job creates a new version of that translation.
 Only one job per target language can be waiting or in progress at a time.
 
 The job runs in the background and processes the items one by one.
-For each item, the system sends the translatable fields to the provider and saves the result as a draft in the target language, with the "For review" status.
+For each item, the system sends the translatable fields to the provider, if the job uses one, and saves the result as a draft in the target language, with the "For review" status.
 When the job ends, the editor who started it receives a notification that links to the job details.
 
 Reviewers then approve or reject the drafts, one by one in the side-by-side view, or many at once.
 Drafts of content that the side-by-side view doesn't support, such as Page Builder pages, open for review in the content editor.
-Failed items can be translated again, and a job can be deleted together with the drafts that it created.
+Failed items can be translated again, and a job can be deleted together with the drafts that it created, or, if it didn't finish, without them.
 Published translations aren't affected.
 
 ![Bulk translation flow](bulk_translation_flow.png "Bulk translation flow")
@@ -133,7 +135,7 @@ Accepting or rejecting draft translations does not trigger editorial workflow tr
 Translations hub is an area of the back office where editors and localization managers work with translations across the whole repository, instead of one content item at a time.
 It has two screens: **Translations**, for bulk translation, and **Analytics**.
 
-Users see and act only on content items that their [permissions](permissions.md) allow them to edit.
+Users see and act only on content items that their [permissions]([[= user_doc =]]/translations/translations_hub/#permissions) allow them to edit.
 
 ![Translations hub in the main menu](translations_hub_menu.png "Translations hub in the main menu")
 
@@ -142,12 +144,12 @@ Users see and act only on content items that their [permissions](permissions.md)
 The **Translations** screen organizes bulk translation work in tabs.
 Editors can:
 
-- find content items that don't have a version in a selected language, filter them, and search for them on a **Missing** tab
+- find content items that don't have a published version in a selected language, filter them, and search for them on a **Missing** tab
 - start a job that translates up to 500 selected content items into one target language
 - see translations that became outdated because the source content was published again, and update them in the side-by-side view on the **Outdated** tab
 - approve or reject machine translations, one by one or many at once on the **For review** tab
 - see accepted translations that aren't published yet, and delete them on the **Translated** tab
-- follow the status and items of each job, see why items failed, translate failed items again, and delete a job together with its drafts on the **History** tab
+- follow the status and items of each job, see why items failed, translate failed items again, and delete a job on the **History** tab
 
 Editors receive a notification when a job is completed, finishes with errors, or fails.
 To retry or delete a job, a user must be able to edit all the content items in it.
@@ -227,7 +229,7 @@ The CLI command enables integration with automated processes, which can help you
 ### Launch in a new market
 
 A company adds a language to its website ahead of a market launch or an international campaign.
-In the **Missing** tab, a localization manager lists the content items that don't exist in the new language yet, selects them, and starts a bulk translation job with the provider assigned to the language pair.
+In the **Missing** tab, a localization manager lists the content items that aren't published in the new language yet, selects them, and starts a bulk translation job with the provider assigned to the language pair.
 Reviewers check the drafts and approve them in batches, while the coverage figures in analytics show how close the language is to being complete.
 
 ### Keep translations current
