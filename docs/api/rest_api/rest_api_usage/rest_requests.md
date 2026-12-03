@@ -132,9 +132,9 @@ It's used for a `COPY`, `MOVE` or `SWAP` operation to indicate where the resourc
 
 Examples of such requests are:
 
-- [copying a Content](../rest_api_reference/rest_api_reference.html#/objects)
-- [moving a Location and its subtree](../rest_api_reference/rest_api_reference.html#/location)
-- [swapping a Location with another](../rest_api_reference/rest_api_reference.html#/location)
+- [copying a Content](../rest_api_reference/rest_api_reference.html#/objects/ibexa.rest.content.copy)
+- [moving a Location and its subtree](../rest_api_reference/rest_api_reference.html#/location/ibexa.rest.location.move)
+- [swapping a Location with another](../rest_api_reference/rest_api_reference.html#/location/ibexa.rest.location.swap)
 
 ### Expected user
 
@@ -164,7 +164,7 @@ This script:
 - receives an image path and optionally a name as command-line arguments,
 - uses the [HTTP basic authentication](rest_api_authentication.md#http-basic-authentication), if it's enabled,
 - creates a draft in the /Media/Images folder by posting (`POST`) data to [`/content/objects`](/api/rest_api/rest_api_reference/rest_api_reference.html#/objects/ibexa.rest.create_content),
-- and, publishes (`PUBLISH`) the draft through [`/content/objects/{contentId}/versions/{versionNo}`](../rest_api_reference/rest_api_reference.html#/objects).
+- and, publishes (`PUBLISH`) the draft through [`/content/objects/{contentId}/versions/{versionNo}`](../rest_api_reference/rest_api_reference.html#/objects/ibexa.rest.content.publish_version).
 
 === "XML"
 
