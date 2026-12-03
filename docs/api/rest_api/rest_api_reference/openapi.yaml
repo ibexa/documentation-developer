@@ -40664,6 +40664,768 @@ paths:
               </ViewInput>
         required: false
       deprecated: false
+  /webhook-event-types:
+    get:
+      operationId: ibexa.rest.webhook_event_types.list
+      tags:
+      - Webhooks
+      responses:
+        200:
+          description: The event type list is returned.
+          content:
+            application/vnd.ibexa.api.EventTypeList+json:
+              schema:
+                $ref: '#/components/schemas/EventTypeListWrapper'
+              example:
+                EventTypeList:
+                  _media-type: application/vnd.ibexa.api.EventTypeList+json
+                  EventTypeGroup:
+                  - _media-type: application/vnd.ibexa.api.EventTypeGroup+json
+                    _group: content
+                    EventType:
+                    - _media-type: application/vnd.ibexa.api.EventType+json
+                      identifier: content.published
+                      label: Content published
+                      group: content
+                    - _media-type: application/vnd.ibexa.api.EventType+json
+                      identifier: content.deleted
+                      label: Content deleted
+                      group: content
+                  - _media-type: application/vnd.ibexa.api.EventTypeGroup+json
+                    _group: location
+                    EventType:
+                    - _media-type: application/vnd.ibexa.api.EventType+json
+                      identifier: location.created
+                      label: Location created
+                      group: location
+        401:
+          description: Error - the user is not authorized to read webhook event types.
+      summary: List webhook event types
+      description: Returns the catalog of event types a webhook can subscribe to,
+        grouped by their group name.
+      parameters: []
+      deprecated: false
+  /webhooks:
+    get:
+      operationId: ibexa.rest.webhooks.list
+      tags:
+      - Webhooks
+      responses:
+        200:
+          description: The webhook list is returned.
+          content:
+            application/vnd.ibexa.api.WebhookList+json:
+              schema:
+                $ref: '#/components/schemas/WebhookListWrapper'
+              example:
+                WebhookList:
+                  _media-type: application/vnd.ibexa.api.WebhookList+json
+                  _href: /api/ibexa/v2/webhooks
+                  totalCount: 2
+                  Webhook:
+                  - _media-type: application/vnd.ibexa.api.Webhook+json
+                    _href: /api/ibexa/v2/webhooks/1
+                    id: 1
+                    name: CRM integration
+                    url: https://crm.example.com/hooks/ibexa
+                    enabled: true
+                    eventTypes:
+                    - content.published
+                    - content.deleted
+                    filters:
+                      contentTypeIdentifiers:
+                      - article
+                      sectionIds:
+                      - 1
+                      subtreePathStrings:
+                      - /1/2/
+                    ownerId: 14
+                    consecutiveFailures: 0
+                    disabledReason: ~
+                    disabledAt: ~
+                    createdAt: "2026-08-28T10:15:30+00:00"
+                    modifiedAt: "2026-08-28T10:15:30+00:00"
+                  - _media-type: application/vnd.ibexa.api.Webhook+json
+                    _href: /api/ibexa/v2/webhooks/2
+                    id: 2
+                    name: Search index sync
+                    url: https://search.example.com/ibexa/events
+                    enabled: false
+                    eventTypes:
+                    - location.created
+                    - location.moved
+                    - trash.trashed
+                    filters:
+                      contentTypeIdentifiers: []
+                      sectionIds: []
+                      subtreePathStrings: []
+                    ownerId: 14
+                    consecutiveFailures: 10
+                    disabledReason: Disabled automatically after 10 consecutive failed
+                      deliveries.
+                    disabledAt: "2026-08-27T18:02:11+00:00"
+                    createdAt: "2026-08-20T08:00:00+00:00"
+                    modifiedAt: "2026-08-27T18:02:11+00:00"
+        401:
+          description: Error - the user is not authorized to read webhooks.
+      summary: List webhooks
+      description: Returns the list of webhooks.
+      parameters:
+      - name: offset
+        in: query
+        description: Offset of the first webhook to return.
+        required: false
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: integer
+          minimum: 0
+          default: 0
+        style: form
+        explode: false
+        allowReserved: false
+        example: 0
+      - name: limit
+        in: query
+        description: Maximum number of webhooks to return. All webhooks are returned
+          when omitted.
+        required: false
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: integer
+          minimum: 1
+        style: form
+        explode: false
+        allowReserved: false
+        example: 25
+      deprecated: false
+    post:
+      operationId: ibexa.rest.webhooks.create
+      tags:
+      - Webhooks
+      responses:
+        201:
+          description: The created webhook is returned together with its plaintext
+            signing secret, which no other endpoint exposes. The Location header points
+            at the created resource.
+          content:
+            application/vnd.ibexa.api.Webhook+json:
+              schema:
+                $ref: '#/components/schemas/CreatedWebhookWrapper'
+              example:
+                Webhook:
+                  _media-type: application/vnd.ibexa.api.Webhook+json
+                  _href: /api/ibexa/v2/webhooks/1
+                  id: 1
+                  name: CRM integration
+                  url: https://crm.example.com/hooks/ibexa
+                  secret: 4a486cdd6b0c3136f2305e3dc7fbaff06996dcc73c1f24eb7944890474731e17
+                  enabled: true
+                  eventTypes:
+                  - content.published
+                  - content.deleted
+                  filters:
+                    contentTypeIdentifiers:
+                    - article
+                    sectionIds:
+                    - 1
+                    subtreePathStrings:
+                    - /1/2/
+                  ownerId: 14
+                  consecutiveFailures: 0
+                  disabledReason: ~
+                  disabledAt: ~
+                  createdAt: "2026-08-28T10:15:30+00:00"
+                  modifiedAt: "2026-08-28T10:15:30+00:00"
+        400:
+          description: Error - the input does not match the input schema definition.
+        406:
+          description: Error - the webhook is invalid (e.g. an invalid URL); the error
+            description names the first violated property.
+        401:
+          description: Error - the user is not authorized to create webhooks.
+      summary: Create webhook
+      description: Creates a new webhook subscribed to the given event types.
+      parameters:
+      - name: X-CSRF-Token
+        in: header
+        description: CSRF token obtained during the authentication.
+        required: true
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: string
+        style: simple
+        explode: false
+        allowReserved: false
+      requestBody:
+        description: The WebhookCreate schema.
+        content:
+          application/vnd.ibexa.api.WebhookCreate+json:
+            schema:
+              $ref: '#/components/schemas/WebhookCreateWrapper'
+            example:
+              WebhookCreate:
+                name: CRM integration
+                url: https://crm.example.com/hooks/ibexa
+                enabled: true
+                eventTypes:
+                - content.published
+                - content.deleted
+                filters:
+                  contentTypeIdentifiers:
+                  - article
+                  sectionIds:
+                  - 1
+                  subtreePathStrings:
+                  - /1/2/
+        required: false
+      deprecated: false
+  /webhooks/{webhookId}:
+    get:
+      operationId: ibexa.rest.webhooks.load
+      tags:
+      - Webhooks
+      responses:
+        200:
+          description: The webhook is returned.
+          content:
+            application/vnd.ibexa.api.Webhook+json:
+              schema:
+                $ref: '#/components/schemas/WebhookWrapper'
+              example:
+                Webhook:
+                  _media-type: application/vnd.ibexa.api.Webhook+json
+                  _href: /api/ibexa/v2/webhooks/1
+                  id: 1
+                  name: CRM integration
+                  url: https://crm.example.com/hooks/ibexa
+                  enabled: true
+                  eventTypes:
+                  - content.published
+                  - content.deleted
+                  filters:
+                    contentTypeIdentifiers:
+                    - article
+                    sectionIds:
+                    - 1
+                    subtreePathStrings:
+                    - /1/2/
+                  ownerId: 14
+                  consecutiveFailures: 0
+                  disabledReason: ~
+                  disabledAt: ~
+                  createdAt: "2026-08-28T10:15:30+00:00"
+                  modifiedAt: "2026-08-28T10:15:30+00:00"
+        401:
+          description: Error - the user is not authorized to read webhooks.
+        404:
+          description: Error - the webhook does not exist.
+      summary: Load webhook
+      description: Returns the webhook with the given ID.
+      parameters:
+      - name: webhookId
+        in: path
+        description: ID of the webhook.
+        required: true
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: integer
+        style: simple
+        explode: false
+        allowReserved: false
+        example: 1
+      deprecated: false
+    delete:
+      operationId: ibexa.rest.webhooks.delete
+      tags:
+      - Webhooks
+      responses:
+        204:
+          description: The webhook is deleted. Deleting an unknown webhook is a no-op
+            and also returns 204.
+        401:
+          description: Error - the user is not authorized to delete webhooks.
+      summary: Delete webhook
+      description: Deletes the webhook with the given ID together with its delivery
+        log. The operation is idempotent.
+      parameters:
+      - name: webhookId
+        in: path
+        description: ID of the webhook.
+        required: true
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: integer
+        style: simple
+        explode: false
+        allowReserved: false
+        example: 1
+      - name: X-CSRF-Token
+        in: header
+        description: CSRF token obtained during the authentication.
+        required: true
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: string
+        style: simple
+        explode: false
+        allowReserved: false
+      deprecated: false
+    patch:
+      operationId: ibexa.rest.webhooks.update
+      tags:
+      - Webhooks
+      responses:
+        200:
+          description: The updated webhook is returned.
+          content:
+            application/vnd.ibexa.api.Webhook+json:
+              schema:
+                $ref: '#/components/schemas/WebhookWrapper'
+              example:
+                Webhook:
+                  _media-type: application/vnd.ibexa.api.Webhook+json
+                  _href: /api/ibexa/v2/webhooks/1
+                  id: 1
+                  name: CRM integration
+                  url: https://crm.example.com/hooks/ibexa
+                  enabled: true
+                  eventTypes:
+                  - content.published
+                  - content.deleted
+                  filters:
+                    contentTypeIdentifiers:
+                    - article
+                    sectionIds:
+                    - 1
+                    subtreePathStrings:
+                    - /1/2/
+                  ownerId: 14
+                  consecutiveFailures: 0
+                  disabledReason: ~
+                  disabledAt: ~
+                  createdAt: "2026-08-28T10:15:30+00:00"
+                  modifiedAt: "2026-08-28T10:15:30+00:00"
+        400:
+          description: Error - the input does not match the input schema definition.
+        406:
+          description: Error - the webhook is invalid (e.g. an invalid URL); the error
+            description names the first violated property.
+        401:
+          description: Error - the user is not authorized to update webhooks.
+        404:
+          description: Error - the webhook does not exist.
+      summary: Update webhook
+      description: Partially updates the webhook with the given ID. Absent attributes
+        are left unchanged.
+      parameters:
+      - name: webhookId
+        in: path
+        description: ID of the webhook.
+        required: true
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: integer
+        style: simple
+        explode: false
+        allowReserved: false
+        example: 1
+      - name: X-CSRF-Token
+        in: header
+        description: CSRF token obtained during the authentication.
+        required: true
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: string
+        style: simple
+        explode: false
+        allowReserved: false
+      requestBody:
+        description: The WebhookUpdate schema.
+        content:
+          application/vnd.ibexa.api.WebhookUpdate+json:
+            schema:
+              $ref: '#/components/schemas/WebhookUpdateWrapper'
+            example:
+              WebhookUpdate:
+                name: CRM integration (staging)
+                enabled: false
+        required: false
+      deprecated: false
+  /webhooks/{webhookId}/deliveries:
+    get:
+      operationId: ibexa.rest.webhooks.deliveries.list
+      tags:
+      - Webhooks
+      responses:
+        200:
+          description: The delivery list is returned.
+          content:
+            application/vnd.ibexa.api.DeliveryList+json:
+              schema:
+                $ref: '#/components/schemas/DeliveryListWrapper'
+              example:
+                DeliveryList:
+                  _media-type: application/vnd.ibexa.api.DeliveryList+json
+                  totalCount: 2
+                  Delivery:
+                  - _media-type: application/vnd.ibexa.api.Delivery+json
+                    id: 0198f0c5-1d2e-7f4a-8b6c-3d4e5f6a7b8c
+                    webhookId: 1
+                    eventType: content.deleted
+                    status: failed
+                    attempt: 3
+                    responseCode: 503
+                    durationMs: 1204
+                    error: HTTP 503 Service Unavailable
+                    requestPayload:
+                      id: 0198f0c5-1d2e-7f4a-8b6c-3d4e5f6a7b8c
+                      event: content.deleted
+                      occurredAt: "2026-08-28T10:25:00+00:00"
+                      actor:
+                        id: 14
+                        type: user
+                      identifiers:
+                        contentId: 43
+                        versionNo: 1
+                        locationId: 59
+                      links:
+                        content: /api/ibexa/v2/content/objects/43
+                        location: /api/ibexa/v2/content/locations/59
+                    isTest: false
+                    createdAt: "2026-08-28T10:25:00+00:00"
+                    deliveredAt: "2026-08-28T10:25:14+00:00"
+                  - _media-type: application/vnd.ibexa.api.Delivery+json
+                    id: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+                    webhookId: 1
+                    eventType: content.published
+                    status: success
+                    attempt: 1
+                    responseCode: 200
+                    durationMs: 187
+                    error: ~
+                    requestPayload:
+                      id: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+                      event: content.published
+                      occurredAt: "2026-08-28T10:20:00+00:00"
+                      actor:
+                        id: 14
+                        type: user
+                      identifiers:
+                        contentId: 42
+                        versionNo: 3
+                        locationId: 58
+                      links:
+                        content: /api/ibexa/v2/content/objects/42
+                        location: /api/ibexa/v2/content/locations/58
+                    isTest: false
+                    createdAt: "2026-08-28T10:20:00+00:00"
+                    deliveredAt: "2026-08-28T10:20:01+00:00"
+        400:
+          description: Error - the status filter is not a valid delivery status.
+        401:
+          description: Error - the user is not authorized to read webhook deliveries.
+      summary: List webhook deliveries
+      description: Returns the delivery log of the webhook with the given ID, newest
+        first, optionally filtered by status.
+      parameters:
+      - name: webhookId
+        in: path
+        description: ID of the webhook.
+        required: true
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: integer
+        style: simple
+        explode: false
+        allowReserved: false
+        example: 1
+      - name: offset
+        in: query
+        description: Offset of the first delivery to return.
+        required: false
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: integer
+          minimum: 0
+          default: 0
+        style: form
+        explode: false
+        allowReserved: false
+        example: 0
+      - name: limit
+        in: query
+        description: Maximum number of deliveries to return. All deliveries are returned
+          when omitted.
+        required: false
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: integer
+          minimum: 1
+        style: form
+        explode: false
+        allowReserved: false
+        example: 25
+      - name: status
+        in: query
+        description: Returns only deliveries with the given status.
+        required: false
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: string
+          enum:
+          - pending
+          - success
+          - failed
+          - skipped
+        style: form
+        explode: false
+        allowReserved: false
+        example: failed
+      deprecated: false
+  /webhooks/{webhookId}/deliveries/{deliveryId}:
+    get:
+      operationId: ibexa.rest.webhooks.deliveries.load
+      tags:
+      - Webhooks
+      responses:
+        200:
+          description: The delivery is returned.
+          content:
+            application/vnd.ibexa.api.Delivery+json:
+              schema:
+                $ref: '#/components/schemas/DeliveryWrapper'
+              example:
+                Delivery:
+                  _media-type: application/vnd.ibexa.api.Delivery+json
+                  id: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+                  webhookId: 1
+                  eventType: content.published
+                  status: success
+                  attempt: 1
+                  responseCode: 200
+                  durationMs: 187
+                  error: ~
+                  requestPayload:
+                    id: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+                    event: content.published
+                    occurredAt: "2026-08-28T10:20:00+00:00"
+                    actor:
+                      id: 14
+                      type: user
+                    identifiers:
+                      contentId: 42
+                      versionNo: 3
+                      locationId: 58
+                    links:
+                      content: /api/ibexa/v2/content/objects/42
+                      location: /api/ibexa/v2/content/locations/58
+                  isTest: false
+                  createdAt: "2026-08-28T10:20:00+00:00"
+                  deliveredAt: "2026-08-28T10:20:01+00:00"
+        401:
+          description: Error - the user is not authorized to read webhook deliveries.
+        404:
+          description: Error - the delivery does not exist.
+      summary: Load webhook delivery
+      description: Returns the delivery with the given ID, including the request payload
+        that was (or will be) sent.
+      parameters:
+      - name: webhookId
+        in: path
+        description: ID of the webhook.
+        required: true
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: integer
+        style: simple
+        explode: false
+        allowReserved: false
+        example: 1
+      - name: deliveryId
+        in: path
+        description: UUID of the delivery.
+        required: true
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: string
+          format: uuid
+        style: simple
+        explode: false
+        allowReserved: false
+        example: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+      deprecated: false
+  /webhooks/{webhookId}/deliveries/{deliveryId}/resend:
+    post:
+      operationId: ibexa.rest.webhooks.deliveries.resend
+      tags:
+      - Webhooks
+      responses:
+        202:
+          description: The new delivery is accepted for asynchronous processing and
+            returned.
+          content:
+            application/vnd.ibexa.api.Delivery+json:
+              schema:
+                $ref: '#/components/schemas/DeliveryWrapper'
+              example:
+                Delivery:
+                  _media-type: application/vnd.ibexa.api.Delivery+json
+                  id: 0198f0d1-9a8b-7c6d-8e5f-4a3b2c1d0e9f
+                  webhookId: 1
+                  eventType: content.deleted
+                  status: pending
+                  attempt: 1
+                  responseCode: ~
+                  durationMs: ~
+                  error: ~
+                  requestPayload:
+                    id: 0198f0c5-1d2e-7f4a-8b6c-3d4e5f6a7b8c
+                    event: content.deleted
+                    occurredAt: "2026-08-28T10:25:00+00:00"
+                    actor:
+                      id: 14
+                      type: user
+                    identifiers:
+                      contentId: 43
+                      versionNo: 1
+                      locationId: 59
+                    links:
+                      content: /api/ibexa/v2/content/objects/43
+                      location: /api/ibexa/v2/content/locations/59
+                  isTest: false
+                  createdAt: "2026-08-28T11:00:00+00:00"
+                  deliveredAt: ~
+        401:
+          description: Error - the user is not authorized to resend webhook deliveries.
+        404:
+          description: Error - the delivery does not exist.
+      summary: Resend webhook delivery
+      description: Queues a new delivery with the same payload as the delivery with
+        the given ID and returns it.
+      parameters:
+      - name: webhookId
+        in: path
+        description: ID of the webhook.
+        required: true
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: integer
+        style: simple
+        explode: false
+        allowReserved: false
+        example: 1
+      - name: deliveryId
+        in: path
+        description: UUID of the delivery to resend.
+        required: true
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: string
+          format: uuid
+        style: simple
+        explode: false
+        allowReserved: false
+        example: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+      - name: X-CSRF-Token
+        in: header
+        description: CSRF token obtained during the authentication.
+        required: true
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: string
+        style: simple
+        explode: false
+        allowReserved: false
+      deprecated: false
+  /webhooks/{webhookId}/test:
+    post:
+      operationId: ibexa.rest.webhooks.test
+      tags:
+      - Webhooks
+      responses:
+        202:
+          description: The test delivery is accepted for asynchronous processing and
+            returned.
+          content:
+            application/vnd.ibexa.api.Delivery+json:
+              schema:
+                $ref: '#/components/schemas/DeliveryWrapper'
+              example:
+                Delivery:
+                  _media-type: application/vnd.ibexa.api.Delivery+json
+                  id: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+                  webhookId: 1
+                  eventType: content.published
+                  status: pending
+                  attempt: 1
+                  responseCode: ~
+                  durationMs: ~
+                  error: ~
+                  requestPayload:
+                    id: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+                    event: content.published
+                    occurredAt: "2026-08-28T10:20:00+00:00"
+                    actor:
+                      id: 14
+                      type: user
+                    identifiers: []
+                    links: []
+                    test: true
+                  isTest: true
+                  createdAt: "2026-08-28T10:20:00+00:00"
+                  deliveredAt: ~
+        400:
+          description: Error - the webhook is invalid and a test delivery cannot be
+            sent.
+        401:
+          description: Error - the user is not authorized to test webhooks.
+        404:
+          description: Error - the webhook does not exist.
+      summary: Send test delivery
+      description: Queues a test delivery for the webhook with the given ID and returns
+        the created delivery.
+      parameters:
+      - name: webhookId
+        in: path
+        description: ID of the webhook.
+        required: true
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: integer
+        style: simple
+        explode: false
+        allowReserved: false
+        example: 1
+      - name: X-CSRF-Token
+        in: header
+        description: CSRF token obtained during the authentication.
+        required: true
+        deprecated: false
+        allowEmptyValue: false
+        schema:
+          type: string
+        style: simple
+        explode: false
+        allowReserved: false
+      deprecated: false
 components:
   schemas:
     BaseObject:
@@ -48795,6 +49557,472 @@ components:
       properties:
         ShoppingListCollection:
           $ref: '#/components/schemas/ShoppingListCollection'
+    Webhook:
+      description: A webhook subscribed to repository domain events. The signing secret
+        is not included; it is returned once, by the creation response (see CreatedWebhook).
+      type: object
+      required:
+      - _media-type
+      - _href
+      - id
+      - name
+      - url
+      - enabled
+      - eventTypes
+      - filters
+      - ownerId
+      - consecutiveFailures
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.Webhook+json
+        _href:
+          type: string
+          description: URI of the webhook resource.
+        id:
+          type: integer
+        name:
+          type: string
+        url:
+          type: string
+          format: uri
+          description: Target URL the signed payloads are delivered to.
+        enabled:
+          type: boolean
+        eventTypes:
+          type: array
+          description: Identifiers of the subscribed event types (see the webhook
+            event types endpoint).
+          items:
+            type: string
+        filters:
+          $ref: '#/components/schemas/WebhookFilters'
+        ownerId:
+          type: integer
+          description: ID of the user owning the webhook.
+        consecutiveFailures:
+          type: integer
+          description: Number of consecutive failed deliveries. The webhook is disabled
+            automatically once the configured threshold is reached.
+        disabledReason:
+          type:
+          - string
+          - "null"
+        disabledAt:
+          type:
+          - string
+          - "null"
+          format: date-time
+        createdAt:
+          type:
+          - string
+          - "null"
+          format: date-time
+        modifiedAt:
+          type:
+          - string
+          - "null"
+          format: date-time
+    WebhookFilters:
+      description: Delivery filters. All non-empty dimensions must match (AND semantics);
+        an empty list matches everything.
+      type: object
+      additionalProperties: false
+      properties:
+        contentTypeIdentifiers:
+          type: array
+          description: Identifiers of existing content types.
+          maxItems: 100
+          items:
+            type: string
+        sectionIds:
+          type: array
+          description: IDs of existing sections.
+          maxItems: 100
+          items:
+            type: integer
+        subtreePathStrings:
+          type: array
+          description: Path strings of existing Locations, e.g. "/1/2/".
+          maxItems: 100
+          items:
+            type: string
+            pattern: ^/(\d+/)+$
+    WebhookWrapper:
+      type: object
+      required:
+      - Webhook
+      properties:
+        Webhook:
+          $ref: '#/components/schemas/Webhook'
+    CreatedWebhook:
+      description: A freshly created webhook. Unlike Webhook, it carries the plaintext
+        signing secret, which is returned only by the creation response and cannot
+        be retrieved afterwards.
+      allOf:
+      - $ref: '#/components/schemas/Webhook'
+      - type: object
+        required:
+        - secret
+        properties:
+          secret:
+            type: string
+            description: Plaintext HMAC signing secret. Store it now; no other endpoint
+              returns it.
+    CreatedWebhookWrapper:
+      type: object
+      required:
+      - Webhook
+      properties:
+        Webhook:
+          $ref: '#/components/schemas/CreatedWebhook'
+    WebhookList:
+      type: object
+      required:
+      - _media-type
+      - _href
+      - totalCount
+      - Webhook
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.WebhookList+json
+        _href:
+          type: string
+        totalCount:
+          type: integer
+          description: Total number of webhooks, regardless of pagination.
+        Webhook:
+          type: array
+          items:
+            $ref: '#/components/schemas/Webhook'
+    WebhookListWrapper:
+      type: object
+      required:
+      - WebhookList
+      properties:
+        WebhookList:
+          $ref: '#/components/schemas/WebhookList'
+    WebhookCreate:
+      type: object
+      additionalProperties: false
+      required:
+      - name
+      - url
+      - eventTypes
+      properties:
+        name:
+          type: string
+          minLength: 1
+          maxLength: 190
+          pattern: \S
+          description: Must not be blank.
+        url:
+          type: string
+          format: uri
+          description: Target URL the signed payloads are delivered to.
+        enabled:
+          type: boolean
+          default: true
+        eventTypes:
+          type: array
+          description: Identifiers of the event types to subscribe to (see the webhook
+            event types endpoint).
+          minItems: 1
+          uniqueItems: true
+          items:
+            type: string
+        filters:
+          $ref: '#/components/schemas/WebhookFilters'
+    WebhookCreateWrapper:
+      type: object
+      additionalProperties: false
+      required:
+      - WebhookCreate
+      properties:
+        WebhookCreate:
+          $ref: '#/components/schemas/WebhookCreate'
+    WebhookUpdate:
+      description: Partial update of a webhook. Absent attributes are left unchanged.
+      type: object
+      additionalProperties: false
+      properties:
+        name:
+          type: string
+          minLength: 1
+          maxLength: 190
+          pattern: \S
+          description: Must not be blank.
+        url:
+          type: string
+          format: uri
+        enabled:
+          type: boolean
+        eventTypes:
+          type: array
+          description: Replaces the subscribed event types (see the webhook event
+            types endpoint).
+          minItems: 1
+          uniqueItems: true
+          items:
+            type: string
+        filters:
+          $ref: '#/components/schemas/WebhookFilters'
+    WebhookUpdateWrapper:
+      type: object
+      additionalProperties: false
+      required:
+      - WebhookUpdate
+      properties:
+        WebhookUpdate:
+          $ref: '#/components/schemas/WebhookUpdate'
+    Delivery:
+      description: A single webhook delivery attempt.
+      type: object
+      required:
+      - _media-type
+      - id
+      - webhookId
+      - eventType
+      - status
+      - attempt
+      - requestPayload
+      - isTest
+      - createdAt
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.Delivery+json
+        id:
+          type: string
+          format: uuid
+        webhookId:
+          type: integer
+        eventType:
+          type: string
+          description: Identifier of the event type that triggered the delivery.
+        status:
+          type: string
+          enum:
+          - pending
+          - success
+          - failed
+          - skipped
+        attempt:
+          type: integer
+          description: Delivery attempt number, starting at 1.
+        responseCode:
+          type:
+          - integer
+          - "null"
+          description: HTTP status code returned by the webhook URL, once delivered.
+        durationMs:
+          type:
+          - integer
+          - "null"
+        error:
+          type:
+          - string
+          - "null"
+        requestPayload:
+          $ref: '#/components/schemas/WebhookPayload'
+          description: The JSON envelope sent (or to be sent) to the webhook URL.
+        isTest:
+          type: boolean
+          description: Whether the delivery was triggered by the test endpoint.
+        createdAt:
+          type: string
+          format: date-time
+        deliveredAt:
+          type:
+          - string
+          - "null"
+          format: date-time
+    DeliveryWrapper:
+      type: object
+      required:
+      - Delivery
+      properties:
+        Delivery:
+          $ref: '#/components/schemas/Delivery'
+    DeliveryList:
+      type: object
+      required:
+      - _media-type
+      - totalCount
+      - Delivery
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.DeliveryList+json
+        totalCount:
+          type: integer
+          description: Total number of matching deliveries, regardless of pagination.
+        Delivery:
+          type: array
+          items:
+            $ref: '#/components/schemas/Delivery'
+    DeliveryListWrapper:
+      type: object
+      required:
+      - DeliveryList
+      properties:
+        DeliveryList:
+          $ref: '#/components/schemas/DeliveryList'
+    EventType:
+      description: An event type a webhook can subscribe to.
+      type: object
+      required:
+      - _media-type
+      - identifier
+      - label
+      - group
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.EventType+json
+        identifier:
+          type: string
+          description: Identifier used in the webhook `eventTypes` attribute.
+        label:
+          type: string
+        group:
+          type: string
+    EventTypeGroup:
+      type: object
+      required:
+      - _media-type
+      - _group
+      - EventType
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.EventTypeGroup+json
+        _group:
+          type: string
+          description: Name of the group.
+        EventType:
+          type: array
+          items:
+            $ref: '#/components/schemas/EventType'
+    EventTypeList:
+      type: object
+      required:
+      - _media-type
+      - EventTypeGroup
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.EventTypeList+json
+        EventTypeGroup:
+          type: array
+          items:
+            $ref: '#/components/schemas/EventTypeGroup'
+    EventTypeListWrapper:
+      type: object
+      required:
+      - EventTypeList
+      properties:
+        EventTypeList:
+          $ref: '#/components/schemas/EventTypeList'
+    WebhookPayload:
+      title: Ibexa webhook delivery envelope
+      description: The JSON body of every webhook delivery HTTP POST request. See
+        docs/payload.md for the human-readable contract.
+      type: object
+      required:
+      - id
+      - event
+      - occurredAt
+      - actor
+      - identifiers
+      - links
+      additionalProperties: false
+      properties:
+        id:
+          type: string
+          description: Delivery UUID (RFC 4122).
+        event:
+          type: string
+          description: Event type identifier, e.g. 'content.published'.
+        occurredAt:
+          type: string
+          format: date-time
+          description: ISO-8601 / RFC 3339 timestamp of the originating repository
+            event.
+        actor:
+          type: object
+          required:
+          - id
+          - type
+          additionalProperties: false
+          properties:
+            id:
+              type:
+              - integer
+              - "null"
+              description: Repository user ID, or null for system-triggered events.
+            type:
+              type: string
+              enum:
+              - user
+              - system
+              description: '''user'' when id is set, ''system'' when id is null.'
+        identifiers:
+          type: object
+          description: Event-specific identifiers. The keys depend on the event type;
+            custom extractors can add further keys of the same value types. Always
+            a JSON object, `{}` when the event carries no identifiers.
+          properties:
+            contentId:
+              type: integer
+            versionNo:
+              type: integer
+            locationId:
+              type: integer
+            languageCode:
+              type: string
+            languageCodes:
+              type: array
+              items:
+                type: string
+            objectStateId:
+              type: integer
+            objectStateIdentifier:
+              type: string
+            objectStateGroupId:
+              type: integer
+            objectStateGroupIdentifier:
+              type: string
+            swappedLocationId:
+              type: integer
+            swappedContentId:
+              type: integer
+          additionalProperties:
+            type:
+            - integer
+            - string
+            - array
+            items:
+              type: string
+        links:
+          type: object
+          description: Best-effort REST API URIs generated from the identifiers. Always
+            a JSON object, `{}` when no recognized identifiers are present.
+          properties:
+            content:
+              type: string
+            location:
+              type: string
+          additionalProperties:
+            type: string
   responses: []
   parameters: []
   examples: []
@@ -48847,5 +50075,6 @@ tags:
 - name: Collaboration Sessions
 - name: Connector AI
 - name: Discounts
+- name: Webhooks
 webhooks: []
 ...
