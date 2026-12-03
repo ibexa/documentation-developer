@@ -27,5 +27,5 @@ A user can have several shopping lists, including a default one named "My Wishli
 "search/shopping_list_search_reference/shopping_list_sort_clauses/",
 "permissions/policies/#shopping-lists",
 "permissions/limitation_reference/#shopping-list-limitation",
-("api/rest_api/rest_api_reference/rest_api_reference.html#tag/Shopping-List", "REST API Reference", "<code>commerce/shopping-list</code> resources"),
+("api/rest_api/rest_api_reference/rest_api_reference.html#/shopping-list", "REST API Reference", "<code>commerce/shopping-list</code> resources"),
 ], columns=2) =]]

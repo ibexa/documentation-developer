@@ -16,7 +16,7 @@ month_change: false
 
 !!! tip "Product REST API"
 
-    To learn how to load products using the REST API, see [REST API reference](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Product/operation/api_productcatalogproductsview_post).
+    To learn how to load products using the REST API, see [REST API reference](/api/rest_api/rest_api_reference/rest_api_reference.html#/product/ibexa.product_catalog.rest.products.view).
 
 ### Getting product information
 

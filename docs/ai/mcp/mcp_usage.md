@@ -164,7 +164,7 @@ To check the MCP server configuration, create a small command that uses the MCP 
 
 To test the `example` MCP server, a sequence of `curl` commands is used to simulate the communication between an AI client and the MCP server.
 
-- Ask for a [JWT token through REST](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/User-Token/operation/api_usertokenjwt_post).
+- Ask for a [JWT token through REST](/api/rest_api/rest_api_reference/rest_api_reference.html#/user-token/api_usertokenjwt_post).
 - Initialize a connection to the MCP server.
 - Validate the MCP Session ID.
 - List the available tools.
