@@ -38,6 +38,7 @@ final class TranslationsHubOverviewCommand extends Command
             ->addArgument('user', InputArgument::OPTIONAL, 'Login of the user to check the content as', 'admin');
     }
 
+    #[\Override]
     protected function execute(
         InputInterface $input,
         OutputInterface $output

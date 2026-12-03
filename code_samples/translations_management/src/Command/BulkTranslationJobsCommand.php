@@ -42,6 +42,7 @@ final class BulkTranslationJobsCommand extends Command
             ->addOption('approve', null, InputOption::VALUE_REQUIRED, 'ID of a job whose translations to approve');
     }
 
+    #[\Override]
     protected function execute(
         InputInterface $input,
         OutputInterface $output
