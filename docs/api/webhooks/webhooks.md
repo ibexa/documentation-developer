@@ -28,6 +28,6 @@ Deliveries are processed asynchronously, retried on failure, and recorded in a d
 [[= cards([
 "api/webhooks/webhook_payload_reference",
 "api/webhooks/webhooks_api",
-("https://doc.ibexa.co/en/5.0/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Webhooks", "REST API Reference", "See the available endpoints for Webhooks"),
+("api/rest_api/rest_api_reference/rest_api_reference.html#/webhooks", "REST API Reference", "See the available endpoints for Webhooks"),
 "api/webhooks/extend_webhooks",
 ], columns=4) =]]

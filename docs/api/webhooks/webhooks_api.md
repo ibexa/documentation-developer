@@ -145,7 +145,7 @@ All webhook-specific exceptions are placed in the `Ibexa\Contracts\Webhooks\Exce
 ## REST API
 
 The REST API exposes the following endpoints.
-For details, including request and response schemas, see the [REST API reference](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Webhooks).
+For details, including request and response schemas, see the [REST API reference](/api/rest_api/rest_api_reference/rest_api_reference.html#/webhooks).
 
 | Method | Endpoint | Description | Required policy |
 |---|---|---|---|
