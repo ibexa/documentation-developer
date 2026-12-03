@@ -11,7 +11,7 @@ You can manage [locations](locations.md) that hold content using [`LocationServi
 
 !!! tip "Location REST API"
 
-    To learn how to manage locations using the REST API, see [REST API reference](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Objects/operation/api_contentobjects_contentIdlocations_post).
+    To learn how to manage locations using the REST API, see [REST API reference](/api/rest_api/rest_api_reference/rest_api_reference.html#/objects/ibexa.rest.create_location).
 
 ### Adding a new location to a content item
 
@@ -101,7 +101,7 @@ You can move a location with its whole subtree using [`LocationService::moveSubt
 
 !!! tip "Trash REST API"
 
-    To learn how to manage Trash using the REST API, see [REST API reference](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Trash).
+    To learn how to manage Trash using the REST API, see [REST API reference](/api/rest_api/rest_api_reference/rest_api_reference.html#/trash).
 
 To empty the Trash (remove all locations in Trash), use [`TrashService::emptyTrash`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-TrashService.html#method_emptyTrash), which takes no arguments.
 
@@ -134,7 +134,7 @@ For more information, see [Search in trash](search_api.md#search-in-trash).
 
 !!! tip "Content type REST API"
 
-    To learn how to manage content types using the REST API, see REST API reference for [content types](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Type) and [content type groups](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Type-Groups).
+    To learn how to manage content types using the REST API, see REST API reference for [content types](/api/rest_api/rest_api_reference/rest_api_reference.html#/type) and [content type groups](/api/rest_api/rest_api_reference/rest_api_reference.html#/type-groups).
 
 ### Adding content types
 
@@ -181,7 +181,7 @@ This method accepts a `ContentTypeQuery` object that supports filtering and sort
 
     For a full list of available criteria and sort clauses that you can use when finding and filtering content types, see [Content Type Search Criteria](content_type_criteria.md) and [Content Type Search Sort Clauses](content_type_sort_clauses.md) references.
 
-    For the REST API, see [Filter content types](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Type/operation/api_contenttypesview_post).
+    For the REST API, see [Filter content types](/api/rest_api/rest_api_reference/rest_api_reference.html#/type/ibexa.rest.content_types.view).
 
 The following example shows how you can use the criteria to find content types:
 
@@ -207,7 +207,7 @@ You can handle the calendar using `CalendarServiceInterface` (`Ibexa\Contracts\C
 
 !!! tip "Calendar REST API"
 
-    To learn how to manage the Calendar using the REST API, see [REST API reference](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Calendar).
+    To learn how to manage the Calendar using the REST API, see [REST API reference](/api/rest_api/rest_api_reference/rest_api_reference.html#/calendar).
 
 ### Getting events
 

@@ -339,7 +339,7 @@ This promotes skipping the rebuild of the Symfony container when environment var
     - [Finding and filtering content types](managing_content.md#finding-and-filtering-content-types)
     - [Content Type Search Criteria reference](content_type_criteria.md)
     - [Content Type Search Sort Clauses](content_type_sort_clauses.md)
-    - [Filter content types REST resource](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Type/operation/api_contenttypesview_post)
+    - [Filter content types REST resource](/api/rest_api/rest_api_reference/rest_api_reference.html#/type/ibexa.rest.content_types.view)
 
 ### LTS Updates
 
@@ -654,7 +654,7 @@ We want to thank [todomagichere](https://github.com/todomagichere) and [hgieseno
 
 ### REST API
 
-- Added [`/cart/{identifier}/summary` REST resource's `ShortCartSummary` response format](/api/rest_api/rest_api_reference/rest_api_reference.html#managing-commerce-carts-cart-summary)
+- Added [`/cart/{identifier}/summary` REST resource's `ShortCartSummary` response format](/api/rest_api/rest_api_reference/rest_api_reference.html#/cart/ibexa.rest.cart.summary)
 
 ### Infrastructure and maintenance
 

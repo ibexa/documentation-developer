@@ -15,8 +15,8 @@ There is one default shopping list per user. This default shopping list is creat
 
 The default shopping list is created by [`\Ibexa\Contracts\ShoppingList\ShoppingListServiceInterface::getOrCreateDefaultShoppingList()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-ShoppingList-ShoppingListServiceInterface.html#method_getOrCreateDefaultShoppingList).
 For example, starting to use the default list from REST API will create it if it doesn't exist, as during a call
-to [`POST /shopping-list/default/entries`](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Shopping-List/operation/api_shopping-listdefaultentries_post)
-or [`POST /cart/{identifier}/move-to-shopping-list`](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Cart/operation/api_cart_identifiermove-to-shopping-list_post).
+to [`POST /shopping-list/default/entries`](/api/rest_api/rest_api_reference/rest_api_reference.html#/shopping-list/ibexa.rest.shopping_list.add_to_default_entries)
+or [`POST /cart/{identifier}/move-to-shopping-list`](/api/rest_api/rest_api_reference/rest_api_reference.html#/cart/ibexa.rest.cart.move_cart_to_shopping_list).
 
 Note that `default` isn't the default shopping list identifier. Each user's default shopping list has a unique identifier, a hash string like `01234567-89ab-cdef-0123-456789abcdef`.
 
@@ -121,7 +121,7 @@ There is no specific event for the transfer operations.
 The REST API provides resources for managing shopping lists and their entries,
 as well as for moving products between the cart and the shopping list.
 
-These resources start with [`/shopping-list/*`](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Shopping-List).
+These resources start with [`/shopping-list/*`](/api/rest_api/rest_api_reference/rest_api_reference.html#/shopping-list).
 In Symfony's `dev` environment, you can consult and test the REST API at `/api/ibexa/v2/doc#/Shopping%20List`.
 
 The following REST example uses `curl` and [`jq`](https://jqlang.org/) to:
@@ -139,11 +139,11 @@ The following REST example uses `curl` and [`jq`](https://jqlang.org/) to:
 
 You can use:
 
-- [`POST /shopping-list/{identifier}/add-entries-to-cart`](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Shopping-List/operation/api_shopping-list_identifieradd-entries-to-cart_post) to add some shopping list entries to the default cart
-- [`POST /shopping-list/{identifier}/add-entries-to-cart/{cartIdentifier}`](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Shopping-List/operation/api_shopping-list_identifieradd-entries-to-cart_cartIdentifier_post) to add some shopping list entries to a specific cart
-- [`POST /shopping-list/{identifier}/add-to-cart`](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Shopping-List/operation/api_shopping-list_identifieradd-to-cart_post) to add all entries from a shopping list to the default cart
-- [`POST /shopping-list/{identifier}/add-to-cart/{cartIdentifier}`](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Shopping-List/operation/api_shopping-list_identifieradd-to-cart_cartIdentifier_post) to add all entries from a shopping list to a specific cart
-- [`POST /cart/{identifier}/move-entries-to-shopping-list`](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Cart/operation/api_cart_identifiermove-entries-to-shopping-list_post) to move some cart entries to the default shopping list
-- [`POST /cart/{identifier}/move-entries-to-shopping-list/{shoppingListIdentifier}`](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Cart/operation/api_cart_identifiermove-entries-to-shopping-list_shoppingListIdentifier_post) to move some cart entries to a specific shopping list
-- [`POST /cart/{identifier}/move-to-shopping-list`](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Cart/operation/api_cart_identifiermove-to-shopping-list_post) to move all entries from a cart to the default shopping list
-- [`POST /cart/{identifier}/move-to-shopping-list/{shoppingListIdentifier}`](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Cart/operation/api_cart_identifiermove-to-shopping-list_shoppingListIdentifier_post) to move all entries from a cart to a specific shopping list
+- [`POST /shopping-list/{identifier}/add-entries-to-cart`](/api/rest_api/rest_api_reference/rest_api_reference.html#/shopping-list/ibexa.rest.cart.shopping_list.add_entries_to_cart) to add some shopping list entries to the default cart
+- [`POST /shopping-list/{identifier}/add-entries-to-cart/{cartIdentifier}`](/api/rest_api/rest_api_reference/rest_api_reference.html#/shopping-list/ibexa.rest.cart.shopping_list.add_entries_to_cart.cart_identifier) to add some shopping list entries to a specific cart
+- [`POST /shopping-list/{identifier}/add-to-cart`](/api/rest_api/rest_api_reference/rest_api_reference.html#/shopping-list/ibexa.rest.cart.shopping_list.add_to_cart) to add all entries from a shopping list to the default cart
+- [`POST /shopping-list/{identifier}/add-to-cart/{cartIdentifier}`](/api/rest_api/rest_api_reference/rest_api_reference.html#/shopping-list/ibexa.rest.cart.shopping_list.add_to_cart.car_identifier) to add all entries from a shopping list to a specific cart
+- [`POST /cart/{identifier}/move-entries-to-shopping-list`](/api/rest_api/rest_api_reference/rest_api_reference.html#/cart/ibexa.rest.cart.move_cart_entries_to_shopping_list) to move some cart entries to the default shopping list
+- [`POST /cart/{identifier}/move-entries-to-shopping-list/{shoppingListIdentifier}`](/api/rest_api/rest_api_reference/rest_api_reference.html#/cart/ibexa.rest.cart.move_cart_entries_to_shopping_list.shopping_list_identifier) to move some cart entries to a specific shopping list
+- [`POST /cart/{identifier}/move-to-shopping-list`](/api/rest_api/rest_api_reference/rest_api_reference.html#/cart/ibexa.rest.cart.move_cart_to_shopping_list) to move all entries from a cart to the default shopping list
+- [`POST /cart/{identifier}/move-to-shopping-list/{shoppingListIdentifier}`](/api/rest_api/rest_api_reference/rest_api_reference.html#/cart/ibexa.rest.cart.move_cart_to_shopping_list.shopping_list_identifier) to move all entries from a cart to a specific shopping list

@@ -92,7 +92,7 @@ Those example `Accept-Path` headers above indicate that the content could be mod
 
 ### Location header
 
-For example, [creating content](../rest_api_reference/rest_api_reference.html#managing-content-create-content-type) and [getting a content item's current version](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Objects/operation/api_contentobjects_contentIdcurrentversion_get)
+For example, [creating content](../rest_api_reference/rest_api_reference.html#/type-groups/ibexa.rest.create_content_type) and [getting a content item's current version](/api/rest_api/rest_api_reference/rest_api_reference.html#/objects/ibexa.rest.redirect_current_version)
 both send a `Location` header to provide you with the requested resource's ID.
 
 Those particular headers generally match a specific list of HTTP response codes.
