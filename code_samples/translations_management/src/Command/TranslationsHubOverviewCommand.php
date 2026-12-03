@@ -38,8 +38,10 @@ final class TranslationsHubOverviewCommand extends Command
             ->addArgument('user', InputArgument::OPTIONAL, 'Login of the user to check the content as', 'admin');
     }
 
-    protected function execute(InputInterface $input, OutputInterface $output): int
-    {
+    protected function execute(
+        InputInterface $input,
+        OutputInterface $output
+    ): int {
         $user = $this->userService->loadUserByLogin((string) $input->getArgument('user'));
         $this->permissionResolver->setCurrentUserReference($user);
 

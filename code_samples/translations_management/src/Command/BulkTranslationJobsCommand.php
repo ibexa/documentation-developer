@@ -42,8 +42,10 @@ final class BulkTranslationJobsCommand extends Command
             ->addOption('approve', null, InputOption::VALUE_REQUIRED, 'ID of a job whose translations to approve');
     }
 
-    protected function execute(InputInterface $input, OutputInterface $output): int
-    {
+    protected function execute(
+        InputInterface $input,
+        OutputInterface $output
+    ): int {
         $user = $this->userService->loadUserByLogin((string) $input->getArgument('user'));
         $this->permissionResolver->setCurrentUserReference($user);
 
