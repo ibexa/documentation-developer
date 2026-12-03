@@ -1,6 +1,6 @@
 ---
 description: Structure of webhook requests, available event types, and how to verify webhook signatures in the receiving application.
-month_change: false
+month_change: true
 ---
 
 # Webhook payload reference

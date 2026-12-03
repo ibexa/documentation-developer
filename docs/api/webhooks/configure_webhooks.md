@@ -1,6 +1,6 @@
 ---
 description: Install and configure webhooks, including the signing secret encryption key, the delivery transport, retries, and delivery log retention.
-month_change: false
+month_change: true
 ---
 
 # Configure webhooks
