@@ -93,7 +93,7 @@
                     <div>Use machine translation, side-by-side editing view, and a review cycle to improve your translation experience.</div>
                 </div>
                 <div class="notification__cta">
-                    <a href="multisite/translations_management/translations_management/">Learn more about this LTS Update</a>
+                    <a href="translations_management/translations_management/">Learn more about this LTS Update</a>
                     <a href="ibexa_products/editions/#lts-updates">Discover other LTS Updates</a>
                 </div>
                 <div class="notification__image">

@@ -37,6 +37,8 @@ Product translations are published when the editor closes the view without rejec
 
 ![Translations management flow for content item translation](translations_management_flow.png "Translations management flow for content item translation")
 
+<***>Translations Hub: how bulk translation jobs work (find missing or outdated translations, set up a job with source and target language and a provider pre-selected from language pairs, background processing, review statuses, retry and delete, notifications, brand context) and how analytics measures coverage, review backlog, jobs, and provider quality. Sources: Confluence "Bulk content translations" (IBX-11509) and "Translations Hub" (IBX-11539), Notion roadmap pages, ibexa/translations-management 6.0. Consider a diagram.</***>
+
 ## Capabilities
 
 ### Translation provider management
@@ -51,7 +53,7 @@ The package provides integrations with several translation providers, including 
 
 ### Side-by-side translation view
 
-Translations management introduces a [side-by-side translation view]([[= user_doc =]]/content_management/translate_content/#side-by-side-translation-view) that displays the read-only source language content next to an editable target language form.
+Translations management introduces a [side-by-side translation view]([[= user_doc =]]/translations/translate_content/#side-by-side-translation-view) that displays the read-only source language content next to an editable target language form.
 In this view, editors can provide and review translations in context, without having to leave the content editing interface.
 
 ![Side-by-side translation view](managing_translations_sxs_view.png "Side-by-side translation view")
@@ -80,7 +82,7 @@ You can use it for batch processing or automated workflows.
 
 When a draft translation of a content item or product is created by going through the automatic translation process in the back office, the system creates a review status record and marks the draft as "For review".
 The console command bypasses this and drafts created with command-line translation aren't assigned a review status.
-Editors can [accept or reject the translation]([[= user_doc =]]/content_management/translate_content/#review-automatic-translation) directly in the side-by-side view.
+Editors can [accept or reject the translation]([[= user_doc =]]/translations/translate_content/#review-automatic-translation) directly in the side-by-side view.
 Accepted drafts are marked as "Translated".
 
 When the editor rejects the translation, the status doesn't change, but the system records that the draft translation required corrections for statistical purposes.
@@ -92,6 +94,18 @@ Accepting or rejecting draft translations does not trigger editorial workflow tr
 !!! note "No review for human translations"
 
     Draft translations that were created by a human don't have a review status.
+
+### Translations Hub
+
+<***>Introduce Translations Hub as one place to monitor and manage translations, with two parts: bulk translations and analytics.</***>
+
+### Bulk translations
+
+<***>Capabilities of bulk translation: the Missing, Outdated, For review, Translated, and History tabs, job setup, review in the side-by-side view, retry and delete, notifications, brand context.</***>
+
+### Translation analytics
+
+<***>Capabilities of analytics: coverage per language, outdated translations, items waiting for review, latest jobs, provider statistics (failure rate, modification rate), filters, dashboard widgets. Document only metrics that exist in the code.</***>
 
 ### Extensibility
 
@@ -121,6 +135,8 @@ Seeing the translation in context makes it easier to identify omissions, inconsi
 
 Regardless of technical and conceptual differences, the experience of working with various translation providers is the same.
 Administrators can assign providers to specific language pairs and editors can override the assignment when needed.
+
+<***>Benefits of Translations Hub, based on the specifications: translating large volumes of content, visibility into translation progress and gaps, data to compare translation providers. Write as a technical expert, not a salesperson.</***>
 
 ### Readiness for automated processing
 
