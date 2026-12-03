@@ -273,6 +273,8 @@ deptrac:
       - Ibexa\Core\MVC\Symfony\View\ContentValueView
       - Ibexa\Core\MVC\Symfony\View\LocationValueView
       - Ibexa\Core\MVC\Symfony\View\View
+    App\Webhook\ProductExtractor:
+      - Ibexa\Webhooks\Event\Extractor\ExtractorInterface
     AttributeTypeExtension:
       - Ibexa\PageBuilder\Form\Type\Attribute\AttributeType
     CustomRepositoryConfigParser:
