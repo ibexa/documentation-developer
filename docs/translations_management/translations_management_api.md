@@ -120,6 +120,9 @@ curl -X POST https://example.com/api/ibexa/translations-hub/bulk-translation/sta
     -d '{"contentIds": [57, 58, 59], "sourceLanguage": "eng-GB", "targetLanguages": ["ger-DE"], "provider": "deepl", "title": "German launch", "includeExistingTranslations": false}'
 ```
 
+If no enabled translation provider supports the language pair, omit `provider` or set it to `null`.
+The job then creates empty drafts in the target languages, with the "For review" status, for editors to translate.
+
 The response says whether a job was started, its ID, and how many content items were accepted or skipped.
 The job leaves out content items that don't exist, products, and content items that the user can't translate, and, unless `includeExistingTranslations` is `true`, content items that already have all the target translations.
 One job can contain at most 500 translations, counted as content items multiplied by target languages.
