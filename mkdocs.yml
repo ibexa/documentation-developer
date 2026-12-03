@@ -8,7 +8,7 @@ hooks:
     - hooks/edit_uri.py
     - hooks/eol_status.py
     - hooks.py
-copyright: "Copyright 1999-2026 Ibexa AS and others"
+copyright: "Copyright 1999-2027 Ibexa AS and others"
 validation:
     omitted_files: warn
     absolute_links: relative_to_docs
@@ -1042,8 +1042,8 @@ extra:
   latest_tag_5_0: '5.0.11'
   latest_tag_6_0: '6.0.0'
 
-  symfony_version: '7.4' 
-  symfony_doc: 'https://symfony.com/doc/7.4'
+  symfony_version: '8.1'
+  symfony_doc: 'https://symfony.com/doc/8.1'
   user_doc: 'https://doc.ibexa.co/projects/userguide/en/6.0'
   connect_doc: 'https://doc.ibexa.co/projects/connect/en/latest'
 
