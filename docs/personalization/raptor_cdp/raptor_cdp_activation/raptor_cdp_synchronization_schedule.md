@@ -32,7 +32,6 @@ php bin/console ibexa:cdp:sync-segment-metadata --siteaccess=site
     Providing the `--siteaccess` option is important because CDP configuration, such as the API key and account ID, is defined per SiteAccess.
     If omitted, the command falls back to the default SiteAccess.
 
-
 ### Command output
 
 Upon completion, the command displays a summary of the operation, for example:
