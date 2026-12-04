@@ -73,7 +73,7 @@ E. Buttons:
 |Button|Description|
 |------|-----------|
 |![Edit and preview switch](page_builder_toolbar_editpreview.png)|Access main properties of the page, like title and description.|
-|![Preview segments](page_builder_toolbar_preview_segment.png)|Access preview of the page for a given segment.|
+|![Visibility](page_builder_visibility.png)|Access preview of the page for a given audience.|
 |![Timeline button](page_builder_toolbartimelinetoggler.png)|Access the timeline to preview how the page changes with time. You can also view the list of all upcoming scheduled events.|
 |![View toggler](page_builder_toolbar_devicestoggler.png)|Toggle through to see how the page is rendered on different devices.|
 |![Page blocks menu](page_builder_toolbarelements.png)|Move Page blocks / Structure view to the other side of the screen.|
@@ -107,6 +107,21 @@ Structure view has ability to reorder blocks using drag and drop.
 ![Structure view](structure_view.png)
 
 <!--ARCADE EMBED START--><div style="position: relative; padding-bottom: calc(51.27314814814815% + 41px); height: 0; width: 100%;"><iframe src="https://demo.arcade.software/kbdnGkdrkXL2VAJW6c3O?embed&embed_mobile=tab&embed_desktop=inline&show_copy_link=true" title="Page Builder interface" frameborder="0" loading="lazy" webkitallowfullscreen mozallowfullscreen allowfullscreen allow="clipboard-write" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; color-scheme: light;" ></iframe></div><!--ARCADE EMBED END-->
+
+#### Audience preview
+
+You can preview the page for each of the available audiences, so that you only see content selected to be visible for specific group of users.
+
+To do it:
+
+1. Click **Visibility** in the top bar of Page Builder to open the *Audiences* screen.
+2. Select **Anonymous user (Default)** or **Defined** to choose defined audiences.
+   Use the search bar or expand the **Group** filter to find audiences.
+3. Select an audience to preview the page for it.
+   Use **Clear** at the top to clear the selection.
+4. Click **Save and close** to apply the preview, or **Discard** to return without applying the changes.
+
+![Visibility](visibility_page_builder.png)
 
 ##### Choose layout
 
@@ -213,7 +228,7 @@ Additionally, Page Builder offers you a selection of ready-to-use page blocks th
 
 A. **Default** blocks:
 
-- Targeting - embeds a content item based on the segment the user belongs to.
+- Audience targeting - embeds a content item based on the segment the user belongs to.
 
 B. **PIM** blocks:
 
