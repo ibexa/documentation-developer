@@ -99,12 +99,6 @@ paths:
       summary: List of activity log groups
       description: Lists last activity log groups and their entries.
       parameters: []
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
     post:
       operationId: ibexa.activity_log.rest.activity_log_group.list.post
       tags:
@@ -249,12 +243,6 @@ paths:
                   </sortClauses>
               </ActivityLogListInput>
         required: false
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
   /bookmark:
     get:
       operationId: ibexa.rest.load_bookmarks
@@ -1322,7 +1310,7 @@ paths:
               $ref: '#/components/schemas/CartCreate'
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /cart/view:
@@ -1370,7 +1358,7 @@ paths:
               $ref: '#/components/schemas/CartViewInput'
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /cart/{identifier}:
@@ -1405,7 +1393,7 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
     delete:
@@ -1437,7 +1425,7 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
     patch:
@@ -1492,7 +1480,7 @@ paths:
               $ref: '#/components/schemas/CartMetadataUpdate'
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /cart/{identifier}/empty:
@@ -1533,7 +1521,7 @@ paths:
         content: []
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /cart/{identifier}/entry:
@@ -1597,7 +1585,7 @@ paths:
               $ref: '#/components/schemas/CartEntryAdd'
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /cart/{identifier}/entry/{entryId}:
@@ -1653,7 +1641,7 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
     patch:
@@ -1718,7 +1706,7 @@ paths:
               $ref: '#/components/schemas/CartEntryUpdate'
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /cart/{identifier}/move-entries-to-shopping-list:
@@ -1792,7 +1780,7 @@ paths:
               </CartEntryIdentifiers>
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /cart/{identifier}/move-entries-to-shopping-list/{shoppingListIdentifier}:
@@ -1861,7 +1849,7 @@ paths:
               $ref: '#/components/schemas/CartEntryIdentifiers'
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /cart/{identifier}/move-to-shopping-list:
@@ -1911,7 +1899,7 @@ paths:
         content: []
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /cart/{identifier}/move-to-shopping-list/{shoppingListIdentifier}:
@@ -1971,7 +1959,7 @@ paths:
         content: []
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /cart/{identifier}/summary:
@@ -2296,7 +2284,7 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /collaboration/sessions:
@@ -3996,12 +3984,6 @@ paths:
       description: Provides basic information about Corporate Account endpoints and
         configuration.
       parameters: []
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
   /corporate/companies:
     get:
       operationId: ibexa.rest.corporate_account.companies.list
@@ -4733,12 +4715,6 @@ paths:
       summary: Read list of companies
       description: Returns paginated list of available companies.
       parameters: []
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
     post:
       operationId: ibexa.rest.corporate_account.companies.create
       tags:
@@ -5223,12 +5199,6 @@ paths:
                 </fields>
               </CompanyCreate>
         required: false
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
   /corporate/companies/{companyId}:
     get:
       operationId: ibexa.rest.corporate_account.companies.get
@@ -5633,12 +5603,6 @@ paths:
           type: string
         style: simple
         explode: false
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
     delete:
       operationId: ibexa.rest.corporate_account.companies.delete
       tags:
@@ -5672,12 +5636,6 @@ paths:
           type: string
         style: simple
         explode: false
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
     patch:
       operationId: ibexa.rest.corporate_account.companies.update
       tags:
@@ -6121,12 +6079,6 @@ paths:
                 </fields>
               </CompanyUpdate>
         required: false
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
   /corporate/companies/{companyId}/members:
     get:
       operationId: ibexa.rest.corporate_account.members.list
@@ -6818,12 +6770,6 @@ paths:
           type: integer
         style: form
         explode: false
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
     post:
       operationId: ibexa.rest.corporate_account.members.create
       tags:
@@ -7503,12 +7449,6 @@ paths:
                   </fields>
               </MemberCreate>
         required: false
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
   /corporate/companies/{companyId}/members/{memberId}:
     get:
       operationId: ibexa.rest.corporate_account.members.get
@@ -8140,12 +8080,6 @@ paths:
           type: string
         style: simple
         explode: false
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
     delete:
       operationId: ibexa.rest.corporate_account.members.delete
       tags:
@@ -8188,12 +8122,6 @@ paths:
           type: string
         style: simple
         explode: false
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
     patch:
       operationId: ibexa.rest.corporate_account.members.patch
       tags:
@@ -8895,12 +8823,6 @@ paths:
                   </fields>
               </MemberUpdate>
         required: false
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
   /corporate/sales-representatives:
     get:
       operationId: ibexa.rest.corporate_account.sales_representatives.get
@@ -9136,12 +9058,6 @@ paths:
       summary: Read list of sales representatives
       description: Returns paginated list of available sales representatives.
       parameters: []
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
   /discounts:
     get:
       operationId: ibexa.discounts.rest.list
@@ -9241,7 +9157,7 @@ paths:
         explode: false
         example: 25
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
     post:
@@ -9340,7 +9256,7 @@ paths:
                   - arbitrary_bar_value2
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /discounts/{identifier}:
@@ -9405,7 +9321,7 @@ paths:
         explode: false
         example: my_discount_identifier
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
     delete:
@@ -9442,7 +9358,7 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
     patch:
@@ -9553,7 +9469,7 @@ paths:
                   - arbitrary_bar_value2
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /discounts/{identifier}/disable:
@@ -9595,7 +9511,7 @@ paths:
         content: []
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /discounts/{identifier}/enable:
@@ -9637,7 +9553,7 @@ paths:
         content: []
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /discounts/{id}:
@@ -9702,7 +9618,7 @@ paths:
         explode: false
         example: 1
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /discounts_codes/{cartIdentifier}/apply:
@@ -9764,7 +9680,7 @@ paths:
                 code: summer10
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /discounts_codes/{cartIdentifier}/drop:
@@ -9809,7 +9725,7 @@ paths:
                 code: summer10
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /languages:
@@ -14300,7 +14216,7 @@ paths:
         content: []
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /orders/order/{identifier}:
@@ -14402,7 +14318,7 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /orders/order/{id}:
@@ -14535,7 +14451,7 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
     patch:
@@ -14658,7 +14574,7 @@ paths:
                 transition: cancel
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /orders/orders:
@@ -14816,7 +14732,7 @@ paths:
       description: Loads a list of orders.
       parameters: []
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
     post:
@@ -14959,7 +14875,7 @@ paths:
                   baz: 123
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /page/structure:
@@ -15117,7 +15033,7 @@ paths:
               </PaymentMethodCreateStruct>
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /payment-method/view:
@@ -15199,7 +15115,7 @@ paths:
               $ref: '#/components/schemas/PaymentMethodViewInput'
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /payment-method/{identifier}:
@@ -15242,7 +15158,7 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
     delete:
@@ -15278,7 +15194,7 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
     patch:
@@ -15352,7 +15268,7 @@ paths:
               </PaymentMethodUpdateStructParser>
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /payment-method/{id}:
@@ -15392,7 +15308,7 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /product/catalog/products/view:
@@ -21008,12 +20924,6 @@ paths:
       summary: List segment groups
       description: Lists segment groups.
       parameters: []
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
   /segment_groups/{identifier}:
     get:
       operationId: ibexa.segmentation.rest.segment_groups.view
@@ -21059,12 +20969,6 @@ paths:
           type: string
         style: simple
         explode: false
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
   /segment_groups/{identifier}/segments:
     get:
       operationId: ibexa.segmentation.rest.segment_groups.list.segments
@@ -21175,12 +21079,6 @@ paths:
           type: string
         style: simple
         explode: false
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
   /segments/{identifier}:
     get:
       operationId: ibexa.segmentation.rest.segments.view
@@ -21260,12 +21158,6 @@ paths:
           type: string
         style: simple
         explode: false
-      x-badges:
-      - name: Experience
-        color: '#D3822B'
-      - name: Commerce
-        color: '#A32768'
-        position: after
   /orders/order/{orderIdentifier}/shipments:
     post:
       operationId: ibexa.shipping.rest.shipment.create
@@ -21430,7 +21322,7 @@ paths:
               </ShipmentCreate>
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /shipments:
@@ -21477,7 +21369,7 @@ paths:
       description: Loads a list of shipments.
       parameters: []
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /shipments/{identifier}:
@@ -21557,7 +21449,7 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
     delete:
@@ -21593,7 +21485,7 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
     patch:
@@ -21717,7 +21609,7 @@ paths:
               </ShipmentUpdate>
         required: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /shipping/method-types:
@@ -21769,7 +21661,7 @@ paths:
       description: Loads shipping methods types.
       parameters: []
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /shipping/method-types/{identifier}:
@@ -21816,7 +21708,7 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /shipping/methods:
@@ -21855,7 +21747,7 @@ paths:
       description: Loads shipping methods.
       parameters: []
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /shipping/methods/{identifier}:
@@ -21947,7 +21839,7 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
+      - name: Commerce SDK
         color: '#A32768'
         position: after
   /shopping-list:
@@ -22155,9 +22047,6 @@ paths:
         style: form
         explode: false
       x-badges:
-      - name: Commerce
-        color: '#A32768'
-        position: after
       - name: LTS Update
         color: '#5DA7C0'
         position: after
@@ -22251,9 +22140,6 @@ paths:
               </ShoppingListCreate>
         required: false
       x-badges:
-      - name: Commerce
-        color: '#A32768'
-        position: after
       - name: LTS Update
         color: '#5DA7C0'
         position: after
@@ -22359,9 +22245,6 @@ paths:
               </ShoppingListEntriesAdd>
         required: false
       x-badges:
-      - name: Commerce
-        color: '#A32768'
-        position: after
       - name: LTS Update
         color: '#5DA7C0'
         position: after
@@ -22449,9 +22332,6 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
-        color: '#A32768'
-        position: after
       - name: LTS Update
         color: '#5DA7C0'
         position: after
@@ -22492,9 +22372,6 @@ paths:
         style: simple
         explode: false
       x-badges:
-      - name: Commerce
-        color: '#A32768'
-        position: after
       - name: LTS Update
         color: '#5DA7C0'
         position: after
@@ -22599,9 +22476,6 @@ paths:
               </ShoppingListUpdate>
         required: false
       x-badges:
-      - name: Commerce
-        color: '#A32768'
-        position: after
       - name: LTS Update
         color: '#5DA7C0'
         position: after
@@ -22677,9 +22551,6 @@ paths:
               </ShoppingListEntryIdentifiers>
         required: false
       x-badges:
-      - name: Commerce
-        color: '#A32768'
-        position: after
       - name: LTS Update
         color: '#5DA7C0'
         position: after
@@ -22764,9 +22635,6 @@ paths:
               </ShoppingListEntryIdentifiers>
         required: false
       x-badges:
-      - name: Commerce
-        color: '#A32768'
-        position: after
       - name: LTS Update
         color: '#5DA7C0'
         position: after
@@ -22818,9 +22686,6 @@ paths:
         content: []
         required: false
       x-badges:
-      - name: Commerce
-        color: '#A32768'
-        position: after
       - name: LTS Update
         color: '#5DA7C0'
         position: after
@@ -22881,9 +22746,6 @@ paths:
         content: []
         required: false
       x-badges:
-      - name: Commerce
-        color: '#A32768'
-        position: after
       - name: LTS Update
         color: '#5DA7C0'
         position: after
@@ -22958,9 +22820,6 @@ paths:
         content: []
         required: false
       x-badges:
-      - name: Commerce
-        color: '#A32768'
-        position: after
       - name: LTS Update
         color: '#5DA7C0'
         position: after
@@ -23076,9 +22935,6 @@ paths:
               </ShoppingListEntriesAdd>
         required: false
       x-badges:
-      - name: Commerce
-        color: '#A32768'
-        position: after
       - name: LTS Update
         color: '#5DA7C0'
         position: after
@@ -23190,9 +23046,6 @@ paths:
               </ShoppingListEntriesRemove>
         required: false
       x-badges:
-      - name: Commerce
-        color: '#A32768'
-        position: after
       - name: LTS Update
         color: '#5DA7C0'
         position: after
@@ -39076,6 +38929,720 @@ paths:
                 </Query>
               </ViewInput>
         required: false
+  /webhook-event-types:
+    get:
+      operationId: ibexa.rest.webhook_event_types.list
+      tags:
+      - Webhooks
+      responses:
+        200:
+          description: The event type list is returned.
+          content:
+            application/vnd.ibexa.api.EventTypeList+json:
+              schema:
+                $ref: '#/components/schemas/EventTypeListWrapper'
+              example:
+                EventTypeList:
+                  _media-type: application/vnd.ibexa.api.EventTypeList+json
+                  EventTypeGroup:
+                  - _media-type: application/vnd.ibexa.api.EventTypeGroup+json
+                    _group: content
+                    EventType:
+                    - _media-type: application/vnd.ibexa.api.EventType+json
+                      identifier: content.published
+                      label: Content published
+                      group: content
+                    - _media-type: application/vnd.ibexa.api.EventType+json
+                      identifier: content.deleted
+                      label: Content deleted
+                      group: content
+                  - _media-type: application/vnd.ibexa.api.EventTypeGroup+json
+                    _group: location
+                    EventType:
+                    - _media-type: application/vnd.ibexa.api.EventType+json
+                      identifier: location.created
+                      label: Location created
+                      group: location
+        401:
+          description: Error - the user is not authorized to read webhook event types.
+      summary: List webhook event types
+      description: Returns the catalog of event types a webhook can subscribe to,
+        grouped by their group name.
+      parameters: []
+  /webhooks:
+    get:
+      operationId: ibexa.rest.webhooks.list
+      tags:
+      - Webhooks
+      responses:
+        200:
+          description: The webhook list is returned.
+          content:
+            application/vnd.ibexa.api.WebhookList+json:
+              schema:
+                $ref: '#/components/schemas/WebhookListWrapper'
+              example:
+                WebhookList:
+                  _media-type: application/vnd.ibexa.api.WebhookList+json
+                  _href: /api/ibexa/v2/webhooks
+                  totalCount: 2
+                  Webhook:
+                  - _media-type: application/vnd.ibexa.api.Webhook+json
+                    _href: /api/ibexa/v2/webhooks/1
+                    id: 1
+                    name: CRM integration
+                    url: https://crm.example.com/hooks/ibexa
+                    enabled: true
+                    eventTypes:
+                    - content.published
+                    - content.deleted
+                    filters:
+                      contentTypeIdentifiers:
+                      - article
+                      sectionIds:
+                      - 1
+                      subtreePathStrings:
+                      - /1/2/
+                    ownerId: 14
+                    consecutiveFailures: 0
+                    disabledReason: ~
+                    disabledAt: ~
+                    createdAt: "2026-08-28T10:15:30+00:00"
+                    modifiedAt: "2026-08-28T10:15:30+00:00"
+                  - _media-type: application/vnd.ibexa.api.Webhook+json
+                    _href: /api/ibexa/v2/webhooks/2
+                    id: 2
+                    name: Search index sync
+                    url: https://search.example.com/ibexa/events
+                    enabled: false
+                    eventTypes:
+                    - location.created
+                    - location.moved
+                    - trash.trashed
+                    filters:
+                      contentTypeIdentifiers: []
+                      sectionIds: []
+                      subtreePathStrings: []
+                    ownerId: 14
+                    consecutiveFailures: 10
+                    disabledReason: Disabled automatically after 10 consecutive failed
+                      deliveries.
+                    disabledAt: "2026-08-27T18:02:11+00:00"
+                    createdAt: "2026-08-20T08:00:00+00:00"
+                    modifiedAt: "2026-08-27T18:02:11+00:00"
+        401:
+          description: Error - the user is not authorized to read webhooks.
+      summary: List webhooks
+      description: Returns the list of webhooks.
+      parameters:
+      - name: offset
+        in: query
+        description: Offset of the first webhook to return.
+        required: false
+        deprecated: false
+        schema:
+          type: integer
+          minimum: 0
+          default: 0
+        style: form
+        explode: false
+        example: 0
+      - name: limit
+        in: query
+        description: Maximum number of webhooks to return. All webhooks are returned
+          when omitted.
+        required: false
+        deprecated: false
+        schema:
+          type: integer
+          minimum: 1
+        style: form
+        explode: false
+        example: 25
+    post:
+      operationId: ibexa.rest.webhooks.create
+      tags:
+      - Webhooks
+      responses:
+        201:
+          description: The created webhook is returned together with its plaintext
+            signing secret, which no other endpoint exposes. The Location header points
+            at the created resource.
+          content:
+            application/vnd.ibexa.api.Webhook+json:
+              schema:
+                $ref: '#/components/schemas/CreatedWebhookWrapper'
+              example:
+                Webhook:
+                  _media-type: application/vnd.ibexa.api.Webhook+json
+                  _href: /api/ibexa/v2/webhooks/1
+                  id: 1
+                  name: CRM integration
+                  url: https://crm.example.com/hooks/ibexa
+                  secret: 4a486cdd6b0c3136f2305e3dc7fbaff06996dcc73c1f24eb7944890474731e17
+                  enabled: true
+                  eventTypes:
+                  - content.published
+                  - content.deleted
+                  filters:
+                    contentTypeIdentifiers:
+                    - article
+                    sectionIds:
+                    - 1
+                    subtreePathStrings:
+                    - /1/2/
+                  ownerId: 14
+                  consecutiveFailures: 0
+                  disabledReason: ~
+                  disabledAt: ~
+                  createdAt: "2026-08-28T10:15:30+00:00"
+                  modifiedAt: "2026-08-28T10:15:30+00:00"
+        400:
+          description: Error - the input does not match the input schema definition.
+        406:
+          description: Error - the webhook is invalid (e.g. an invalid URL); the error
+            description names the first violated property.
+        401:
+          description: Error - the user is not authorized to create webhooks.
+      summary: Create webhook
+      description: Creates a new webhook subscribed to the given event types.
+      parameters:
+      - name: X-CSRF-Token
+        in: header
+        description: CSRF token obtained during the authentication.
+        required: true
+        deprecated: false
+        schema:
+          type: string
+        style: simple
+        explode: false
+      requestBody:
+        description: The WebhookCreate schema.
+        content:
+          application/vnd.ibexa.api.WebhookCreate+json:
+            schema:
+              $ref: '#/components/schemas/WebhookCreateWrapper'
+            example:
+              WebhookCreate:
+                name: CRM integration
+                url: https://crm.example.com/hooks/ibexa
+                enabled: true
+                eventTypes:
+                - content.published
+                - content.deleted
+                filters:
+                  contentTypeIdentifiers:
+                  - article
+                  sectionIds:
+                  - 1
+                  subtreePathStrings:
+                  - /1/2/
+        required: false
+  /webhooks/{webhookId}:
+    get:
+      operationId: ibexa.rest.webhooks.load
+      tags:
+      - Webhooks
+      responses:
+        200:
+          description: The webhook is returned.
+          content:
+            application/vnd.ibexa.api.Webhook+json:
+              schema:
+                $ref: '#/components/schemas/WebhookWrapper'
+              example:
+                Webhook:
+                  _media-type: application/vnd.ibexa.api.Webhook+json
+                  _href: /api/ibexa/v2/webhooks/1
+                  id: 1
+                  name: CRM integration
+                  url: https://crm.example.com/hooks/ibexa
+                  enabled: true
+                  eventTypes:
+                  - content.published
+                  - content.deleted
+                  filters:
+                    contentTypeIdentifiers:
+                    - article
+                    sectionIds:
+                    - 1
+                    subtreePathStrings:
+                    - /1/2/
+                  ownerId: 14
+                  consecutiveFailures: 0
+                  disabledReason: ~
+                  disabledAt: ~
+                  createdAt: "2026-08-28T10:15:30+00:00"
+                  modifiedAt: "2026-08-28T10:15:30+00:00"
+        401:
+          description: Error - the user is not authorized to read webhooks.
+        404:
+          description: Error - the webhook does not exist.
+      summary: Load webhook
+      description: Returns the webhook with the given ID.
+      parameters:
+      - name: webhookId
+        in: path
+        description: ID of the webhook.
+        required: true
+        deprecated: false
+        schema:
+          type: integer
+        style: simple
+        explode: false
+        example: 1
+    delete:
+      operationId: ibexa.rest.webhooks.delete
+      tags:
+      - Webhooks
+      responses:
+        204:
+          description: The webhook is deleted. Deleting an unknown webhook is a no-op
+            and also returns 204.
+        401:
+          description: Error - the user is not authorized to delete webhooks.
+      summary: Delete webhook
+      description: Deletes the webhook with the given ID together with its delivery
+        log. The operation is idempotent.
+      parameters:
+      - name: webhookId
+        in: path
+        description: ID of the webhook.
+        required: true
+        deprecated: false
+        schema:
+          type: integer
+        style: simple
+        explode: false
+        example: 1
+      - name: X-CSRF-Token
+        in: header
+        description: CSRF token obtained during the authentication.
+        required: true
+        deprecated: false
+        schema:
+          type: string
+        style: simple
+        explode: false
+    patch:
+      operationId: ibexa.rest.webhooks.update
+      tags:
+      - Webhooks
+      responses:
+        200:
+          description: The updated webhook is returned.
+          content:
+            application/vnd.ibexa.api.Webhook+json:
+              schema:
+                $ref: '#/components/schemas/WebhookWrapper'
+              example:
+                Webhook:
+                  _media-type: application/vnd.ibexa.api.Webhook+json
+                  _href: /api/ibexa/v2/webhooks/1
+                  id: 1
+                  name: CRM integration
+                  url: https://crm.example.com/hooks/ibexa
+                  enabled: true
+                  eventTypes:
+                  - content.published
+                  - content.deleted
+                  filters:
+                    contentTypeIdentifiers:
+                    - article
+                    sectionIds:
+                    - 1
+                    subtreePathStrings:
+                    - /1/2/
+                  ownerId: 14
+                  consecutiveFailures: 0
+                  disabledReason: ~
+                  disabledAt: ~
+                  createdAt: "2026-08-28T10:15:30+00:00"
+                  modifiedAt: "2026-08-28T10:15:30+00:00"
+        400:
+          description: Error - the input does not match the input schema definition.
+        406:
+          description: Error - the webhook is invalid (e.g. an invalid URL); the error
+            description names the first violated property.
+        401:
+          description: Error - the user is not authorized to update webhooks.
+        404:
+          description: Error - the webhook does not exist.
+      summary: Update webhook
+      description: Partially updates the webhook with the given ID. Absent attributes
+        are left unchanged.
+      parameters:
+      - name: webhookId
+        in: path
+        description: ID of the webhook.
+        required: true
+        deprecated: false
+        schema:
+          type: integer
+        style: simple
+        explode: false
+        example: 1
+      - name: X-CSRF-Token
+        in: header
+        description: CSRF token obtained during the authentication.
+        required: true
+        deprecated: false
+        schema:
+          type: string
+        style: simple
+        explode: false
+      requestBody:
+        description: The WebhookUpdate schema.
+        content:
+          application/vnd.ibexa.api.WebhookUpdate+json:
+            schema:
+              $ref: '#/components/schemas/WebhookUpdateWrapper'
+            example:
+              WebhookUpdate:
+                name: CRM integration (staging)
+                enabled: false
+        required: false
+  /webhooks/{webhookId}/deliveries:
+    get:
+      operationId: ibexa.rest.webhooks.deliveries.list
+      tags:
+      - Webhooks
+      responses:
+        200:
+          description: The delivery list is returned.
+          content:
+            application/vnd.ibexa.api.DeliveryList+json:
+              schema:
+                $ref: '#/components/schemas/DeliveryListWrapper'
+              example:
+                DeliveryList:
+                  _media-type: application/vnd.ibexa.api.DeliveryList+json
+                  totalCount: 2
+                  Delivery:
+                  - _media-type: application/vnd.ibexa.api.Delivery+json
+                    id: 0198f0c5-1d2e-7f4a-8b6c-3d4e5f6a7b8c
+                    webhookId: 1
+                    eventType: content.deleted
+                    status: failed
+                    attempt: 3
+                    responseCode: 503
+                    durationMs: 1204
+                    error: HTTP 503 Service Unavailable
+                    requestPayload:
+                      id: 0198f0c5-1d2e-7f4a-8b6c-3d4e5f6a7b8c
+                      event: content.deleted
+                      occurredAt: "2026-08-28T10:25:00+00:00"
+                      actor:
+                        id: 14
+                        type: user
+                      identifiers:
+                        contentId: 43
+                        versionNo: 1
+                        locationId: 59
+                      links:
+                        content: /api/ibexa/v2/content/objects/43
+                        location: /api/ibexa/v2/content/locations/59
+                    isTest: false
+                    createdAt: "2026-08-28T10:25:00+00:00"
+                    deliveredAt: "2026-08-28T10:25:14+00:00"
+                  - _media-type: application/vnd.ibexa.api.Delivery+json
+                    id: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+                    webhookId: 1
+                    eventType: content.published
+                    status: success
+                    attempt: 1
+                    responseCode: 200
+                    durationMs: 187
+                    error: ~
+                    requestPayload:
+                      id: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+                      event: content.published
+                      occurredAt: "2026-08-28T10:20:00+00:00"
+                      actor:
+                        id: 14
+                        type: user
+                      identifiers:
+                        contentId: 42
+                        versionNo: 3
+                        locationId: 58
+                      links:
+                        content: /api/ibexa/v2/content/objects/42
+                        location: /api/ibexa/v2/content/locations/58
+                    isTest: false
+                    createdAt: "2026-08-28T10:20:00+00:00"
+                    deliveredAt: "2026-08-28T10:20:01+00:00"
+        400:
+          description: Error - the status filter is not a valid delivery status.
+        401:
+          description: Error - the user is not authorized to read webhook deliveries.
+      summary: List webhook deliveries
+      description: Returns the delivery log of the webhook with the given ID, newest
+        first, optionally filtered by status.
+      parameters:
+      - name: webhookId
+        in: path
+        description: ID of the webhook.
+        required: true
+        deprecated: false
+        schema:
+          type: integer
+        style: simple
+        explode: false
+        example: 1
+      - name: offset
+        in: query
+        description: Offset of the first delivery to return.
+        required: false
+        deprecated: false
+        schema:
+          type: integer
+          minimum: 0
+          default: 0
+        style: form
+        explode: false
+        example: 0
+      - name: limit
+        in: query
+        description: Maximum number of deliveries to return. All deliveries are returned
+          when omitted.
+        required: false
+        deprecated: false
+        schema:
+          type: integer
+          minimum: 1
+        style: form
+        explode: false
+        example: 25
+      - name: status
+        in: query
+        description: Returns only deliveries with the given status.
+        required: false
+        deprecated: false
+        schema:
+          type: string
+          enum:
+          - pending
+          - success
+          - failed
+          - skipped
+        style: form
+        explode: false
+        example: failed
+  /webhooks/{webhookId}/deliveries/{deliveryId}:
+    get:
+      operationId: ibexa.rest.webhooks.deliveries.load
+      tags:
+      - Webhooks
+      responses:
+        200:
+          description: The delivery is returned.
+          content:
+            application/vnd.ibexa.api.Delivery+json:
+              schema:
+                $ref: '#/components/schemas/DeliveryWrapper'
+              example:
+                Delivery:
+                  _media-type: application/vnd.ibexa.api.Delivery+json
+                  id: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+                  webhookId: 1
+                  eventType: content.published
+                  status: success
+                  attempt: 1
+                  responseCode: 200
+                  durationMs: 187
+                  error: ~
+                  requestPayload:
+                    id: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+                    event: content.published
+                    occurredAt: "2026-08-28T10:20:00+00:00"
+                    actor:
+                      id: 14
+                      type: user
+                    identifiers:
+                      contentId: 42
+                      versionNo: 3
+                      locationId: 58
+                    links:
+                      content: /api/ibexa/v2/content/objects/42
+                      location: /api/ibexa/v2/content/locations/58
+                  isTest: false
+                  createdAt: "2026-08-28T10:20:00+00:00"
+                  deliveredAt: "2026-08-28T10:20:01+00:00"
+        401:
+          description: Error - the user is not authorized to read webhook deliveries.
+        404:
+          description: Error - the delivery does not exist.
+      summary: Load webhook delivery
+      description: Returns the delivery with the given ID, including the request payload
+        that was (or will be) sent.
+      parameters:
+      - name: webhookId
+        in: path
+        description: ID of the webhook.
+        required: true
+        deprecated: false
+        schema:
+          type: integer
+        style: simple
+        explode: false
+        example: 1
+      - name: deliveryId
+        in: path
+        description: UUID of the delivery.
+        required: true
+        deprecated: false
+        schema:
+          type: string
+          format: uuid
+        style: simple
+        explode: false
+        example: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+  /webhooks/{webhookId}/deliveries/{deliveryId}/resend:
+    post:
+      operationId: ibexa.rest.webhooks.deliveries.resend
+      tags:
+      - Webhooks
+      responses:
+        202:
+          description: The new delivery is accepted for asynchronous processing and
+            returned.
+          content:
+            application/vnd.ibexa.api.Delivery+json:
+              schema:
+                $ref: '#/components/schemas/DeliveryWrapper'
+              example:
+                Delivery:
+                  _media-type: application/vnd.ibexa.api.Delivery+json
+                  id: 0198f0d1-9a8b-7c6d-8e5f-4a3b2c1d0e9f
+                  webhookId: 1
+                  eventType: content.deleted
+                  status: pending
+                  attempt: 1
+                  responseCode: ~
+                  durationMs: ~
+                  error: ~
+                  requestPayload:
+                    id: 0198f0c5-1d2e-7f4a-8b6c-3d4e5f6a7b8c
+                    event: content.deleted
+                    occurredAt: "2026-08-28T10:25:00+00:00"
+                    actor:
+                      id: 14
+                      type: user
+                    identifiers:
+                      contentId: 43
+                      versionNo: 1
+                      locationId: 59
+                    links:
+                      content: /api/ibexa/v2/content/objects/43
+                      location: /api/ibexa/v2/content/locations/59
+                  isTest: false
+                  createdAt: "2026-08-28T11:00:00+00:00"
+                  deliveredAt: ~
+        401:
+          description: Error - the user is not authorized to resend webhook deliveries.
+        404:
+          description: Error - the delivery does not exist.
+      summary: Resend webhook delivery
+      description: Queues a new delivery with the same payload as the delivery with
+        the given ID and returns it.
+      parameters:
+      - name: webhookId
+        in: path
+        description: ID of the webhook.
+        required: true
+        deprecated: false
+        schema:
+          type: integer
+        style: simple
+        explode: false
+        example: 1
+      - name: deliveryId
+        in: path
+        description: UUID of the delivery to resend.
+        required: true
+        deprecated: false
+        schema:
+          type: string
+          format: uuid
+        style: simple
+        explode: false
+        example: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+      - name: X-CSRF-Token
+        in: header
+        description: CSRF token obtained during the authentication.
+        required: true
+        deprecated: false
+        schema:
+          type: string
+        style: simple
+        explode: false
+  /webhooks/{webhookId}/test:
+    post:
+      operationId: ibexa.rest.webhooks.test
+      tags:
+      - Webhooks
+      responses:
+        202:
+          description: The test delivery is accepted for asynchronous processing and
+            returned.
+          content:
+            application/vnd.ibexa.api.Delivery+json:
+              schema:
+                $ref: '#/components/schemas/DeliveryWrapper'
+              example:
+                Delivery:
+                  _media-type: application/vnd.ibexa.api.Delivery+json
+                  id: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+                  webhookId: 1
+                  eventType: content.published
+                  status: pending
+                  attempt: 1
+                  responseCode: ~
+                  durationMs: ~
+                  error: ~
+                  requestPayload:
+                    id: 0198f0c2-6b1e-7c3a-9d4e-1f2a3b4c5d6e
+                    event: content.published
+                    occurredAt: "2026-08-28T10:20:00+00:00"
+                    actor:
+                      id: 14
+                      type: user
+                    identifiers: []
+                    links: []
+                    test: true
+                  isTest: true
+                  createdAt: "2026-08-28T10:20:00+00:00"
+                  deliveredAt: ~
+        400:
+          description: Error - the webhook is invalid and a test delivery cannot be
+            sent.
+        401:
+          description: Error - the user is not authorized to test webhooks.
+        404:
+          description: Error - the webhook does not exist.
+      summary: Send test delivery
+      description: Queues a test delivery for the webhook with the given ID and returns
+        the created delivery.
+      parameters:
+      - name: webhookId
+        in: path
+        description: ID of the webhook.
+        required: true
+        deprecated: false
+        schema:
+          type: integer
+        style: simple
+        explode: false
+        example: 1
+      - name: X-CSRF-Token
+        in: header
+        description: CSRF token obtained during the authentication.
+        required: true
+        deprecated: false
+        schema:
+          type: string
+        style: simple
+        explode: false
 components:
   schemas:
     BaseObject:
@@ -42222,167 +42789,291 @@ components:
       properties:
         UserCreate:
           $ref: '#/components/schemas/UserCreate'
-    Event:
+    ActivityLog:
+      description: This class represents an activity log entry.
+      type: object
+    ActivityLogGroup:
+      type: object
+      required:
+      - user_id
+      - logged_at
+      - ActivityLogEntries
+      properties:
+        user_id:
+          description: The ID of the user performing the logged actions
+          type: integer
+        logged_at:
+          description: Timestamp representing when the group has been logged
+          type: integer
+        ActivityLogEntries:
+          description: Log entries from the group
+          type: array
+          items:
+            $ref: '#/components/schemas/ActivityLog'
+    ActivityLogGroupListInput:
+      description: This class represents the activity log group search query's criteria
+        and sort clauses.
+      type: object
+      properties:
+        offset:
+          description: The offset of the first item to return
+          type: integer
+        limit:
+          description: The maximum number of items to return - default is set by `activity_log.pagination.activity_logs_limit`
+            which is 25 if not overridden
+          type: integer
+        criteria:
+          description: Search criteria for activity log groups
+          type: array
+          items:
+            description: Search criterion for activity log groups
+            type: object
+            required:
+            - type
+            properties:
+              type:
+                description: The type of the search criterion
+                type: string
+                enum:
+                - action
+                - logged_at
+                - object_class
+                - user
+              value:
+                description: The value of the search criterion
+                oneOf:
+                - type: string
+                - type: array
+              operator:
+                description: The operator of the search criterion
+                type: string
+              class:
+                description: The class of the `object_class` criterion
+                type: string
+        sort_clause:
+          description: Sort clauses for activity log groups
+          type: array
+          items:
+            description: Sort clause for activity log groups
+            type: object
+            required:
+            - type
+            properties:
+              type:
+                description: The type of the sort clause
+                type: string
+                enum:
+                - logged_at
+              direction:
+                description: The direction of the sort clause
+                type: string
+                enum:
+                - ASC
+                - DESC
+    ActivityLogGroupListInputWrapper:
+      type: object
+      required:
+      - ActivityLogGroupListInput
+      properties:
+        ActivityLogGroupListInput:
+          $ref: '#/components/schemas/ActivityLogGroupListInput'
+    ActivityLogGroupList:
+      description: This class represents activity log context groups
+      type: object
+      required:
+      - ActivityLogGroups
+      properties:
+        ActivityLogGroups:
+          type: array
+          items:
+            $ref: '#/components/schemas/ActivityLogGroup'
+    ActivityLogGroupListWrapper:
+      type: object
+      required:
+      - ActivityLogGroupList
+      properties:
+        ActivityLogGroupList:
+          $ref: '#/components/schemas/ActivityLogGroupList'
+    TaxonomyEntry:
       allOf:
       - $ref: '#/components/schemas/BaseObject'
-      - description: Calendar event.
+      - description: This class represents a taxonomy entry.
         type: object
         required:
         - id
-        - datetime
-        - type
+        - identifier
         - name
-        - attributes
+        - content
+        - taxonomy
         properties:
           id:
-            description: The unique ID.
-            type: string
-          datetime:
-            type: string
-            format: date-time
-          type:
-            description: Event type identifier or name.
+            type: integer
+          identifier:
             type: string
           name:
-            description: Name of the calendar event.
             type: string
-          attributes:
-            description: List of event attributes.
-            type: array
-            items:
-              $ref: '#/components/schemas/EventAttribute'
-    EventAttribute:
+          content:
+            $ref: '#/components/schemas/Ref'
+          taxonomy:
+            type: string
+    TaxonomyEntryWrapper:
       type: object
       required:
-      - label
-      - value
+      - TaxonomyEntry
       properties:
-        label:
-          description: Label of the attribute.
-          type: string
-        value:
-          description: Value of the attribute.
-          type: string
-    EventList:
-      allOf:
-      - $ref: '#/components/schemas/BaseObject'
-      - description: List of calendar events.
-        type: object
-        required:
-        - _currentPage
-        - totalCount
-        - events
-        properties:
-          _currentPage:
-            description: Current page representation.
-            xml:
-              attribute: true
-              name: currentPage
-            type: string
-          nextPage:
-            description: Next page representation.
-            type: string
-          totalCount:
-            description: Total count of events.
-            type: integer
-          events:
-            type: array
-            items:
-              $ref: '#/components/schemas/Event'
-    EventListWrapper:
+        TaxonomyEntry:
+          $ref: '#/components/schemas/TaxonomyEntry'
+    TaxonomyEntryBulkRemove:
+      description: This class is used to bulk remove taxonomy entries.
       type: object
       required:
-      - EventList
+      - entries
       properties:
-        EventList:
-          $ref: '#/components/schemas/EventList'
-    EventGroup:
-      allOf:
-      - $ref: '#/components/schemas/BaseObject'
-      - description: Event group.
-        type: object
-        required:
-        - _currentPage
-        - totalCount
-        - events
-        properties:
-          _currentPage:
-            description: Current page representation.
-            xml:
-              attribute: true
-              name: currentPage
-            type: string
-          nextPage:
-            description: Next page representation.
-            type: string
-          groupKey:
-            $ref: '#/components/schemas/DateRange'
-          totalCount:
-            description: Total count of events.
-            type: integer
-          events:
-            type: array
-            items:
-              $ref: '#/components/schemas/Event'
-    EventGroupList:
-      allOf:
-      - $ref: '#/components/schemas/BaseObject'
-      - description: Grouped calendar event list.
-        type: object
-        required:
-        - groups
-        properties:
-          groups:
-            type: array
-            items:
-              $ref: '#/components/schemas/EventGroup'
-    EventGroupListWrapper:
-      type: object
-      required:
-      - EventGroupList
-      properties:
-        EventGroupList:
-          $ref: '#/components/schemas/EventGroupList'
-    RescheduleAction:
-      description: This class represents events to reschedule
-      type: object
-      required:
-      - events
-      - dateTime
-      properties:
-        events:
-          description: list of events
+        entries:
           type: array
           items:
-            type: string
-        dateTime:
-          description: timestamp to reschedule events to
+            type: integer
+    TaxonomyEntryBulkRemoveWrapper:
+      type: object
+      required:
+      - TaxonomyEntryBulkRemove
+      properties:
+        TaxonomyEntryBulkRemove:
+          $ref: '#/components/schemas/TaxonomyEntryBulkRemove'
+    TaxonomyEntryMove:
+      type: object
+      required:
+      - entry
+      - sibling
+      - position
+      properties:
+        entry:
           type: integer
-    RescheduleActionWrapper:
+        sibling:
+          type: integer
+        position:
+          type: string
+    TaxonomyEntryBulkMove:
+      description: This class is used to bulk move taxonomy entries.
       type: object
       required:
-      - RescheduleAction
+      - entries
       properties:
-        RescheduleAction:
-          $ref: '#/components/schemas/RescheduleAction'
-    UnscheduleAction:
-      description: This class represents events to unschedule
-      type: object
-      required:
-      - events
-      properties:
-        events:
-          description: list of events
+        entries:
           type: array
           items:
-            type: string
-    UnscheduleActionWrapper:
+            $ref: '#/components/schemas/TaxonomyEntryMove'
+    TaxonomyEntryBulkMoveWrapper:
       type: object
       required:
-      - UnscheduleAction
+      - TaxonomyEntryBulkMove
       properties:
-        UnscheduleAction:
-          $ref: '#/components/schemas/UnscheduleAction'
+        TaxonomyEntryBulkMove:
+          $ref: '#/components/schemas/TaxonomyEntryBulkMove'
+    TaxonomyEntryAssignment:
+      description: This class represents a taxonomy entry assignment.
+      type: object
+      required:
+      - id
+      - content
+      - entry
+      properties:
+        id:
+          type: integer
+        content:
+          allOf:
+          - $ref: '#/components/schemas/BaseObject'
+          - type: object
+            required:
+            - Content
+            properties:
+              Content:
+                $ref: '#/components/schemas/Content'
+        entry:
+          allOf:
+          - $ref: '#/components/schemas/BaseObject'
+          - type: object
+            required:
+            - TaxonomyEntry
+            properties:
+              TaxonomyEntry:
+                $ref: '#/components/schemas/TaxonomyEntry'
+    TaxonomyEntryAssignmentWrapper:
+      type: object
+      required:
+      - TaxonomyEntryAssignment
+      properties:
+        TaxonomyEntryAssignment:
+          $ref: '#/components/schemas/TaxonomyEntryAssignment'
+    TaxonomyEntryAssignToContent:
+      description: This class is used to assign taxonomy entry to content.
+      type: object
+      required:
+      - content
+      - entries
+      properties:
+        content:
+          type: integer
+        entries:
+          type: array
+          items:
+            type: integer
+    TaxonomyEntryAssignToContentWrapper:
+      type: object
+      required:
+      - TaxonomyEntryAssignToContent
+      properties:
+        TaxonomyEntryAssignToContent:
+          $ref: '#/components/schemas/TaxonomyEntryAssignToContent'
+    TaxonomyEntryUnassignFromContent:
+      description: This class is used to unassign taxonomy entry from content.
+      type: object
+      required:
+      - content
+      - entries
+      properties:
+        content:
+          type: integer
+        entries:
+          type: array
+          items:
+            type: integer
+    TaxonomyEntryUnassignFromContentWrapper:
+      type: object
+      required:
+      - TaxonomyEntryUnassignFromContent
+      properties:
+        TaxonomyEntryUnassignFromContent:
+          $ref: '#/components/schemas/TaxonomyEntryUnassignFromContent'
+    EntryAssignmentCollection:
+      allOf:
+      - $ref: '#/components/schemas/BaseObject'
+      - description: This class represents a taxonomy assignment collection.
+        type: object
+        required:
+        - content
+        - assignments
+        properties:
+          content:
+            allOf:
+            - $ref: '#/components/schemas/BaseObject'
+            - type: object
+              required:
+              - Content
+              properties:
+                Content:
+                  $ref: '#/components/schemas/Content'
+          assignments:
+            type: array
+            items:
+              $ref: '#/components/schemas/TaxonomyEntryAssignment'
+    EntryAssignmentCollectionWrapper:
+      type: object
+      required:
+      - EntryAssignmentCollection
+      properties:
+        EntryAssignmentCollection:
+          $ref: '#/components/schemas/EntryAssignmentCollection'
     AttributeGroup:
       description: This class represents an attribute group.
       type: object
@@ -44012,783 +44703,765 @@ components:
             $ref: '#/components/schemas/VatCategory'
           RestPrice:
             $ref: '#/components/schemas/RestPrice'
-    TaxonomyEntry:
-      allOf:
-      - $ref: '#/components/schemas/BaseObject'
-      - description: This class represents a taxonomy entry.
-        type: object
-        required:
-        - id
-        - identifier
-        - name
-        - content
-        - taxonomy
-        properties:
-          id:
-            type: integer
-          identifier:
-            type: string
-          name:
-            type: string
-          content:
-            $ref: '#/components/schemas/Ref'
-          taxonomy:
-            type: string
-    TaxonomyEntryWrapper:
-      type: object
-      required:
-      - TaxonomyEntry
-      properties:
-        TaxonomyEntry:
-          $ref: '#/components/schemas/TaxonomyEntry'
-    TaxonomyEntryBulkRemove:
-      description: This class is used to bulk remove taxonomy entries.
-      type: object
-      required:
-      - entries
-      properties:
-        entries:
-          type: array
-          items:
-            type: integer
-    TaxonomyEntryBulkRemoveWrapper:
-      type: object
-      required:
-      - TaxonomyEntryBulkRemove
-      properties:
-        TaxonomyEntryBulkRemove:
-          $ref: '#/components/schemas/TaxonomyEntryBulkRemove'
-    TaxonomyEntryMove:
-      type: object
-      required:
-      - entry
-      - sibling
-      - position
-      properties:
-        entry:
-          type: integer
-        sibling:
-          type: integer
-        position:
-          type: string
-    TaxonomyEntryBulkMove:
-      description: This class is used to bulk move taxonomy entries.
-      type: object
-      required:
-      - entries
-      properties:
-        entries:
-          type: array
-          items:
-            $ref: '#/components/schemas/TaxonomyEntryMove'
-    TaxonomyEntryBulkMoveWrapper:
-      type: object
-      required:
-      - TaxonomyEntryBulkMove
-      properties:
-        TaxonomyEntryBulkMove:
-          $ref: '#/components/schemas/TaxonomyEntryBulkMove'
-    TaxonomyEntryAssignment:
-      description: This class represents a taxonomy entry assignment.
+    Cart:
+      description: This class represents a Cart
       type: object
       required:
       - id
-      - content
-      - entry
+      - identifier
+      - owner
+      - Currency
+      - entries
       properties:
         id:
+          description: Cart ID
           type: integer
-        content:
-          allOf:
-          - $ref: '#/components/schemas/BaseObject'
-          - type: object
-            required:
-            - Content
-            properties:
-              Content:
-                $ref: '#/components/schemas/Content'
-        entry:
-          allOf:
-          - $ref: '#/components/schemas/BaseObject'
-          - type: object
-            required:
-            - TaxonomyEntry
-            properties:
-              TaxonomyEntry:
-                $ref: '#/components/schemas/TaxonomyEntry'
-    TaxonomyEntryAssignmentWrapper:
-      type: object
-      required:
-      - TaxonomyEntryAssignment
-      properties:
-        TaxonomyEntryAssignment:
-          $ref: '#/components/schemas/TaxonomyEntryAssignment'
-    TaxonomyEntryAssignToContent:
-      description: This class is used to assign taxonomy entry to content.
-      type: object
-      required:
-      - content
-      - entries
-      properties:
-        content:
-          type: integer
+        identifier:
+          description: Cart unique identifier
+          type: string
+        owner:
+          description: User reference
+          $ref: '#/components/schemas/Ref'
+        Currency:
+          $ref: '#/components/schemas/Currency'
         entries:
           type: array
           items:
-            type: integer
-    TaxonomyEntryAssignToContentWrapper:
+            $ref: '#/components/schemas/CartEntry'
+    CartWrapper:
       type: object
       required:
-      - TaxonomyEntryAssignToContent
+      - Cart
       properties:
-        TaxonomyEntryAssignToContent:
-          $ref: '#/components/schemas/TaxonomyEntryAssignToContent'
-    TaxonomyEntryUnassignFromContent:
-      description: This class is used to unassign taxonomy entry from content.
+        Cart:
+          $ref: '#/components/schemas/Cart'
+    CartCreate:
+      description: This class represents a new Cart to create
       type: object
       required:
-      - content
-      - entries
+      - name
+      - currencyCode
       properties:
-        content:
-          type: integer
-        entries:
-          type: array
-          items:
-            type: integer
-    TaxonomyEntryUnassignFromContentWrapper:
+        name:
+          description: the name of the new Cart
+          type: string
+        currencyCode:
+          description: the currency code such as `EUR`
+          type: string
+        context:
+          description: associative array of scalars describing additional, contextual
+            data attached to the cart
+          type: object
+    CartCreateWrapper:
       type: object
       required:
-      - TaxonomyEntryUnassignFromContent
+      - CartCreate
       properties:
-        TaxonomyEntryUnassignFromContent:
-          $ref: '#/components/schemas/TaxonomyEntryUnassignFromContent'
-    EntryAssignmentCollection:
-      allOf:
-      - $ref: '#/components/schemas/BaseObject'
-      - description: This class represents a taxonomy assignment collection.
-        type: object
-        required:
-        - content
-        - assignments
-        properties:
-          content:
-            allOf:
-            - $ref: '#/components/schemas/BaseObject'
-            - type: object
-              required:
-              - Content
-              properties:
-                Content:
-                  $ref: '#/components/schemas/Content'
-          assignments:
-            type: array
-            items:
-              $ref: '#/components/schemas/TaxonomyEntryAssignment'
-    EntryAssignmentCollectionWrapper:
-      type: object
-      required:
-      - EntryAssignmentCollection
-      properties:
-        EntryAssignmentCollection:
-          $ref: '#/components/schemas/EntryAssignmentCollection'
-    BulkTranslationSetupSectionInput:
-      type: object
-      properties:
-        search:
-          type: string
-          default: ""
-        contentType:
-          type: string
-          default: ""
-        page:
-          type: integer
-          minimum: 1
-          default: 1
-    BulkTranslationSetupActionResource:
-      type: object
-      required:
-      - href
-      - method
-      - enabled
-      properties:
-        href:
-          type: string
-        method:
-          type: string
-        enabled:
-          type: boolean
-        disabledReasonCode:
-          type: string
-          nullable: true
-          description: 'Stable code of the reason the action is disabled: "no_items",
-            "no_translatable_items", "missing_target_language" or "active_job_for_target_language".'
-        disabledReason:
-          type: string
-          nullable: true
-          description: User-facing reason matching disabledReasonCode, translated
-            to the request locale.
-        warningCode:
-          type: string
-          nullable: true
-          description: Stable code of a warning that does not block the action, "no_provider"
-            when no enabled translation provider supports the language pair, so the
-            job creates language versions without machine translation, "repeated_translation"
-            when some items were already translated with the same language pair in
-            earlier jobs, or "existing_translation" when some selected items already
-            have a version in the target language.
-        warning:
-          type: string
-          nullable: true
-          description: User-facing warning matching warningCode, translated to the
-            request locale.
-    BulkTranslationSetupLanguageChoiceResource:
+        CartCreate:
+          $ref: '#/components/schemas/CartCreate'
+    CartProduct:
+      description: This class represents a cart entry product
       type: object
       required:
       - code
-      - name
       properties:
         code:
+          description: product's code
           type: string
-        name:
-          type: string
-    BulkTranslationSetupProviderChoiceResource:
+    CartView:
+      description: This class represents a cart view.
       type: object
       required:
       - identifier
-      - name
+      - Result
       properties:
         identifier:
           type: string
-        name:
-          type: string
-    BulkTranslationSetupContentTypeChoiceResource:
+        Result:
+          $ref: '#/components/schemas/CartListViewResult'
+    CartViewWrapper:
+      type: object
+      required:
+      - CartView
+      properties:
+        CartView:
+          $ref: '#/components/schemas/CartView'
+    CartViewInput:
+      description: This class represents a cart view input.
       type: object
       required:
       - identifier
-      - name
+      - CartQuery
       properties:
         identifier:
           type: string
-        name:
-          type: string
-    BulkTranslationSetupRowResource:
+        CartQuery:
+          $ref: '#/components/schemas/CartViewInput'
+    CartViewInputWrapper:
       type: object
       required:
+      - CartViewInput
+      properties:
+        CartViewInput:
+          $ref: '#/components/schemas/CartViewInput'
+    CartQuery:
+      type: object
+      required:
+      - offset
+      - limit
+      - ownerId
+      properties:
+        offset:
+          type: integer
+        limit:
+          type: integer
+        ownerId:
+          type: integer
+    CartEntry:
+      type: object
+      required:
+      - identifier
       - id
-      - name
-      - contentTypeIdentifier
-      - contentTypeName
-      - duplicated
+      - names
+      - quantity
+      - Price
       properties:
+        identifier:
+          type: string
         id:
           type: integer
-        name:
-          type: string
-        contentTypeIdentifier:
-          type: string
-        contentTypeName:
-          type: string
-        duplicated:
-          type: boolean
-    BulkTranslationSetupFiltersResource:
-      type: object
-      required:
-      - search
-      - contentType
-      - contentTypeChoices
-      properties:
-        search:
-          type: string
-        contentType:
-          type: string
-        contentTypeChoices:
+        names:
           type: array
           items:
-            $ref: '#/components/schemas/BulkTranslationSetupContentTypeChoiceResource'
-    BulkTranslationSetupPaginationResource:
+            type: object
+        quantity:
+          type: integer
+        Price:
+          $ref: '#/components/schemas/Price'
+    CartEntryAdd:
+      description: This class represents a cart entry
       type: object
       required:
-      - page
-      - pageSize
-      - totalPages
+      - quantity
+      - Product
       properties:
-        page:
+        quantity:
+          description: the quantity of entry items
           type: integer
-        pageSize:
-          type: integer
-        totalPages:
-          type: integer
-    BulkTranslationSetupSectionResource:
+        Product:
+          description: product data
+        context:
+          description: associative array of scalars describing additional, contextual
+            data attached to the cart entry
+          type: object
+    CartEntryAddWrapper:
       type: object
       required:
-      - count
-      - rows
-      - filters
-      - pagination
+      - CartEntryAdd
       properties:
-        count:
+        CartEntryAdd:
+          $ref: '#/components/schemas/CartEntryAdd'
+    CartEntryUpdate:
+      type: object
+      required:
+      - quantity
+      properties:
+        quantity:
           type: integer
-        rows:
+        context:
+          description: associative array of scalars describing additional, contextual
+            data attached to the cart entry
+          type: object
+    CartEntryUpdateWrapper:
+      type: object
+      required:
+      - CartEntryUpdate
+      properties:
+        CartEntryUpdate:
+          $ref: '#/components/schemas/CartEntryUpdate'
+    CartMetadataUpdate:
+      description: This class represents the update of cart metadata.
+      type: object
+      required:
+      - identifier
+      - defaultLanguageCode
+      - names
+      - descriptions
+      properties:
+        identifier:
+          type: string
+        defaultLanguageCode:
+          type: string
+        names:
           type: array
           items:
-            $ref: '#/components/schemas/BulkTranslationSetupRowResource'
-        filters:
-          $ref: '#/components/schemas/BulkTranslationSetupFiltersResource'
-        pagination:
-          $ref: '#/components/schemas/BulkTranslationSetupPaginationResource'
-    BulkTranslationSetupSectionsResource:
-      type: object
-      required:
-      - duplicates
-      - items
-      properties:
-        duplicates:
-          $ref: '#/components/schemas/BulkTranslationSetupSectionResource'
-        items:
-          $ref: '#/components/schemas/BulkTranslationSetupSectionResource'
-    BulkTranslationSetupConfigurationResource:
-      type: object
-      required:
-      - sourceLanguage
-      - sourceLanguageChoices
-      - targetLanguage
-      - targetLanguageChoices
-      - provider
-      - providerChoices
-      properties:
-        sourceLanguage:
-          type: string
-        sourceLanguageChoices:
+            $ref: '#/components/schemas/Value'
+        descriptions:
           type: array
           items:
-            $ref: '#/components/schemas/BulkTranslationSetupLanguageChoiceResource'
-        targetLanguage:
-          type: string
-        targetLanguageChoices:
-          type: array
-          items:
-            $ref: '#/components/schemas/BulkTranslationSetupLanguageChoiceResource'
-        provider:
-          type: string
-          nullable: true
-        providerChoices:
-          type: array
-          items:
-            $ref: '#/components/schemas/BulkTranslationSetupProviderChoiceResource'
-    BulkTranslationSetupSummaryResource:
+            $ref: '#/components/schemas/Value'
+    CartMetadataUpdateWrapper:
       type: object
       required:
-      - totalItems
-      - duplicates
-      - itemsToTranslate
+      - CartMetadataUpdate
       properties:
-        totalItems:
-          type: integer
-        duplicates:
-          type: integer
-        itemsToTranslate:
-          type: integer
-    BulkTranslationSetupSelectionResource:
-      type: object
-      required:
-      - selectedContentIds
-      - itemContentIds
-      properties:
-        selectedContentIds:
-          type: array
-          items:
-            type: integer
-        itemContentIds:
-          type: array
-          items:
-            type: integer
-    BulkTranslationSetupActionsResource:
-      type: object
-      required:
-      - start
-      properties:
-        start:
-          $ref: '#/components/schemas/BulkTranslationSetupActionResource'
-    BulkTranslationSetupResource:
-      type: object
-      required:
-      - configuration
-      - summary
-      - sections
-      - selection
-      - actions
-      properties:
-        configuration:
-          $ref: '#/components/schemas/BulkTranslationSetupConfigurationResource'
-        summary:
-          $ref: '#/components/schemas/BulkTranslationSetupSummaryResource'
-        sections:
-          $ref: '#/components/schemas/BulkTranslationSetupSectionsResource'
-        selection:
-          $ref: '#/components/schemas/BulkTranslationSetupSelectionResource'
-        actions:
-          $ref: '#/components/schemas/BulkTranslationSetupActionsResource'
-    MissingTranslationsRowResource:
-      type: object
-      required:
-      - contentId
-      - name
-      - contentTypeIdentifier
-      - contentTypeName
-      - missingLanguages
-      properties:
-        contentId:
-          type: integer
-        name:
-          type: string
-        contentTypeIdentifier:
-          type: string
-        contentTypeName:
-          type: string
-        missingLanguages:
-          type: array
-          items:
-            type: string
-        mainLocationId:
-          type: integer
-          nullable: true
-    MissingTranslationsResource:
-      type: object
-      required:
-      - totalCount
-      - page
-      - limit
-      - rows
-      properties:
-        totalCount:
-          type: integer
-        page:
-          type: integer
-        limit:
-          type: integer
-        rows:
-          type: array
-          items:
-            $ref: '#/components/schemas/MissingTranslationsRowResource'
-    OutdatedTranslationsRowResource:
-      type: object
-      required:
-      - contentId
-      - contentName
-      - contentTypeIdentifier
-      - sourceLanguage
-      - outdatedLanguage
-      - drift
-      - sourceLastPublishedAt
-      - translationLastPublishedAt
-      - creatorId
-      - creatorName
-      properties:
-        contentId:
-          type: integer
-        contentName:
-          type: string
-          nullable: true
-        contentTypeIdentifier:
-          type: string
-        sourceLanguage:
-          type: string
-        outdatedLanguage:
-          type: string
-        drift:
-          type: integer
-        sourceLastPublishedAt:
-          type: string
-          format: date-time
-          nullable: true
-        translationLastPublishedAt:
-          type: string
-          format: date-time
-          nullable: true
-        creatorId:
-          type: integer
-          nullable: true
-          description: ID of the content owner, or null when the content cannot be
-            loaded.
-        creatorName:
-          type: string
-          nullable: true
-          description: Name of the content owner, or null when the owner cannot be
-            resolved.
-    OutdatedTranslationsResource:
-      type: object
-      required:
-      - page
-      - limit
-      - hasNextPage
-      - rows
-      properties:
-        page:
-          type: integer
-        limit:
-          type: integer
-        hasNextPage:
-          type: boolean
-        rows:
-          type: array
-          items:
-            $ref: '#/components/schemas/OutdatedTranslationsRowResource'
-    MissingTranslationIdsResource:
-      type: object
-      required:
-      - ids
-      - returnedCount
-      - totalCount
-      - limited
-      properties:
-        ids:
-          type: array
-          items:
-            type: integer
-        returnedCount:
-          type: integer
-        totalCount:
-          type: integer
-        limited:
-          type: boolean
-    BulkTranslationContextResource:
-      type: object
-      required:
-      - jobItemId
-      - jobId
-      - jobItemStatus
-      properties:
-        jobItemId:
-          type: integer
-        jobId:
-          type: integer
-        jobItemStatus:
-          type: string
-        jobTitle:
-          type: string
-          nullable: true
-        jobCreatorId:
-          type: integer
-          description: ID of the job creator, omitted when that user was deleted.
-        jobCreatorName:
-          type: string
-          nullable: true
-          description: Display name of the job creator, omitted when that user can
-            no longer be resolved.
-        jobCreatorAvatarUrl:
-          type: string
-          nullable: true
-          description: URL of the job creator's avatar (their own photo, or a default),
-            omitted when that user can no longer be resolved.
-        jobCreatorAvatarMimeType:
-          type: string
-          nullable: true
-          description: MIME type of the job creator's avatar (image/svg+xml for the
-            default initials avatar), omitted when it is unknown or that user can
-            no longer be resolved.
-    ReviewItemRowResource:
-      type: object
-      required:
-      - autoTranslationId
-      - contentId
-      - sideBySideSupported
-      - versionNo
-      - sourceLanguageCode
-      - targetLanguageCode
-      - providerIdentifier
-      - reviewStatus
-      - origin
-      properties:
-        autoTranslationId:
-          type: integer
-        contentId:
-          type: integer
-        contentName:
-          type: string
-          nullable: true
-        contentTypeIdentifier:
-          type: string
-          nullable: true
-        sideBySideSupported:
-          type: boolean
-        versionNo:
-          type: integer
-        sourceLanguageCode:
-          type: string
-        targetLanguageCode:
-          type: string
-        providerIdentifier:
-          type: string
-          nullable: true
-        reviewStatus:
-          type: string
-        origin:
-          type: string
-          enum:
-          - bulk
-          - individual
-        bulkContext:
-          nullable: true
-          allOf:
-          - $ref: '#/components/schemas/BulkTranslationContextResource'
-    ForReviewResource:
-      type: object
-      required:
-      - totalCount
-      - page
-      - limit
-      - rows
-      properties:
-        totalCount:
-          type: integer
-        page:
-          type: integer
-        limit:
-          type: integer
-        rows:
-          type: array
-          items:
-            $ref: '#/components/schemas/ReviewItemRowResource'
-    TranslatedResource:
-      type: object
-      required:
-      - totalCount
-      - page
-      - limit
-      - rows
-      properties:
-        totalCount:
-          type: integer
-        page:
-          type: integer
-        limit:
-          type: integer
-        rows:
-          type: array
-          items:
-            $ref: '#/components/schemas/ReviewItemRowResource'
-    BulkTranslationStartResource:
-      type: object
-      required:
-      - started
-      - totalItems
-      - requestedCount
-      - acceptedCount
-      - skippedCount
-      properties:
-        started:
-          type: boolean
-        jobId:
-          type: integer
-          nullable: true
-        totalItems:
-          type: integer
-        requestedCount:
-          type: integer
-        acceptedCount:
-          type: integer
-        skippedCount:
-          type: integer
-    HistoryRowResource:
+        CartMetadataUpdate:
+          $ref: '#/components/schemas/CartMetadataUpdate'
+    CartSummary:
+      description: This class represents a cart summary.
       type: object
       required:
       - id
-      - title
+      - identifier
+      - name
       - createdAt
-      - finishedAt
-      - sourceLanguageCode
-      - targetLanguageCodes
-      - creatorId
-      - creatorName
-      - status
-      - totalItems
-      - successfulItems
-      - reviewItems
-      - failedItems
-      - canRetry
-      - canRemove
-      - partiallyRemoved
+      - updatedAt
+      - Owner
+      - SummaryEntryCollection
+      - TotalPrice
+      - TotalPriceInclVat
+      - vatCategorySummary
+      - Currency
       properties:
         id:
           type: integer
-        title:
+        identifier:
           type: string
-          description: The job title, or a "#<id>" label when the job was created
-            without one.
+        name:
+          type: string
         createdAt:
           type: string
           format: date-time
-        finishedAt:
+        updatedAt:
           type: string
           format: date-time
-          nullable: true
-          description: When the job run ended, including a cancellation, or null while
-            the job has not ended. Null while a single item of the finished job is
-            translated again, then the earlier finish time again; a job cancelled
-            during that keeps its earlier finish time.
-        sourceLanguageCode:
-          type: string
-          nullable: true
-          description: Language the job translates from, or null when the job was
-            created without one.
-        targetLanguageCodes:
+        Owner:
+          $ref: '#/components/schemas/Ref'
+        SummaryEntryCollection:
+          $ref: '#/components/schemas/SummaryEntryCollection'
+        TotalPrice:
+          $ref: '#/components/schemas/RestPriceWrapper'
+        TotalPriceInclVat:
+          $ref: '#/components/schemas/RestPriceWrapper'
+        vatCategorySummary:
           type: array
           items:
-            type: string
-        creatorId:
-          type: integer
-          nullable: true
-          description: ID of the job creator, or null when that user was deleted.
-        creatorName:
-          type: string
-          nullable: true
-          description: Display name of the job creator, or null when that user can
-            no longer be resolved.
-        status:
-          type: string
-          enum:
-          - pending
-          - in_progress
-          - for_review
-          - completed
-          - failed
-          - cancelled
-        totalItems:
-          type: integer
-        successfulItems:
-          type: integer
-        reviewItems:
-          type: integer
-          description: Translations awaiting review, not counting those of content
-            in the trash.
-        failedItems:
-          type: integer
-          description: Failed items, not counting those of content in the trash.
-        canRetry:
-          type: boolean
-          description: Whether the current user may retry this job now, see canRetry
-            on the job summary.
-        canRemove:
-          type: boolean
-          description: Whether the current user may remove (cancel or delete) this
-            job, see canRemove on the job summary.
-        partiallyRemoved:
-          type: boolean
-          description: Whether an earlier removal of the job left drafts behind that
-            the user may not remove or whose removal failed. Such a job may be removed
-            again keeping its drafts, even when all its remaining items completed.
-    HistoryTargetLanguageChoiceResource:
+            $ref: '#/components/schemas/VatCategorySummary'
+        Currency:
+          $ref: '#/components/schemas/Currency'
+    CartSummaryWrapper:
       type: object
       required:
-      - code
-      - name
+      - CartSummary
       properties:
-        code:
+        CartSummary:
+          $ref: '#/components/schemas/CartSummary'
+    CartListViewResult:
+      type: object
+      required:
+      - count
+      - Result
+      properties:
+        count:
+          type: integer
+        Result:
+          $ref: '#/components/schemas/CartList'
+    SummaryEntryCollection:
+      description: This class represents a summary entry collection.
+      type: object
+      required:
+      - count
+      - SummaryEntry
+      properties:
+        count:
+          type: string
+        SummaryEntry:
+          type: array
+          items:
+            $ref: '#/components/schemas/SummaryEntry'
+    ShoppingListEntryIdentifiers:
+      description: This class represents a list of shopping list entry identifiers
+        to add to cart
+      type: object
+      required:
+      - entries
+      properties:
+        entries:
+          description: Array of entry identifiers
+          type: array
+          items:
+            type: object
+            required:
+            - identifier
+            properties:
+              identifier:
+                description: Entry identifier
+                type: string
+    ShoppingListEntryIdentifiersWrapper:
+      type: object
+      required:
+      - ShoppingListEntryIdentifiers
+      properties:
+        ShoppingListEntryIdentifiers:
+          $ref: '#/components/schemas/ShoppingListEntryIdentifiers'
+    CartEntryIdentifiers:
+      description: This class represents a list of cart entry identifiers
+      type: object
+      required:
+      - entries
+      properties:
+        entries:
+          description: Array of entry identifiers
+          type: array
+          items:
+            type: object
+            required:
+            - identifier
+            properties:
+              identifier:
+                description: Entry identifier
+                type: string
+    CartEntryIdentifiersWrapper:
+      type: object
+      required:
+      - CartEntryIdentifiers
+      properties:
+        CartEntryIdentifiers:
+          $ref: '#/components/schemas/CartEntryIdentifiers'
+    DiscountList:
+      type: object
+      required:
+      - _media-type
+      - Discount
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.DiscountList+json
+        Discount:
+          type: array
+          items:
+            oneOf:
+            - $ref: '#/components/schemas/Discount'
+    Discount:
+      type: object
+      required:
+      - id
+      - identifier
+      - name
+      - type
+      - priority
+      - isEnabled
+      - createdAt
+      - updatedAt
+      - startDate
+      - DiscountRule
+      - DiscountExpressionAware
+      - DiscountConditions
+      - DiscountTranslations
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.Discount+json
+        id:
+          type: integer
+        identifier:
           type: string
         name:
           type: string
-    HistoryCreatorChoiceResource:
+        type:
+          type: string
+        label:
+          type: string
+        labelDescription:
+          type: string
+        priority:
+          type: integer
+        isEnabled:
+          type: boolean
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+        startDate:
+          type: string
+          format: date-time
+        endDate:
+          type: string
+          format: date-time
+        DiscountRule:
+          $ref: '#/components/schemas/DiscountRule'
+        DiscountExpressionAware:
+          $ref: '#/components/schemas/DiscountExpressionAware'
+        DiscountConditions:
+          type: array
+          items:
+            $ref: '#/components/schemas/DiscountCondition'
+        DiscountTranslations:
+          type: array
+          items:
+            $ref: '#/components/schemas/DiscountTranslation'
+    DiscountRule:
+      type: object
+      required:
+      - _media-type
+      - type
+      - expressionValues
+      properties:
+        _media-type:
+          type: string
+        type:
+          type: string
+        expressionValues:
+          type: object
+          additionalProperties: true
+    DiscountExpressionAware:
+      type: object
+      required:
+      - _media-type
+      - expressionValues
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.DiscountExpressionAware+json
+        expressionValues:
+          type: object
+          additionalProperties: true
+    DiscountCondition:
+      type: object
+      required:
+      - _media-type
+      - identifier
+      - expressionValues
+      properties:
+        _media-type:
+          type: string
+        identifier:
+          type: string
+        expressionValues:
+          type: object
+          additionalProperties: true
+    DiscountTranslation:
+      type: object
+      required:
+      - _media-type
+      - languageCode
+      - name
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.DiscountTranslation+json
+        languageCode:
+          $ref: '#/components/schemas/Language'
+        name:
+          type: string
+        description:
+          type: object
+        label:
+          type: string
+        labelDescription:
+          type: string
+    DiscountCreate:
+      type: object
+      required:
+      - identifier
+      - type
+      - priority
+      - isEnabled
+      - userId
+      - rule
+      - translations
+      properties:
+        identifier:
+          type: string
+          minLength: 1
+        type:
+          type: string
+          enum:
+          - cart
+          - catalog
+        priority:
+          type: integer
+          minimum: 1
+          maximum: 10
+        isEnabled:
+          type: boolean
+        userId:
+          type: integer
+        rule:
+          type: object
+          required:
+          - type
+          - amount
+          properties:
+            type:
+              type: string
+              enum:
+              - fixed_amount
+              - percentage
+            amount:
+              type: string
+        conditions:
+          type: array
+          items:
+            type: object
+            required:
+            - class
+            - parameters
+            properties:
+              class:
+                type: string
+                description: The fully qualified class name, must implement \Ibexa\Contracts\Discounts\Value\DiscountConditionInterface
+              parameters:
+                type: array
+                description: A list of arguments for the given class constructor
+                items: []
+        startDate:
+          type: string
+          format: date-time
+        endDate:
+          type: string
+          format: date-time
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+        translations:
+          type: array
+          minItems: 1
+          items:
+            type: object
+            required:
+            - languageCode
+            - name
+            properties:
+              languageCode:
+                type: string
+              name:
+                type: string
+              description:
+                type: string
+              label:
+                type: string
+              labelDescription:
+                type: string
+        context:
+          type: object
+          additionalProperties: true
+    DiscountUpdate:
+      type: object
+      required:
+      - identifier
+      properties:
+        identifier:
+          type: string
+          minLength: 1
+        priority:
+          type: integer
+          minimum: 1
+          maximum: 10
+        isEnabled:
+          type: boolean
+        userId:
+          type: integer
+        lastContributorId:
+          type: integer
+        rule:
+          type: object
+          required:
+          - type
+          - amount
+          properties:
+            type:
+              type: string
+              enum:
+              - fixed_amount
+              - percentage
+            amount:
+              type: string
+        conditions:
+          type: array
+          items:
+            type: object
+            required:
+            - class
+            - parameters
+            properties:
+              class:
+                type: string
+                description: The fully qualified class name, must implement \Ibexa\Contracts\Discounts\Value\DiscountConditionInterface
+              parameters:
+                type: array
+                description: A list of arguments for the given class constructor
+                items: []
+        startDate:
+          type: string
+          format: date-time
+        endDate:
+          type: string
+          format: date-time
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+        translations:
+          type: array
+          minItems: 1
+          items:
+            type: object
+            required:
+            - languageCode
+            - name
+            properties:
+              languageCode:
+                type: string
+              name:
+                type: string
+              description:
+                type: string
+              label:
+                type: string
+              labelDescription:
+                type: string
+        context:
+          type: object
+          additionalProperties: true
+    TimezoneDate:
+      type: object
+      required:
+      - date
+      - timezone_type
+      - timezone
+      properties:
+        date:
+          type: string
+        timezone_type:
+          type: integer
+        timezone:
+          type: string
+    Order:
+      description: This class represents order.
+      type: object
+      required:
+      - id
+      - identifier
+      - created
+      - modified
+      - status
+      - OrderUser
+      - OrderCurrency
+      - OrderValue
+      - OrderItemsList
+      - context
+      properties:
+        id:
+          type: integer
+        identifier:
+          type: string
+        created:
+          $ref: '#/components/schemas/TimezoneDate'
+        modified:
+          $ref: '#/components/schemas/TimezoneDate'
+        status:
+          type: string
+        source:
+          type: string
+        OrderUser:
+          $ref: '#/components/schemas/OrderUser'
+        OrderCurrency:
+          $ref: '#/components/schemas/OrderCurrency'
+        OrderValue:
+          $ref: '#/components/schemas/OrderValue'
+        OrderCompany:
+          $ref: '#/components/schemas/OrderCompany'
+        OrderItemsList:
+          type: array
+          items:
+            $ref: '#/components/schemas/OrderItem'
+        context:
+          type: object
+    OrderWrapper:
+      type: object
+      required:
+      - Order
+      properties:
+        Order:
+          $ref: '#/components/schemas/Order'
+    OrderList:
+      description: This class represents an orders list.
+      type: object
+      required:
+      - Order
+      properties:
+        Order:
+          type: array
+          items:
+            $ref: '#/components/schemas/Order'
+    OrderListWrapper:
+      type: object
+      required:
+      - OrderList
+      properties:
+        OrderList:
+          $ref: '#/components/schemas/OrderList'
+    OrderUser:
+      description: This class represents order user.
+      type: object
+      required:
+      - id
+      - name
+      - email
+      properties:
+        id:
+          type:
+          - "null"
+          - integer
+        name:
+          type: string
+        email:
+          type: string
+    OrderCurrency:
+      description: This class represents order currency.
+      type: object
+      required:
+      - id
+      - code
+      properties:
+        id:
+          type: integer
+        code:
+          type: string
+    OrderValue:
+      description: This class represents order value.
+      type: object
+      required:
+      - vat
+      - total_gross
+      - total_net
+      properties:
+        vat:
+          oneOf:
+          - type: string
+          - $ref: '#/components/schemas/OrderPrice'
+        total_gross:
+          oneOf:
+          - type: string
+          - $ref: '#/components/schemas/OrderPrice'
+        total_net:
+          oneOf:
+          - type: string
+          - $ref: '#/components/schemas/OrderPrice'
+    OrderCompany:
+      description: This class represents order company.
       type: object
       required:
       - id
@@ -44798,42 +45471,666 @@ components:
           type: integer
         name:
           type: string
-    HistoryResource:
+    OrderPrice:
       type: object
       required:
-      - totalCount
-      - page
-      - limit
-      - rows
+      - amount
+      - currency
       properties:
-        totalCount:
-          type: integer
-        page:
-          type: integer
-        limit:
-          type: integer
-        rows:
-          type: array
-          items:
-            $ref: '#/components/schemas/HistoryRowResource'
-    HistoryFiltersResource:
+        amount:
+          type: string
+        currency:
+          type: string
+    OrderCreate:
+      description: This class is used to create order.
       type: object
       required:
-      - targetLanguageChoices
-      - creatorChoices
+      - source
+      - OrderUser
+      - OrderCurrency
+      - OrderValue
+      - OrderCompany
+      - items
       properties:
-        targetLanguageChoices:
+        source:
+          type: string
+        OrderUser:
+          $ref: '#/components/schemas/OrderUser'
+        OrderCurrency:
+          $ref: '#/components/schemas/OrderCurrency'
+        OrderValue:
+          $ref: '#/components/schemas/OrderValue'
+        OrderCompany:
+          $ref: '#/components/schemas/OrderCompany'
+        items:
           type: array
-          description: Enabled target languages of existing jobs, sorted by name,
-            for the Target language filter dropdown.
           items:
-            $ref: '#/components/schemas/HistoryTargetLanguageChoiceResource'
-        creatorChoices:
+            $ref: '#/components/schemas/OrderItemWrapper'
+    OrderCreateWrapper:
+      type: object
+      required:
+      - OrderCreate
+      properties:
+        OrderCreate:
+          $ref: '#/components/schemas/OrderCreate'
+    OrderItem:
+      description: This class represents order item.
+      type: object
+      required:
+      - OrderItemValue
+      - OrderItemProduct
+      properties:
+        OrderItemValue:
+          $ref: '#/components/schemas/OrderItemValue'
+        OrderItemProduct:
+          $ref: '#/components/schemas/OrderItemProduct'
+        quantity:
+          type: integer
+        context:
+          type: object
+    OrderItemWrapper:
+      type: object
+      required:
+      - OrderItem
+      properties:
+        OrderItem:
+          $ref: '#/components/schemas/OrderItem'
+    OrderItemValue:
+      description: This class represents order item value.
+      type: object
+      required:
+      - unit_price_gross
+      - unit_price_net
+      - vat_rate
+      - subtotal_price_gross
+      - subtotal_price_net
+      properties:
+        unit_price_gross:
+          oneOf:
+          - type: string
+          - $ref: '#/components/schemas/OrderPrice'
+        unit_price_net:
+          oneOf:
+          - type: string
+          - $ref: '#/components/schemas/OrderPrice'
+        vat_rate:
+          type: string
+        subtotal_price_gross:
+          oneOf:
+          - type: string
+          - $ref: '#/components/schemas/OrderPrice'
+        subtotal_price_net:
+          oneOf:
+          - type: string
+          - $ref: '#/components/schemas/OrderPrice'
+    OrderItemProduct:
+      description: This class represents order item product.
+      type: object
+      required:
+      - id
+      - code
+      - name
+      properties:
+        id:
+          type: integer
+        code:
+          type: string
+        name:
+          type: string
+    OrderUpdate:
+      description: This class is used to update order.
+      type: object
+      required:
+      - status
+      - transition
+      properties:
+        status:
+          type: string
+        transition:
+          type: string
+    OrderUpdateWrapper:
+      type: object
+      required:
+      - OrderUpdate
+      properties:
+        OrderUpdate:
+          $ref: '#/components/schemas/OrderUpdate'
+    Shipment:
+      description: This class represents a single shipment.
+      type: object
+      required:
+      - id
+      - identifier
+      - status
+      - transitions
+      - Order
+      - Amount
+      - createdAt
+      - updatedAt
+      - Owner
+      - Method
+      properties:
+        id:
+          type: integer
+        identifier:
+          type: string
+        status:
+          type: string
+        transitions:
+          type: object
+          required:
+          - transitionList
+          properties:
+            transitionList:
+              description: Next steps available in the shipment workflow for the current
+                status
+              type: array
+              items:
+                type: string
+        Order:
+          $ref: '#/components/schemas/Ref'
+        Amount:
+          type: object
+          required:
+          - value
+          - currency
+          properties:
+            value:
+              type: string
+            currency:
+              type: string
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+        Owner:
+          $ref: '#/components/schemas/Ref'
+        Method:
+          $ref: '#/components/schemas/Ref'
+    ShipmentWrapper:
+      type: object
+      required:
+      - Shipment
+      properties:
+        Shipment:
+          $ref: '#/components/schemas/Shipment'
+    ShipmentRefList:
+      description: This class represents a list of Shipments
+      type: object
+      required:
+      - shipmentRefList
+      properties:
+        shipmentRefList:
           type: array
-          description: Distinct job creators, for the Creator filter dropdown. Unresolved
-            users are omitted.
           items:
-            $ref: '#/components/schemas/HistoryCreatorChoiceResource'
+            $ref: '#/components/schemas/Ref'
+    ShipmentRefListWrapper:
+      type: object
+      required:
+      - ShipmentRefList
+      properties:
+        ShipmentRefList:
+          $ref: '#/components/schemas/ShipmentRefList'
+    ShipmentUpdate:
+      description: This class represents the update of a shipment.
+      type: object
+      required:
+      - identifier
+      - transition
+      - Owner
+      - Context
+      properties:
+        identifier:
+          type: string
+        transition:
+          type: string
+        Owner:
+          $ref: '#/components/schemas/Ref'
+        Context:
+          type: object
+    ShipmentUpdateWrapper:
+      type: object
+      required:
+      - ShipmentUpdate
+      properties:
+        ShipmentUpdate:
+          $ref: '#/components/schemas/ShipmentUpdate'
+    ShipmentCreate:
+      description: This class represents the creation of a shipment.
+      type: object
+      required:
+      - identifier
+      - ShippingMethod
+      - Owner
+      - Context
+      properties:
+        identifier:
+          type: string
+        ShippingMethod:
+          $ref: '#/components/schemas/Ref'
+        Owner:
+          $ref: '#/components/schemas/Ref'
+        Context:
+          type: object
+    ShipmentCreateWrapper:
+      type: object
+      required:
+      - ShipmentCreate
+      properties:
+        ShipmentCreate:
+          $ref: '#/components/schemas/ShipmentCreate'
+    ShippingMethod:
+      description: This class represents a shipping method.
+      type: object
+      required:
+      - identifier
+      - name
+      - names
+      - description
+      - descriptions
+      - enabled
+      - options
+      - regions
+      - type
+      properties:
+        identifier:
+          type: string
+        name:
+          type: string
+        names:
+          type: object
+          required:
+          - value
+          properties:
+            value:
+              type: array
+              items:
+                $ref: '#/components/schemas/MultilingualValue'
+        description:
+          type: string
+        descriptions:
+          type: object
+          required:
+          - value
+          properties:
+            value:
+              type: array
+              items:
+                $ref: '#/components/schemas/MultilingualValue'
+        enabled:
+          type: boolean
+        options:
+          type: object
+          required:
+          - option
+          properties:
+            option:
+              type: array
+              items:
+                $ref: '#/components/schemas/KeyValue'
+        regions:
+          type: object
+          required:
+          - RegionRefList
+          properties:
+            RegionRefList:
+              type: array
+              items:
+                $ref: '#/components/schemas/Ref'
+        type:
+          $ref: '#/components/schemas/Ref'
+    ShippingMethodWrapper:
+      type: object
+      required:
+      - ShippingMethod
+      properties:
+        ShippingMethod:
+          $ref: '#/components/schemas/ShippingMethod'
+    ShippingMethodType:
+      description: This class represents a shipping method type.
+      type: object
+      required:
+      - identifier
+      - name
+      properties:
+        identifier:
+          type: string
+        name:
+          type: string
+    ShippingMethodTypeWrapper:
+      type: object
+      required:
+      - ShippingMethodType
+      properties:
+        ShippingMethodType:
+          $ref: '#/components/schemas/ShippingMethodType'
+    ShippingMethodTypesList:
+      description: This class represents a list of shipping method types.
+      type: object
+      required:
+      - ShippingMethodTypes
+      properties:
+        ShippingMethodTypes:
+          type: array
+          items:
+            $ref: '#/components/schemas/ShippingMethodType'
+    ShippingMethodTypesListWrapper:
+      type: object
+      required:
+      - ShippingMethodTypesList
+      properties:
+        ShippingMethodTypesList:
+          $ref: '#/components/schemas/ShippingMethodTypesList'
+    ShippingMethodRefList:
+      description: This class represents a list of shipping methods
+      type: object
+      required:
+      - ShippingMethodRefs
+      properties:
+        ShippingMethodRefs:
+          type: array
+          items:
+            $ref: '#/components/schemas/Ref'
+    ShippingMethodRefListWrapper:
+      type: object
+      required:
+      - ShippingMethodRefList
+      properties:
+        ShippingMethodRefList:
+          $ref: '#/components/schemas/ShippingMethodRefList'
+    PaymentMethod:
+      type: object
+      required:
+      - id
+      - identifier
+      - enabled
+      - name
+      - description
+      properties:
+        id:
+          type: integer
+        identifier:
+          type: string
+        enabled:
+          type: boolean
+        name:
+          type: string
+        description:
+          type: string
+    PaymentMethodWrapper:
+      type: object
+      required:
+      - PaymentMethod
+      properties:
+        PaymentMethod:
+          $ref: '#/components/schemas/PaymentMethod'
+    PaymentMethodCreateStruct:
+      type: object
+      required:
+      - identifier
+      - type
+      - names
+      properties:
+        identifier:
+          type: string
+        type:
+          type: string
+        names:
+          description: If set this array of names with languageCode keys replace the
+            complete name collection.
+          type: object
+        descriptions:
+          description: An array of descriptions with languageCode keys.
+          type: array
+          items:
+            type: string
+        enabled:
+          type: boolean
+        options:
+          type: object
+    PaymentMethodCreateStructWrapper:
+      type: object
+      required:
+      - PaymentMethodCreateStruct
+      properties:
+        PaymentMethodCreateStruct:
+          $ref: '#/components/schemas/PaymentMethodCreateStruct'
+    PaymentMethodUpdateStruct:
+      type: object
+      properties:
+        identifier:
+          type: string
+        names:
+          description: If set this array of names with languageCode keys replace the
+            complete name collection.
+          type: object
+        descriptions:
+          description: An array of descriptions with languageCode keys.
+          type: array
+          items:
+            type: string
+        enabled:
+          type: boolean
+        options:
+          type: array
+          items:
+            type: []
+    PaymentMethodUpdateStructWrapper:
+      type: object
+      required:
+      - PaymentMethodUpdateStructParser
+      properties:
+        PaymentMethodUpdateStructParser:
+          $ref: '#/components/schemas/PaymentMethodUpdateStruct'
+    PaymentMethodView:
+      type: object
+      required:
+      - identifier
+      - Result
+      properties:
+        identifier:
+          type: string
+        Result:
+          $ref: '#/components/schemas/PaymentMethodList'
+    PaymentMethodViewWrapper:
+      type: object
+      required:
+      - PaymentMethodView
+      properties:
+        PaymentMethodView:
+          $ref: '#/components/schemas/PaymentMethodView'
+    PaymentMethodViewInput:
+      type: object
+      required:
+      - identifier
+      - PaymentMethodQuery
+      properties:
+        identifier:
+          type: string
+        PaymentMethodQuery:
+          type: object
+    PaymentMethodViewInputWrapper:
+      type: object
+      required:
+      - PaymentMethodViewInput
+      properties:
+        PaymentMethodViewInput:
+          $ref: '#/components/schemas/PaymentMethodViewInput'
+    PaymentMethodList:
+      type: object
+      required:
+      - count
+      - PaymentMethodList
+      properties:
+        count:
+          type: integer
+        PaymentMethodList:
+          type: array
+          items:
+            $ref: '#/components/schemas/PaymentMethod'
+    Event:
+      allOf:
+      - $ref: '#/components/schemas/BaseObject'
+      - description: Calendar event.
+        type: object
+        required:
+        - id
+        - datetime
+        - type
+        - name
+        - attributes
+        properties:
+          id:
+            description: The unique ID.
+            type: string
+          datetime:
+            type: string
+            format: date-time
+          type:
+            description: Event type identifier or name.
+            type: string
+          name:
+            description: Name of the calendar event.
+            type: string
+          attributes:
+            description: List of event attributes.
+            type: array
+            items:
+              $ref: '#/components/schemas/EventAttribute'
+    EventAttribute:
+      type: object
+      required:
+      - label
+      - value
+      properties:
+        label:
+          description: Label of the attribute.
+          type: string
+        value:
+          description: Value of the attribute.
+          type: string
+    EventList:
+      allOf:
+      - $ref: '#/components/schemas/BaseObject'
+      - description: List of calendar events.
+        type: object
+        required:
+        - _currentPage
+        - totalCount
+        - events
+        properties:
+          _currentPage:
+            description: Current page representation.
+            xml:
+              attribute: true
+              name: currentPage
+            type: string
+          nextPage:
+            description: Next page representation.
+            type: string
+          totalCount:
+            description: Total count of events.
+            type: integer
+          events:
+            type: array
+            items:
+              $ref: '#/components/schemas/Event'
+    EventListWrapper:
+      type: object
+      required:
+      - EventList
+      properties:
+        EventList:
+          $ref: '#/components/schemas/EventList'
+    EventGroup:
+      allOf:
+      - $ref: '#/components/schemas/BaseObject'
+      - description: Event group.
+        type: object
+        required:
+        - _currentPage
+        - totalCount
+        - events
+        properties:
+          _currentPage:
+            description: Current page representation.
+            xml:
+              attribute: true
+              name: currentPage
+            type: string
+          nextPage:
+            description: Next page representation.
+            type: string
+          groupKey:
+            $ref: '#/components/schemas/DateRange'
+          totalCount:
+            description: Total count of events.
+            type: integer
+          events:
+            type: array
+            items:
+              $ref: '#/components/schemas/Event'
+    EventGroupList:
+      allOf:
+      - $ref: '#/components/schemas/BaseObject'
+      - description: Grouped calendar event list.
+        type: object
+        required:
+        - groups
+        properties:
+          groups:
+            type: array
+            items:
+              $ref: '#/components/schemas/EventGroup'
+    EventGroupListWrapper:
+      type: object
+      required:
+      - EventGroupList
+      properties:
+        EventGroupList:
+          $ref: '#/components/schemas/EventGroupList'
+    RescheduleAction:
+      description: This class represents events to reschedule
+      type: object
+      required:
+      - events
+      - dateTime
+      properties:
+        events:
+          description: list of events
+          type: array
+          items:
+            type: string
+        dateTime:
+          description: timestamp to reschedule events to
+          type: integer
+    RescheduleActionWrapper:
+      type: object
+      required:
+      - RescheduleAction
+      properties:
+        RescheduleAction:
+          $ref: '#/components/schemas/RescheduleAction'
+    UnscheduleAction:
+      description: This class represents events to unschedule
+      type: object
+      required:
+      - events
+      properties:
+        events:
+          description: list of events
+          type: array
+          items:
+            type: string
+    UnscheduleActionWrapper:
+      type: object
+      required:
+      - UnscheduleAction
+      properties:
+        UnscheduleAction:
+          $ref: '#/components/schemas/UnscheduleAction'
     PageStructure:
       description: Catalogue of the layouts and blocks available for building Pages.
       type: object
@@ -45510,1378 +46807,498 @@ components:
           type:
           - object
           - array
-    ActivityLog:
-      description: This class represents an activity log entry.
-      type: object
-    ActivityLogGroup:
-      type: object
-      required:
-      - user_id
-      - logged_at
-      - ActivityLogEntries
-      properties:
-        user_id:
-          description: The ID of the user performing the logged actions
-          type: integer
-        logged_at:
-          description: Timestamp representing when the group has been logged
-          type: integer
-        ActivityLogEntries:
-          description: Log entries from the group
-          type: array
-          items:
-            $ref: '#/components/schemas/ActivityLog'
-    ActivityLogGroupListInput:
-      description: This class represents the activity log group search query's criteria
-        and sort clauses.
-      type: object
-      properties:
-        offset:
-          description: The offset of the first item to return
-          type: integer
-        limit:
-          description: The maximum number of items to return - default is set by `activity_log.pagination.activity_logs_limit`
-            which is 25 if not overridden
-          type: integer
-        criteria:
-          description: Search criteria for activity log groups
-          type: array
-          items:
-            description: Search criterion for activity log groups
-            type: object
-            required:
-            - type
-            properties:
-              type:
-                description: The type of the search criterion
-                type: string
-                enum:
-                - action
-                - logged_at
-                - object_class
-                - user
-              value:
-                description: The value of the search criterion
-                oneOf:
-                - type: string
-                - type: array
-              operator:
-                description: The operator of the search criterion
-                type: string
-              class:
-                description: The class of the `object_class` criterion
-                type: string
-        sort_clause:
-          description: Sort clauses for activity log groups
-          type: array
-          items:
-            description: Sort clause for activity log groups
-            type: object
-            required:
-            - type
-            properties:
-              type:
-                description: The type of the sort clause
-                type: string
-                enum:
-                - logged_at
-              direction:
-                description: The direction of the sort clause
-                type: string
-                enum:
-                - ASC
-                - DESC
-    ActivityLogGroupListInputWrapper:
-      type: object
-      required:
-      - ActivityLogGroupListInput
-      properties:
-        ActivityLogGroupListInput:
-          $ref: '#/components/schemas/ActivityLogGroupListInput'
-    ActivityLogGroupList:
-      description: This class represents activity log context groups
-      type: object
-      required:
-      - ActivityLogGroups
-      properties:
-        ActivityLogGroups:
-          type: array
-          items:
-            $ref: '#/components/schemas/ActivityLogGroup'
-    ActivityLogGroupListWrapper:
-      type: object
-      required:
-      - ActivityLogGroupList
-      properties:
-        ActivityLogGroupList:
-          $ref: '#/components/schemas/ActivityLogGroupList'
-    Cart:
-      description: This class represents a Cart
-      type: object
-      required:
-      - id
-      - identifier
-      - owner
-      - Currency
-      - entries
-      properties:
-        id:
-          description: Cart ID
-          type: integer
-        identifier:
-          description: Cart unique identifier
-          type: string
-        owner:
-          description: User reference
-          $ref: '#/components/schemas/Ref'
-        Currency:
-          $ref: '#/components/schemas/Currency'
-        entries:
-          type: array
-          items:
-            $ref: '#/components/schemas/CartEntry'
-    CartWrapper:
-      type: object
-      required:
-      - Cart
-      properties:
-        Cart:
-          $ref: '#/components/schemas/Cart'
-    CartCreate:
-      description: This class represents a new Cart to create
-      type: object
-      required:
-      - name
-      - currencyCode
-      properties:
-        name:
-          description: the name of the new Cart
-          type: string
-        currencyCode:
-          description: the currency code such as `EUR`
-          type: string
-        context:
-          description: associative array of scalars describing additional, contextual
-            data attached to the cart
-          type: object
-    CartCreateWrapper:
-      type: object
-      required:
-      - CartCreate
-      properties:
-        CartCreate:
-          $ref: '#/components/schemas/CartCreate'
-    CartProduct:
-      description: This class represents a cart entry product
+    DiscountCode:
       type: object
       required:
       - code
       properties:
+        id:
+          type: integer
         code:
-          description: product's code
           type: string
-    CartView:
-      description: This class represents a cart view.
+        created_at:
+          type: object
+          properties:
+            date:
+              type: string
+              format: date-time
+            timezone_type:
+              type: integer
+            timezone:
+              type: string
+    DiscountCodeWrapper:
       type: object
       required:
-      - identifier
-      - Result
+      - DiscountCode
       properties:
-        identifier:
-          type: string
-        Result:
-          $ref: '#/components/schemas/CartListViewResult'
-    CartViewWrapper:
+        DiscountCode:
+          $ref: '#/components/schemas/DiscountCode'
+    Webhook:
+      description: A webhook subscribed to repository domain events. The signing secret
+        is not included; it is returned once, by the creation response (see CreatedWebhook).
       type: object
       required:
-      - CartView
-      properties:
-        CartView:
-          $ref: '#/components/schemas/CartView'
-    CartViewInput:
-      description: This class represents a cart view input.
-      type: object
-      required:
-      - identifier
-      - CartQuery
-      properties:
-        identifier:
-          type: string
-        CartQuery:
-          $ref: '#/components/schemas/CartViewInput'
-    CartViewInputWrapper:
-      type: object
-      required:
-      - CartViewInput
-      properties:
-        CartViewInput:
-          $ref: '#/components/schemas/CartViewInput'
-    CartQuery:
-      type: object
-      required:
-      - offset
-      - limit
+      - _media-type
+      - _href
+      - id
+      - name
+      - url
+      - enabled
+      - eventTypes
+      - filters
       - ownerId
+      - consecutiveFailures
       properties:
-        offset:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.Webhook+json
+        _href:
+          type: string
+          description: URI of the webhook resource.
+        id:
           type: integer
-        limit:
-          type: integer
+        name:
+          type: string
+        url:
+          type: string
+          format: uri
+          description: Target URL the signed payloads are delivered to.
+        enabled:
+          type: boolean
+        eventTypes:
+          type: array
+          description: Identifiers of the subscribed event types (see the webhook
+            event types endpoint).
+          items:
+            type: string
+        filters:
+          $ref: '#/components/schemas/WebhookFilters'
         ownerId:
           type: integer
-    CartEntry:
-      type: object
-      required:
-      - identifier
-      - id
-      - names
-      - quantity
-      - Price
-      properties:
-        identifier:
-          type: string
-        id:
+          description: ID of the user owning the webhook.
+        consecutiveFailures:
           type: integer
-        names:
-          type: array
-          items:
-            type: object
-        quantity:
-          type: integer
-        Price:
-          $ref: '#/components/schemas/Price'
-    CartEntryAdd:
-      description: This class represents a cart entry
-      type: object
-      required:
-      - quantity
-      - Product
-      properties:
-        quantity:
-          description: the quantity of entry items
-          type: integer
-        Product:
-          description: product data
-        context:
-          description: associative array of scalars describing additional, contextual
-            data attached to the cart entry
-          type: object
-    CartEntryAddWrapper:
-      type: object
-      required:
-      - CartEntryAdd
-      properties:
-        CartEntryAdd:
-          $ref: '#/components/schemas/CartEntryAdd'
-    CartEntryUpdate:
-      type: object
-      required:
-      - quantity
-      properties:
-        quantity:
-          type: integer
-        context:
-          description: associative array of scalars describing additional, contextual
-            data attached to the cart entry
-          type: object
-    CartEntryUpdateWrapper:
-      type: object
-      required:
-      - CartEntryUpdate
-      properties:
-        CartEntryUpdate:
-          $ref: '#/components/schemas/CartEntryUpdate'
-    CartMetadataUpdate:
-      description: This class represents the update of cart metadata.
-      type: object
-      required:
-      - identifier
-      - defaultLanguageCode
-      - names
-      - descriptions
-      properties:
-        identifier:
-          type: string
-        defaultLanguageCode:
-          type: string
-        names:
-          type: array
-          items:
-            $ref: '#/components/schemas/Value'
-        descriptions:
-          type: array
-          items:
-            $ref: '#/components/schemas/Value'
-    CartMetadataUpdateWrapper:
-      type: object
-      required:
-      - CartMetadataUpdate
-      properties:
-        CartMetadataUpdate:
-          $ref: '#/components/schemas/CartMetadataUpdate'
-    CartSummary:
-      description: This class represents a cart summary.
-      type: object
-      required:
-      - id
-      - identifier
-      - name
-      - createdAt
-      - updatedAt
-      - Owner
-      - SummaryEntryCollection
-      - TotalPrice
-      - TotalPriceInclVat
-      - vatCategorySummary
-      - Currency
-      properties:
-        id:
-          type: integer
-        identifier:
-          type: string
-        name:
-          type: string
-        createdAt:
-          type: string
-          format: date-time
-        updatedAt:
-          type: string
-          format: date-time
-        Owner:
-          $ref: '#/components/schemas/Ref'
-        SummaryEntryCollection:
-          $ref: '#/components/schemas/SummaryEntryCollection'
-        TotalPrice:
-          $ref: '#/components/schemas/RestPriceWrapper'
-        TotalPriceInclVat:
-          $ref: '#/components/schemas/RestPriceWrapper'
-        vatCategorySummary:
-          type: array
-          items:
-            $ref: '#/components/schemas/VatCategorySummary'
-        Currency:
-          $ref: '#/components/schemas/Currency'
-    CartSummaryWrapper:
-      type: object
-      required:
-      - CartSummary
-      properties:
-        CartSummary:
-          $ref: '#/components/schemas/CartSummary'
-    CartListViewResult:
-      type: object
-      required:
-      - count
-      - Result
-      properties:
-        count:
-          type: integer
-        Result:
-          $ref: '#/components/schemas/CartList'
-    SummaryEntryCollection:
-      description: This class represents a summary entry collection.
-      type: object
-      required:
-      - count
-      - SummaryEntry
-      properties:
-        count:
-          type: string
-        SummaryEntry:
-          type: array
-          items:
-            $ref: '#/components/schemas/SummaryEntry'
-    ShoppingListEntryIdentifiers:
-      description: This class represents a list of shopping list entry identifiers
-        to add to cart
-      type: object
-      required:
-      - entries
-      properties:
-        entries:
-          description: Array of entry identifiers
-          type: array
-          items:
-            type: object
-            required:
-            - identifier
-            properties:
-              identifier:
-                description: Entry identifier
-                type: string
-    ShoppingListEntryIdentifiersWrapper:
-      type: object
-      required:
-      - ShoppingListEntryIdentifiers
-      properties:
-        ShoppingListEntryIdentifiers:
-          $ref: '#/components/schemas/ShoppingListEntryIdentifiers'
-    CartEntryIdentifiers:
-      description: This class represents a list of cart entry identifiers
-      type: object
-      required:
-      - entries
-      properties:
-        entries:
-          description: Array of entry identifiers
-          type: array
-          items:
-            type: object
-            required:
-            - identifier
-            properties:
-              identifier:
-                description: Entry identifier
-                type: string
-    CartEntryIdentifiersWrapper:
-      type: object
-      required:
-      - CartEntryIdentifiers
-      properties:
-        CartEntryIdentifiers:
-          $ref: '#/components/schemas/CartEntryIdentifiers'
-    TimezoneDate:
-      type: object
-      required:
-      - date
-      - timezone_type
-      - timezone
-      properties:
-        date:
-          type: string
-        timezone_type:
-          type: integer
-        timezone:
-          type: string
-    Order:
-      description: This class represents order.
-      type: object
-      required:
-      - id
-      - identifier
-      - created
-      - modified
-      - status
-      - OrderUser
-      - OrderCurrency
-      - OrderValue
-      - OrderItemsList
-      - context
-      properties:
-        id:
-          type: integer
-        identifier:
-          type: string
-        created:
-          $ref: '#/components/schemas/TimezoneDate'
-        modified:
-          $ref: '#/components/schemas/TimezoneDate'
-        status:
-          type: string
-        source:
-          type: string
-        OrderUser:
-          $ref: '#/components/schemas/OrderUser'
-        OrderCurrency:
-          $ref: '#/components/schemas/OrderCurrency'
-        OrderValue:
-          $ref: '#/components/schemas/OrderValue'
-        OrderCompany:
-          $ref: '#/components/schemas/OrderCompany'
-        OrderItemsList:
-          type: array
-          items:
-            $ref: '#/components/schemas/OrderItem'
-        context:
-          type: object
-    OrderWrapper:
-      type: object
-      required:
-      - Order
-      properties:
-        Order:
-          $ref: '#/components/schemas/Order'
-    OrderList:
-      description: This class represents an orders list.
-      type: object
-      required:
-      - Order
-      properties:
-        Order:
-          type: array
-          items:
-            $ref: '#/components/schemas/Order'
-    OrderListWrapper:
-      type: object
-      required:
-      - OrderList
-      properties:
-        OrderList:
-          $ref: '#/components/schemas/OrderList'
-    OrderUser:
-      description: This class represents order user.
-      type: object
-      required:
-      - id
-      - name
-      - email
-      properties:
-        id:
+          description: Number of consecutive failed deliveries. The webhook is disabled
+            automatically once the configured threshold is reached.
+        disabledReason:
           type:
+          - string
           - "null"
+        disabledAt:
+          type:
+          - string
+          - "null"
+          format: date-time
+        createdAt:
+          type:
+          - string
+          - "null"
+          format: date-time
+        modifiedAt:
+          type:
+          - string
+          - "null"
+          format: date-time
+    WebhookFilters:
+      description: Delivery filters. All non-empty dimensions must match (AND semantics);
+        an empty list matches everything.
+      type: object
+      additionalProperties: false
+      properties:
+        contentTypeIdentifiers:
+          type: array
+          description: Identifiers of existing content types.
+          maxItems: 100
+          items:
+            type: string
+        sectionIds:
+          type: array
+          description: IDs of existing sections.
+          maxItems: 100
+          items:
+            type: integer
+        subtreePathStrings:
+          type: array
+          description: Path strings of existing Locations, e.g. "/1/2/".
+          maxItems: 100
+          items:
+            type: string
+            pattern: ^/(\d+/)+$
+    WebhookWrapper:
+      type: object
+      required:
+      - Webhook
+      properties:
+        Webhook:
+          $ref: '#/components/schemas/Webhook'
+    CreatedWebhook:
+      description: A freshly created webhook. Unlike Webhook, it carries the plaintext
+        signing secret, which is returned only by the creation response and cannot
+        be retrieved afterwards.
+      allOf:
+      - $ref: '#/components/schemas/Webhook'
+      - type: object
+        required:
+        - secret
+        properties:
+          secret:
+            type: string
+            description: Plaintext HMAC signing secret. Store it now; no other endpoint
+              returns it.
+    CreatedWebhookWrapper:
+      type: object
+      required:
+      - Webhook
+      properties:
+        Webhook:
+          $ref: '#/components/schemas/CreatedWebhook'
+    WebhookList:
+      type: object
+      required:
+      - _media-type
+      - _href
+      - totalCount
+      - Webhook
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.WebhookList+json
+        _href:
+          type: string
+        totalCount:
+          type: integer
+          description: Total number of webhooks, regardless of pagination.
+        Webhook:
+          type: array
+          items:
+            $ref: '#/components/schemas/Webhook'
+    WebhookListWrapper:
+      type: object
+      required:
+      - WebhookList
+      properties:
+        WebhookList:
+          $ref: '#/components/schemas/WebhookList'
+    WebhookCreate:
+      type: object
+      additionalProperties: false
+      required:
+      - name
+      - url
+      - eventTypes
+      properties:
+        name:
+          type: string
+          minLength: 1
+          maxLength: 190
+          pattern: \S
+          description: Must not be blank.
+        url:
+          type: string
+          format: uri
+          description: Target URL the signed payloads are delivered to.
+        enabled:
+          type: boolean
+          default: true
+        eventTypes:
+          type: array
+          description: Identifiers of the event types to subscribe to (see the webhook
+            event types endpoint).
+          minItems: 1
+          uniqueItems: true
+          items:
+            type: string
+        filters:
+          $ref: '#/components/schemas/WebhookFilters'
+    WebhookCreateWrapper:
+      type: object
+      additionalProperties: false
+      required:
+      - WebhookCreate
+      properties:
+        WebhookCreate:
+          $ref: '#/components/schemas/WebhookCreate'
+    WebhookUpdate:
+      description: Partial update of a webhook. Absent attributes are left unchanged.
+      type: object
+      additionalProperties: false
+      properties:
+        name:
+          type: string
+          minLength: 1
+          maxLength: 190
+          pattern: \S
+          description: Must not be blank.
+        url:
+          type: string
+          format: uri
+        enabled:
+          type: boolean
+        eventTypes:
+          type: array
+          description: Replaces the subscribed event types (see the webhook event
+            types endpoint).
+          minItems: 1
+          uniqueItems: true
+          items:
+            type: string
+        filters:
+          $ref: '#/components/schemas/WebhookFilters'
+    WebhookUpdateWrapper:
+      type: object
+      additionalProperties: false
+      required:
+      - WebhookUpdate
+      properties:
+        WebhookUpdate:
+          $ref: '#/components/schemas/WebhookUpdate'
+    Delivery:
+      description: A single webhook delivery attempt.
+      type: object
+      required:
+      - _media-type
+      - id
+      - webhookId
+      - eventType
+      - status
+      - attempt
+      - requestPayload
+      - isTest
+      - createdAt
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.Delivery+json
+        id:
+          type: string
+          format: uuid
+        webhookId:
+          type: integer
+        eventType:
+          type: string
+          description: Identifier of the event type that triggered the delivery.
+        status:
+          type: string
+          enum:
+          - pending
+          - success
+          - failed
+          - skipped
+        attempt:
+          type: integer
+          description: Delivery attempt number, starting at 1.
+        responseCode:
+          type:
           - integer
-        name:
-          type: string
-        email:
-          type: string
-    OrderCurrency:
-      description: This class represents order currency.
-      type: object
-      required:
-      - id
-      - code
-      properties:
-        id:
-          type: integer
-        code:
-          type: string
-    OrderValue:
-      description: This class represents order value.
-      type: object
-      required:
-      - vat
-      - total_gross
-      - total_net
-      properties:
-        vat:
-          oneOf:
-          - type: string
-          - $ref: '#/components/schemas/OrderPrice'
-        total_gross:
-          oneOf:
-          - type: string
-          - $ref: '#/components/schemas/OrderPrice'
-        total_net:
-          oneOf:
-          - type: string
-          - $ref: '#/components/schemas/OrderPrice'
-    OrderCompany:
-      description: This class represents order company.
-      type: object
-      required:
-      - id
-      - name
-      properties:
-        id:
-          type: integer
-        name:
-          type: string
-    OrderPrice:
-      type: object
-      required:
-      - amount
-      - currency
-      properties:
-        amount:
-          type: string
-        currency:
-          type: string
-    OrderCreate:
-      description: This class is used to create order.
-      type: object
-      required:
-      - source
-      - OrderUser
-      - OrderCurrency
-      - OrderValue
-      - OrderCompany
-      - items
-      properties:
-        source:
-          type: string
-        OrderUser:
-          $ref: '#/components/schemas/OrderUser'
-        OrderCurrency:
-          $ref: '#/components/schemas/OrderCurrency'
-        OrderValue:
-          $ref: '#/components/schemas/OrderValue'
-        OrderCompany:
-          $ref: '#/components/schemas/OrderCompany'
-        items:
-          type: array
-          items:
-            $ref: '#/components/schemas/OrderItemWrapper'
-    OrderCreateWrapper:
-      type: object
-      required:
-      - OrderCreate
-      properties:
-        OrderCreate:
-          $ref: '#/components/schemas/OrderCreate'
-    OrderItem:
-      description: This class represents order item.
-      type: object
-      required:
-      - OrderItemValue
-      - OrderItemProduct
-      properties:
-        OrderItemValue:
-          $ref: '#/components/schemas/OrderItemValue'
-        OrderItemProduct:
-          $ref: '#/components/schemas/OrderItemProduct'
-        quantity:
-          type: integer
-        context:
-          type: object
-    OrderItemWrapper:
-      type: object
-      required:
-      - OrderItem
-      properties:
-        OrderItem:
-          $ref: '#/components/schemas/OrderItem'
-    OrderItemValue:
-      description: This class represents order item value.
-      type: object
-      required:
-      - unit_price_gross
-      - unit_price_net
-      - vat_rate
-      - subtotal_price_gross
-      - subtotal_price_net
-      properties:
-        unit_price_gross:
-          oneOf:
-          - type: string
-          - $ref: '#/components/schemas/OrderPrice'
-        unit_price_net:
-          oneOf:
-          - type: string
-          - $ref: '#/components/schemas/OrderPrice'
-        vat_rate:
-          type: string
-        subtotal_price_gross:
-          oneOf:
-          - type: string
-          - $ref: '#/components/schemas/OrderPrice'
-        subtotal_price_net:
-          oneOf:
-          - type: string
-          - $ref: '#/components/schemas/OrderPrice'
-    OrderItemProduct:
-      description: This class represents order item product.
-      type: object
-      required:
-      - id
-      - code
-      - name
-      properties:
-        id:
-          type: integer
-        code:
-          type: string
-        name:
-          type: string
-    OrderUpdate:
-      description: This class is used to update order.
-      type: object
-      required:
-      - status
-      - transition
-      properties:
-        status:
-          type: string
-        transition:
-          type: string
-    OrderUpdateWrapper:
-      type: object
-      required:
-      - OrderUpdate
-      properties:
-        OrderUpdate:
-          $ref: '#/components/schemas/OrderUpdate'
-    PaymentMethod:
-      type: object
-      required:
-      - id
-      - identifier
-      - enabled
-      - name
-      - description
-      properties:
-        id:
-          type: integer
-        identifier:
-          type: string
-        enabled:
+          - "null"
+          description: HTTP status code returned by the webhook URL, once delivered.
+        durationMs:
+          type:
+          - integer
+          - "null"
+        error:
+          type:
+          - string
+          - "null"
+        requestPayload:
+          $ref: '#/components/schemas/WebhookPayload'
+          description: The JSON envelope sent (or to be sent) to the webhook URL.
+        isTest:
           type: boolean
-        name:
-          type: string
-        description:
-          type: string
-    PaymentMethodWrapper:
-      type: object
-      required:
-      - PaymentMethod
-      properties:
-        PaymentMethod:
-          $ref: '#/components/schemas/PaymentMethod'
-    PaymentMethodCreateStruct:
-      type: object
-      required:
-      - identifier
-      - type
-      - names
-      properties:
-        identifier:
-          type: string
-        type:
-          type: string
-        names:
-          description: If set this array of names with languageCode keys replace the
-            complete name collection.
-          type: object
-        descriptions:
-          description: An array of descriptions with languageCode keys.
-          type: array
-          items:
-            type: string
-        enabled:
-          type: boolean
-        options:
-          type: object
-    PaymentMethodCreateStructWrapper:
-      type: object
-      required:
-      - PaymentMethodCreateStruct
-      properties:
-        PaymentMethodCreateStruct:
-          $ref: '#/components/schemas/PaymentMethodCreateStruct'
-    PaymentMethodUpdateStruct:
-      type: object
-      properties:
-        identifier:
-          type: string
-        names:
-          description: If set this array of names with languageCode keys replace the
-            complete name collection.
-          type: object
-        descriptions:
-          description: An array of descriptions with languageCode keys.
-          type: array
-          items:
-            type: string
-        enabled:
-          type: boolean
-        options:
-          type: array
-          items:
-            type: []
-    PaymentMethodUpdateStructWrapper:
-      type: object
-      required:
-      - PaymentMethodUpdateStructParser
-      properties:
-        PaymentMethodUpdateStructParser:
-          $ref: '#/components/schemas/PaymentMethodUpdateStruct'
-    PaymentMethodView:
-      type: object
-      required:
-      - identifier
-      - Result
-      properties:
-        identifier:
-          type: string
-        Result:
-          $ref: '#/components/schemas/PaymentMethodList'
-    PaymentMethodViewWrapper:
-      type: object
-      required:
-      - PaymentMethodView
-      properties:
-        PaymentMethodView:
-          $ref: '#/components/schemas/PaymentMethodView'
-    PaymentMethodViewInput:
-      type: object
-      required:
-      - identifier
-      - PaymentMethodQuery
-      properties:
-        identifier:
-          type: string
-        PaymentMethodQuery:
-          type: object
-    PaymentMethodViewInputWrapper:
-      type: object
-      required:
-      - PaymentMethodViewInput
-      properties:
-        PaymentMethodViewInput:
-          $ref: '#/components/schemas/PaymentMethodViewInput'
-    PaymentMethodList:
-      type: object
-      required:
-      - count
-      - PaymentMethodList
-      properties:
-        count:
-          type: integer
-        PaymentMethodList:
-          type: array
-          items:
-            $ref: '#/components/schemas/PaymentMethod'
-    Shipment:
-      description: This class represents a single shipment.
-      type: object
-      required:
-      - id
-      - identifier
-      - status
-      - transitions
-      - Order
-      - Amount
-      - createdAt
-      - updatedAt
-      - Owner
-      - Method
-      properties:
-        id:
-          type: integer
-        identifier:
-          type: string
-        status:
-          type: string
-        transitions:
-          type: object
-          required:
-          - transitionList
-          properties:
-            transitionList:
-              description: Next steps available in the shipment workflow for the current
-                status
-              type: array
-              items:
-                type: string
-        Order:
-          $ref: '#/components/schemas/Ref'
-        Amount:
-          type: object
-          required:
-          - value
-          - currency
-          properties:
-            value:
-              type: string
-            currency:
-              type: string
+          description: Whether the delivery was triggered by the test endpoint.
         createdAt:
           type: string
           format: date-time
-        updatedAt:
-          type: string
+        deliveredAt:
+          type:
+          - string
+          - "null"
           format: date-time
-        Owner:
-          $ref: '#/components/schemas/Ref'
-        Method:
-          $ref: '#/components/schemas/Ref'
-    ShipmentWrapper:
+    DeliveryWrapper:
       type: object
       required:
-      - Shipment
+      - Delivery
       properties:
-        Shipment:
-          $ref: '#/components/schemas/Shipment'
-    ShipmentRefList:
-      description: This class represents a list of Shipments
-      type: object
-      required:
-      - shipmentRefList
-      properties:
-        shipmentRefList:
-          type: array
-          items:
-            $ref: '#/components/schemas/Ref'
-    ShipmentRefListWrapper:
-      type: object
-      required:
-      - ShipmentRefList
-      properties:
-        ShipmentRefList:
-          $ref: '#/components/schemas/ShipmentRefList'
-    ShipmentUpdate:
-      description: This class represents the update of a shipment.
-      type: object
-      required:
-      - identifier
-      - transition
-      - Owner
-      - Context
-      properties:
-        identifier:
-          type: string
-        transition:
-          type: string
-        Owner:
-          $ref: '#/components/schemas/Ref'
-        Context:
-          type: object
-    ShipmentUpdateWrapper:
-      type: object
-      required:
-      - ShipmentUpdate
-      properties:
-        ShipmentUpdate:
-          $ref: '#/components/schemas/ShipmentUpdate'
-    ShipmentCreate:
-      description: This class represents the creation of a shipment.
-      type: object
-      required:
-      - identifier
-      - ShippingMethod
-      - Owner
-      - Context
-      properties:
-        identifier:
-          type: string
-        ShippingMethod:
-          $ref: '#/components/schemas/Ref'
-        Owner:
-          $ref: '#/components/schemas/Ref'
-        Context:
-          type: object
-    ShipmentCreateWrapper:
-      type: object
-      required:
-      - ShipmentCreate
-      properties:
-        ShipmentCreate:
-          $ref: '#/components/schemas/ShipmentCreate'
-    ShippingMethod:
-      description: This class represents a shipping method.
-      type: object
-      required:
-      - identifier
-      - name
-      - names
-      - description
-      - descriptions
-      - enabled
-      - options
-      - regions
-      - type
-      properties:
-        identifier:
-          type: string
-        name:
-          type: string
-        names:
-          type: object
-          required:
-          - value
-          properties:
-            value:
-              type: array
-              items:
-                $ref: '#/components/schemas/MultilingualValue'
-        description:
-          type: string
-        descriptions:
-          type: object
-          required:
-          - value
-          properties:
-            value:
-              type: array
-              items:
-                $ref: '#/components/schemas/MultilingualValue'
-        enabled:
-          type: boolean
-        options:
-          type: object
-          required:
-          - option
-          properties:
-            option:
-              type: array
-              items:
-                $ref: '#/components/schemas/KeyValue'
-        regions:
-          type: object
-          required:
-          - RegionRefList
-          properties:
-            RegionRefList:
-              type: array
-              items:
-                $ref: '#/components/schemas/Ref'
-        type:
-          $ref: '#/components/schemas/Ref'
-    ShippingMethodWrapper:
-      type: object
-      required:
-      - ShippingMethod
-      properties:
-        ShippingMethod:
-          $ref: '#/components/schemas/ShippingMethod'
-    ShippingMethodType:
-      description: This class represents a shipping method type.
-      type: object
-      required:
-      - identifier
-      - name
-      properties:
-        identifier:
-          type: string
-        name:
-          type: string
-    ShippingMethodTypeWrapper:
-      type: object
-      required:
-      - ShippingMethodType
-      properties:
-        ShippingMethodType:
-          $ref: '#/components/schemas/ShippingMethodType'
-    ShippingMethodTypesList:
-      description: This class represents a list of shipping method types.
-      type: object
-      required:
-      - ShippingMethodTypes
-      properties:
-        ShippingMethodTypes:
-          type: array
-          items:
-            $ref: '#/components/schemas/ShippingMethodType'
-    ShippingMethodTypesListWrapper:
-      type: object
-      required:
-      - ShippingMethodTypesList
-      properties:
-        ShippingMethodTypesList:
-          $ref: '#/components/schemas/ShippingMethodTypesList'
-    ShippingMethodRefList:
-      description: This class represents a list of shipping methods
-      type: object
-      required:
-      - ShippingMethodRefs
-      properties:
-        ShippingMethodRefs:
-          type: array
-          items:
-            $ref: '#/components/schemas/Ref'
-    ShippingMethodRefListWrapper:
-      type: object
-      required:
-      - ShippingMethodRefList
-      properties:
-        ShippingMethodRefList:
-          $ref: '#/components/schemas/ShippingMethodRefList'
-    DiscountList:
+        Delivery:
+          $ref: '#/components/schemas/Delivery'
+    DeliveryList:
       type: object
       required:
       - _media-type
-      - Discount
+      - totalCount
+      - Delivery
       properties:
         _media-type:
           type: string
           enum:
-          - application/vnd.ibexa.api.DiscountList+json
-        Discount:
+          - application/vnd.ibexa.api.DeliveryList+json
+        totalCount:
+          type: integer
+          description: Total number of matching deliveries, regardless of pagination.
+        Delivery:
           type: array
           items:
-            oneOf:
-            - $ref: '#/components/schemas/Discount'
-    Discount:
+            $ref: '#/components/schemas/Delivery'
+    DeliveryListWrapper:
+      type: object
+      required:
+      - DeliveryList
+      properties:
+        DeliveryList:
+          $ref: '#/components/schemas/DeliveryList'
+    EventType:
+      description: An event type a webhook can subscribe to.
+      type: object
+      required:
+      - _media-type
+      - identifier
+      - label
+      - group
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.EventType+json
+        identifier:
+          type: string
+          description: Identifier used in the webhook `eventTypes` attribute.
+        label:
+          type: string
+        group:
+          type: string
+    EventTypeGroup:
+      type: object
+      required:
+      - _media-type
+      - _group
+      - EventType
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.EventTypeGroup+json
+        _group:
+          type: string
+          description: Name of the group.
+        EventType:
+          type: array
+          items:
+            $ref: '#/components/schemas/EventType'
+    EventTypeList:
+      type: object
+      required:
+      - _media-type
+      - EventTypeGroup
+      properties:
+        _media-type:
+          type: string
+          enum:
+          - application/vnd.ibexa.api.EventTypeList+json
+        EventTypeGroup:
+          type: array
+          items:
+            $ref: '#/components/schemas/EventTypeGroup'
+    EventTypeListWrapper:
+      type: object
+      required:
+      - EventTypeList
+      properties:
+        EventTypeList:
+          $ref: '#/components/schemas/EventTypeList'
+    WebhookPayload:
+      title: Ibexa webhook delivery envelope
+      description: The JSON body of every webhook delivery HTTP POST request. See
+        docs/payload.md for the human-readable contract.
       type: object
       required:
       - id
-      - identifier
-      - name
-      - type
-      - priority
-      - isEnabled
-      - createdAt
-      - updatedAt
-      - startDate
-      - DiscountRule
-      - DiscountExpressionAware
-      - DiscountConditions
-      - DiscountTranslations
+      - event
+      - occurredAt
+      - actor
+      - identifiers
+      - links
+      additionalProperties: false
       properties:
-        _media-type:
-          type: string
-          enum:
-          - application/vnd.ibexa.api.Discount+json
         id:
-          type: integer
-        identifier:
           type: string
-        name:
+          description: Delivery UUID (RFC 4122).
+        event:
           type: string
-        type:
-          type: string
-        label:
-          type: string
-        labelDescription:
-          type: string
-        priority:
-          type: integer
-        isEnabled:
-          type: boolean
-        createdAt:
+          description: Event type identifier, e.g. 'content.published'.
+        occurredAt:
           type: string
           format: date-time
-        updatedAt:
-          type: string
-          format: date-time
-        startDate:
-          type: string
-          format: date-time
-        endDate:
-          type: string
-          format: date-time
-        DiscountRule:
-          $ref: '#/components/schemas/DiscountRule'
-        DiscountExpressionAware:
-          $ref: '#/components/schemas/DiscountExpressionAware'
-        DiscountConditions:
-          type: array
-          items:
-            $ref: '#/components/schemas/DiscountCondition'
-        DiscountTranslations:
-          type: array
-          items:
-            $ref: '#/components/schemas/DiscountTranslation'
-    DiscountRule:
-      type: object
-      required:
-      - _media-type
-      - type
-      - expressionValues
-      properties:
-        _media-type:
-          type: string
-        type:
-          type: string
-        expressionValues:
-          type: object
-          additionalProperties: true
-    DiscountExpressionAware:
-      type: object
-      required:
-      - _media-type
-      - expressionValues
-      properties:
-        _media-type:
-          type: string
-          enum:
-          - application/vnd.ibexa.api.DiscountExpressionAware+json
-        expressionValues:
-          type: object
-          additionalProperties: true
-    DiscountCondition:
-      type: object
-      required:
-      - _media-type
-      - identifier
-      - expressionValues
-      properties:
-        _media-type:
-          type: string
-        identifier:
-          type: string
-        expressionValues:
-          type: object
-          additionalProperties: true
-    DiscountTranslation:
-      type: object
-      required:
-      - _media-type
-      - languageCode
-      - name
-      properties:
-        _media-type:
-          type: string
-          enum:
-          - application/vnd.ibexa.api.DiscountTranslation+json
-        languageCode:
-          $ref: '#/components/schemas/Language'
-        name:
-          type: string
-        description:
-          type: object
-        label:
-          type: string
-        labelDescription:
-          type: string
-    DiscountCreate:
-      type: object
-      required:
-      - identifier
-      - type
-      - priority
-      - isEnabled
-      - userId
-      - rule
-      - translations
-      properties:
-        identifier:
-          type: string
-          minLength: 1
-        type:
-          type: string
-          enum:
-          - cart
-          - catalog
-        priority:
-          type: integer
-          minimum: 1
-          maximum: 10
-        isEnabled:
-          type: boolean
-        userId:
-          type: integer
-        rule:
+          description: ISO-8601 / RFC 3339 timestamp of the originating repository
+            event.
+        actor:
           type: object
           required:
+          - id
           - type
-          - amount
+          additionalProperties: false
           properties:
+            id:
+              type:
+              - integer
+              - "null"
+              description: Repository user ID, or null for system-triggered events.
             type:
               type: string
               enum:
-              - fixed_amount
-              - percentage
-            amount:
-              type: string
-        conditions:
-          type: array
-          items:
-            type: object
-            required:
-            - class
-            - parameters
-            properties:
-              class:
-                type: string
-                description: The fully qualified class name, must implement \Ibexa\Contracts\Discounts\Value\DiscountConditionInterface
-              parameters:
-                type: array
-                description: A list of arguments for the given class constructor
-                items: []
-        startDate:
-          type: string
-          format: date-time
-        endDate:
-          type: string
-          format: date-time
-        createdAt:
-          type: string
-          format: date-time
-        updatedAt:
-          type: string
-          format: date-time
-        translations:
-          type: array
-          minItems: 1
-          items:
-            type: object
-            required:
-            - languageCode
-            - name
-            properties:
-              languageCode:
-                type: string
-              name:
-                type: string
-              description:
-                type: string
-              label:
-                type: string
-              labelDescription:
-                type: string
-        context:
+              - user
+              - system
+              description: '''user'' when id is set, ''system'' when id is null.'
+        identifiers:
           type: object
-          additionalProperties: true
-    DiscountUpdate:
-      type: object
-      required:
-      - identifier
-      properties:
-        identifier:
-          type: string
-          minLength: 1
-        priority:
-          type: integer
-          minimum: 1
-          maximum: 10
-        isEnabled:
-          type: boolean
-        userId:
-          type: integer
-        lastContributorId:
-          type: integer
-        rule:
-          type: object
-          required:
-          - type
-          - amount
+          description: Event-specific identifiers. The keys depend on the event type;
+            custom extractors can add further keys of the same value types. Always
+            a JSON object, `{}` when the event carries no identifiers.
           properties:
+            contentId:
+              type: integer
+            versionNo:
+              type: integer
+            locationId:
+              type: integer
+            languageCode:
+              type: string
+            languageCodes:
+              type: array
+              items:
+                type: string
+            objectStateId:
+              type: integer
+            objectStateIdentifier:
+              type: string
+            objectStateGroupId:
+              type: integer
+            objectStateGroupIdentifier:
+              type: string
+            swappedLocationId:
+              type: integer
+            swappedContentId:
+              type: integer
+          additionalProperties:
             type:
+            - integer
+            - string
+            - array
+            items:
               type: string
-              enum:
-              - fixed_amount
-              - percentage
-            amount:
-              type: string
-        conditions:
-          type: array
-          items:
-            type: object
-            required:
-            - class
-            - parameters
-            properties:
-              class:
-                type: string
-                description: The fully qualified class name, must implement \Ibexa\Contracts\Discounts\Value\DiscountConditionInterface
-              parameters:
-                type: array
-                description: A list of arguments for the given class constructor
-                items: []
-        startDate:
-          type: string
-          format: date-time
-        endDate:
-          type: string
-          format: date-time
-        createdAt:
-          type: string
-          format: date-time
-        updatedAt:
-          type: string
-          format: date-time
-        translations:
-          type: array
-          minItems: 1
-          items:
-            type: object
-            required:
-            - languageCode
-            - name
-            properties:
-              languageCode:
-                type: string
-              name:
-                type: string
-              description:
-                type: string
-              label:
-                type: string
-              labelDescription:
-                type: string
-        context:
+        links:
           type: object
-          additionalProperties: true
+          description: Best-effort REST API URIs generated from the identifiers. Always
+            a JSON object, `{}` when no recognized identifiers are present.
+          properties:
+            content:
+              type: string
+            location:
+              type: string
+          additionalProperties:
+            type: string
     ActionType:
       type: object
       required:
@@ -47599,32 +48016,6 @@ components:
       - _media-type
       - _href
       additionalProperties: false
-    DiscountCode:
-      type: object
-      required:
-      - code
-      properties:
-        id:
-          type: integer
-        code:
-          type: string
-        created_at:
-          type: object
-          properties:
-            date:
-              type: string
-              format: date-time
-            timezone_type:
-              type: integer
-            timezone:
-              type: string
-    DiscountCodeWrapper:
-      type: object
-      required:
-      - DiscountCode
-      properties:
-        DiscountCode:
-          $ref: '#/components/schemas/DiscountCode'
     ShoppingList:
       allOf:
       - $ref: '#/components/schemas/BaseObject'
@@ -47861,8 +48252,10 @@ tags:
   description: Resource 'Bookmark' operations.
 - name: User Token
   description: Resource 'User Token' operations.
-- name: Calendar
-  description: Resource 'Calendar' operations.
+- name: Activity Log
+  description: Resource 'Activity Log' operations.
+- name: Taxonomy
+  description: Resource 'Taxonomy' operations.
 - name: Product Attribute
   description: Resource 'Product Attribute' operations.
 - name: Product Attribute Type
@@ -47885,28 +48278,28 @@ tags:
   description: Resource 'Product Region' operations.
 - name: Product Vat
   description: Resource 'Product Vat' operations.
-- name: Taxonomy
-  description: Resource 'Taxonomy' operations.
+- name: Cart
+  description: Resource 'Cart' operations.
+- name: Shopping List
+  description: Resource 'Shopping List' operations.
+- name: Discounts
+  description: Resource 'Discounts' operations.
+- name: Orders
+  description: Resource 'Orders' operations.
+- name: Shipping
+  description: Resource 'Shipping' operations.
+- name: Payments
+  description: Resource 'Payments' operations.
+- name: Calendar
+  description: Resource 'Calendar' operations.
 - name: Page
   description: Resource 'Page' operations.
 - name: Segmentation
   description: Resource 'Segmentation' operations.
 - name: Corporate Account
   description: Resource 'Corporate Account' operations.
-- name: Activity Log
-  description: Resource 'Activity Log' operations.
-- name: Cart
-  description: Resource 'Cart' operations.
-- name: Shopping List
-  description: Resource 'Shopping List' operations.
-- name: Orders
-  description: Resource 'Orders' operations.
-- name: Payments
-  description: Resource 'Payments' operations.
-- name: Shipping
-  description: Resource 'Shipping' operations.
-- name: Discounts
-  description: Resource 'Discounts' operations.
+- name: Webhooks
+  description: Resource 'Webhooks' operations.
 - name: Connector AI
   description: Resource 'Connector AI' operations.
 - name: Collaboration Sessions
