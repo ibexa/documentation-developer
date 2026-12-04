@@ -61,7 +61,9 @@ ibexa_cdp:
 - `membership.timeout` - timeout in seconds for Membership API requests (default: `5`)
 - `management_api.api_key` - a key used to authenticate with [[= product_name_cdp =]] when fetching metadata for the audiences list. In [[= product_name_cdp =]], this key is named `cdp-management-api` and must be obtained directly from [[= product_name_cdp =]].
 - `management_api.timeout` - timeout in seconds for Management API requests (default: `10`, minimum: `1`)
-- `ibexa_cdp.segment_metadata_sync.schedule` - a list of schedules defining when the synchronization command should run automatically. Check [synchronization schedule](#synchronization-schedule) for more details.
+- `ibexa_cdp.segment_metadata_sync.schedule` - a list of schedules defining when the synchronization command should run automatically. Check [synchronization schedule](raptor_cdp_synchronization_schedule.md) for more details.
+    - `interval` - sets the frequency of the command invoke, for example, `'*/30 * * * *'` means "every 30 minutes", `'0 */12 * * *'` means "every 12th hour". It uses a standard `crontab` format, see [examples](https://crontab.guru/examples.html).
+    - `options`- allows you to add arguments that have to be passed to the command.
 
 ## Account number
 
@@ -93,23 +95,6 @@ Depending on which base URL options are configured, requests for the Management 
     - The Membership API points to `membership.base_url` (the legacy key takes precedence).
     - The Management API points to `api_base_url`.
     - A deprecation warning is displayed.
-
-## Synchronization schedule
-
-The `ibexa_cdp.segment_metadata_sync.schedule` parameter lets you define a list of cron expressions specifying when the segment metadata synchronization command should run automatically.
-It follows the exact same configuration format and behavior as used for [data export](raptor_cdp_data_export_schedule.md).
-
-By default, tt's empty (no schedule is defined).
-Without adding at least one cron expression to this list, metadata synchronization doesn't run automatically and must be triggered manually through the CLI command.
-The scheduled tasks are processed by the `ibexa:cron:run` command, which must be configured as a recurring cron job on your server (just like for data export).
-
-Under the `schedule` setting you can find `interval` and `options` elements:
-
-- `interval` - sets the frequency of the command invoke, for example, `'*/30 * * * *'` means "every 30 minutes", `'0 */12 * * *'` means "every 12th hour".
-It uses a standard `crontab` format, see [examples](https://crontab.guru/examples.html).
-- `options`- allows you to add arguments that have to be passed to the command.
-
-For more information about `ibexa:cron:run` command, check the [Schedule tasks](install_cohesivo.md#schedule-tasks) documentation.
 
 ## Segment group
 

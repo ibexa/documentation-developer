@@ -79,6 +79,13 @@ Regarding data export, currently, only Stream File transport is supported and ca
 
 For more information, see [CDP data export](raptor_cdp_data_export.md).
 
+### Segment metadata synchronization
+
+You can automatically synchronize segment metadata, such as tags, descriptions, and audience sizes, from [[= product_name_cdp =]].
+The synchronization updates existing segments and doesn't create or remove segments.
+
+For more information, see [Synchronizing segment metadata](raptor_cdp_activation/raptor_cdp_synchronization_schedule.md).
+
 ### Data customization
 
 ​You can customize content and product data exported to [[= product_name_cdp =]] and control what field type information you want to export.

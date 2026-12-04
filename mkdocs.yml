@@ -539,6 +539,7 @@ nav:
             - Activate Raptor CDP: raptor_cdp/raptor_cdp_activation/raptor_cdp_activation.md
             - Configure Raptor CDP: raptor_cdp/raptor_cdp_activation/raptor_cdp_configuration.md
             - Export Raptor CDP data: raptor_cdp/raptor_cdp_activation/raptor_cdp_data_export.md
+            - Synchronize Raptor CDP segment metadata: raptor_cdp/raptor_cdp_activation/raptor_cdp_synchronization_schedule.md
             - Track with Raptor CDP: raptor_cdp/raptor_cdp_activation/raptor_cdp_add_tracking.md
         - Schedule Raptor CDP data export: raptor_cdp/raptor_cdp_data_export_schedule.md
         - Customize Raptor CDP data: raptor_cdp/raptor_cdp_data_customization.md
