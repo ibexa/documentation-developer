@@ -1,6 +1,7 @@
 ---
 description: The Raptor CDP product guide describes all the possibilities that the Customer Data Platform offers to help you build great customer experiences.
 edition: experience
+month_change: true
 ---
 
 # [[= product_name_cdp =]] product guide
@@ -59,6 +60,13 @@ When you create a segment group, you need to provide its name and identifier.
 Be careful while doing so, as after you create the segment group in the back office and connect it to [[= product_name_cdp =]], you cannot change it in any way, including edit its name.
 
 Remember to add a segment group identifier to the configuration, under the `segment_group_identifier` field.
+
+### Segment metadata synchronization
+
+You can automatically synchronize segment metadata, such as tags, descriptions, and audience sizes, from [[= product_name_cdp =]].
+The synchronization updates existing segments and doesn't create or remove segments.
+
+For more information, see [Synchronizing segment metadata](raptor_cdp_activation/raptor_cdp_synchronization_schedule.md).
 
 ## Capabilities
 

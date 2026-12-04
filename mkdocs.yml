@@ -129,7 +129,6 @@ nav:
             - Roles: administration/admin_panel/roles_admin_panel.md
             - URL Management: administration/admin_panel/url_management_admin_panel.md
             - Languages: administration/admin_panel/languages_admin_panel.md
-            - Segments: administration/admin_panel/segments_admin_panel.md
             - Corporate: administration/admin_panel/corporate_admin_panel.md
             - Workflow: administration/admin_panel/workflow_admin_panel.md
             - System Information: administration/admin_panel/system_information_admin_panel.md
@@ -514,27 +513,35 @@ nav:
         - User grouping:
           - Customer groups: users/customer_groups.md
           - Segment API: users/segment_api.md
-    - Recommendations:
-        - Raptor integration: recommendations/raptor_integration/raptor_connector.md
-        - Raptor integration guide: recommendations/raptor_integration/raptor_connector_guide.md
-        - Install and configure Raptor: recommendations/raptor_integration/connector_installation_configuration.md
-        - Track with Raptor:
-            - Tracking functions: recommendations/raptor_integration/tracking_functions.md
-            - Hybrid tracking: recommendations/raptor_integration/hybrid_tracking.md
-            - Tracking with PHP API: recommendations/raptor_integration/tracking_php_api.md
-        - Recommendation blocks: recommendations/raptor_integration/recommendation_blocks.md
-        - Render recommendations: recommendations/raptor_integration/custom_recommendation_rendering.md
-    - Customer Data Platform:
-        - Raptor CDP integration: raptor_cdp/raptor_cdp.md
-        - Raptor CDP guide: raptor_cdp/raptor_cdp_guide.md
-        - Install Raptor CDP: raptor_cdp/raptor_cdp_installation.md
-        - Activate Raptor CDP:
-            - Activate Raptor CDP: raptor_cdp/raptor_cdp_activation/raptor_cdp_activation.md
-            - Configure Raptor CDP: raptor_cdp/raptor_cdp_activation/raptor_cdp_configuration.md
-            - Export Raptor CDP data: raptor_cdp/raptor_cdp_activation/raptor_cdp_data_export.md
-            - Track with Raptor CDP: raptor_cdp/raptor_cdp_activation/raptor_cdp_add_tracking.md
-        - Schedule Raptor CDP data export: raptor_cdp/raptor_cdp_data_export_schedule.md
-        - Customize Raptor CDP data: raptor_cdp/raptor_cdp_data_customization.md
+    - Personalization:
+        - Personalization: personalization/personalization.md
+        - Audiences:
+            - Audiences: personalization/audiences/audiences.md
+            - Audience targeting block: personalization/audiences/audience_targeting_block.md
+        - Recommendations:
+            - Recommendations: personalization/recommendations/recommendations.md
+            - Recommendation blocks: personalization/recommendations/recommendation_blocks.md
+            - Custom recommendation rendering: personalization/recommendations/custom_recommendation_rendering.md
+        - Raptor CDP:
+            - Raptor CDP: personalization/raptor_cdp/raptor_cdp.md
+            - Raptor CDP guide: personalization/raptor_cdp/raptor_cdp_guide.md
+            - Install Raptor CDP: personalization/raptor_cdp/raptor_cdp_installation.md
+            - Activate Raptor CDP: 
+                - Activate Raptor CDP: personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_activation.md
+                - Configure Raptor CDP: personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_configuration.md
+                - Export Raptor CDP data: personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_data_export.md
+                - Synchronize Raptor CDP segment metadata: personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_synchronization_schedule.md
+                - Track with Raptor CDP: personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_add_tracking.md
+            - Schedule Raptor CDP data export: personalization/raptor_cdp/raptor_cdp_data_export_schedule.md
+            - Customize Raptor CDP data: personalization/raptor_cdp/raptor_cdp_data_customization.md
+        - Raptor integration:
+            - Raptor connector: personalization/raptor_integration/raptor_connector.md
+            - Raptor integration guide: personalization/raptor_integration/raptor_connector_guide.md
+            - Install and configure Raptor: personalization/raptor_integration/connector_installation_configuration.md
+            - Tracking with Raptor:
+                - Tracking functions: personalization/raptor_integration/tracking_functions.md
+                - Hybrid tracking: personalization/raptor_integration/hybrid_tracking.md
+                - Tracking with PHP API: personalization/raptor_integration/tracking_php_api.md
     - Search:
         - Search: search/search.md
         - Search engines: 
