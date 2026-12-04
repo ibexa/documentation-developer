@@ -28,17 +28,14 @@ An audience group selected for one variant cannot be selected for another, so it
 To configure an Audience targeting block:
 
 1. In the **Properties** tab, under **Content matching priority rules**, click **Select content**, choose the content item or items, and confirm your selection. The selected content is listed with its name, type, and size. Hover over its name to see a preview.
-2. Click **Select audience** next to the content. The selection window lists audience groups under **Results**, with the number of audiences in each group.
-
-[Select audience](select_audience.png)
-
-3. Select one or more groups or individual audiences. The selection banner shows the selected groups or audiences. If more than one is selected, click the arrow next to the number to expand the list. Use **X** next to an item to remove it, or **Clear all** to clear the selection.
-4. Click **Add** to confirm.
-5. To add more variants, click **Add** and repeat the previous steps.
-6. Optionally, under **Fallback content**, click **Select content** to choose content for visitors who don't match a variant. Fallback content is then visible to all other audiences.
-7. Click **Save and close**.
-
-[Audience targeting block - selecting content and audience](audience_targeting_block.png)
+1. Click **Select audience** next to the content. The selection window lists audience groups under **Results**, with the number of audiences in each group.
+   ![Select audience](select_audience.png)
+1. Select one or more groups or individual audiences. The selection banner shows the selected groups or audiences. If more than one is selected, click the arrow next to the number to expand the list. Use **X** next to an item to remove it, or **Clear all** to clear the selection.
+1. Click **Add** to confirm.
+1. To add more variants, click **Add** and repeat the previous steps.
+1. Optionally, under **Fallback content**, click **Select content** to choose content for visitors who don't match a variant. Fallback content is then visible to all other audiences.
+1. Click **Save and close**.
+   ![Audience targeting block - selecting content and audience](audience_targeting_block.png)
 
 ## Permissions
 
