@@ -2191,6 +2191,11 @@ Search.appendIndex(
             "summary": "Slices\u0020collection\u0020of\u0020events.",
             "url": "classes/Ibexa-Contracts-Calendar-EventCollection.html#method_slice"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventCollection\u003A\u003AsortByEventOrder\u0028\u0029",
+            "name": "sortByEventOrder",
+            "summary": "Returns\u0020collection\u0020of\u0020events\u0020sorted\u0020as\u0020defined\u0020by\u0020\u007B\u0040see\u0020EventOrder\u007D,\u0020keeping\u0020the\u0020order\u0020of\u0020equal\u0020events.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventCollection.html#method_sortByEventOrder"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventCollection\u003A\u003AgetIterator\u0028\u0029",
             "name": "getIterator",
             "summary": "",
@@ -2296,6 +2301,26 @@ Search.appendIndex(
             "summary": "Creates\u0020empty\u0020event\u0020list.",
             "url": "classes/Ibexa-Contracts-Calendar-EventList.html#method_createEmpty"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventOrder",
+            "name": "EventOrder",
+            "summary": "Orders\u0020events\u0020by\u0020second,\u0020then\u0020by\u0020type\u0020identifier\u003B\u0020events\u0020of\u0020the\u0020same\u0020second\u0020and\u0020type\u0020keep\u0020their\u0020source\u0027s\u0020order.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventOrder.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventOrder\u003A\u003Acompare\u0028\u0029",
+            "name": "compare",
+            "summary": "Returns\u00200\u0020for\u0020events\u0020of\u0020the\u0020same\u0020second\u0020and\u0020type,\u0020as\u0020their\u0020event\u0020source\u0020defines\u0020their\u0020order.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventOrder.html#method_compare"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventOrder\u003A\u003AcompareWithCursor\u0028\u0029",
+            "name": "compareWithCursor",
+            "summary": "Compares\u0020an\u0020event\u0020with\u0020the\u0020event\u0020pointed\u0020by\u0020the\u0020cursor,\u0020like\u0020\u007B\u0040see\u0020compare\u0028\u0029\u007D.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventOrder.html#method_compareWithCursor"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventOrder\u003A\u003AcompareEventTypes\u0028\u0029",
+            "name": "compareEventTypes",
+            "summary": "Returns\u0020a\u0020negative\u0020number\u0020if\u0020events\u0020of\u0020type\u0020\u0024a\u0020come\u0020before\u0020events\u0020of\u0020type\u0020\u0024b\u0020scheduled\u0020at\u0020the\u0020same\u0020second.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventOrder.html#method_compareEventTypes"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventQuery",
             "name": "EventQuery",
             "summary": "Defines\u0020parameters\u0020used\u0020to\u0020fetch\u0020events.",
@@ -2386,9 +2411,34 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-Calendar-EventQueryBuilder.html#method_fromQuery"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventSource\\CursorDateRange",
+            "name": "CursorDateRange",
+            "summary": "Date\u0020range\u0020of\u0020events\u0020after\u0020the\u0020query\u0020cursor,\u0020for\u0020event\u0020sources\u0020ordering\u0020events\u0020of\u0020the\u0020same\u0020second\u0020by\u0020integer\u0020id.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventSource-CursorDateRange.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventSource\\CursorDateRange\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Calendar-EventSource-CursorDateRange.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventSource\\CursorDateRange\u003A\u003AgetDateRange\u0028\u0029",
+            "name": "getDateRange",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Calendar-EventSource-CursorDateRange.html#method_getDateRange"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventSource\\CursorDateRange\u003A\u003AgetSinceId\u0028\u0029",
+            "name": "getSinceId",
+            "summary": "Returns\u0020the\u0020id\u0020after\u0020which\u0020events\u0020scheduled\u0020at\u0020the\u0020start\u0020of\u0020the\u0020date\u0020range\u0020are\u0020taken\u0020into\u0020account,\u0020or\u0020null.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventSource-CursorDateRange.html#method_getSinceId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventSource\\CursorDateRange\u003A\u003AfromQuery\u0028\u0029",
+            "name": "fromQuery",
+            "summary": "Returns\u0020the\u0020date\u0020range\u0020of\u0020events\u0020of\u0020the\u0020given\u0020type\u0020which\u0020come\u0020after\u0020the\u0020query\u0020cursor.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventSource-CursorDateRange.html#method_fromQuery"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventSource\\EventSourceInterface",
             "name": "EventSourceInterface",
-            "summary": "",
+            "summary": "Events\u0020of\u0020a\u0020given\u0020type\u0020have\u0020to\u0020be\u0020provided\u0020by\u0020a\u0020single\u0020event\u0020source,\u0020ordered\u0020as\u0020defined\u0020by\u0020\u007B\u0040see\u0020EventOrder\u007D.",
             "url": "classes/Ibexa-Contracts-Calendar-EventSource-EventSourceInterface.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventSource\\EventSourceInterface\u003A\u003AloadEvents\u0028\u0029",
@@ -44276,6 +44326,31 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-Mcp-Attribute-McpTool.html#property_outputSchema"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Language\\LanguageLoader",
+            "name": "LanguageLoader",
+            "summary": "Loads\u0020the\u0020languages\u0020given\u0020to\u0020MCP\u0020tools\u0020by\u0020code,\u0020failing\u0020with\u0020one\u0020message\u0020for\u0020every\u0020tool.",
+            "url": "classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Language\\LanguageLoader\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Language\\LanguageLoader\u003A\u003Aload\u0028\u0029",
+            "name": "load",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method_load"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Language\\LanguageLoader\u003A\u003AloadEnabled\u0028\u0029",
+            "name": "loadEnabled",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method_loadEnabled"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Language\\LanguageLoader\u003A\u003AgetDefaultLanguageCode\u0028\u0029",
+            "name": "getDefaultLanguageCode",
+            "summary": "Code\u0020of\u0020the\u0020default\u0020language\u0020of\u0020the\u0020current\u0020SiteAccess,\u0020the\u0020first\u0020of\u0020its\u0020configured\u0020languages.",
+            "url": "classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method_getDefaultLanguageCode"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Mcp\\McpCapabilityInterface",
             "name": "McpCapabilityInterface",
             "summary": "Marker\u0020interface\u0020for\u0020classes\u0020containing\u0020MCP\u0020capabilities\u0020\u0028tools,\u0020prompts,\u0020resources\u0029.",
@@ -48958,7 +49033,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\CatalogServiceDecorator\u003A\u003AfindCatalogs\u0028\u0029",
             "name": "findCatalogs",
-            "summary": "",
+            "summary": "Catalogs\u0020are\u0020sorted\u0020by\u0020the\u0020query\u0027s\u0020sort\u0020clauses,\u0020by\u0020ID\u0020ascending\u0020when\u0020the\u0020query\u0020has\u0020none.",
             "url": "classes/Ibexa-Contracts-ProductCatalog-CatalogServiceDecorator.html#method_findCatalogs"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\CatalogServiceDecorator\u003A\u003AgetCatalogByIdentifier\u0028\u0029",
@@ -49008,7 +49083,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\CatalogServiceInterface\u003A\u003AfindCatalogs\u0028\u0029",
             "name": "findCatalogs",
-            "summary": "",
+            "summary": "Catalogs\u0020are\u0020sorted\u0020by\u0020the\u0020query\u0027s\u0020sort\u0020clauses,\u0020by\u0020ID\u0020ascending\u0020when\u0020the\u0020query\u0020has\u0020none.",
             "url": "classes/Ibexa-Contracts-ProductCatalog-CatalogServiceInterface.html#method_findCatalogs"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\CatalogServiceInterface\u003A\u003AgetCatalogByIdentifier\u0028\u0029",
@@ -54231,6 +54306,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Catalog-Query-Criterion-CatalogStatus.html#method___construct"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Catalog\\Query\\SortClause\\CatalogId",
+            "name": "CatalogId",
+            "summary": "Sorts\u0020catalogs\u0020by\u0020their\u0020ID.\u0020Catalog\u0020queries\u0020without\u0020sort\u0020clauses\u0020are\u0020sorted\u0020by\u0020ID\u0020ascending.",
+            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Catalog-Query-SortClause-CatalogId.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Catalog\\Query\\SortClause",
             "name": "SortClause",
             "summary": "This\u0020class\u0020is\u0020the\u0020base\u0020for\u0020SortClause\u0020classes,\u0020used\u0020to\u0020set\u0020sorting\u0020of\u0020catalog\u0020queries.",
@@ -57723,7 +57803,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Scheduler\\Repository\\DateBasedEntriesListInterface\u003A\u003AgetScheduledEntriesInDateRange\u0028\u0029",
             "name": "getScheduledEntriesInDateRange",
-            "summary": "",
+            "summary": "Return\u0020scheduled\u0020entries\u0020for\u0020given\u0020date\u0020range,\u0020skipping\u0020the\u0020ones\u0020scheduled\u0020at\u0020\u0024start\u0020up\u0020to\u0020the\u0020given\u0020\u0024sinceId.",
             "url": "classes/Ibexa-Contracts-Scheduler-Repository-DateBasedEntriesListInterface.html#method_getScheduledEntriesInDateRange"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Scheduler\\Repository\\DateBasedEntriesListInterface\u003A\u003AcountScheduledEntries\u0028\u0029",
@@ -57738,7 +57818,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Scheduler\\Repository\\DateBasedEntriesListInterface\u003A\u003AcountScheduledEntriesInDateRange\u0028\u0029",
             "name": "countScheduledEntriesInDateRange",
-            "summary": "",
+            "summary": "Return\u0020number\u0020of\u0020scheduled\u0020entries\u0020for\u0020given\u0020date\u0020range,\u0020skipping\u0020the\u0020ones\u0020at\u0020\u0024start\u0020up\u0020to\u0020the\u0020given\u0020\u0024sinceId.",
             "url": "classes/Ibexa-Contracts-Scheduler-Repository-DateBasedEntriesListInterface.html#method_countScheduledEntriesInDateRange"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Scheduler\\Repository\\DateBasedHideServiceInterface",
@@ -64381,6 +64461,16 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-LanguageNormalizerNotFoundException.html#method___construct"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\NothingToTranslateException",
+            "name": "NothingToTranslateException",
+            "summary": "Thrown\u0020when\u0020the\u0020source\u0020content\u0020has\u0020no\u0020field\u0020that\u0020can\u0020be\u0020translated,\u0020so\u0020nothing\u0020is\u0020sent\u0020to\u0020the\u0020provider.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-NothingToTranslateException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\NothingToTranslateException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-NothingToTranslateException.html#method___construct"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\SourceLanguageTranslationMissingException",
             "name": "SourceLanguageTranslationMissingException",
             "summary": "",
@@ -64628,7 +64718,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\FieldValueTransformerInterface\u003A\u003Aencode\u0028\u0029",
             "name": "encode",
-            "summary": "",
+            "summary": "An\u0020empty\u0020encoded\u0020value\u0020means\u0020the\u0020field\u0020has\u0020nothing\u0020to\u0020translate\u003A\u0020it\u0020is\u0020not\u0020sent\u0020to\u0020the\u0020provider\nand\u0020the\u0020translation\u0020keeps\u0020the\u0020source\u0020value.",
             "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-FieldValueTransformerInterface.html#method_encode"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\FieldValueTransformerInterface\u003A\u003Adecode\u0028\u0029",
@@ -68881,6 +68971,11 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-mcp-attribute.html"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Language",
+            "name": "Language",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-mcp-language.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Mcp",
             "name": "Mcp",
             "summary": "",
@@ -69525,6 +69620,11 @@ Search.appendIndex(
             "name": "Criterion",
             "summary": "",
             "url": "namespaces/ibexa-contracts-productcatalog-values-catalog-query-criterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Catalog\\Query\\SortClause",
+            "name": "SortClause",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-productcatalog-values-catalog-query-sortclause.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Catalog\\Query",
             "name": "Query",
