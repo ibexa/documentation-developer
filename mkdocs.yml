@@ -520,9 +520,9 @@ nav:
             - Audiences: personalization/audiences/audiences.md
             - Audience targeting block: personalization/audiences/audience_targeting_block.md
         - Recommendations:
-            - Recommendations: recommendations/recommendations.md
-            - Recommendation blocks: recommendations/recommendation_blocks.md
-            - Custom recommendation rendering: recommendations/custom_recommendation_rendering.md
+            - Recommendations: personalization/recommendations/recommendations.md
+            - Recommendation blocks: personalization/recommendations/recommendation_blocks.md
+            - Custom recommendation rendering: personalization/recommendations/custom_recommendation_rendering.md
         - Raptor CDP:
             - Raptor CDP: personalization/raptor_cdp/raptor_cdp.md
             - Raptor CDP guide: personalization/raptor_cdp/raptor_cdp_guide.md
@@ -536,10 +536,10 @@ nav:
             - Schedule Raptor CDP data export: personalization/raptor_cdp/raptor_cdp_data_export_schedule.md
             - Customize Raptor CDP data: personalization/raptor_cdp/raptor_cdp_data_customization.md
         - Raptor connector:
-            - Raptor integration: personalization/raptor_connector/raptor_connector.md
+            - Raptor connector: personalization/raptor_connector/raptor_connector.md
             - Raptor integration guide: personalization/raptor_connector/raptor_connector_guide.md
             - Install and configure Raptor: personalization/raptor_connector/connector_installation_configuration.md
-            - Track with Raptor:
+            - Tracking with Raptor:
                 - Tracking functions: personalization/raptor_connector/tracking_functions.md
                 - Hybrid tracking: personalization/raptor_connector/hybrid_tracking.md
                 - Tracking with PHP API: personalization/raptor_connector/tracking_php_api.md
