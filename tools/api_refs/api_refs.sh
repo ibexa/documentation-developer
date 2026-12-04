@@ -75,7 +75,7 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
       cp $AUTH_JSON ./;
     fi;
     $COMPOSER_BINARY config repositories.ibexa composer https://updates.ibexa.co;
-    #$COMPOSER_BINARY config extra.symfony.endpoint "https://api.github.com/repos/ibexa/recipes-dev/contents/index.json?ref=flex/main";
+    $COMPOSER_BINARY config extra.symfony.endpoint "https://api.github.com/repos/ibexa/recipes-dev/contents/index.json?ref=flex/main";
     $COMPOSER_BINARY require ibexa/$DXP_EDITION:$DXP_VERSION --no-interaction --update-with-all-dependencies --no-install --ignore-platform-reqs --no-scripts;
   elif [[ "$DXP_VERSION" == *"-rc"* ]]; then
     COMPOSER_AUTH="$(tr -d '\n' < $AUTH_JSON)" $COMPOSER_BINARY create-project ibexa/website-skeleton:$DXP_VERSION . --no-interaction --ignore-platform-reqs --no-scripts --stability=rc;
@@ -229,7 +229,7 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
 fi;
 
 echo 'Dump REST OpenAPI schema… ';
-#grep -q 'ApiPlatformBundle' config/bundles.php || perl -pi -e 's/^return \[$/return [\n    ApiPlatform\\Symfony\\Bundle\\ApiPlatformBundle::class => [\x27all\x27 => true],/' config/bundles.php
+grep -q 'ApiPlatformBundle' config/bundles.php || perl -pi -e 's/^return \[$/return [\n    ApiPlatform\\Symfony\\Bundle\\ApiPlatformBundle::class => [\x27all\x27 => true],/' config/bundles.php
 $PHP_BINARY bin/console ibexa:openapi --yaml \
   | sed "s@info:@info:\n  x-logo:\n    url: 'https://doc.ibexa.co/en/latest/images/ibexa-dxp-logo.png'@" \
 > openapi.yaml;
