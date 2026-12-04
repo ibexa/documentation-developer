@@ -15,7 +15,7 @@
     
 
     <script>
-        window.symfonyVersion = '7.4';
+        window.symfonyVersion = '8.1';
         window.addEventListener('keyup', (event) => {
             if (event.key === '/') {
                 event.stopImmediatePropagation();
@@ -227,8 +227,8 @@
 <div class="content-header">
             <div class="pills">
                     
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
-                        </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+            </div>
         <h1>
         EventSource
     </h1>
@@ -245,10 +245,17 @@
                     <li>
                 <span>
                     <img src="./images/arrow-right.svg" class="arrow" />
+                    <a href="classes/Ibexa-Contracts-Calendar-EventSource-CursorDateRange.html">
+                        CursorDateRange
+                    </a>
+                </span><p>Date range of events after the query cursor, for event sources ordering events of the same second by integer id.</p></li>
+                    <li>
+                <span>
+                    <img src="./images/arrow-right.svg" class="arrow" />
                     <a href="classes/Ibexa-Contracts-Calendar-EventSource-EventSourceInterface.html">
                         EventSourceInterface
                     </a>
-                </span></li>
+                </span><p>Events of a given type have to be provided by a single event source, ordered as defined by {@see EventOrder}.</p></li>
                     <li>
                 <span>
                     <img src="./images/arrow-right.svg" class="arrow" />

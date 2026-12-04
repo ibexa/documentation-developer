@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>QualifioServiceInterface | PHP API Reference (Cohesivo Documentation)</title>
+            <title>WebhookEventTypeRegistryInterface | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="" />
@@ -17,7 +17,7 @@
     
 
     <script>
-        window.symfonyVersion = '7.4';
+        window.symfonyVersion = '8.1';
         window.addEventListener('keyup', (event) => {
             if (event.key === '/') {
                 event.stopImmediatePropagation();
@@ -216,12 +216,16 @@
             &gt;
         </li>
             <li class="breadcrumb-item">
-            <a href="namespaces/ibexa-contracts-connectorqualifio.html">ConnectorQualifio</a>
+            <a href="namespaces/ibexa-contracts-webhooks.html">Webhooks</a>
+            &gt;
+        </li>
+            <li class="breadcrumb-item">
+            <a href="namespaces/ibexa-contracts-webhooks-event.html">Event</a>
             &gt;
         </li>
         <li class="breadcrumb-item breadcrumb-item-current">
         <span>
-            QualifioServiceInterface
+            WebhookEventTypeRegistryInterface
         </span>
     </li>
 </ul>
@@ -231,13 +235,13 @@
                     
                     
             </div>
-        <h1 id="QualifioServiceInterface">
-        QualifioServiceInterface            </h1>
-            <button class="content-header__copy-fqcn copy-to-clipboard" title="Ibexa\Contracts\ConnectorQualifio\QualifioServiceInterface" data-copy-value="Ibexa\Contracts\ConnectorQualifio\QualifioServiceInterface">Copy FQCN</button>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">QualifioServiceInterface.php</abbr>
+        <h1 id="WebhookEventTypeRegistryInterface">
+        WebhookEventTypeRegistryInterface            </h1>
+            <button class="content-header__copy-fqcn copy-to-clipboard" title="Ibexa\Contracts\Webhooks\Event\WebhookEventTypeRegistryInterface" data-copy-value="Ibexa\Contracts\Webhooks\Event\WebhookEventTypeRegistryInterface">Copy FQCN</button>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/webhooks/src/contracts/Event/WebhookEventTypeRegistryInterface.php">
+        <abbr title="vendor/ibexa/webhooks/src/contracts/Event/WebhookEventTypeRegistryInterface.php">WebhookEventTypeRegistryInterface.php</abbr>
                 :
-        <span title="at line 42">42</span>
+        <span title="at line 13">13</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
             <div class="content-header__subheader">Interface</div>
@@ -257,21 +261,22 @@
     
     
     <h2 id="methods">
-        Methods<a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#methods" title="Permanent link">¶</a>
+        Methods<a class="headerlink" href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#methods" title="Permanent link">¶</a>
 </h2>
 
             <div class="content-header">
-        <h3 id="method_buildCampaignUrl">
-                <img src="./images/public.svg" alt="public" title="public" />buildCampaignUrl()
-            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_buildCampaignUrl" title="Permanent link">¶</a>
+        <h3 id="method_allByGroup">
+                <img src="./images/public.svg" alt="public" title="public" />allByGroup()
+            <a class="headerlink" href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#method_allByGroup" title="Permanent link">¶</a>
     </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">QualifioServiceInterface.php</abbr>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/webhooks/src/contracts/Event/WebhookEventTypeRegistryInterface.php">
+        <abbr title="vendor/ibexa/webhooks/src/contracts/Event/WebhookEventTypeRegistryInterface.php">WebhookEventTypeRegistryInterface.php</abbr>
                 :
-        <span title="at line 62">62</span>
+        <span title="at line 39">39</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
+    <p>Returns all registered entries grouped by their group name.</p>
 
 <div class="highlight">
     <table class="highlighttable">
@@ -284,7 +289,7 @@
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">buildCampaignUrl</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$campaignId</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string|null</span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">allByGroup</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string, array&lt;int, <a href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventType.html"><abbr title="\Ibexa\Contracts\Webhooks\Event\WebhookEventType">WebhookEventType</abbr></a>&gt;&gt;</span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -293,49 +298,23 @@
 </div>
 <div class="phpdocumentor-label-line">
     </div>
-    <h4>Parameters</h4>
-    <table class="method-parameters">
-        <thead>
-            <tr>
-                <th scope="col">Name</th>
-                <th scope="col">Type</th>
-                <th scope="col">Default value</th>
-                <th scope="col">Description</th>
-            </tr>
-        </thead>
-        <tbody>
-                            <tr>
-                    <td>
-                        $campaignId
-                    </td>
-                    <td>
-                        int
-                    </td>
-                    <td class="empty">
-                                                    -
-                                            </td>
-                    <td class="empty">
-                                                    -
-                                            </td>
-                </tr>
-                    </tbody>
-    </table>
     <h4>Return values</h4>
-    <p class="phpdocumentor-signature__response_type">string|null</p>
+    <p class="phpdocumentor-signature__response_type">array&lt;string, array&lt;int, <a href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventType.html"><abbr title="\Ibexa\Contracts\Webhooks\Event\WebhookEventType">WebhookEventType</abbr></a>&gt;&gt;</p>
                         
     
                 <div class="content-header">
-        <h3 id="method_getQualifioCampaign">
-                <img src="./images/public.svg" alt="public" title="public" />getQualifioCampaign()
-            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getQualifioCampaign" title="Permanent link">¶</a>
+        <h3 id="method_getByEventClass">
+                <img src="./images/public.svg" alt="public" title="public" />getByEventClass()
+            <a class="headerlink" href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#method_getByEventClass" title="Permanent link">¶</a>
     </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">QualifioServiceInterface.php</abbr>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/webhooks/src/contracts/Event/WebhookEventTypeRegistryInterface.php">
+        <abbr title="vendor/ibexa/webhooks/src/contracts/Event/WebhookEventTypeRegistryInterface.php">WebhookEventTypeRegistryInterface.php</abbr>
                 :
-        <span title="at line 60">60</span>
+        <span title="at line 25">25</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
+    <p>Returns the WebhookEventType registered for the given event class FQCN.</p>
 
 <div class="highlight">
     <table class="highlighttable">
@@ -348,7 +327,7 @@
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getQualifioCampaign</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$campaignId</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|null</span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getByEventClass</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$eventClass</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventType.html"><abbr title="\Ibexa\Contracts\Webhooks\Event\WebhookEventType">WebhookEventType</abbr></a></span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -370,10 +349,10 @@
         <tbody>
                             <tr>
                     <td>
-                        $campaignId
+                        $eventClass
                     </td>
                     <td>
-                        int
+                        string
                     </td>
                     <td class="empty">
                                                     -
@@ -385,11 +364,11 @@
                     </tbody>
     </table>
     <h4>Return values</h4>
-    <p class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|null</p>
+    <p class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventType.html"><abbr title="\Ibexa\Contracts\Webhooks\Event\WebhookEventType">WebhookEventType</abbr></a></p>
                                                     
     <h5 class="phpdocumentor-tag-list__heading">
         Tags
-        <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getQualifioCampaign_tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#method_getByEventClass_tags" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h5>
     <dl class="phpdocumentor-tag-list">
@@ -397,23 +376,28 @@
                     <span class="phpdocumentor-tag__name">Throws</span>
                 </dt>
                 <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-ConnectorQualifio-Exception-QualifioException.html"><abbr title="\Ibexa\Contracts\ConnectorQualifio\Exception\QualifioException">QualifioException</abbr></a></span>
-                                                                                     
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-Webhooks-Exception-WebhookEventTypeNotFoundException.html"><abbr title="\Ibexa\Contracts\Webhooks\Exception\WebhookEventTypeNotFoundException">WebhookEventTypeNotFoundException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if no entry is registered for the given class.</p>
+
+    </section>
+
                                     </dd>
                                                                                     </dl>
     
                 <div class="content-header">
-        <h3 id="method_getQualifioChannels">
-                <img src="./images/public.svg" alt="public" title="public" />getQualifioChannels()
-            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getQualifioChannels" title="Permanent link">¶</a>
+        <h3 id="method_getByIdentifier">
+                <img src="./images/public.svg" alt="public" title="public" />getByIdentifier()
+            <a class="headerlink" href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#method_getByIdentifier" title="Permanent link">¶</a>
     </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">QualifioServiceInterface.php</abbr>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/webhooks/src/contracts/Event/WebhookEventTypeRegistryInterface.php">
+        <abbr title="vendor/ibexa/webhooks/src/contracts/Event/WebhookEventTypeRegistryInterface.php">WebhookEventTypeRegistryInterface.php</abbr>
                 :
-        <span title="at line 53">53</span>
+        <span title="at line 32">32</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
+    <p>Returns the WebhookEventType registered under the given identifier (e.g. &#039;content.published&#039;).</p>
 
 <div class="highlight">
     <table class="highlighttable">
@@ -426,58 +410,7 @@
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getQualifioChannels</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-<div class="phpdocumentor-label-line">
-    </div>
-    <h4>Return values</h4>
-    <p class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</p>
-                                                    
-    <h5 class="phpdocumentor-tag-list__heading">
-        Tags
-        <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getQualifioChannels_tags" class="headerlink"><i class="fas fa-link"></i></a>
-
-    </h5>
-    <dl class="phpdocumentor-tag-list">
-                                                <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">Throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-ConnectorQualifio-Exception-QualifioException.html"><abbr title="\Ibexa\Contracts\ConnectorQualifio\Exception\QualifioException">QualifioException</abbr></a></span>
-                                                                                     
-                                    </dd>
-                                                                                    </dl>
-    
-                <div class="content-header">
-        <h3 id="method_getUserToken">
-                <img src="./images/public.svg" alt="public" title="public" />getUserToken()
-            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getUserToken" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">QualifioServiceInterface.php</abbr>
-                :
-        <span title="at line 46">46</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getUserToken</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$campaignId</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string|null</span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getByIdentifier</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$identifier</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventType.html"><abbr title="\Ibexa\Contracts\Webhooks\Event\WebhookEventType">WebhookEventType</abbr></a></span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -499,10 +432,10 @@
         <tbody>
                             <tr>
                     <td>
-                        $campaignId
+                        $identifier
                     </td>
                     <td>
-                        int
+                        string
                     </td>
                     <td class="empty">
                                                     -
@@ -514,21 +447,40 @@
                     </tbody>
     </table>
     <h4>Return values</h4>
-    <p class="phpdocumentor-signature__response_type">string|null</p>
-                        
+    <p class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventType.html"><abbr title="\Ibexa\Contracts\Webhooks\Event\WebhookEventType">WebhookEventType</abbr></a></p>
+                                                    
+    <h5 class="phpdocumentor-tag-list__heading">
+        Tags
+        <a href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#method_getByIdentifier_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                                <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-Webhooks-Exception-WebhookEventTypeNotFoundException.html"><abbr title="\Ibexa\Contracts\Webhooks\Exception\WebhookEventTypeNotFoundException">WebhookEventTypeNotFoundException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if no entry is registered for the given identifier.</p>
+
+    </section>
+
+                                    </dd>
+                                                                                    </dl>
     
                 <div class="content-header">
-        <h3 id="method_isConfigured">
-                <img src="./images/public.svg" alt="public" title="public" />isConfigured()
-            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_isConfigured" title="Permanent link">¶</a>
+        <h3 id="method_has">
+                <img src="./images/public.svg" alt="public" title="public" />has()
+            <a class="headerlink" href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#method_has" title="Permanent link">¶</a>
     </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">QualifioServiceInterface.php</abbr>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/webhooks/src/contracts/Event/WebhookEventTypeRegistryInterface.php">
+        <abbr title="vendor/ibexa/webhooks/src/contracts/Event/WebhookEventTypeRegistryInterface.php">WebhookEventTypeRegistryInterface.php</abbr>
                 :
-        <span title="at line 44">44</span>
+        <span title="at line 18">18</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
+    <p>Returns true if a WebhookEventType is registered for the given event class FQCN.</p>
 
 <div class="highlight">
     <table class="highlighttable">
@@ -541,7 +493,7 @@
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">isConfigured</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">has</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$eventClass</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -550,6 +502,33 @@
 </div>
 <div class="phpdocumentor-label-line">
     </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $eventClass
+                    </td>
+                    <td>
+                        string
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
     <h4>Return values</h4>
     <p class="phpdocumentor-signature__response_type">bool</p>
                         
@@ -563,40 +542,35 @@
                             <div class="md-sidebar__inner">
                                 <nav class="md-nav md-nav--secondary" aria-label="">
                                             
-            <label class="md-nav__title" for="__toc" title="QualifioServiceInterface">
-            QualifioServiceInterface
+            <label class="md-nav__title" for="__toc" title="WebhookEventTypeRegistryInterface">
+            WebhookEventTypeRegistryInterface
         </label>
     
     <ul class="md-nav__list">
                             <li class="md-nav__item level-1 with-children">
-                <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#methods" title="Methods" class="md-nav__link">
+                <a href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#methods" title="Methods" class="md-nav__link">
                     Methods
                 </a>
                 <nav class="md-nav">
                     <ul class="md-nav__list">
                                                     <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_buildCampaignUrl" title="buildCampaignUrl" class="md-nav__link">
-                                    buildCampaignUrl()
+                                <a href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#method_allByGroup" title="allByGroup" class="md-nav__link">
+                                    allByGroup()
                                 </a>
                             </li>
                                                     <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getQualifioCampaign" title="getQualifioCampaign" class="md-nav__link">
-                                    getQualifioCampaign()
+                                <a href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#method_getByEventClass" title="getByEventClass" class="md-nav__link">
+                                    getByEventClass()
                                 </a>
                             </li>
                                                     <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getQualifioChannels" title="getQualifioChannels" class="md-nav__link">
-                                    getQualifioChannels()
+                                <a href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#method_getByIdentifier" title="getByIdentifier" class="md-nav__link">
+                                    getByIdentifier()
                                 </a>
                             </li>
                                                     <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getUserToken" title="getUserToken" class="md-nav__link">
-                                    getUserToken()
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_isConfigured" title="isConfigured" class="md-nav__link">
-                                    isConfigured()
+                                <a href="classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#method_has" title="has" class="md-nav__link">
+                                    has()
                                 </a>
                             </li>
                                             </ul>

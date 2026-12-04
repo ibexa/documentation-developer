@@ -17,7 +17,7 @@
     
 
     <script>
-        window.symfonyVersion = '7.4';
+        window.symfonyVersion = '8.1';
         window.addEventListener('keyup', (event) => {
             if (event.key === '/') {
                 event.stopImmediatePropagation();
@@ -238,14 +238,14 @@
             <div class="pills">
                     
                     
-                        </div>
+            </div>
         <h1 id="PaginatorFactoryInterface">
         PaginatorFactoryInterface            </h1>
             <button class="content-header__copy-fqcn copy-to-clipboard" title="Ibexa\Contracts\ApiPlatform\State\Pagination\PaginatorFactoryInterface" data-copy-value="Ibexa\Contracts\ApiPlatform\State\Pagination\PaginatorFactoryInterface">Copy FQCN</button>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/api-platform/src/contracts/State/Pagination/PaginatorFactoryInterface.php">
         <abbr title="vendor/ibexa/api-platform/src/contracts/State/Pagination/PaginatorFactoryInterface.php">PaginatorFactoryInterface.php</abbr>
                 :
-        <span title="at line 14">14</span>
+        <span title="at line 15">15</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
             <div class="content-header__subheader">Interface</div>
@@ -276,7 +276,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/api-platform/src/contracts/State/Pagination/PaginatorFactoryInterface.php">
         <abbr title="vendor/ibexa/api-platform/src/contracts/State/Pagination/PaginatorFactoryInterface.php">PaginatorFactoryInterface.php</abbr>
                 :
-        <span title="at line 31">31</span>
+        <span title="at line 32">32</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -365,6 +365,126 @@
                         
     
                 <div class="content-header">
+        <h3 id="method_createPartialPaginator">
+                <img src="./images/public.svg" alt="public" title="public" />createPartialPaginator()
+            <a class="headerlink" href="classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PaginatorFactoryInterface.html#method_createPartialPaginator" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/api-platform/src/contracts/State/Pagination/PaginatorFactoryInterface.php">
+        <abbr title="vendor/ibexa/api-platform/src/contracts/State/Pagination/PaginatorFactoryInterface.php">PaginatorFactoryInterface.php</abbr>
+                :
+        <span title="at line 49">49</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+    <p>Creates the paginator of a collection without a total, for collections whose total is unknown or too costly to count.</p>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">createPartialPaginator</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">iterable&lt;string|int, object&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$items</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type"><a href="classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PageRange.html"><abbr title="\Ibexa\Contracts\ApiPlatform\State\Pagination\PageRange">PageRange</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$range</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$hasNextPage</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><abbr title="\ApiPlatform\State\Pagination\PartialPaginatorInterface">PartialPaginatorInterface</abbr>&lt;string|int, object&gt;</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <section class="phpdocumentor-description">
+        <p>The response then has no <code class="prettyprint">totalItems</code>.
+<code class="prettyprint">next</code> is linked when the page is full (as many items as the page size) and <code class="prettyprint">$hasNextPage</code> is true, and a page with fewer items never links <code class="prettyprint">next</code>.</p>
+
+    </section>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $items
+                    </td>
+                    <td>
+                        iterable&lt;string|int, object&gt;
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td>
+                                                        <section class="phpdocumentor-description">
+        <p>the items of the requested page only</p>
+
+    </section>
+
+                                            </td>
+                </tr>
+                            <tr>
+                    <td>
+                        $range
+                    </td>
+                    <td>
+                        <a href="classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PageRange.html"><abbr title="\Ibexa\Contracts\ApiPlatform\State\Pagination\PageRange">PageRange</abbr></a>
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                            <tr>
+                    <td>
+                        $hasNextPage
+                    </td>
+                    <td>
+                        bool
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type"><abbr title="\ApiPlatform\State\Pagination\PartialPaginatorInterface">PartialPaginatorInterface</abbr>&lt;string|int, object&gt;</p>
+                                                    
+    <h5 class="phpdocumentor-tag-list__heading">
+        Tags
+        <a href="classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PaginatorFactoryInterface.html#method_createPartialPaginator_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                                <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><abbr title="\InvalidArgumentException">InvalidArgumentException</abbr></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>when $items holds more entries than the page size</p>
+
+    </section>
+
+                                    </dd>
+                                                                                    </dl>
+    
+                <div class="content-header">
         <h3 id="method_getRange">
                 <img src="./images/public.svg" alt="public" title="public" />getRange()
             <a class="headerlink" href="classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PaginatorFactoryInterface.html#method_getRange" title="Permanent link">¶</a>
@@ -372,7 +492,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/api-platform/src/contracts/State/Pagination/PaginatorFactoryInterface.php">
         <abbr title="vendor/ibexa/api-platform/src/contracts/State/Pagination/PaginatorFactoryInterface.php">PaginatorFactoryInterface.php</abbr>
                 :
-        <span title="at line 21">21</span>
+        <span title="at line 22">22</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -470,6 +590,11 @@
                                                     <li class="md-nav__item level-2">
                                 <a href="classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PaginatorFactoryInterface.html#method_createPaginator" title="createPaginator" class="md-nav__link">
                                     createPaginator()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PaginatorFactoryInterface.html#method_createPartialPaginator" title="createPartialPaginator" class="md-nav__link">
+                                    createPartialPaginator()
                                 </a>
                             </li>
                                                     <li class="md-nav__item level-2">
