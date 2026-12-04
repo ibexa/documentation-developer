@@ -31,11 +31,11 @@ Customer data is gathered through a system of trackers embedded in various areas
 
 ### Installation and configuration
 
-To start using [[= product_name_cdp =]], first you need to contact your sales representative, who provides you with a link to [register your [[= product_name_cdp =]] account](/raptor_cdp/raptor_cdp_installation.md#register-in-raptor-cdp-dashboard).
+To start using [[= product_name_cdp =]], first you need to contact your sales representative, who provides you with a link to [register your [[= product_name_cdp =]] account](raptor_cdp_installation.md#register-in-raptor-cdp-dashboard).
 When you're done with registration process, you're able to access a separate instance with the data needed to configure, activate, and use this feature.
 
-After your account is created, you can [download and install the [[= product_name_cdp =]] package](/raptor_cdp/raptor_cdp_installation.md#install-package) that is opt-in and needs to be downloaded separately.
-Last step is to go through the [configuration process](raptor_cdp_configuration.md).
+After your account is created, you can [download and install the [[= product_name_cdp =]] package](raptor_cdp_installation.md#install-package) that is opt-in and needs to be downloaded separately.
+Last step is to go through the [configuration process](raptor_cdp_activation/raptor_cdp_configuration.md).
 
 ### Customer profile
 
@@ -77,7 +77,7 @@ It's important, because all the types of content/product must have their own par
 
 Regarding data export, currently, only Stream File transport is supported and can be initialized from the configuration.
 
-For more information, see [CDP data export](raptor_cdp_data_export.md).
+For more information, see [CDP data export](raptor_cdp_activation/raptor_cdp_data_export.md).
 
 ### Segment metadata synchronization
 
@@ -97,7 +97,7 @@ For more information, see [data customization](raptor_cdp_data_customization.md)
 ### Client-side Tracking
 
 The final step is setting up a tracking script.
-For more information, see [CDP add client-side tracking](raptor_cdp_add_tracking.md) and [Introduction to tracking in Raptor documentation](https://content.raptorservices.com/help-center/introduction-to-raptor-tracking).
+For more information, see [CDP add client-side tracking](raptor_cdp_activation/raptor_cdp_add_tracking.md) and [Introduction to tracking in Raptor documentation](https://content.raptorservices.com/help-center/introduction-to-raptor-tracking).
 
 ### Audience Builder
 

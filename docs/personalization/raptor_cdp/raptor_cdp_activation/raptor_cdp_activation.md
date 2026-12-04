@@ -11,8 +11,8 @@ Follow a step-by-step procedure that allows you to activate [[= product_name_cdp
 Activation includes configuration, data export, segment metadata synchronization, and adding tracking.
 
 [[= cards([
-    "raptor_cdp/raptor_cdp_activation/raptor_cdp_configuration",
-    "raptor_cdp/raptor_cdp_activation/raptor_cdp_data_export",
-    "raptor_cdp/raptor_cdp_activation/raptor_cdp_synchronization_schedule",
-    "raptor_cdp/raptor_cdp_activation/raptor_cdp_add_tracking",
+    "personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_configuration",
+    "personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_data_export",
+    "personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_synchronization_schedule",
+    "personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_add_tracking",
 ], columns=4) =]]

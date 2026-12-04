@@ -114,7 +114,7 @@ Next, add a segment group identifier to the configuration.
 
 ## Anonymous user segmentation
 
-To set up [segmentation for anonymous users](raptor_cdp_guide.md#anonymous-user-segmentation), take the following steps:
+To set up [segmentation for anonymous users](../raptor_cdp_guide.md#anonymous-user-segmentation), take the following steps:
 
 ### Set up CDP API activation
 

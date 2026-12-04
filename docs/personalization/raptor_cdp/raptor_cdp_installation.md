@@ -38,4 +38,4 @@ security:
 ```
 
 Now, you can configure [[= product_name_cdp =]].
-Go to [the activation documentation](raptor_cdp_activation.md) and follow the steps.
+Go to [the activation documentation](raptor_cdp_activation/raptor_cdp_activation.md) and follow the steps.

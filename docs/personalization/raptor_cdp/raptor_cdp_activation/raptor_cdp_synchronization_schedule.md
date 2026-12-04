@@ -63,4 +63,4 @@ Under the `schedule` setting you can find `interval` and `options` elements:
 It uses a standard `crontab` format, see [examples](https://crontab.guru/examples.html).
 - `options` - allows you to add arguments that have to be passed to the command.
 
-For more information about the `ibexa:cron:run` command, see [Schedule tasks](../../getting_started/install_cohesivo.md#schedule-tasks).
+For more information about the `ibexa:cron:run` command, see [Schedule tasks](../../../getting_started/install_cohesivo.md#schedule-tasks).
