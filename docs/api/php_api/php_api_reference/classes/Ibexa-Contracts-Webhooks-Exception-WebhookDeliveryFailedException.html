@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>NotConfiguredException | PHP API Reference (Cohesivo Documentation)</title>
+            <title>WebhookDeliveryFailedException | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="" />
@@ -17,7 +17,7 @@
     
 
     <script>
-        window.symfonyVersion = '7.4';
+        window.symfonyVersion = '8.1';
         window.addEventListener('keyup', (event) => {
             if (event.key === '/') {
                 event.stopImmediatePropagation();
@@ -216,16 +216,16 @@
             &gt;
         </li>
             <li class="breadcrumb-item">
-            <a href="namespaces/ibexa-contracts-connectorqualifio.html">ConnectorQualifio</a>
+            <a href="namespaces/ibexa-contracts-webhooks.html">Webhooks</a>
             &gt;
         </li>
             <li class="breadcrumb-item">
-            <a href="namespaces/ibexa-contracts-connectorqualifio-exception.html">Exception</a>
+            <a href="namespaces/ibexa-contracts-webhooks-exception.html">Exception</a>
             &gt;
         </li>
         <li class="breadcrumb-item breadcrumb-item-current">
         <span>
-            NotConfiguredException
+            WebhookDeliveryFailedException
         </span>
     </li>
 </ul>
@@ -235,24 +235,21 @@
                     
                     
             </div>
-        <h1 id="NotConfiguredException">
-        NotConfiguredException            </h1>
-            <button class="content-header__copy-fqcn copy-to-clipboard" title="Ibexa\Contracts\ConnectorQualifio\Exception\NotConfiguredException" data-copy-value="Ibexa\Contracts\ConnectorQualifio\Exception\NotConfiguredException">Copy FQCN</button>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/Exception/NotConfiguredException.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/Exception/NotConfiguredException.php">NotConfiguredException.php</abbr>
+        <h1 id="WebhookDeliveryFailedException">
+        WebhookDeliveryFailedException            </h1>
+            <button class="content-header__copy-fqcn copy-to-clipboard" title="Ibexa\Contracts\Webhooks\Exception\WebhookDeliveryFailedException" data-copy-value="Ibexa\Contracts\Webhooks\Exception\WebhookDeliveryFailedException">Copy FQCN</button>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/webhooks/src/contracts/Exception/WebhookDeliveryFailedException.php">
+        <abbr title="vendor/ibexa/webhooks/src/contracts/Exception/WebhookDeliveryFailedException.php">WebhookDeliveryFailedException.php</abbr>
                 :
-        <span title="at line 14">14</span>
+        <span title="at line 11">11</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
                                 <div class="content-header__subheader">Final</div>
                 
                     <div class="content-header__subheader">
-                Extends <abbr title="\Exception">Exception</abbr>
+                Extends <abbr title="\RuntimeException">RuntimeException</abbr>
             </div>
         
-                    <div class="content-header__subheader">
-                Implements
-                                    <a href="classes/Ibexa-Contracts-ConnectorQualifio-Exception-QualifioException.html"><abbr title="\Ibexa\Contracts\ConnectorQualifio\Exception\QualifioException">QualifioException</abbr></a>                            </div>
         
                 </div>
     
@@ -270,18 +267,18 @@
     
     
     <h2 id="methods">
-        Methods<a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-Exception-NotConfiguredException.html#methods" title="Permanent link">¶</a>
+        Methods<a class="headerlink" href="classes/Ibexa-Contracts-Webhooks-Exception-WebhookDeliveryFailedException.html#methods" title="Permanent link">¶</a>
 </h2>
 
             <div class="content-header">
         <h3 id="method___construct">
                 <img src="./images/public.svg" alt="public" title="public" />__construct()
-            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-Exception-NotConfiguredException.html#method___construct" title="Permanent link">¶</a>
+            <a class="headerlink" href="classes/Ibexa-Contracts-Webhooks-Exception-WebhookDeliveryFailedException.html#method___construct" title="Permanent link">¶</a>
     </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/Exception/NotConfiguredException.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/Exception/NotConfiguredException.php">NotConfiguredException.php</abbr>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/webhooks/src/contracts/Exception/WebhookDeliveryFailedException.php">
+        <abbr title="vendor/ibexa/webhooks/src/contracts/Exception/WebhookDeliveryFailedException.php">WebhookDeliveryFailedException.php</abbr>
                 :
-        <span title="at line 16">16</span>
+        <span title="at line 13">13</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -297,7 +294,7 @@
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">__construct</span><span>(</span><span>)</span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$message</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">int|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$statusCode</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type"><abbr title="\Throwable">Throwable</abbr>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$previous</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -306,7 +303,99 @@
 </div>
 <div class="phpdocumentor-label-line">
     </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $message
+                    </td>
+                    <td>
+                        string
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                            <tr>
+                    <td>
+                        $statusCode
+                    </td>
+                    <td>
+                        int|null
+                    </td>
+                    <td>
+                                                                                    null
+                                                                        </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                            <tr>
+                    <td>
+                        $previous
+                    </td>
+                    <td>
+                        <abbr title="\Throwable">Throwable</abbr>|null
+                    </td>
+                    <td>
+                                                                                    null
+                                                                        </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
                     
+    
+                <div class="content-header">
+        <h3 id="method_getStatusCode">
+                <img src="./images/public.svg" alt="public" title="public" />getStatusCode()
+            <a class="headerlink" href="classes/Ibexa-Contracts-Webhooks-Exception-WebhookDeliveryFailedException.html#method_getStatusCode" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/webhooks/src/contracts/Exception/WebhookDeliveryFailedException.php">
+        <abbr title="vendor/ibexa/webhooks/src/contracts/Exception/WebhookDeliveryFailedException.php">WebhookDeliveryFailedException.php</abbr>
+                :
+        <span title="at line 21">21</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getStatusCode</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int|null</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type">int|null</p>
+                        
     
                                 </div>
                     </article>
@@ -317,20 +406,25 @@
                             <div class="md-sidebar__inner">
                                 <nav class="md-nav md-nav--secondary" aria-label="">
                                                 
-            <label class="md-nav__title" for="__toc" title="NotConfiguredException">
-            NotConfiguredException
+            <label class="md-nav__title" for="__toc" title="WebhookDeliveryFailedException">
+            WebhookDeliveryFailedException
         </label>
     
     <ul class="md-nav__list">
                                     <li class="md-nav__item level-1 with-children">
-                <a href="classes/Ibexa-Contracts-ConnectorQualifio-Exception-NotConfiguredException.html#methods" title="Methods" class="md-nav__link">
+                <a href="classes/Ibexa-Contracts-Webhooks-Exception-WebhookDeliveryFailedException.html#methods" title="Methods" class="md-nav__link">
                     Methods
                 </a>
                 <nav class="md-nav">
                     <ul class="md-nav__list">
                                                     <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-ConnectorQualifio-Exception-NotConfiguredException.html#method___construct" title="__construct" class="md-nav__link">
+                                <a href="classes/Ibexa-Contracts-Webhooks-Exception-WebhookDeliveryFailedException.html#method___construct" title="__construct" class="md-nav__link">
                                     __construct()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-Webhooks-Exception-WebhookDeliveryFailedException.html#method_getStatusCode" title="getStatusCode" class="md-nav__link">
+                                    getStatusCode()
                                 </a>
                             </li>
                                             </ul>

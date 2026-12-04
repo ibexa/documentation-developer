@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>Exception | PHP API Reference (Cohesivo Documentation)</title>
+            <title>Value | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
             <base href="../">
@@ -15,7 +15,7 @@
     
 
     <script>
-        window.symfonyVersion = '7.4';
+        window.symfonyVersion = '8.1';
         window.addEventListener('keyup', (event) => {
             if (event.key === '/') {
                 event.stopImmediatePropagation();
@@ -214,12 +214,12 @@
             &gt;
         </li>
             <li class="breadcrumb-item">
-            <a href="namespaces/ibexa-contracts-connectorqualifio.html">ConnectorQualifio</a>
+            <a href="namespaces/ibexa-contracts-webhooks.html">Webhooks</a>
             &gt;
         </li>
         <li class="breadcrumb-item breadcrumb-item-current">
         <span>
-            Exception
+            Value
         </span>
     </li>
 </ul>
@@ -227,49 +227,78 @@
 <div class="content-header">
             <div class="pills">
                     
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
             </div>
         <h1>
-        Exception
+        Value
     </h1>
-    <button class="content-header__copy-fqcn copy-to-clipboard" title="Ibexa\Contracts\ConnectorQualifio\Exception" data-copy-value="Ibexa\Contracts\ConnectorQualifio\Exception">Copy FQCN</button>
+    <button class="content-header__copy-fqcn copy-to-clipboard" title="Ibexa\Contracts\Webhooks\Value" data-copy-value="Ibexa\Contracts\Webhooks\Value">Copy FQCN</button>
 </div>
     
 
 
         
     <h2 id="interfaces">
-        Interfaces, classes, traits, and enums<a class="headerlink" href="namespaces/ibexa-contracts-connectorqualifio-exception.html#interfaces" title="Permanent link">¶</a>
+        Interfaces, classes, traits, and enums<a class="headerlink" href="namespaces/ibexa-contracts-webhooks-value.html#interfaces" title="Permanent link">¶</a>
 </h2>
     <ul class="namespace-list">
                     <li>
                 <span>
                     <img src="./images/arrow-right.svg" class="arrow" />
-                    <a href="classes/Ibexa-Contracts-ConnectorQualifio-Exception-CampaignFeedNotFoundException.html">
-                        CampaignFeedNotFoundException
+                    <a href="classes/Ibexa-Contracts-Webhooks-Value-DeliveryStatus.html">
+                        DeliveryStatus
                     </a>
                 </span></li>
                     <li>
                 <span>
                     <img src="./images/arrow-right.svg" class="arrow" />
-                    <a href="classes/Ibexa-Contracts-ConnectorQualifio-Exception-CommunicationException.html">
-                        CommunicationException
+                    <a href="classes/Ibexa-Contracts-Webhooks-Value-DomainEvent.html">
+                        DomainEvent
                     </a>
-                </span></li>
+                </span><p>Immutable value object representing a normalized repository domain event.</p></li>
                     <li>
                 <span>
                     <img src="./images/arrow-right.svg" class="arrow" />
-                    <a href="classes/Ibexa-Contracts-ConnectorQualifio-Exception-NotConfiguredException.html">
-                        NotConfiguredException
+                    <a href="classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html">
+                        MatchContext
                     </a>
-                </span></li>
+                </span><p>Value object carrying the attributes of a single event subject (content item) that
+webhook filters match against.</p></li>
                     <li>
                 <span>
                     <img src="./images/arrow-right.svg" class="arrow" />
-                    <a href="classes/Ibexa-Contracts-ConnectorQualifio-Exception-QualifioException.html">
-                        QualifioException
+                    <a href="classes/Ibexa-Contracts-Webhooks-Value-Webhook.html">
+                        Webhook
                     </a>
-                </span></li>
+                </span><p>Immutable value object representing a configured webhook.</p></li>
+                    <li>
+                <span>
+                    <img src="./images/arrow-right.svg" class="arrow" />
+                    <a href="classes/Ibexa-Contracts-Webhooks-Value-WebhookCreateStruct.html">
+                        WebhookCreateStruct
+                    </a>
+                </span><p>Mutable struct for creating a new webhook.</p></li>
+                    <li>
+                <span>
+                    <img src="./images/arrow-right.svg" class="arrow" />
+                    <a href="classes/Ibexa-Contracts-Webhooks-Value-WebhookDelivery.html">
+                        WebhookDelivery
+                    </a>
+                </span><p>Immutable value object representing a single webhook delivery attempt.</p></li>
+                    <li>
+                <span>
+                    <img src="./images/arrow-right.svg" class="arrow" />
+                    <a href="classes/Ibexa-Contracts-Webhooks-Value-WebhookFilters.html">
+                        WebhookFilters
+                    </a>
+                </span><p>Immutable value object holding the delivery filters of a webhook.</p></li>
+                    <li>
+                <span>
+                    <img src="./images/arrow-right.svg" class="arrow" />
+                    <a href="classes/Ibexa-Contracts-Webhooks-Value-WebhookUpdateStruct.html">
+                        WebhookUpdateStruct
+                    </a>
+                </span><p>Mutable struct for partially updating an existing webhook.</p></li>
             </ul>
     
                             </div>
