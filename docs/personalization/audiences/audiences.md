@@ -4,7 +4,7 @@ edition: experience
 month_change: true
 ---
 
-## Audiences
+# Audiences
 
 An Audience is a group of users that meet the assumed conditions.
 
