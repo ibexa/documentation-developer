@@ -226,10 +226,13 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
   echo 'Set up DXP recipes…';
   git init -b main && git add . && git commit -m "Installed Ibexa Commerce" > /dev/null;
   $COMPOSER_BINARY recipes:install ibexa/$DXP_EDITION --force --reset --no-interaction;
+  if [[ "$DXP_VERSION" == *".x-dev" ]]; then
+    # Temporary fix
+    grep -q 'ApiPlatformBundle' config/bundles.php || perl -pi -e 's/^return \[$/return [\n    ApiPlatform\\Symfony\\Bundle\\ApiPlatformBundle::class => [\x27all\x27 => true],/' config/bundles.php
+  fi;
 fi;
 
 echo 'Dump REST OpenAPI schema… ';
-grep -q 'ApiPlatformBundle' config/bundles.php || perl -pi -e 's/^return \[$/return [\n    ApiPlatform\\Symfony\\Bundle\\ApiPlatformBundle::class => [\x27all\x27 => true],/' config/bundles.php
 $PHP_BINARY bin/console ibexa:openapi --yaml \
   | sed "s@info:@info:\n  x-logo:\n    url: 'https://doc.ibexa.co/en/latest/images/ibexa-dxp-logo.png'@" \
 > openapi.yaml;
