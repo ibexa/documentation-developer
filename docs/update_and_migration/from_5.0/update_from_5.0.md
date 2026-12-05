@@ -631,5 +631,22 @@ To use the [latest features](https://doc.ibexa.co/en/5.0/release_notes/ibexa_dxp
 
     Between v5.0.8 and v5.0.9, the following changes were made to the MCP Servers feature:
 
-    - An [`allowed_hosts`](https://doc.ibexa.co/en/5.0/ai/mcp/mcp_config/#allowed-hosts) setting has been added, restricting usage to localhost by default. Customize this value to allow more hosts.
+    - An [`allowed_hosts`](https://doc.ibexa.co/en/5.0/ai/mcp/mcp_config/#allowed-hosts) setting has been added, restricting usage to localhost by default.
+      <br/>**Customize this value to allow more hosts**.
     - The [built-in tool](https://doc.ibexa.co/en/5.0/ai/mcp/mcp_config/#built-in-tools) `list_content_translations` is now renamed to `list_content_languages`.
+    - Several built-in tools are added, see [the release note](https://doc.ibexa.co/en/5.0/release_notes/ibexa_dxp_v5.0/#mcp-servers-v509) for details.
+
+    #### v5.0.10
+
+    - [MCP server's session storage configuration](https://doc.ibexa.co/en/5.0/ai/mcp/mcp_config/#session-storage) now has a default value.
+    - `create_content_type_draft` is added.
+ 
+    #### v5.0.11
+
+    - `get_content_type_by_identifier` is removed, `get_content_type` accepts an identifier as parameter.
+    - Several [built-in tools](https://doc.ibexa.co/en/5.0/ai/mcp/mcp_config/#built-in-tools) are added, see [the release note](https://doc.ibexa.co/en/5.0/release_notes/ibexa_dxp_v5.0/#mcp-servers-v5011) for details.
+
+    #### v5.0.12
+
+    - `list_content_languages` is removed. `get_content_version_info` should be used instead.
+    - Several [built-in tools](https://doc.ibexa.co/en/5.0/ai/mcp/mcp_config/#built-in-tools) are renamed, see [the release note](https://doc.ibexa.co/en/5.0/release_notes/ibexa_dxp_v5.0/#mcp-servers-v5012) for details.
