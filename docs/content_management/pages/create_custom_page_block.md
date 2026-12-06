@@ -20,7 +20,7 @@ First, add the following [YAML configuration](configuration.md#configuration-fil
 
 ``` yaml
 [[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 1, 6) =]]
-[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 17, 49) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 17, 54) =]]
 ```
 
 And provide the translations for the labels:
@@ -39,7 +39,7 @@ event_block.event.name: Event
 - in `translations/ibexa_page_fieldtype.en.yaml`:
 
 ``` yaml
-my_custom_category.name: My custom category
+calendar.name: Calendar
 event_block.name: Event
 ```
 
@@ -54,8 +54,10 @@ validators.message.event_block.embed.validator.content_item: Event content shoul
 
 `event` is the internal name for the block, and `name` indicates the name under which the block is available in the interface.
 You also set up the category in the **Page blocks** toolbox that the block appears in.
-In this case, it doesn't show up with the rest of the built-in blocks, but in a separate "Custom category" category.
-The thumbnail for the block can be one of the pre-existing icons, like in the example above, or you can use a custom SVG file.
+In this case, it shows up in a separate custom "Calendar" category with a high priority to appear at the top.
+The thumbnail for the block or the category can be one of the [pre-existing icons](icon_twig_functions.md#icons-reference), like in the example above, or you can use a custom SVG file.
+
+![Page blocks Calendar category](create_custom_page_block.png "Page blocks: Calendar category with Event block")
 
 A block can have multiple attributes that you edit when adding it to a page.
 In this example, you configure three attributes: name of the event, category it belongs to, and an event content item that you select and embed.

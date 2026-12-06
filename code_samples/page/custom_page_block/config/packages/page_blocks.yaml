@@ -2,7 +2,7 @@ ibexa_fieldtype_page:
     blocks:
         event:
             name: event_block.name
-            category: my_custom_category
+            category: calendar
             thumbnail: /bundles/ibexaadminuiassets/vendors/ids-assets/dist/img/all-icons.svg#calendar
             configuration_template: '@ibexadesign/blocks/event/config.html.twig'
             views:
@@ -48,9 +48,9 @@ ibexa_fieldtype_page:
                             options:
                                 pattern: '/[0-9]+/'
     block_categories:
-        my_custom_category:
-            name: my_custom_category.name
-            thumbnail: '/bundles/ibexaadminuiassets/vendors/ids-assets/dist/img/all-icons.svg#calendar'
+        calendar:
+            name: calendar.name
+            thumbnail: '/bundles/ibexaadminuiassets/vendors/ids-assets/dist/img/all-icons.svg#calendar-schedule'
             priority: 100
 
 ibexa:
