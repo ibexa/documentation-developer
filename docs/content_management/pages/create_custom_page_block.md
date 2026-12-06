@@ -38,7 +38,7 @@ event_block.event.name: Event
 - in `translations/ibexa_page_fieldtype.en.yaml`:
 
 ``` yaml
-custom_category.name: Custom category
+my_custom_category.name: My custom category
 event_block.name: Event
 ```
 
@@ -69,7 +69,7 @@ The `regexp` validator ensure that the final value looks like a content ID.
 The following UDW configuration is used with the `udw_config_name` key so only an event typed content item can be selected:
 
 ``` yaml
-[[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 50, 59) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 56) =]]
 ```
 
 For more information, see [UDW configuration](browser.md#udw-configuration).
