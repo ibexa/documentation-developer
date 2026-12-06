@@ -33,7 +33,9 @@ Each configured block has an identifier and the following settings:
 For example:
 
 ``` yaml
-[[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 0, 12) =]][[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 16, 17) =]]# ...
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 1, 12) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 17, 17) =]]
+# ...
 ```
 
 !!! tip
@@ -88,7 +90,8 @@ This allows you to create different styles for each block and let the editor cho
 They names are translatable using the `ibexa_page_builder_block_config` translation domain.
 
 ``` yaml
-[[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 0, 3) =]][[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 7, 16) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 1, 3) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 8, 16) =]]
 ```
 
 `priority` defines the order of block views on the block configuration screen.
@@ -107,7 +110,7 @@ The template for the configuration modal of built-in Page blocks is contained in
 You can override it by using the `configuration_template` [configuration key](configuration.md#configuration-files):
 
 ``` yaml
-[[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 0, 7) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 1, 7) =]]
 ```
 
 The template can extend the default `config.html.twig` and modify its blocks.

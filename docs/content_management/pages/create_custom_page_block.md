@@ -19,7 +19,8 @@ The following example shows how to create a block that showcases an event.
 First, add the following [YAML configuration](configuration.md#configuration-files):
 
 ``` yaml
-[[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 0, 6) =]][[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 16, 49) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 1, 6) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 17, 49) =]]
 ```
 
 And provide the translations for the labels:
@@ -81,7 +82,8 @@ A block can have different templates that you select when adding it to a page.
 To configure block templates, add them to block configuration:
 
 ``` yaml
-[[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 0, 3) =]][[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 7, 16) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 1, 3) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 8, 16) =]]
 ```
 
 Provide the templates in the indicated folder, in this case in `templates/themes/<your_theme>/blocks/event`.
@@ -150,7 +152,7 @@ You can also customize the template for the block settings modal.
 Do this under the `configuration_template` [configuration key](configuration.md#configuration-files):
 
 ``` yaml
-[[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 0, 7) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 1, 7) =]]
 ```
 
 Place the edit template in `templates/themes/<your_theme>/blocks/event/config.html.twig`:
