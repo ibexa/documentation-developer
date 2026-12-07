@@ -10,6 +10,97 @@ month_change: false
 
 <div class="release-notes" markdown="1">
 
+[[% set version = 'v4.6.33' %]]
+
+[[= release_note_entry_begin("Ibexa DXP " + version, '2026-10-27', ['Headless', 'Experience', 'Commerce']) =]]
+
+<!-- markdownlint-disable-next-line heading-increment -->
+### Security
+
+This release includes security fixes.
+To learn more, see the [corresponding security advisory](https://developers.ibexa.co/security-advisories/ibexa-sa-2026-005-vulnerabilities-in-rest-api-image-download-cke-and-flysystem).
+
+### [[= product_name_base =]] Doctrine migrations
+
+Applying database schema upgrades no longer requires that you find and run SQL scripts manually.
+[[= product_name_base =]] Doctrine migrations ship with every [[= product_name =]] package and allows you to manage schema changes through a single console command:
+
+```bash
+php bin/console ibexa:doctrine:migrations:migrate
+```
+
+The command safely detects which changes are already applied to your database and only runs what's missing.
+You can run it at any time, even on an already up-to-date or freshly installed database.
+
+For more information, see [Database update](https://doc.ibexa.co/en/4.6/update_and_migration/from_4.6/update_from_4.6/#database-update_6).
+
+### Flysystem 3 support
+
+[[= product_name =]] now supports Flysystem 3.x for file storage adapters, in addition to Flysystem 2.x.
+On PHP 8, `league/flysystem` now installs as 3.36 or later.
+Projects on PHP 7.4 stay on Flysystem 2.5.
+
+If you use a custom storage adapter, a [custom `local:` IO handler](https://doc.ibexa.co/en/4.6/infrastructure_and_maintenance/clustering/clustering/#configuring-the-dfs-io-handler), or a cloud adapter such as `league/flysystem-aws-s3-v3`, review the [Flysystem 3 support notes](https://doc.ibexa.co/en/4.6/update_and_migration/from_4.6/update_from_4.6/#flysystem-3-support) before updating.
+
+### Infrastructure
+
+#### Fastly on [[= product_name_cloud =]]
+
+[[= product_name =]] now automatically trusts the proxy headers set by the [[= product_name_cloud =]] router for requests coming from Fastly.
+Therefore, you don't need to add Fastly's IP ranges to `framework.trusted_proxies`, as long as `framework.trusted_proxies` isn't empty. (By default, `TRUSTED_PROXIES` is set to 127.0.0.1 in `.env`).
+
+For more information, see [Configure Symfony front controller](https://doc.ibexa.co/en/4.6/infrastructure_and_maintenance/cache/http_cache/reverse_proxy/#configure-symfony-front-controller).
+
+### Developer experience
+
+#### PHP API
+
+The following additions were made to the PHP API:
+
+##### Automated translation
+
+- [`Ibexa\Contracts\AutomatedTranslation\Encoder\MarkupEncoderInterface`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-AutomatedTranslation-Encoder-MarkupEncoderInterface.html)
+
+##### Core
+
+- [`Ibexa\Contracts\Core\Repository\Values\Content\Query\SortClause\Location\Bookmark`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/namespaces/ibexa-contracts-core-repository-values-content-query-sortclause-location-bookmark.html)
+- [`Ibexa\Contracts\Core\Repository\Values\Content\Query\SortClause\Location\Bookmark\Id`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-Values-Content-Query-SortClause-Location-Bookmark-Id.html)
+
+##### [[= product_name_base =]] Doctrine migrations
+
+- [`Ibexa\Contracts\DoctrineMigrations`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/namespaces/ibexa-contracts-doctrinemigrations.html)
+- [`Ibexa\Contracts\DoctrineMigrations\Migrations`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/namespaces/ibexa-contracts-doctrinemigrations-migrations.html)
+- [`Ibexa\Contracts\DoctrineMigrations\Migrations\IbexaMigrationInterface`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaMigrationInterface.html)
+- [`Ibexa\Contracts\DoctrineMigrations\Migrations\IbexaMigrationTag`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaMigrationTag.
+html)
+- [`Ibexa\Contracts\DoctrineMigrations\Migrations\IbexaOnlyDependencyFactory`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaOnly
+DependencyFactory.html)
+- [`Ibexa\Contracts\DoctrineMigrations\Migrations\IbexaOnlyMigrationsRepository`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaOnlyMigrationsRepository.html)
+- [`Ibexa\Contracts\DoctrineMigrations\Migrations\SqlPlatform`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineMigrations-Migrations-SqlPlatform.html)
+
+##### RichText field type
+
+- [`Ibexa\Contracts\FieldTypeRichText\RichText\DOMDocumentLoaderInterface`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-FieldTypeRichText-RichText-DOMDocumentLoad
+erInterface.html)
+
+##### Data migration
+
+- [`Ibexa\Contracts\Migration\Bootstrapper`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/namespaces/ibexa-contracts-migration-bootstrapper.html)
+- [`Ibexa\Contracts\Migration\Bootstrapper\MigrationFilesProviderInterface`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-Migration-Bootstrapper-MigrationFilesProv
+iderInterface.html)
+- [`Ibexa\Contracts\Migration\Bootstrapper\MigrationHook`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-Migration-Bootstrapper-MigrationHook.html)
+
+##### Product catalog
+
+- [`Ibexa\Contracts\ProductCatalog\Iterator\BatchIteratorAdapter\CustomerGroupFetchAdapter`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-ProductCatalog-Iterator-BatchIteratorAdapter-CustomerGroupFetchAdapter.html)
+- [`Ibexa\Contracts\ProductCatalog\Values\Product\Query\SortClause\UpdatedAt`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-ProductCatalog-Values-Product-Query-SortClause-UpdatedAt.html)
+
+### Full changelog
+
+[[% include 'snippets/release_46.md' %]]
+
+[[= release_note_entry_end() =]]
+
 [[% set version = 'v4.6.32' %]]
 
 [[= release_note_entry_begin("Ibexa DXP " + version, '2026-08-20', ['Headless', 'Experience', 'Commerce']) =]]
@@ -37,11 +128,11 @@ For more information, see [Provide translations for custom tags](https://doc.ibe
 
 The following additions were made to the PHP API:
 
-- [`Ibexa\Contracts\DoctrineSchema\Database`](https://ez-systems-developer-documentation--3358.com.readthedocs.build/en/3358/api/php_api/php_api_reference/namespaces/ibexa-contracts-doctrineschema-database.html)
-- [`Ibexa\Contracts\DoctrineSchema\Database\DatabasePlatformName`](https://ez-systems-developer-documentation--3358.com.readthedocs.build/en/3358/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineSchema-Database-DatabasePlatformName.html)
-- [`Ibexa\Contracts\DoctrineSchema\Database\DatabasePlatformResolver`](https://ez-systems-developer-documentation--3358.com.readthedocs.build/en/3358/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineSchema-Database-DatabasePlatformResolver.html)
-- [`Ibexa\Contracts\Messenger\Stamp`](https://ez-systems-developer-documentation--3358.com.readthedocs.build/en/3358/api/php_api/php_api_reference/namespaces/ibexa-contracts-messenger-stamp.html)
-- [`Ibexa\Contracts\Messenger\Stamp\SiteAccessStamp`](https://ez-systems-developer-documentation--3358.com.readthedocs.build/en/3358/api/php_api/php_api_reference/classes/Ibexa-Contracts-Messenger-Stamp-SiteAccessStamp.html)
+- [`Ibexa\Contracts\DoctrineSchema\Database`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/namespaces/ibexa-contracts-doctrineschema-database.html)
+- [`Ibexa\Contracts\DoctrineSchema\Database\DatabasePlatformName`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineSchema-Database-DatabasePlatformName.html)
+- [`Ibexa\Contracts\DoctrineSchema\Database\DatabasePlatformResolver`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineSchema-Database-DatabasePlatformResolver.html)
+- [`Ibexa\Contracts\Messenger\Stamp`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/namespaces/ibexa-contracts-messenger-stamp.html)
+- [`Ibexa\Contracts\Messenger\Stamp\SiteAccessStamp`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-Messenger-Stamp-SiteAccessStamp.html)
 
 ### Full changelog
 
@@ -235,7 +326,7 @@ ibexa_cdp:
     bulk_async_threshold: 100
 ```
 
-When the number of [audience](https://content.raptorservices.com/help-center/how-to-build-audiences-in-the-customer-data-platform) changes coming from [Raptor](https://www.raptorservices.com/) exceeds this number, the changes are sent to the queue and processed in the background.
+When the number of [audience](https://content.raptorservices.com/help-center/how-to-build-audiences-in-the-customer-data-platform) changes coming from [Raptor](https://raptorservices.com/en) exceeds this number, the changes are sent to the queue and processed in the background.
 Otherwise, they are processed synchronously.
 
 ### Improved HTTP caching for Page Builder and dashboard blocks [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]

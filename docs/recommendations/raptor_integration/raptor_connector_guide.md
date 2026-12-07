@@ -5,7 +5,7 @@ month_change: false
 
 # [[= product_name_cdp_base =]] integration product guide
 
-Discover [[[= product_name_cdp_base =]]](https://www.raptorservices.com/) integration - an add-on that is focused on recommendations and tracking customer behaviors.
+Discover [[[= product_name_cdp_base =]]](https://raptorservices.com/en) integration - an add-on that is focused on recommendations and tracking customer behaviors.
 It includes the connector with tracking scripts and events that are used to track and analyze customer behaviors, and a set of Recommendation blocks.
 
 ## What is [[= product_name_cdp_base =]] integration
@@ -32,7 +32,7 @@ Recommendation blocks provided in Page Builder, are available in [[= product_nam
 
 ## How does [[= product_name_cdp_base =]] tracking work
 
-To start [tracking](https://content.raptorservices.com/help-center/introduction-to-tracking-documentation) user interactions, the tracking script needs to be added to the website’s layout.
+To start [tracking](https://content.raptorservices.com/help-center/introduction-to-raptor-tracking) user interactions, the tracking script needs to be added to the website’s layout.
 Tracking can be set up either on the client-side, server-side, or using hybrid mode, depending on how you want to capture and process the events.
 
 The tracking works differently depending on the mode you choose.

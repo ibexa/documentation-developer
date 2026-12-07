@@ -10,11 +10,14 @@ use Symfony\Component\Form\FormBuilderInterface;
 
 final class PercentOptionsFormMapper implements OptionsFormMapperInterface
 {
-    public function createOptionsForm(string $name, FormBuilderInterface $builder, array $context = []): void
-    {
+    public function createOptionsForm(
+        string $name,
+        FormBuilderInterface $builder,
+        array $context = []
+    ): void {
         $builder->add($name, PercentAttributeOptionsType::class, [
             'constraints' => [
-                new AttributeDefinitionOptions(['type' => $context['type']]),
+                new AttributeDefinitionOptions($context['type']),
             ],
             'translation_mode' => $context['translation_mode'],
         ]);

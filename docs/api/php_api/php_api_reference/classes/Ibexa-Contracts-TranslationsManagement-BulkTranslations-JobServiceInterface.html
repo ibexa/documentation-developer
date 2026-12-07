@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>JobServiceInterface | PHP API Reference (Ibexa Documentation)</title>
+            <title>JobServiceInterface | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="" />
@@ -42,7 +42,7 @@
    aria-label="PHP API Reference"
    class="md-header__button md-logo"
 >
-    <img src="./images/ibexa-dxp-logo.png">
+    <img src="./images/cohesivo-logo.svg">
 </a>
         <div class="md-header__switcher push">
     <div class="md-flex__ellipsis md-header__title switcher docs-switcher" data-md-component="title">
@@ -242,7 +242,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">
         <abbr title="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">JobServiceInterface.php</abbr>
                 :
-        <span title="at line 15">15</span>
+        <span title="at line 33">33</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
             <div class="content-header__subheader">Interface</div>
@@ -266,6 +266,71 @@
 </h2>
 
             <div class="content-header">
+        <h3 id="method_countBulkTranslationJobs">
+                <img src="./images/public.svg" alt="public" title="public" />countBulkTranslationJobs()
+            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_countBulkTranslationJobs" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">
+        <abbr title="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">JobServiceInterface.php</abbr>
+                :
+        <span title="at line 58">58</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+    <p>Jobs pending removal are not counted.</p>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">countBulkTranslationJobs</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Values\JobQuery">JobQuery</abbr></a>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$query</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $query
+                    </td>
+                    <td>
+                        <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Values\JobQuery">JobQuery</abbr></a>|null
+                    </td>
+                    <td>
+                                                                                    null
+                                                                        </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type">int</p>
+                        
+    
+                <div class="content-header">
         <h3 id="method_createBulkTranslationJob">
                 <img src="./images/public.svg" alt="public" title="public" />createBulkTranslationJob()
             <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_createBulkTranslationJob" title="Permanent link">¶</a>
@@ -273,10 +338,12 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">
         <abbr title="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">JobServiceInterface.php</abbr>
                 :
-        <span title="at line 20">20</span>
+        <span title="at line 42">42</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
+    <p>The active job check sees only the jobs committed before the call and takes no lock, so a parallel call can
+still create a second job for the same target language.</p>
 
 <div class="highlight">
     <table class="highlighttable">
@@ -341,6 +408,877 @@
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-Core-Repository-Exceptions-InvalidArgumentException.html"><abbr title="\Ibexa\Contracts\Core\Repository\Exceptions\InvalidArgumentException">InvalidArgumentException</abbr></a></span>
                                                                                      
                                     </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-ActiveJobForTargetLanguageException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\ActiveJobForTargetLanguageException">ActiveJobForTargetLanguageException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if one of the target languages already has a pending or in-progress job</p>
+
+    </section>
+
+                                    </dd>
+                                                                                    </dl>
+    
+                <div class="content-header">
+        <h3 id="method_findBulkTranslationJobCreatorIds">
+                <img src="./images/public.svg" alt="public" title="public" />findBulkTranslationJobCreatorIds()
+            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findBulkTranslationJobCreatorIds" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">
+        <abbr title="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">JobServiceInterface.php</abbr>
+                :
+        <span title="at line 65">65</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+    <p>Leaves out creators whose only jobs are pending removal.</p>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">findBulkTranslationJobCreatorIds</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, int&gt;</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type">array&lt;int, int&gt;</p>
+                        
+    
+                <div class="content-header">
+        <h3 id="method_findBulkTranslationJobs">
+                <img src="./images/public.svg" alt="public" title="public" />findBulkTranslationJobs()
+            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findBulkTranslationJobs" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">
+        <abbr title="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">JobServiceInterface.php</abbr>
+                :
+        <span title="at line 53">53</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+    <p>Returns a page of jobs ordered newest first, together with the total number of matching jobs
+so a caller can paginate. Jobs pending removal are left out.</p>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">findBulkTranslationJobs</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Values\JobQuery">JobQuery</abbr></a>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$query</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobList.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Values\JobList">JobList</abbr></a></span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $query
+                    </td>
+                    <td>
+                        <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Values\JobQuery">JobQuery</abbr></a>|null
+                    </td>
+                    <td>
+                                                                                    null
+                                                                        </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobList.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Values\JobList">JobList</abbr></a></p>
+                        
+    
+                <div class="content-header">
+        <h3 id="method_findBulkTranslationJobTargetLanguageCodes">
+                <img src="./images/public.svg" alt="public" title="public" />findBulkTranslationJobTargetLanguageCodes()
+            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findBulkTranslationJobTargetLanguageCodes" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">
+        <abbr title="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">JobServiceInterface.php</abbr>
+                :
+        <span title="at line 70">70</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">findBulkTranslationJobTargetLanguageCodes</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</p>
+                        
+    
+                <div class="content-header">
+        <h3 id="method_findJobItems">
+                <img src="./images/public.svg" alt="public" title="public" />findJobItems()
+            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findJobItems" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">
+        <abbr title="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">JobServiceInterface.php</abbr>
+                :
+        <span title="at line 75">75</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+    <p>Does not check whether the job is pending removal: load it with getBulkTranslationJob() first.</p>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">findJobItems</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Values\JobItemQuery">JobItemQuery</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$query</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemList.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Values\JobItemList">JobItemList</abbr></a></span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $query
+                    </td>
+                    <td>
+                        <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Values\JobItemQuery">JobItemQuery</abbr></a>
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemList.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Values\JobItemList">JobItemList</abbr></a></p>
+                        
+    
+                <div class="content-header">
+        <h3 id="method_getBulkTranslationJob">
+                <img src="./images/public.svg" alt="public" title="public" />getBulkTranslationJob()
+            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_getBulkTranslationJob" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">
+        <abbr title="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">JobServiceInterface.php</abbr>
+                :
+        <span title="at line 47">47</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getBulkTranslationJob</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$jobId</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Values\Job">Job</abbr></a></span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $jobId
+                    </td>
+                    <td>
+                        int
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Values\Job">Job</abbr></a></p>
+                                                    
+    <h5 class="phpdocumentor-tag-list__heading">
+        Tags
+        <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_getBulkTranslationJob_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                                <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobNotFoundException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobNotFoundException">JobNotFoundException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if no job with the given ID exists or it is pending removal</p>
+
+    </section>
+
+                                    </dd>
+                                                                                    </dl>
+    
+                <div class="content-header">
+        <h3 id="method_removeBulkTranslationJob">
+                <img src="./images/public.svg" alt="public" title="public" />removeBulkTranslationJob()
+            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_removeBulkTranslationJob" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">
+        <abbr title="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">JobServiceInterface.php</abbr>
+                :
+        <span title="at line 125">125</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+    <p>Schedules the removal of a job of any status, optionally keeping the drafts of a partially created job. A pending
+or in-progress job is cancelled first; a finished job that is retranslating an item is removed as a whole and
+counts as partially created until that item finishes. Items whose content no longer exists are not checked.</p>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">removeBulkTranslationJob</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$jobId</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$keepDrafts</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <section class="phpdocumentor-description">
+        <p>Published translations stay in the content. Drafts the user may not remove, or whose removal fails, keep the job
+listed and are reported to the user.</p>
+
+    </section>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $jobId
+                    </td>
+                    <td>
+                        int
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                            <tr>
+                    <td>
+                        $keepDrafts
+                    </td>
+                    <td>
+                        bool
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
+                                                
+    <h5 class="phpdocumentor-tag-list__heading">
+        Tags
+        <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_removeBulkTranslationJob_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                                <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobNotFoundException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobNotFoundException">JobNotFoundException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if no job with the given ID exists or it is pending removal</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-InvalidJobRemovalException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\InvalidJobRemovalException">InvalidJobRemovalException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if drafts were requested to be kept for a job that is not cancelled yet
+and whose items all completed</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><abbr title="\Ibexa\Core\Base\Exceptions\UnauthorizedException">UnauthorizedException</abbr></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if the current user may not edit the content of any item of the job,
+including content the user may not read, or has no content/versionremove policy at all when the
+drafts are not kept and the job still has a draft</p>
+
+    </section>
+
+                                    </dd>
+                                                                                    </dl>
+    
+                <div class="content-header">
+        <h3 id="method_retranslateJobItem">
+                <img src="./images/public.svg" alt="public" title="public" />retranslateJobItem()
+            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_retranslateJobItem" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">
+        <abbr title="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">JobServiceInterface.php</abbr>
+                :
+        <span title="at line 146">146</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+    <p>Reruns the translation of a completed or failed job item. The job itself must be finished and idle
+(completed, for review or failed). The item&#039;s previous draft is removed once the new one is created.</p>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">retranslateJobItem</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$jobItemId</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $jobItemId
+                    </td>
+                    <td>
+                        int
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
+                                                
+    <h5 class="phpdocumentor-tag-list__heading">
+        Tags
+        <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_retranslateJobItem_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                                <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemNotFoundException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobItemNotFoundException">JobItemNotFoundException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if no job item with the given ID exists or its job is pending removal</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemNotRetranslatableException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobItemNotRetranslatableException">JobItemNotRetranslatableException</abbr></a></span>
+                                                                                     
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemVersionRemovedException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobItemVersionRemovedException">JobItemVersionRemovedException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if the job item is completed but its translated draft was deleted</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemPublishedVersionDeletedException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobItemPublishedVersionDeletedException">JobItemPublishedVersionDeletedException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if the job item was published and its version was deleted
+afterwards</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemContentRemovedException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobItemContentRemovedException">JobItemContentRemovedException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if the job item's content is in the trash</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemWithoutProviderException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobItemWithoutProviderException">JobItemWithoutProviderException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if the job item was created without a translation provider</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobNotIdleException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobNotIdleException">JobNotIdleException</abbr></a></span>
+                                                                                     
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-ActiveJobForTargetLanguageException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\ActiveJobForTargetLanguageException">ActiveJobForTargetLanguageException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if another job for one of the job's target languages is pending or in progress</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><abbr title="\Ibexa\Core\Base\Exceptions\UnauthorizedException">UnauthorizedException</abbr></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if the current user may not edit the job item's content in its target language,
+or may not remove the item's current draft</p>
+
+    </section>
+
+                                    </dd>
+                                                                                    </dl>
+    
+                <div class="content-header">
+        <h3 id="method_retryBulkTranslationJob">
+                <img src="./images/public.svg" alt="public" title="public" />retryBulkTranslationJob()
+            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_retryBulkTranslationJob" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">
+        <abbr title="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">JobServiceInterface.php</abbr>
+                :
+        <span title="at line 109">109</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+    <p>Re-queues the failed items of the given bulk translation job for another translation attempt;
+already-completed items and failed items whose content is deleted or in the trash are left untouched.</p>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">retryBulkTranslationJob</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$jobId</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $jobId
+                    </td>
+                    <td>
+                        int
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
+                                                
+    <h5 class="phpdocumentor-tag-list__heading">
+        Tags
+        <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_retryBulkTranslationJob_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                                <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobNotFoundException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobNotFoundException">JobNotFoundException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if no job with the given ID exists or it is pending removal</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobNotRetryableException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobNotRetryableException">JobNotRetryableException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if the job is not finished or has no failed items to retry</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemContentRemovedException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobItemContentRemovedException">JobItemContentRemovedException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if the content of every failed item is deleted or in the trash</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-ActiveJobForTargetLanguageException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\ActiveJobForTargetLanguageException">ActiveJobForTargetLanguageException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if another job for one of the job's target languages is pending or in progress</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><abbr title="\Ibexa\Core\Base\Exceptions\UnauthorizedException">UnauthorizedException</abbr></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if the current user may not edit, in its target language, the content of any item
+of the job whose content still exists, including when that content is not readable by the user</p>
+
+    </section>
+
+                                    </dd>
+                                                                                    </dl>
+    
+                <div class="content-header">
+        <h3 id="method_reviewBulkTranslationJobItems">
+                <img src="./images/public.svg" alt="public" title="public" />reviewBulkTranslationJobItems()
+            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_reviewBulkTranslationJobItems" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">
+        <abbr title="vendor/ibexa/translations-management/src/contracts/BulkTranslations/JobServiceInterface.php">JobServiceInterface.php</abbr>
+                :
+        <span title="at line 93">93</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+    <p>Applies an approve or reject review decision to the given bulk translation job items.</p>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">reviewBulkTranslationJobItems</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">array&lt;int, int&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$jobItemIds</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type"><a href="classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewOperation.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\AutoTranslate\AutoTranslationReviewOperation">AutoTranslationReviewOperation</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$operation</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $jobItemIds
+                    </td>
+                    <td>
+                        array&lt;int, int&gt;
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                            <tr>
+                    <td>
+                        $operation
+                    </td>
+                    <td>
+                        <a href="classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewOperation.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\AutoTranslate\AutoTranslationReviewOperation">AutoTranslationReviewOperation</abbr></a>
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
+                                                
+    <h5 class="phpdocumentor-tag-list__heading">
+        Tags
+        <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_reviewBulkTranslationJobItems_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                                <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemNotFoundException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobItemNotFoundException">JobItemNotFoundException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if any of the given IDs does not exist, belongs to a job pending removal,
+or it has no associated auto-translation record</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemNotReviewableException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobItemNotReviewableException">JobItemNotReviewableException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if any of the given job items is not currently awaiting review</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemVersionRemovedException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobItemVersionRemovedException">JobItemVersionRemovedException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if any of the given job items is completed but its translated draft
+was deleted</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemPublishedVersionDeletedException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobItemPublishedVersionDeletedException">JobItemPublishedVersionDeletedException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if any of the given job items was published and its version
+was deleted afterwards</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemContentRemovedException.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\BulkTranslations\Exception\JobItemContentRemovedException">JobItemContentRemovedException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if the content of any of the given job items is in the trash</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><abbr title="\Ibexa\Core\Base\Exceptions\UnauthorizedException">UnauthorizedException</abbr></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if the current user may not edit any of the given job items' content in its
+target language, including when that content is deleted or not readable by the user</p>
+
+    </section>
+
+                                    </dd>
                                                                                     </dl>
     
                                 </div>
@@ -364,8 +1302,58 @@
                 <nav class="md-nav">
                     <ul class="md-nav__list">
                                                     <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_countBulkTranslationJobs" title="countBulkTranslationJobs" class="md-nav__link">
+                                    countBulkTranslationJobs()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
                                 <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_createBulkTranslationJob" title="createBulkTranslationJob" class="md-nav__link">
                                     createBulkTranslationJob()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findBulkTranslationJobCreatorIds" title="findBulkTranslationJobCreatorIds" class="md-nav__link">
+                                    findBulkTranslationJobCreatorIds()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findBulkTranslationJobs" title="findBulkTranslationJobs" class="md-nav__link">
+                                    findBulkTranslationJobs()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findBulkTranslationJobTargetLanguageCodes" title="findBulkTranslationJobTargetLanguageCodes" class="md-nav__link">
+                                    findBulkTranslationJobTargetLanguageCodes()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findJobItems" title="findJobItems" class="md-nav__link">
+                                    findJobItems()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_getBulkTranslationJob" title="getBulkTranslationJob" class="md-nav__link">
+                                    getBulkTranslationJob()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_removeBulkTranslationJob" title="removeBulkTranslationJob" class="md-nav__link">
+                                    removeBulkTranslationJob()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_retranslateJobItem" title="retranslateJobItem" class="md-nav__link">
+                                    retranslateJobItem()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_retryBulkTranslationJob" title="retryBulkTranslationJob" class="md-nav__link">
+                                    retryBulkTranslationJob()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_reviewBulkTranslationJobItems" title="reviewBulkTranslationJobItems" class="md-nav__link">
+                                    reviewBulkTranslationJobItems()
                                 </a>
                             </li>
                                             </ul>

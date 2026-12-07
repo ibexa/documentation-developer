@@ -39,21 +39,33 @@ To add the Translations management LTS Update to an existing [[= product_name =]
 
 #### Modify database schema
 
-Add the tables needed by the bundle:
+[[= product_name_base =]] Doctrine migrations manage the database schema for this package.
 
-=== "MySQL"
+- To see a list of known migrations, and find out which ones are pending for the whole project, run:
 
-    ```sql
-    [[= include_code('code_samples/translations_management/install/schema.mysql.sql', indent_level=1) =]]
+    ```bash
+    php bin/console ibexa:doctrine:migrations:versions
     ```
 
-=== "PostgreSQL"
+- To preview the changes before you apply them, use `--dry-run` with `--write-sql`:
 
-    ```sql
-    [[= include_code('code_samples/translations_management/install/schema.postgresql.sql', indent_level=1) =]]
+    ```bash
+    php bin/console ibexa:doctrine:migrations:migrate --dry-run --write-sql=var/migration-preview.sql
     ```
 
-The script creates the required data structures, but doesn't add any data to the database.
+[[% include 'snippets/update/db/doctrine_migration_preview_caution.md' %]]
+
+- To apply pending migrations:
+
+    ```bash
+    php bin/console ibexa:doctrine:migrations:migrate
+    ```
+
+    This command does more than create the Translations management tables - it applies all pending migrations for the project.
+
+    The `ibexa:doctrine:migrations:migrate` command creates the required data structures, but doesn't add any data to the database.
+
+[[% include 'snippets/update/db/doctrine_migration_one_by_one.md' %]]
 
 #### Add action configurations
 
@@ -193,7 +205,7 @@ The `supportedLanguageCodes` setting controls which languages are available when
 
 Language pair definitions decide which provider handles each source-to-target language combination by default.
 For example, you can decide that English to French translations should use DeepL.
-When an editor [opens the translation modal]([[= user_doc =]]/content_management/translate_content/#add-new-translation) and selects a matching language combination, the provider that you chose is pre-selected in the dropdown.
+When an editor [opens the translation modal]([[= user_doc =]]/content_management/translate_content/#add-translations) and selects a matching language combination, the provider that you chose is pre-selected in the dropdown.
 The editor can override the pre-selection.
 
 The list of languages available when creating a language pair is determined by what each provider supports.

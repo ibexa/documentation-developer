@@ -35,8 +35,11 @@ class WorkflowCommand extends Command
             ]);
     }
 
-    protected function execute(InputInterface $input, OutputInterface $output): int
-    {
+    #[\Override]
+    protected function execute(
+        InputInterface $input,
+        OutputInterface $output
+    ): int {
         $contentId = (int) $input->getArgument('contentId');
         $workflowName = $input->getArgument('workflowName');
         $transitionName = $input->getArgument('transitionName');

@@ -128,7 +128,7 @@ While [using `sudo()`](#using-sudo) is the recommended option, you can also set 
 To identify as a different user, you need to use the `UserService` together with `PermissionResolver` (in the example `admin` is the login of the administrator user):
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/CreateContentCommand.php', 45, 46, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/CreateContentCommand.php', 46, 47, remove_indent=True) =]]
 ```
 
 !!! tip
@@ -140,7 +140,7 @@ This isn't required in template functions or controller code, as the HTTP layer 
 
 ## Exception handling
 
-PHP API uses [Exceptions](https://www.php.net/exceptions) to handle errors.
+PHP API uses [Exceptions](https://www.php.net/manual/en/language.error-handling.throwable.php) to handle errors.
 Each API method may throw different exceptions, depending on what it does.
 
 It's good practice to cover every exception you expect to happen.

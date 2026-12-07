@@ -13,12 +13,12 @@ use Symfony\Component\HttpFoundation\Response;
 
 class PaginationController extends Controller
 {
-    public function __construct(private readonly SearchService $searchService)
-    {
-    }
+    public function __construct(private readonly SearchService $searchService) {}
 
-    public function showContentAction(Request $request, int $locationId): Response
-    {
+    public function showContentAction(
+        Request $request,
+        int $locationId
+    ): Response {
         $query = new LocationQuery();
         $query->filter = new Criterion\ParentLocationId($locationId);
 
@@ -26,7 +26,7 @@ class PaginationController extends Controller
             new ContentSearchAdapter($query, $this->searchService)
         );
         $pager->setMaxPerPage(3);
-        $pager->setCurrentPage($request->get('page', 1));
+        $pager->setCurrentPage((int) $request->query->get('page', 1));
 
         return $this->render(
             '@ibexadesign/full/custom_pagination.html.twig',

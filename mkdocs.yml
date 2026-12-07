@@ -8,7 +8,7 @@ hooks:
     - hooks/edit_uri.py
     - hooks/eol_status.py
     - hooks.py
-copyright: "Copyright 1999-2026 Ibexa AS and others"
+copyright: "Copyright 1999-2027 Ibexa AS and others"
 validation:
     omitted_files: warn
     absolute_links: relative_to_docs
@@ -885,11 +885,6 @@ nav:
         - Environments: infrastructure_and_maintenance/environments.md
         - Sessions: infrastructure_and_maintenance/sessions.md
         - Logging: infrastructure_and_maintenance/logging.md
-        - Security:
-            - Development security: infrastructure_and_maintenance/security/development_security.md
-            - Security checklist: infrastructure_and_maintenance/security/security_checklist.md
-            - Reporting issues: infrastructure_and_maintenance/security/reporting_issues.md
-            - Security advisories: infrastructure_and_maintenance/security/security_advisories.md
         - Support and maintenance FAQ: infrastructure_and_maintenance/support_and_maintenance_faq.md
     - Update and migration:
         - Update your system: update_and_migration/update_system.md
@@ -949,6 +944,11 @@ nav:
             - Report and follow issues: resources/contributing/report_and_follow_issues.md
             - Contribute translations: resources/contributing/contribute_translations.md
             - Package structure: resources/contributing/package_structure.md
+    - Security:
+        - Development security: infrastructure_and_maintenance/security/development_security.md
+        - Security checklist: infrastructure_and_maintenance/security/security_checklist.md
+        - Security advisories: infrastructure_and_maintenance/security/security_advisories.md
+        - Reporting issues: infrastructure_and_maintenance/security/reporting_issues.md
     - Product guides:
         - Product guides: product_guides/product_guides.md
     - Release notes:
@@ -1039,12 +1039,12 @@ extra:
   latest_tag_4_3: '4.3.5'
   latest_tag_4_4: '4.4.4'
   latest_tag_4_5: '4.5.7'
-  latest_tag_4_6: '4.6.32'
-  latest_tag_5_0: '5.0.10'
+  latest_tag_4_6: '4.6.33'
+  latest_tag_5_0: '5.0.11'
   latest_tag_6_0: '6.0.0'
 
-  symfony_version: '7.4' 
-  symfony_doc: 'https://symfony.com/doc/7.4'
+  symfony_version: '8.1'
+  symfony_doc: 'https://symfony.com/doc/8.1'
   user_doc: 'https://doc.ibexa.co/projects/userguide/en/6.0'
   connect_doc: 'https://doc.ibexa.co/projects/connect/en/latest'
 

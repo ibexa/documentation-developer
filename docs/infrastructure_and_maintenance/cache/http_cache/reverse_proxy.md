@@ -50,7 +50,7 @@ For reverse proxies to work properly with your installation, you need to add the
 - Varnish config can be found in `vendor/ibexa/http-cache/docs/varnish/vcl`:
     - use [parameters.vcl](https://github.com/ibexa/http-cache/blob/6.0/docs/varnish/vcl/parameters.vcl) for installation specific settings
     - plus one of the `varnish*.vcl` corresponding to your Varnish version
-        - For example, [varnish7.vcl](https://github.com/ibexa/http-cache/blob/6.0/docs/varnish/vcl/varnish7.vcl) when using Varnish 7
+        - For example, [varnish9.vcl](https://github.com/ibexa/http-cache/blob/6.0/docs/varnish/vcl/varnish9.vcl) when using Varnish 9
 - Fastly config can be found in `vendor/ibexa/fastly/fastly`. You must install the following to use Fastly:
     - `ibexa_main.vcl` as the **main** custom VCL
     - `ibexa_user_hash.vcl` as another custom VCL
@@ -93,7 +93,7 @@ framework:
     ``` php
     use Symfony\Component\HttpFoundation\Request;
 
-    /** @var \Symfony\Component\HttpFoundation\Request $request */
+    /** @var Request $request */
     Request::setTrustedProxies([$request->server->get('REMOTE_ADDR')], Request::HEADER_X_FORWARDED_FOR | Request::HEADER_X_FORWARDED_HOST | Request::HEADER_X_FORWARDED_PROTO | Request::HEADER_X_FORWARDED_PORT);
     ```
 
@@ -104,10 +104,13 @@ framework:
 
 When using Fastly, you need to set `trusted_proxies` according to the [IP ranges used by Fastly](https://api.fastly.com/public-ip-list).
 
-!!! tip
+!!! tip "Fastly on [[= product_name_cloud =]]"
 
-    You don't have to set `trusted_proxies` when using Fastly on Upsun.
-    The Upsun router automatically changes the source IP of requests coming from Fastly, replacing the source IP with the actual client IP and removing any `X-FORWARD-...` header in the request before it reaches [[= product_name =]].
+    When you use Fastly on [[= product_name_cloud =]], you don't have to set `trusted_proxies` according to the IP ranges used by Fastly.
+    The Upsun router replaces the source IP of requests coming from Fastly with the actual client IP before they reach [[= product_name =]].
+
+    As of v5.0.11, [[= product_name =]] detects requests that come from Fastly on [[= product_name_cloud =]] and automatically trusts the proxy headers set by the router.
+    This works only if `framework.trusted_proxies` isn't empty (`TRUSTED_PROXIES` defaults to `127.0.0.1` in `.env`).
 
 For more information about setting these variables, see [Configuration examples](#configuration-examples).
 
@@ -164,7 +167,7 @@ If you want to use Basic Auth with Fastly on [[= product_name_cloud =]], please 
 
 !!! note "Invalidating Varnish cache by using tokens"
 
-    In setups where the Varnish server IP can change (for example, on [[= product_name_cloud =]]), you can use token-based cache invalidation through [`ibexa_purge_acl`](https://github.com/ibexa/http-cache/blob/6.0/docs/varnish/vcl/varnish5.vcl#L174).
+    In setups where the Varnish server IP can change (for example, on [[= product_name_cloud =]]), you can use token-based cache invalidation through [`ibexa_purge_acl`](https://github.com/ibexa/http-cache/blob/6.0/docs/varnish/vcl/varnish6.vcl#L180).
 
     In such situation, use strong, secure hash and make sure to keep the token secret.
 
@@ -253,7 +256,7 @@ To get the service ID, log in to https://www.fastly.com/.
 In the upper menu, click the **CONFIGURE** tab.
 The service ID is displayed next to the name of your service on any page.
 
-For instructions on how to generate a Fastly API token, see [the Fastly guide](https://www.fastly.com/documentation/guides/account-info/user-and-account-management/using-api-tokens/).
+For instructions on how to generate a Fastly API token, see [the Fastly guide](https://www.fastly.com/documentation/guides/organizations-and-accounts/account-members-and-permissions/managing-account-level-api-tokens/).
 The API token needs the `purge_all` an `purge_select` scopes.
 
 ### Configuration examples
