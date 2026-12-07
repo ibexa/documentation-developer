@@ -31,6 +31,6 @@ For more information about tracking, check the [[= product_name_cdp_base =]] doc
     "personalization/raptor_integration/hybrid_tracking",
     "personalization/raptor_integration/tracking_php_api",
     "personalization/recommendations/recommendation_blocks",
-    "personalization/raptor_integration/custom_recommendation_rendering",
+    "personalization/recommendations/custom_recommendation_rendering",
     "templating/twig_function_reference/recommendations_twig_functions",
 ], columns=3) =]]
