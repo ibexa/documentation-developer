@@ -18,13 +18,22 @@ class RichTextController extends AbstractController
      * @param Request $request
      *
      * @return Response
+     *
+     * @throws \RuntimeException If the request content isn't valid XML or can't be converted to HTML.
      */
     #[Route('/richtext-to-html5')]
     public function richTextToHtml5(Request $request): Response
     {
         $xml = new \DOMDocument();
-        $xml->loadXML($request->getContent());
+        if (!$xml->loadXML($request->getContent())) {
+            throw new \RuntimeException('Invalid DocBook XML.');
+        }
 
-        return new Response($this->richTextOutputConverter->convert($xml)->saveHTML());
+        $html = $this->richTextOutputConverter->convert($xml)->saveHTML();
+        if (false === $html) {
+            throw new \RuntimeException('Unable to convert RichText to HTML.');
+        }
+
+        return new Response($html);
     }
 }
