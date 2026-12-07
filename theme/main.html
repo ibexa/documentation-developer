@@ -87,14 +87,23 @@
               {% endfor %}
                   <li class="breadcrumb-item breadcrumb-item-current">{{ page.title }}</li>
           </ul>
-          {% if page.meta.edition or page.meta.editions %}
+          {% if page.meta.package and not page.meta.edition %}
+            {% set package = page.meta.package %}
+          {% elif page.meta.packages %}
+            {% set packages = page.meta.packages %}
+          {% elif page.meta.edition %}
+            {% set package = page.meta.edition %}
+          {% elif page.meta.editions %}
+            {% set packages = page.meta.editions %}
+          {% endif %}
+          {% if package or packages %}
             <div class="pills">
-            {% if page.meta.edition == 'lts-update' or 'lts-update' in page.meta.editions  %}
+            {% if package == 'lts-update' or 'lts-update' in packages  %}
             <span class="pill pill--lts-update"></span>
             {% endif %}
-            {% if page.meta.edition == 'experience' or 'experience' in page.meta.editions %}
+            {% if package == 'experience' or 'experience' in packages %}
               <!-- <span class="pill pill--experience"></span><span class="pill pill--commerce"></span>-->
-            {% elif page.meta.edition == 'commerce' or 'commerce' in page.meta.editions or page.meta.edition == 'commerce-sdk' or 'commerce-sdk' in page.meta.editions %}
+            {% elif package == 'commerce' or 'commerce' in packages or package == 'commerce-sdk' or 'commerce-sdk' in packages %}
               <span class="pill pill--commerce"></span>
             {% endif %}
             </div>
