@@ -19,24 +19,24 @@ Editors can configure these blocks to display:
 In the toolbar, corresponding categories for recommendation blocks are available, containing sets of blocks depending on the recommendation type:
 
 - **Recommended content** - presents content recommendations:
-    - [Content others also viewed]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#content-others-also-viewed-block)
-    - [Popular content]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#popular-content-block)
-    - [Content for you]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#content-for-you-block)
-    - [Personalized content feed]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#personalized-content-feed-block)
-    - [Recently viewed content]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#personalized-content-recommendations-block)
-    - [Content for a product category]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#content-for-a-product-category-block)
+    - [Content others also viewed]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#content-others-also-viewed-block)
+    - [Popular content]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#popular-content-block)
+    - [Content for you]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#content-for-you-block)
+    - [Personalized content feed]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#personalized-content-feed-block)
+    - [Recently viewed content]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#personalized-content-recommendations-block)
+    - [Content for a product category]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#content-for-a-product-category-block)
 - **Recommended product** - displays product suggestions based on visitors’ browsing history:
-    - [Personalized product feed]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#personalized-product-feed-block)
-    - [Popular products in category]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#popular-products-in-category-block)
-    - [Popular products]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#popular-products-block)
-    - [Products others also viewed]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#products-others-also-viewed-block)
-    - [Products related to content]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#products-related-to-content-block)
+    - [Personalized product feed]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#personalized-product-feed-block)
+    - [Popular products in category]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#popular-products-in-category-block)
+    - [Popular products]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#popular-products-block)
+    - [Products others also viewed]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#products-others-also-viewed-block)
+    - [Products related to content]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#products-related-to-content-block)
 - **Purchase-based recommendations** - shows recommendations based on visitors' purchase history (buy and basket events):
-    - [Frequently bought together]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#frequently-bought-together-block)
-    - [Products for you]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#products-for-you-block)
-    - [Recently viewed products]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#recently-viewed-products-block)
-    - [Complementary products]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#complementary-products-block)
-    - [Similar alternatives]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/#similar-alternatives-block)
+    - [Frequently bought together]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#frequently-bought-together-block)
+    - [Products for you]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#products-for-you-block)
+    - [Recently viewed products]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#recently-viewed-products-block)
+    - [Complementary products]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#complementary-products-block)
+    - [Similar alternatives]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/#similar-alternatives-block)
 
 ![Recommendation blocks](img/recommendation_blocks.png)
 

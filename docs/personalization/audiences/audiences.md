@@ -83,4 +83,4 @@ To do it:
    Use **Clear** at the top to clear the selection.
 4. Click **Save and close** to apply the preview, or **Discard** to return without applying the changes.
 
-![Visibility](visibility_page_builder.png)
+![Visibility](audiences_visibility_page_builder.png)

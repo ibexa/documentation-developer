@@ -69,7 +69,7 @@ Recommendation blocks are organized into dedicated categories, each grouping blo
 
 For more information, see [Recommendation blocks](recommendation_blocks.md).
 
-For a complete description of Recommendation blocks see [Recommendation blocks in User Documentation]([[= user_doc =]]/recommendations/raptor_integration/raptor_recommendation_blocks/).
+For a complete description of Recommendation blocks see [Recommendation blocks in User Documentation]([[= user_doc =]]/personalization/raptor_integration/raptor_recommendation_blocks/).
 
 ### Advanced usage for complex tracking scenarios
 
