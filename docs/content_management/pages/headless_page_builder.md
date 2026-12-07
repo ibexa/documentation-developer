@@ -513,8 +513,7 @@ window.addEventListener('message', (messageEvent) => {
 ## Guidelines for frontend implementation
 
 The protocol documentation uses vanilla JavaScript examples, but you should use a JavaScript framework to implement the frontend.
-
-TODO: React, Angular, and Vue front-end kits should be available through npm packages in the future. What about the Next.js used for a demo?
+See the [Frontend kit for REACT](#frontend-kit).
 
 The frontend and Page Builder preview should share as much code as possible.
 For example, you could use the same controller, called in different ways, to determine whether to render the regular frontend or the Page Builder preview.
