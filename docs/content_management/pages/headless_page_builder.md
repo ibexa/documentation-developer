@@ -595,9 +595,3 @@ The demo supports the following block types and views:
 - Code (`tag`) block type with `default` view
 - Content List (`contentlist`) block type with `default` view
 - Audience targeting (`targeting`) block type with `default` view
-
-!!! caution
-
-    As said, this example is provided as-is for study before working on your own solution.
-
-    For example, `window.addEventListener('ibexa-post-update-blocks-preview', (customEvent) => { /* … */ }` is redundant with other message types in this example but shows how it could be alternatively used.
