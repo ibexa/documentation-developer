@@ -318,11 +318,6 @@ ignoreErrors:
         hash: e6259973305f42d67138e6b99f919b28b817968c03743bc8533540a5d3453d12
         message: '~The child config "list" under "ibexa\.siteaccess" must be configured\: Available SiteAccess list~'
     -
-        path: docs/personalization/raptor_integration/tracking_functions.md
-        line: 33
-        hash: ca52a936f86a66c78951579cee005c4f5b87d844b8ff5d0b2f587b6aa68054b9
-        message: '~Duplicate key "connector_raptor" detected at line 6 \(near "\# Hybrid tracking"\)\.~'
-    -
         path: docs/product_catalog/enable_purchasing_products.md
         line: 106
         hash: 86fafb34287eaa9ce0fc52bec555e34c8e91f61778421cff734c8d42eb40e300
