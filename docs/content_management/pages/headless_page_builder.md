@@ -80,6 +80,7 @@ Handshake and core messages are mandatory and don't depend on optional capabilit
 | `blocks.reveal`    | [`PB:SCROLL_INTO_BLOCK`](#block-reveal-blocksreveal)                                        | Scrolls a block into view.                        |
 | `blocks.select`    | `APP:BLOCK_CLICKED`                                                                         | Informs that block is clicked.                    |
 | `pointer.tracking` | [`APP:MOUSE_POSITION`](#geometry-and-pointer-tracking-blocksgeometry-and-pointertracking)   | Reports mouse position.                           |
+| `preview.params`   | [`PB:UPDATE_PREVIEW_PARAMS`](#preview-parameters-update-previewparams)                      | Informs about previewed audience or future.       |
 
 ### Communication initialization
 
@@ -478,9 +479,37 @@ The frontend preview sends the `APP:BLOCK_REMOVE_REQUEST` message to the Page Bu
 Message data contains the ID of the block to remove (`blockId`).
 The Page Builder responds with a `PB:UPDATE_FIELD_DATA` message.
 
+### Preview parameters update (`preview.params`)
+
+`PB:UPDATE_PREVIEW_PARAMS` message is sent from the Page Builder to the front-end preview when the **timeline** is set in the future or when audience is changed in **Visibility** menu.
+
+Message data may contain:
+
+- the `referenceTimestamp` property contains the timestamp in seconds of the previewed future
+- The `segmentId` property contains the numeral ID of the audience segment
+
+```js
+window.addEventListener('message', (messageEvent) => {
+    switch (messageEvent.data.type) {
+        case 'PB:UPDATE_PREVIEW_PARAMS':
+            if (messageEvent.data.data.referenceTimestamp) {
+                let datetime = new Date(messageEvent.data.data.referenceTimestamp * 1000);
+                console.log('Preview ' + datetime.toString());
+            }
+            if (messageEvent.data.data.segmentId) {
+                console.log('Preview for segment ID ' + messageEvent.data.data.segmentId);
+            } else {
+                console.log('Preview for default audience');
+            }
+            break;
+    }
+});
+```
+
 ## Guidelines for frontend implementation
 
 The protocol documentation uses vanilla JavaScript examples, but you should use a JavaScript framework to implement the frontend.
+See the [Frontend kit for REACT](#frontend-kit).
 
 The frontend and Page Builder preview should share as much code as possible.
 For example, you could use the same controller, called in different ways, to determine whether to render the regular frontend or the Page Builder preview.
@@ -524,7 +553,21 @@ The always present `data-ibexa-block-id` attribute (`blockElement.dataset.ibexaB
 | `droppable-placeholder`               | Yes     | The placeholder element shown when a block is being dragged over a zone to indicate the drop position |
 | `c-pb-block-preview--highlighted`     | Yes     | When a block is highlighted, for example, when newly dropped                                          |
 
-## Static example
+## Implementation helpers
+
+### Frontend kit
+
+The following NPM package provides a [React](https://react.dev/) SDK to create an application rendering pages:
+
+```bash
+npm install @ibexa/cohesivo-sdk-react-headless
+```
+
+### RichText to HTML conversion
+
+If you allow the usage of the [Text block]([[= user_doc =]]/content_management/block_reference/#text-block), the frontend has to convert the [RichText DocBook](richtextfield.md#custom-docbook-format) attribute value to HTML.
+
+### Static example
 
 The following vanilla JavaScript demo is provided as-is to illustrate how to use the Page Builder protocol.
 You can use it to observe the messages exchanged between the Page Builder and a frontend preview in the browser's JavaScript console.
@@ -535,7 +578,7 @@ It works both as a standalone page and as a Page Builder preview.
 
 ??? note "`page.html`"
 
-    ``` html hl_lines="175 527 778"
+    ``` html hl_lines="165 547 815"
     [[= include_code('code_samples/page/headless/page.html', indent_level=1) =]]
     ```
 
@@ -545,7 +588,16 @@ Edit `page.html`:
 - Change the `pbOrigin` constant to set the Page Builder's origin.
 - Change `pageContentTypeIds` to list the content type IDs that have a Landing Page field. You can set it to `false` to skip the content type check.
 
+`page.html` supports the "Default layout for Landing Page" (`default`) layout.
+
 The demo supports the following block types and views:
 
-- Code (`tag`) block type with `default` and `source_code` views
+- Code (`tag`) block type with `default` view
 - Content List (`contentlist`) block type with `default` view
+- Audience targeting (`targeting`) block type with `default` view
+
+!!! caution
+
+    As said, this example is provided as-is for study before working on your own solution.
+
+    For example, `window.addEventListener('ibexa-post-update-blocks-preview', (customEvent) => { /* … */ }` is redundant with other message types in this example but shows how it could be alternatively used.
