@@ -94,7 +94,7 @@
             {% endif %}
             {% if page.meta.edition == 'experience' or 'experience' in page.meta.editions %}
               <!-- <span class="pill pill--experience"></span><span class="pill pill--commerce"></span>-->
-            {% elif page.meta.edition == 'commerce' or 'commerce' in page.meta.editions %}
+            {% elif page.meta.edition == 'commerce' or 'commerce' in page.meta.editions or page.meta.edition == 'commerce-sdk' or 'commerce-sdk' in page.meta.editions %}
               <span class="pill pill--commerce"></span>
             {% endif %}
             </div>
