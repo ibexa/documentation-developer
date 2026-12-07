@@ -32,7 +32,7 @@ mkdir my-ddev-project && cd my-ddev-project
 Next, configure your DDEV environment with the following command:
 
 ```bash
-ddev config --project-type=php --php-version 8.4 --nodejs-version 24 --docroot=public
+ddev config --project-type=php --php-version 8.5 --nodejs-version 24 --docroot=public
 ```
 
 This command sets the project type to PHP, the PHP version to 8.4, the document root to `public` directory, and creates the document root if it doesn't exist.
@@ -189,10 +189,18 @@ If you want to reuse an existing `auth.json` file, see [Using `auth.json`](#usin
 ### 5. Create project
 
 Once DDEV is running, use Composer to create a new [[= product_name =]] project.
-Remember to replace `<edition>` and `<version>` with your desired edition and version.
+Remember to replace `<version>` with your desired version (for example `6.0` or `6.0.x-dev`).
 
 ```bash
-ddev composer create-project ibexa/<edition>-skeleton:<version>
+ddev composer create-project ibexa/cohesivo-skeleton:<version>
+```
+
+#### Commerce SDK
+
+If you want commerce functionality, you have to add the Commerce SDK package now, before the installation.
+
+```bash
+ddev composer require ibexa/cohesivo-commerce-sdk:~6.0.x-dev -W
 ```
 
 !!! tip
@@ -217,6 +225,13 @@ The password must meet the following rules:
 
 You may use the `--no-interaction` option to skip the password question and keep the default `publish`.
 
+TODO: Do I need this?
+
+```
+ddev php bin/console ibexa:graphql:generate-schema
+ddev composer run post-update-cmd
+```
+
 ### 7. Open browser
 
 Once the above steps are completed, open the [[= product_name =]]'s webpage by running the `ddev launch` command.
@@ -224,6 +239,7 @@ Once the above steps are completed, open the [[= product_name =]]'s webpage by r
 !!! tip
 
     You can also see the project URL in the `ddev start` output.
+    You can directly open the back office with `ddev launch /admin`.
 
 ### 8. Start using [[= product_name =]]
 
