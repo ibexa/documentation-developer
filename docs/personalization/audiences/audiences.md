@@ -52,7 +52,7 @@ The table shows the following metadata:
 
 Raptor audience metadata can also include the **Size** column showing the number of profiles inside the Audience and the **Tags** column.
 
-For more information on how Raptor audience metadata is retrieved and kept up to date, see [Audience metadata](cdp_audience_metadata.md).
+For more information on how Raptor audience metadata is retrieved and kept up to date, see [Audience metadata](audiences.md#audience-metadata).
 
 You can use the search bar to find an audience or audience group.
 To filter by audience group, click the arrow next to **Group** to expand the filter and select groups.
@@ -84,3 +84,22 @@ To do it:
 4. Click **Save and close** to apply the preview, or **Discard** to return without applying the changes.
 
 ![Visibility](audiences_visibility_page_builder.png)
+
+### Audience metadata
+
+For each audience built in [[= product_name_cdp =]], [[= product_name =]] retrieves and stores the following metadata:
+
+- number of profiles in the audience
+- audience description
+- audience tags
+- last audience update timestamp
+
+Audience metadata is synced from [[= product_name_cdp =]] and persisted on the [[= product_name =]] side.
+It's exposed through APIs, rather than being fetched from [[= product_name_cdp =]] on every request.
+
+This means that components, such as the [Targeting block](audience_targeting_block.md), [audience preview](audiences.md#audience-preview-in-page-builder), and the [Audiences view](audiences.md#audiences-view), read metadata from [[= product_name =]] directly, instead of making a runtime request to [[= product_name_cdp =]].
+This makes setting up targeting rules and browsing audiences faster.
+
+Metadata refreshes automatically, without editors having to manually trigger an update.
+
+To retrieve audience metadata through the API, use the `SegmentationService`, as described in [Segment API](segment_api.md#getting-segment-information).
