@@ -569,7 +569,11 @@ If you allow the usage of the [Text block]([[= user_doc =]]/content_management/b
 
 ### Static example
 
-The following vanilla JavaScript demo is provided as-is to illustrate how to use the Page Builder protocol.
+!!! caution
+
+    This example is provided as-is for study purposes. Do not use it as a production-ready solution.
+
+The following vanilla JavaScript demo illustrates how to use the Page Builder protocol.
 You can use it to observe the messages exchanged between the Page Builder and a frontend preview in the browser's JavaScript console.
 It doesn't support all block types or views.
 
