@@ -110,7 +110,7 @@ Additionally, you can manage and analyze campaigns, evaluate customer data, and 
 By using [[= product_name_cdp =]] you can store and manage large volumes of customer data in a structured manner.
 This central data storage supports business growth with a scalable infrastructure, helping to futureproof your business.
 
-![CDP](personalization/raptor_cdp/img/cdp.png)
+![CDP](/personalization/raptor_cdp/img/cdp.png)
 
 #### [[= product_name_engage =]]
 

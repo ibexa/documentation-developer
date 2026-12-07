@@ -65,7 +65,7 @@ Editors can use these blocks to display tailored product recommendations, promot
 
 Recommendation blocks are organized into dedicated categories, each grouping blocks based on the type of recommendation they provide: **Content**, **Product**, and **Purchase-based** recommendations.
 
-![Recommendation blocks](recommendation_blocks.png)
+![Recommendation blocks](img/recommendation_blocks.png)
 
 For more information, see [Recommendation blocks](recommendation_blocks.md).
 
