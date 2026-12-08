@@ -413,7 +413,7 @@ def editions_from_frontmatter(frontmatter: dict) -> list:
         return []
 
     all_editions = _to_list(frontmatter.get("package")) + _to_list(frontmatter.get("packages") or []) + _to_list(frontmatter.get("edition")) + _to_list(frontmatter.get("editions") or [])
-    return list(filter(None, [FRONTMATTER_EDITION_DISPLAY.get(e) for e in all_editions if e]))
+    return list(set(filter(None, [FRONTMATTER_EDITION_DISPLAY.get(e) for e in all_editions if e])))
 
 
 _MACRO_RE = re.compile(r"\[\[=\s*(\w+)\s*=\]\]")
