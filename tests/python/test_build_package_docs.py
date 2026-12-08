@@ -11,7 +11,7 @@ from build_package_docs import (
 
 DEVELOPER = DocSet(
     root="developer",
-    base_urls=("https://doc.ibexa.co/en/latest/", "https://doc.ibexa.co/en/5.0/"),
+    base_urls=("https://doc.ibexa.co/en/latest/", "https://doc.ibexa.co/en/6.0/"),
     pages=frozenset(
         {
             "index.md",
@@ -29,7 +29,7 @@ USER = DocSet(
     root="user",
     base_urls=(
         "https://doc.ibexa.co/projects/userguide/en/latest/",
-        "https://doc.ibexa.co/projects/userguide/en/5.0/",
+        "https://doc.ibexa.co/projects/userguide/en/6.0/",
     ),
     pages=frozenset(
         {
@@ -87,7 +87,7 @@ class TestInternalLinks:
 
     def test_own_version_is_rewritten_like_latest(self):
         assert (
-            rewrite("[Search API](https://doc.ibexa.co/en/5.0/search/search_api/)")
+            rewrite("[Search API](https://doc.ibexa.co/en/6.0/search/search_api/)")
             == "[Search API](../search_api/index.md)"
         )
 
@@ -139,14 +139,14 @@ class TestCrossSetLinks:
         )
 
     def test_user_internal_link_with_version_and_redirect(self):
-        content = "[start](https://doc.ibexa.co/projects/userguide/en/5.0/getting_started/)"
+        content = "[start](https://doc.ibexa.co/projects/userguide/en/6.0/getting_started/)"
         assert (
             rewrite(content, page_path="user/image_management/edit_images/index.md")
             == "[start](../../getting_started/get_started/index.md)"
         )
 
     def test_developer_link_to_user_doc_with_matching_version(self):
-        content = "[edit images](https://doc.ibexa.co/projects/userguide/en/5.0/image_management/edit_images/)"
+        content = "[edit images](https://doc.ibexa.co/projects/userguide/en/6.0/image_management/edit_images/)"
         assert rewrite(content) == "[edit images](../../../user/image_management/edit_images/index.md)"
 
     def test_developer_link_to_user_doc_with_other_version_stays_absolute(self):
@@ -154,7 +154,7 @@ class TestCrossSetLinks:
         assert rewrite(content) == content
 
     def test_user_link_to_developer_doc_with_matching_version(self):
-        content = "[Search API](https://doc.ibexa.co/en/5.0/search/search_api/)"
+        content = "[Search API](https://doc.ibexa.co/en/6.0/search/search_api/)"
         assert (
             rewrite(content, page_path="user/index.md")
             == "[Search API](../developer/search/search_api/index.md)"
@@ -230,7 +230,7 @@ class TestLlmsTxtPointer:
         content = (
             "# Getting started\n"
             "\n"
-            "> For the complete documentation index, see [llms.txt](https://doc.ibexa.co/en/5.0/llms.txt).\n"
+            "> For the complete documentation index, see [llms.txt](https://doc.ibexa.co/en/6.0/llms.txt).\n"
             "\n"
             "Body text here.\n"
         )
@@ -240,14 +240,14 @@ class TestLlmsTxtPointer:
         content = (
             "# Heading\n"
             "\n"
-            "> For the complete documentation index, see [llms.txt](https://doc.ibexa.co/en/5.0/llms.txt).\n"
+            "> For the complete documentation index, see [llms.txt](https://doc.ibexa.co/en/6.0/llms.txt).\n"
             "\n"
             "Some page description.\n"
             "\n"
-            "Editions: Content, Experience\n"
+            "Packages: Content, Experience\n"
         )
         assert strip_llms_txt_pointer(content) == (
-            "# Heading\n\nSome page description.\n\nEditions: Content, Experience\n"
+            "# Heading\n\nSome page description.\n\nPackages: Content, Experience\n"
         )
 
     def test_nested_project_url_is_also_stripped(self):
@@ -255,7 +255,7 @@ class TestLlmsTxtPointer:
             "# Edit images\n"
             "\n"
             "> For the complete documentation index, see "
-            "[llms.txt](https://doc.ibexa.co/projects/userguide/en/5.0/llms.txt).\n"
+            "[llms.txt](https://doc.ibexa.co/projects/userguide/en/6.0/llms.txt).\n"
             "\n"
             "Body.\n"
         )
@@ -263,7 +263,7 @@ class TestLlmsTxtPointer:
 
     def test_pointer_without_a_heading_is_stripped_cleanly(self):
         content = (
-            "> For the complete documentation index, see [llms.txt](https://doc.ibexa.co/en/5.0/llms.txt).\n"
+            "> For the complete documentation index, see [llms.txt](https://doc.ibexa.co/en/6.0/llms.txt).\n"
             "\n"
             "Just body text.\n"
         )

@@ -27,18 +27,19 @@ from bs4 import BeautifulSoup as Soup, NavigableString
 
 PILL_CLASS_TO_EDITION = {
     "pill--lts-update": "LTS Update",
-    "pill--experience": "Experience",
-    "pill--commerce": "Commerce",
-    "pill--headless": "Headless",
+    #"pill--experience": "Experience",
+    "pill--commerce": "Commerce SDK",
+    #"pill--headless": "Headless",
     "pill--new-feature": "New feature",
     "pill--first-release": "First release",
 }
 
 FRONTMATTER_EDITION_DISPLAY = {
     "lts-update": "LTS Update",
-    "experience": "Experience",
-    "commerce": "Commerce",
-    "headless": "Headless",
+    #"experience": "Experience",
+    "commerce": "Commerce SDK",
+    "commerce-sdk": "Commerce SDK",
+    #"headless": "Headless",
 }
 
 
@@ -411,8 +412,8 @@ def editions_from_frontmatter(frontmatter: dict) -> list:
             return value.split()
         return []
 
-    all_editions = _to_list(frontmatter.get("edition")) + _to_list(frontmatter.get("editions") or [])
-    return [FRONTMATTER_EDITION_DISPLAY.get(e, e) for e in all_editions if e]
+    all_editions = _to_list(frontmatter.get("package")) + _to_list(frontmatter.get("packages") or []) + _to_list(frontmatter.get("edition")) + _to_list(frontmatter.get("editions") or [])
+    return list(set(filter(None, [FRONTMATTER_EDITION_DISPLAY.get(e) for e in all_editions if e])))
 
 
 _MACRO_RE = re.compile(r"\[\[=\s*(\w+)\s*=\]\]")
@@ -435,7 +436,7 @@ def expand_macros(text: str, variables: dict) -> str:
 def inject_page_metadata(
     content: str, description: str = "", editions: list = (), llms_txt_url: str = "/llms.txt"
 ) -> str:
-    """Insert the llms.txt pointer, page description, and an 'Editions: X, Y' line after the first h1 heading.
+    """Insert the llms.txt pointer, page description, and an 'Packages: X, Y' line after the first h1 heading.
 
     ``llms_txt_url`` must be the absolute URL of *this site's own* llms.txt
     (e.g. via ``urljoin(base_url, "llms.txt")``), not a hardcoded root-relative
@@ -446,7 +447,7 @@ def inject_page_metadata(
     if description:
         metadata_lines += ["", description]
     if editions:
-        metadata_lines += ["", "Editions: " + ", ".join(editions)]
+        metadata_lines += ["", "Packages: " + ", ".join(editions)]
 
     lines = content.split("\n")
     for i, line in enumerate(lines):

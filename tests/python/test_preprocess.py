@@ -48,13 +48,15 @@ def test_release_note_date_gets_prefix():
 
 def test_release_note_tags_appended_to_heading():
     html = (
-        '<h2>Connector v5.0.7<a class="headerlink" href="#c">&para;</a></h2>'
+        '<h2>Connector v6.0.0<a class="headerlink" href="#c">&para;</a></h2>'
         '<div class="release-note__tags">'
         '<div class="pill pill--headless"></div>'
         '<div class="pill pill--experience"></div>'
+        '<div class="pill pill--commerce"></div>'
+        '<div class="pill pill--lts-update"></div>'
         "</div>"
     )
-    assert "## Connector v5.0.7 (Headless, Experience)" in to_markdown(html)
+    assert "## Connector v6.0.0 (Commerce SDK, LTS Update)" in to_markdown(html)
 
 
 def test_admonition_becomes_blockquote():
@@ -106,32 +108,37 @@ def test_card_with_empty_title_raises():
         to_markdown(html)
 
 
-def test_inline_pill_becomes_parenthetical():
+def test_excluded_pill_does_not_becomes_parenthetical():
     html = '<p>Feature<span class="pill--inline pill--experience"></span> is available.</p>'
-    assert "Feature (Experience) is available." in to_markdown(html)
+    assert "Feature is available." in to_markdown(html)
+
+def test_inline_pill_becomes_parenthetical():
+    html = '<p>Feature<span class="pill--inline pill--commerce"></span> is available.</p>'
+    assert "Feature (Commerce SDK) is available." in to_markdown(html)
 
 
 def test_adjacent_inline_pills_merged():
     # Structure from update_from_5.0: pills separated by a space in a heading.
     html = (
         '<h3 id="db">Database update '
-        '<span class="pill pill--inline pill--experience"></span> '
-        '<span class="pill pill--inline pill--commerce"></span>'
+        '<span class="pill pill--inline pill--commerce"></span> '
+        '<span class="pill pill--inline pill--lts-update"></span>'
         '<a class="headerlink" href="#db">&para;</a></h3>'
     )
     result = to_markdown(html)
-    assert "### Database update (Experience, Commerce)" in result
+    assert "### Database update (Commerce SDK, LTS Update)" in result
     assert ") (" not in result
 
 
-def test_three_adjacent_inline_pills_merged():
+def test_four_adjacent_inline_pills_filtered_and_merged():
     html = (
         "<p>Feature"
-        '<span class="pill--inline pill--headless"></span> '
+        '<span class="pill--inline pill--commerce"></span> '
+        '<span class="pill pill--inline pill--lts-update"></span>'
         '<span class="pill--inline pill--experience"></span> '
-        '<span class="pill--inline pill--commerce"></span> is available.</p>'
+        '<span class="pill--inline pill--commerce-sdk"></span> is available.</p>'
     )
-    assert "Feature (Headless, Experience, Commerce) is available." in to_markdown(html)
+    assert "Feature (Commerce SDK, LTS Update) is available." in to_markdown(html)
 
 
 def test_ol_start_attribute_preserved():
