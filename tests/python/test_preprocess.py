@@ -48,13 +48,15 @@ def test_release_note_date_gets_prefix():
 
 def test_release_note_tags_appended_to_heading():
     html = (
-        '<h2>Connector v5.0.7<a class="headerlink" href="#c">&para;</a></h2>'
+        '<h2>Connector v6.0.0<a class="headerlink" href="#c">&para;</a></h2>'
         '<div class="release-note__tags">'
         '<div class="pill pill--headless"></div>'
         '<div class="pill pill--experience"></div>'
+        '<div class="pill pill--commerce"></div>'
+        '<div class="pill pill--lts-update"></div>'
         "</div>"
     )
-    assert "## Connector v5.0.7 (Headless, Experience)" in to_markdown(html)
+    assert "## Connector v6.0.0 (Commerce SDK, LTS Update)" in to_markdown(html)
 
 
 def test_admonition_becomes_blockquote():
