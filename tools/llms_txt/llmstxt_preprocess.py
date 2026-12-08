@@ -436,7 +436,7 @@ def expand_macros(text: str, variables: dict) -> str:
 def inject_page_metadata(
     content: str, description: str = "", editions: list = (), llms_txt_url: str = "/llms.txt"
 ) -> str:
-    """Insert the llms.txt pointer, page description, and an 'Editions: X, Y' line after the first h1 heading.
+    """Insert the llms.txt pointer, page description, and an 'Packages: X, Y' line after the first h1 heading.
 
     ``llms_txt_url`` must be the absolute URL of *this site's own* llms.txt
     (e.g. via ``urljoin(base_url, "llms.txt")``), not a hardcoded root-relative
@@ -447,7 +447,7 @@ def inject_page_metadata(
     if description:
         metadata_lines += ["", description]
     if editions:
-        metadata_lines += ["", "Editions: " + ", ".join(editions)]
+        metadata_lines += ["", "Packages: " + ", ".join(editions)]
 
     lines = content.split("\n")
     for i, line in enumerate(lines):
