@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>SchemaImporterInterface | PHP API Reference (Ibexa Documentation)</title>
+            <title>SchemaImporterInterface | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="Import database schema from custom Yaml Doctrine Schema format into Schema object." />
@@ -42,7 +42,7 @@
    aria-label="PHP API Reference"
    class="md-header__button md-logo"
 >
-    <img src="./images/ibexa-dxp-logo.png">
+    <img src="./images/cohesivo-logo.svg">
 </a>
         <div class="md-header__switcher push">
     <div class="md-flex__ellipsis md-header__title switcher docs-switcher" data-md-component="title">
@@ -269,7 +269,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/doctrine-schema/src/contracts/SchemaImporterInterface.php">
         <abbr title="vendor/ibexa/doctrine-schema/src/contracts/SchemaImporterInterface.php">SchemaImporterInterface.php</abbr>
                 :
-        <span title="at line 32">32</span>
+        <span title="at line 30">30</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -286,7 +286,7 @@
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">importFromFile</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$schemaFilePath</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type"><abbr title="\Doctrine\DBAL\Schema\Schema">Schema</abbr>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$targetSchema</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><abbr title="\Doctrine\DBAL\Schema\Schema">Schema</abbr></span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">importFromFile</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$schemaFilePath</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><abbr title="\Doctrine\DBAL\Schema\Schema">Schema</abbr></span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -318,24 +318,6 @@
                                             </td>
                     <td class="empty">
                                                     -
-                                            </td>
-                </tr>
-                            <tr>
-                    <td>
-                        $targetSchema
-                    </td>
-                    <td>
-                        <abbr title="\Doctrine\DBAL\Schema\Schema">Schema</abbr>|null
-                    </td>
-                    <td>
-                                                                                    null
-                                                                        </td>
-                    <td>
-                                                        <section class="phpdocumentor-description">
-        <p>existing schema to import into, if not given, an empty one will be created</p>
-
-    </section>
-
                                             </td>
                 </tr>
                     </tbody>
@@ -378,7 +360,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/doctrine-schema/src/contracts/SchemaImporterInterface.php">
         <abbr title="vendor/ibexa/doctrine-schema/src/contracts/SchemaImporterInterface.php">SchemaImporterInterface.php</abbr>
                 :
-        <span title="at line 47">47</span>
+        <span title="at line 40">40</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -395,7 +377,7 @@
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">importFromSource</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$schemaDefinition</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type"><abbr title="\Doctrine\DBAL\Schema\Schema">Schema</abbr>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$targetSchema</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><abbr title="\Doctrine\DBAL\Schema\Schema">Schema</abbr></span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">importFromSource</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$schemaDefinition</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><abbr title="\Doctrine\DBAL\Schema\Schema">Schema</abbr></span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -427,24 +409,6 @@
                                             </td>
                     <td class="empty">
                                                     -
-                                            </td>
-                </tr>
-                            <tr>
-                    <td>
-                        $targetSchema
-                    </td>
-                    <td>
-                        <abbr title="\Doctrine\DBAL\Schema\Schema">Schema</abbr>|null
-                    </td>
-                    <td>
-                                                                                    null
-                                                                        </td>
-                    <td>
-                                                        <section class="phpdocumentor-description">
-        <p>existing schema to import into, if not given, an empty one will be created</p>
-
-    </section>
-
                                             </td>
                 </tr>
                     </tbody>

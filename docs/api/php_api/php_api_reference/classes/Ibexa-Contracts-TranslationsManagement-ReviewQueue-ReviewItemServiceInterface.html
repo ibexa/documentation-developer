@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>ReviewItemServiceInterface | PHP API Reference (Ibexa Documentation)</title>
+            <title>ReviewItemServiceInterface | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="" />
@@ -42,7 +42,7 @@
    aria-label="PHP API Reference"
    class="md-header__button md-logo"
 >
-    <img src="./images/ibexa-dxp-logo.png">
+    <img src="./images/cohesivo-logo.svg">
 </a>
         <div class="md-header__switcher push">
     <div class="md-flex__ellipsis md-header__title switcher docs-switcher" data-md-component="title">
@@ -242,7 +242,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/ReviewQueue/ReviewItemServiceInterface.php">
         <abbr title="vendor/ibexa/translations-management/src/contracts/ReviewQueue/ReviewItemServiceInterface.php">ReviewItemServiceInterface.php</abbr>
                 :
-        <span title="at line 16">16</span>
+        <span title="at line 18">18</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
             <div class="content-header__subheader">Interface</div>
@@ -266,6 +266,321 @@
 </h2>
 
             <div class="content-header">
+        <h3 id="method_findDistinctContentTypeIdentifiers">
+                <img src="./images/public.svg" alt="public" title="public" />findDistinctContentTypeIdentifiers()
+            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findDistinctContentTypeIdentifiers" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/ReviewQueue/ReviewItemServiceInterface.php">
+        <abbr title="vendor/ibexa/translations-management/src/contracts/ReviewQueue/ReviewItemServiceInterface.php">ReviewItemServiceInterface.php</abbr>
+                :
+        <span title="at line 30">30</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">findDistinctContentTypeIdentifiers</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type"><a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-CriterionInterface.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\ReviewQueue\Values\Criterion\CriterionInterface">CriterionInterface</abbr></a>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$criterion</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $criterion
+                    </td>
+                    <td>
+                        <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-CriterionInterface.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\ReviewQueue\Values\Criterion\CriterionInterface">CriterionInterface</abbr></a>|null
+                    </td>
+                    <td>
+                                                                                    null
+                                                                        </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type">array&lt;int, string&gt;</p>
+                        
+    
+                <div class="content-header">
+        <h3 id="method_findDistinctCreatorIds">
+                <img src="./images/public.svg" alt="public" title="public" />findDistinctCreatorIds()
+            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findDistinctCreatorIds" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/ReviewQueue/ReviewItemServiceInterface.php">
+        <abbr title="vendor/ibexa/translations-management/src/contracts/ReviewQueue/ReviewItemServiceInterface.php">ReviewItemServiceInterface.php</abbr>
+                :
+        <span title="at line 40">40</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">findDistinctCreatorIds</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type"><a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-CriterionInterface.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\ReviewQueue\Values\Criterion\CriterionInterface">CriterionInterface</abbr></a>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$criterion</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, int&gt;</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $criterion
+                    </td>
+                    <td>
+                        <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-CriterionInterface.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\ReviewQueue\Values\Criterion\CriterionInterface">CriterionInterface</abbr></a>|null
+                    </td>
+                    <td>
+                                                                                    null
+                                                                        </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type">array&lt;int, int&gt;</p>
+                        
+    
+                <div class="content-header">
+        <h3 id="method_findDistinctTargetLanguageIds">
+                <img src="./images/public.svg" alt="public" title="public" />findDistinctTargetLanguageIds()
+            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findDistinctTargetLanguageIds" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/ReviewQueue/ReviewItemServiceInterface.php">
+        <abbr title="vendor/ibexa/translations-management/src/contracts/ReviewQueue/ReviewItemServiceInterface.php">ReviewItemServiceInterface.php</abbr>
+                :
+        <span title="at line 35">35</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">findDistinctTargetLanguageIds</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type"><a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-CriterionInterface.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\ReviewQueue\Values\Criterion\CriterionInterface">CriterionInterface</abbr></a>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$criterion</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, int&gt;</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $criterion
+                    </td>
+                    <td>
+                        <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-CriterionInterface.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\ReviewQueue\Values\Criterion\CriterionInterface">CriterionInterface</abbr></a>|null
+                    </td>
+                    <td>
+                                                                                    null
+                                                                        </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type">array&lt;int, int&gt;</p>
+                        
+    
+                <div class="content-header">
+        <h3 id="method_findNewestJobTitles">
+                <img src="./images/public.svg" alt="public" title="public" />findNewestJobTitles()
+            <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findNewestJobTitles" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/ReviewQueue/ReviewItemServiceInterface.php">
+        <abbr title="vendor/ibexa/translations-management/src/contracts/ReviewQueue/ReviewItemServiceInterface.php">ReviewItemServiceInterface.php</abbr>
+                :
+        <span title="at line 49">49</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">findNewestJobTitles</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$limit</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type"><a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-CriterionInterface.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\ReviewQueue\Values\Criterion\CriterionInterface">CriterionInterface</abbr></a>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$criterion</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, string|null&gt;</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $limit
+                    </td>
+                    <td>
+                        int
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                            <tr>
+                    <td>
+                        $criterion
+                    </td>
+                    <td>
+                        <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-CriterionInterface.html"><abbr title="\Ibexa\Contracts\TranslationsManagement\ReviewQueue\Values\Criterion\CriterionInterface">CriterionInterface</abbr></a>|null
+                    </td>
+                    <td>
+                                                                                    null
+                                                                        </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type">array&lt;int, string|null&gt;</p>
+                <section class="phpdocumentor-description">
+        <p>job titles by job id, newest job first; null when a job has no title</p>
+
+    </section>
+
+                                                    
+    <h5 class="phpdocumentor-tag-list__heading">
+        Tags
+        <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findNewestJobTitles_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                                <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-Core-Repository-Exceptions-InvalidArgumentException.html"><abbr title="\Ibexa\Contracts\Core\Repository\Exceptions\InvalidArgumentException">InvalidArgumentException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if the limit is not positive</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><abbr title="\LogicException">LogicException</abbr></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if the criterion is unsupported</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-Core-Repository-Exceptions-NotFoundException.html"><abbr title="\Ibexa\Contracts\Core\Repository\Exceptions\NotFoundException">NotFoundException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if a criterion value cannot be resolved, such as an unknown language code</p>
+
+    </section>
+
+                                    </dd>
+                                                                                    </dl>
+    
+                <div class="content-header">
         <h3 id="method_findReviewItems">
                 <img src="./images/public.svg" alt="public" title="public" />findReviewItems()
             <a class="headerlink" href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findReviewItems" title="Permanent link">¶</a>
@@ -273,7 +588,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/translations-management/src/contracts/ReviewQueue/ReviewItemServiceInterface.php">
         <abbr title="vendor/ibexa/translations-management/src/contracts/ReviewQueue/ReviewItemServiceInterface.php">ReviewItemServiceInterface.php</abbr>
                 :
-        <span title="at line 22">22</span>
+        <span title="at line 25">25</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -356,6 +671,17 @@
     </section>
 
                                     </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-Core-Repository-Exceptions-NotFoundException.html"><abbr title="\Ibexa\Contracts\Core\Repository\Exceptions\NotFoundException">NotFoundException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if a criterion value cannot be resolved, such as an unknown language code</p>
+
+    </section>
+
+                                    </dd>
                                                                                     </dl>
     
                                 </div>
@@ -378,6 +704,26 @@
                 </a>
                 <nav class="md-nav">
                     <ul class="md-nav__list">
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findDistinctContentTypeIdentifiers" title="findDistinctContentTypeIdentifiers" class="md-nav__link">
+                                    findDistinctContentTypeIdentifiers()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findDistinctCreatorIds" title="findDistinctCreatorIds" class="md-nav__link">
+                                    findDistinctCreatorIds()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findDistinctTargetLanguageIds" title="findDistinctTargetLanguageIds" class="md-nav__link">
+                                    findDistinctTargetLanguageIds()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findNewestJobTitles" title="findNewestJobTitles" class="md-nav__link">
+                                    findNewestJobTitles()
+                                </a>
+                            </li>
                                                     <li class="md-nav__item level-2">
                                 <a href="classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findReviewItems" title="findReviewItems" class="md-nav__link">
                                     findReviewItems()
