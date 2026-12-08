@@ -225,13 +225,6 @@ The password must meet the following rules:
 
 You may use the `--no-interaction` option to skip the password question and keep the default `publish`.
 
-TODO: Do I need this?
-
-```
-ddev php bin/console ibexa:graphql:generate-schema
-ddev composer run post-update-cmd
-```
-
 ### 7. Open browser
 
 Once the above steps are completed, open the [[= product_name =]]'s webpage by running the `ddev launch` command.
