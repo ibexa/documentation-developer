@@ -27,19 +27,19 @@ from bs4 import BeautifulSoup as Soup, NavigableString
 
 PILL_CLASS_TO_EDITION = {
     "pill--lts-update": "LTS Update",
-    "pill--experience": "Experience",
+    #"pill--experience": "Experience",
     "pill--commerce": "Commerce SDK",
-    "pill--headless": "Headless",
+    #"pill--headless": "Headless",
     "pill--new-feature": "New feature",
     "pill--first-release": "First release",
 }
 
 FRONTMATTER_EDITION_DISPLAY = {
     "lts-update": "LTS Update",
-    "experience": "Experience",
+    #"experience": "Experience",
     "commerce": "Commerce SDK",
     "commerce-sdk": "Commerce SDK",
-    "headless": "Headless",
+    #"headless": "Headless",
 }
 
 
@@ -413,7 +413,7 @@ def editions_from_frontmatter(frontmatter: dict) -> list:
         return []
 
     all_editions = _to_list(frontmatter.get("package")) + _to_list(frontmatter.get("packages") or []) + _to_list(frontmatter.get("edition")) + _to_list(frontmatter.get("editions") or [])
-    return [FRONTMATTER_EDITION_DISPLAY.get(e, e) for e in all_editions if e]
+    return list(filter(None, [FRONTMATTER_EDITION_DISPLAY.get(e) for e in all_editions if e]))
 
 
 _MACRO_RE = re.compile(r"\[\[=\s*(\w+)\s*=\]\]")
