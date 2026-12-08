@@ -1,12 +1,15 @@
 ---
 name: ibexa-documentation
-description: Look up features, concepts, configuration, extension points, and back office workflows in the locally installed Ibexa DXP documentation. Use whenever working on an Ibexa DXP project and you need to know how something in Ibexa works before writing code, configuration, or answers.
+description: Look up features, concepts, configuration, extension points, and back office workflows in the locally installed Cohesivo documentation. Use whenever working on a Cohesivo project and you need to know how something in Cohesivo works before writing code, configuration, or answers.
 ---
 
-# Ibexa DXP documentation
+# Cohesivo documentation
 
-The official Ibexa DXP documentation is installed as Markdown files in `vendor/ibexa/documentation-developer/`.
-It matches this project's Ibexa DXP release line (e.g. 5.0).
+Cohesivo is the CMS product by Ibexa, the successor of Ibexa DXP: Cohesivo 6 follows Ibexa DXP 5.
+Technical names still use `ibexa`: Composer packages (`ibexa/*`), PHP namespaces (`Ibexa\`), configuration keys (`ibexa:`), and service and route identifiers (`ibexa.*`).
+
+The official Cohesivo documentation is installed as Markdown files in `vendor/ibexa/documentation-developer/`.
+It matches this project's Cohesivo release line (e.g. 6.0).
 Always consult it before web searches or memory: it works offline, matches the installed version, and links directly to the code in `vendor/`.
 
 It contains two documentation sets:
@@ -37,8 +40,8 @@ When the documentation and the installed code don't match, the code is right.
 
 ## Keep documentation up to date
 
-The package is versioned as `MAJOR_DXP_VERSION.MINOR_DXP_VERSION.DATE_OF_TAGGING_YYYYMMDD` and must be used with the matching Ibexa DXP release line.
-For example, `5.0.20260101` is for Ibexa DXP 5.0.x releases.
+The package is versioned as `MAJOR_CMS_VERSION.MINOR_CMS_VERSION.DATE_OF_TAGGING_YYYYMMDD` and must be used with the matching Cohesivo release line.
+For example, `6.0.20270101` is for Cohesivo 6.0.x releases.
 New version is released when the documentation content is updated.
 
 To check whether the documentation contains all the latest updates, run:
