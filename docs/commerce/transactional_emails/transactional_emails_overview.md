@@ -10,19 +10,19 @@ Transactional emails are messages that [[= product_name =]] can send through [Ac
 By default, notifications are sent in relation to the following events, to an email address of the end-user who has originated these events:
 
 - Order processing:
-    - order is created
-    - order is processing
-    - order is completed
-    - order is cancelled
+    - Order is created
+    - Order is processing
+    - Order is completed
+    - Order is cancelled
 - Payment:
-    - payment failed
-    - payment has been cancelled
+    - Payment failed
+    - Payment has been cancelled
 - Shipment:
-    - order is shipped
+    - Order is shipped
 - User registration:
-    - user has been registered
+    - User has been registered
 - Password reset:
-    - password reset request has been submitted
+    - Password reset request has been submitted
 
 You can [change the events](extend_transactional_emails.md#configure-workflows) that trigger sending a transactional email.
 
