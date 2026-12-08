@@ -130,14 +130,15 @@ def test_adjacent_inline_pills_merged():
     assert ") (" not in result
 
 
-def test_three_adjacent_inline_pills_filtered_and_merged():
+def test_four_adjacent_inline_pills_filtered_and_merged():
     html = (
         "<p>Feature"
-        '<span class="pill--inline pill--experience"></span> '
+        '<span class="pill--inline pill--commerce"></span> '
         '<span class="pill pill--inline pill--lts-update"></span>'
-        '<span class="pill--inline pill--commerce"></span> is available.</p>'
+        '<span class="pill--inline pill--experience"></span> '
+        '<span class="pill--inline pill--commerce-sdk"></span> is available.</p>'
     )
-    assert "Feature (LTS Update, Commerce SDK) is available." in to_markdown(html)
+    assert "Feature (Commerce SDK, LTS Update) is available." in to_markdown(html)
 
 
 def test_ol_start_attribute_preserved():
