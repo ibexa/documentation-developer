@@ -71,7 +71,7 @@ def test_frontmatter_edition_and_editions_merged():
 
 
 def test_unknown_edition_passes_through():
-    assert editions_from_frontmatter({"edition": "custom"}) == [""]
+    assert editions_from_frontmatter({"edition": "custom"}) == []
 
 
 def test_empty_frontmatter():
