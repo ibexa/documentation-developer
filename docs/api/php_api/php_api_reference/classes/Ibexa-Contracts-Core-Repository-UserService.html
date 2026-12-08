@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>UserService | PHP API Reference (Ibexa Documentation)</title>
+            <title>UserService | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="This service provides methods for managing users and user groups." />
@@ -42,7 +42,7 @@
    aria-label="PHP API Reference"
    class="md-header__button md-logo"
 >
-    <img src="./images/ibexa-dxp-logo.png">
+    <img src="./images/cohesivo-logo.svg">
 </a>
         <div class="md-header__switcher push">
     <div class="md-flex__ellipsis md-header__title switcher docs-switcher" data-md-component="title">
@@ -273,7 +273,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 351">351</span>
+        <span title="at line 352">352</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -732,7 +732,7 @@ The returned version is published.</li>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 283">283</span>
+        <span title="at line 284">284</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -806,6 +806,17 @@ The returned version is published.</li>
                                                                 <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-Core-Repository-Exceptions-UnauthorizedException.html"><abbr title="\Ibexa\Contracts\Core\Repository\Exceptions\UnauthorizedException">UnauthorizedException</abbr></a></span>
                                                                                          <section class="phpdocumentor-description">
         <p>if the authenticated user is not allowed to delete the user</p>
+
+    </section>
+
+                                    </dd>
+                            <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-Core-Repository-Exceptions-NotFoundException.html"><abbr title="\Ibexa\Contracts\Core\Repository\Exceptions\NotFoundException">NotFoundException</abbr></a></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if the user doesn't exist</p>
 
     </section>
 
@@ -912,7 +923,7 @@ The returned version is published.</li>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 339">339</span>
+        <span title="at line 340">340</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -975,7 +986,7 @@ The returned version is published.</li>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 457">457</span>
+        <span title="at line 458">458</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -1004,7 +1015,7 @@ The returned version is published.</li>
     <section class="phpdocumentor-description">
         <p>Location criteria of the filter are evaluated on the main Location of a user group, so e.g. <a href="classes/Ibexa-Contracts-Core-Repository-Values-Content-Query-Criterion-ParentLocationId.html"><abbr title="\Ibexa\Contracts\Core\Repository\Values\Content\Query\Criterion\ParentLocationId">ParentLocationId</abbr></a>
 with the main Location of a user group matches its subgroups, consistently with <a href="classes/Ibexa-Contracts-Core-Repository-Values-User-UserGroup.html#property_parentId"><abbr title="\Ibexa\Contracts\Core\Repository\Values\User\UserGroup::$parentId">UserGroup::$parentId</abbr></a>.</p>
-<p>The filter is limited to the user group content type, and the content ID is added as the last sort clause.
+<p>The filter is limited to the content types of the <code class="prettyprint">user_group_content_type_identifier</code> setting, and the content ID is added as the last sort clause.
 Only user groups the current user is allowed to read are returned and counted. User groups without a main
 Location (e.g. trashed ones) are neither returned nor counted. As in <a href="classes/Ibexa-Contracts-Core-Repository-ContentService.html#method_find"><abbr title="\Ibexa\Contracts\Core\Repository\ContentService::find()">ContentService::find()</abbr></a>, a filter limit of 0 means no limit.</p>
 <p>With a user, only the user groups it is directly assigned to are matched: the content items holding the parent
@@ -1125,7 +1136,7 @@ loaded</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 429">429</span>
+        <span title="at line 430">430</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -1274,7 +1285,7 @@ are neither returned nor counted.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 553">553</span>
+        <span title="at line 555">555</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -1339,7 +1350,7 @@ are neither returned nor counted.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 472">472</span>
+        <span title="at line 473">473</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -1408,11 +1419,11 @@ are neither returned nor counted.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 483">483</span>
+        <span title="at line 484">484</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
-    <p>Checks if Content is a user group.</p>
+    <p>Checks if Content is a user group, i.e. its content type is listed in the `user_group_content_type_identifier` setting.</p>
 
 <div class="highlight">
     <table class="highlighttable">
@@ -2231,7 +2242,7 @@ with mysql before in Ibexa 3.x/4.x/5.x.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 383">383</span>
+        <span title="at line 384">384</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -2471,7 +2482,7 @@ several users having same email in the past (by means of a configuration option)
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 402">402</span>
+        <span title="at line 403">403</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -2703,7 +2714,7 @@ several users having same email in the past (by means of a configuration option)
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 496">496</span>
+        <span title="at line 497">497</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -2844,7 +2855,7 @@ several users having same email in the past (by means of a configuration option)
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 512">512</span>
+        <span title="at line 514">514</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -2911,7 +2922,8 @@ several users having same email in the past (by means of a configuration option)
                                                                         </td>
                     <td>
                                                         <section class="phpdocumentor-description">
-        <p>5.x the content type for the underlying content object. In 4.x it is ignored and taken from the configuration</p>
+        <p>the content type for the underlying content object, defaults to the first
+content type of the <code class="prettyprint">user_group_content_type_identifier</code> setting</p>
 
     </section>
 
@@ -2931,7 +2943,7 @@ several users having same email in the past (by means of a configuration option)
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 529">529</span>
+        <span title="at line 531">531</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -2969,7 +2981,7 @@ several users having same email in the past (by means of a configuration option)
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 522">522</span>
+        <span title="at line 524">524</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -3007,7 +3019,7 @@ several users having same email in the past (by means of a configuration option)
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 366">366</span>
+        <span title="at line 367">367</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -3124,7 +3136,7 @@ several users having same email in the past (by means of a configuration option)
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 301">301</span>
+        <span title="at line 302">302</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -3394,7 +3406,7 @@ and publishes the draft. If a draft is explicitly required, the user group can b
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 316">316</span>
+        <span title="at line 317">317</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -3530,7 +3542,7 @@ and publishes the draft. If a draft is explicitly required, the user group can b
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 329">329</span>
+        <span title="at line 330">330</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -3609,7 +3621,7 @@ and publishes the draft. If a draft is explicitly required, the user group can b
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/core/src/contracts/Repository/UserService.php">
         <abbr title="vendor/ibexa/core/src/contracts/Repository/UserService.php">UserService.php</abbr>
                 :
-        <span title="at line 541">541</span>
+        <span title="at line 543">543</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>

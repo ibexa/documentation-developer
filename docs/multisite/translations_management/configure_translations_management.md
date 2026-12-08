@@ -147,7 +147,7 @@ The `supportedLanguageCodes` setting controls which languages are available when
 
 Language pair definitions decide which provider handles each source-to-target language combination by default.
 For example, you can decide that English to French translations should use DeepL.
-When an editor [opens the translation modal]([[= user_doc =]]/content_management/translate_content/#add-new-translation) and selects a matching language combination, the provider that you chose is pre-selected in the dropdown.
+When an editor [opens the translation modal]([[= user_doc =]]/content_management/translate_content/#add-translations) and selects a matching language combination, the provider that you chose is pre-selected in the dropdown.
 The editor can override the pre-selection.
 
 The list of languages available when creating a language pair is determined by what each provider supports.

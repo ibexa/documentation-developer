@@ -40,6 +40,7 @@ class CreateContentCommand extends Command
             ->addOption('publish', 'p', InputOption::VALUE_NONE, 'Do you want to publish the content item?');
     }
 
+    #[\Override]
     protected function execute(
         InputInterface $input,
         OutputInterface $output
