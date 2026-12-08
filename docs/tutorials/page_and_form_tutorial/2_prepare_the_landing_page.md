@@ -23,10 +23,10 @@ However, you can still use the menu and look around the existing content in the 
     `yarn encore <dev|prod>`
 
 Log in to the back office. Go to **Content Structure**.
-The **Ibexa Digital Experience Platform** content item is the first page that is shown to the visitor.
+The **Cohesivo** content item is the first page that is shown to the visitor.
 Here you can check what content type it belongs to: it's a *Landing page*.
 
-![Ibexa Digital Experience Platform is a landing page](enterprise_tut_home_is_an_lp.png)
+![Cohesivo is a landing page](enterprise_tut_home_is_an_lp.png)
 
 The page is displayed without any template.
 Click **Edit** to enter a mode that enables you to work with pages.

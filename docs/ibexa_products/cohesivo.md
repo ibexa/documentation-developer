@@ -37,15 +37,16 @@ Both models are available in [[= product_name =]], with some variations dependin
 You can deploy [[= product_name =]] in three ways.
 The difference is who runs the infrastructure:
 
-- On-premises - you get the product only.
-  You or your implementation partner own and run the infrastructure entirely, without involvement of [[= product_name_base =]].
-  For more information, see [Install [[= product_name =]]](../getting_started/install_cohesivo.md).
-- PaaS - you get the product, its code base, and the infrastructure.
-  Implementation partners or your own developers can modify the product and build on it.
+- SaaS - you get access to the product, and [[= product_name_base =]] hosts and maintains it in the EU.
+  Your developers build the front end on your own stack and get content through the REST API or MCP.
+  For more information, see [[[= product_name =]] SaaS](https://doc.ibexa.co/en/saas/).
+- PaaS - you get the product with its full code base, and the infrastructure is managed for you.
+  Implementation partners or your own developers extend and customize the product, and they control the release schedule. 
   [[= product_name_base =]] runs the infrastructure in cooperation with [Upsun](https://upsun.com/).
   For more information, see [[[= product_name_cloud =]]](../ibexa_cloud/ibexa_cloud_guide.md).
-- SaaS - you get access to the product, and [[= product_name_base =]] takes care of everything else.
-  For more information, see [[[= product_name =]] SaaS](https://doc.ibexa.co/en/saas/).
+- On-premises - you get the same product and code base as in PaaS, but it runs entirely on your own infrastructure.
+  You or your implementation partner handle all operations, from deployment to disaster recovery. For more information, see [Install [[= product_name =]]](../getting_started/install_cohesivo.md).
+
 
 ![Three ways to deploy Cohesivo](three_ways_to_deploy.png "Three ways to deploy Cohesivo")
 

@@ -63,29 +63,28 @@ The following table lists features available in [[= product_name =]] and the fea
 
 ## LTS Updates
 
-LTS Updates are opt-in packages that bring additional features to the [LTS releases](release_process_and_roadmap.md#long-term-support-releases) that they enhance.
+LTS Updates are opt-in packages that build upon your exiting installation and bring additional features to the [LTS releases](release_process_and_roadmap.md#long-term-support-releases) that they enhance.
 The features brought by LTS Updates become standard parts of the next LTS release.
 
 | LTS Update | Package |
 |-----------------|-----------------|
-| [Anthropic connector](configure_ai_actions.md#install-anthropic-connector) | `ibexa/connector-anthropic` |
-| [Google Gemini connector](configure_ai_actions.md#install-google-gemini-connector) | `ibexa/connector-gemini` |
+| [Anthropic connector](configure_ai_actions.md#install-anthropic-connector) | Exchange data with Anthropic Claude |
+| [Google Gemini connector](configure_ai_actions.md#install-google-gemini-connector) | Exchange data with google Gemini |
 
 ## Add-ons
 
-While LTS Updates enhance the existing infrastructure vertically, add-ons allow for horizontal expansion by adding parallel capabilities to the [[= product_name =]] ecosystem.
-They're designed to integrate with your platform, providing new functionalities that extend beyond the core [[= product_name =]] features.
+Add-ons are separate capabilities that integrate with your platform to provide new functionalities but never become core [[= product_name =]] features.
 
-| Add-on | Package |
+| Add-on | Description |
 |-----------------|-----------------|
-| [Raptor connector](raptor_connector_guide.md) | `ibexa/connector-raptor` |
-| [[[= product_name_cdp =]]](../raptor_cdp/raptor_cdp_guide.md) | `ibexa/cdp` |
-| [[[= pim_product_name =]] connector](../product_catalog/quable/quable_guide.md) | `ibexa/connector-quable` |
-| [[[= product_name_engage =]] connector](../qualifio/qualifio.md) | `ibexa/engage` |
-| [Actito connector (transactional emails)](transactional_emails.md) | `ibexa/connector-actito` |
-| [SeenThis! connector]([[= user_doc =]]/content_management/block_reference/#seenthis-block) | `ibexa/connector-seenthis` |
-| [Unsplash connector](add_image_asset_from_dam.md) | `ibexa/connector-unsplash` |
-| [[[= product_name_cloud =]]](../ibexa_cloud/ibexa_cloud_guide.md) | `ibexa/cloud` |
-| [OAuth server](oauth_server.md) | `ibexa/oauth2-server` |
-| Mercure | `ibexa/mercure` |
-| Async content publishing | `ibexa/async-content-publishing` |
+| [Raptor connector](raptor_connector_guide.md) | Track customer behaviors and serve recommendations |
+| [[[= product_name_cdp =]]](../raptor_cdp/raptor_cdp_guide.md) | Monitor and compile data about your customers' activity |
+| [[[= pim_product_name =]] connector](../product_catalog/quable/quable_guide.md) | Use [[= pim_product_name =]] as the source of product information |
+| [[[= product_name_engage =]] connector](../qualifio/qualifio.md) | Build relationships and collect important information about customers |
+| [Actito connector](transactional_emails.md) | Send transactional emails through the Actito gateway  |
+| [SeenThis! connector]([[= user_doc =]]/content_management/block_reference/#seenthis-block) | Stream videos with SeenThis! technology |
+| [Unsplash connector](add_image_asset_from_dam.md) | Use media assets directly from the Unsplash DAM |
+| [[[= product_name_cloud =]]](../ibexa_cloud/ibexa_cloud_guide.md) | Host your application in the cloud |
+| [OAuth server](oauth_server.md) | Run an OAuth2 server that acts as an Authorization Server and a Resource Server |
+| Mercure | Add real-time messaging |
+| Async content publishing | Publish content asynchronously |
