@@ -57,16 +57,29 @@ def test_llms_txt_url_respects_nested_site_path():
     assert result == f"# Title\n\n{nested_line}\n\nBody text."
 
 
+def test_frontmatter_package_string():
+    assert editions_from_frontmatter({"package": "commerce experience"}) == ["Commerce SDK"]
+
+
 def test_frontmatter_edition_string():
     assert editions_from_frontmatter({"edition": "commerce experience"}) == ["Commerce SDK"]
+
+
+def test_frontmatter_packages_list():
+    assert editions_from_frontmatter({"packages": ["experience", "commerce", "commerce-sdk"]}) == ["Commerce SDK"]
 
 
 def test_frontmatter_editions_list():
     assert editions_from_frontmatter({"editions": ["headless", "lts-update"]}) == ["LTS Update"]
 
 
+def test_frontmatter_package_and_packages_merged():
+    result = editions_from_frontmatter({"package": "lts-update", "packages": ["lts-update", "commerce-sdk"]})
+    assert result == ["LTS Update", "Commerce SDK"]
+
+
 def test_frontmatter_edition_and_editions_merged():
-    result = editions_from_frontmatter({"edition": "commerce", "editions": ["lts-update"]})
+    result = editions_from_frontmatter({"edition": "commerce", "editions": ["lts-update", "commerce-sdk"]})
     assert result == ["Commerce SDK", "LTS Update"]
 
 
