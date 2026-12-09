@@ -17,7 +17,7 @@ Content managers, editors, translators, and proofreaders who work with multiling
 - translating many content items one by one doesn't scale when a website adds a language or a large amount of content changes
 - without an overview, it's hard to tell which content is missing translations, which translations are outdated, and how well translation providers perform
 
-The Translations management package addresses these pain points through a side-by-side view, machine translation and the ability to invite reviewers to collaborate on the translation of content items or products.
+The Translations management package addresses these pain points through a side-by-side view, machine translation, and a review step in which editors approve or reject machine translations of content items and products.
 
 The package supports machine translation services such as Google Translate and DeepL, and AI-powered translation services like OpenAI, Anthropic, and Google Gemini, which it accesses through the [AI Actions framework](ai_actions_guide.md).
 
@@ -31,6 +31,8 @@ Editors and localization managers can translate many content items in one job, a
 Translations management, including Translations hub, is part of [[= product_name =]].
 
 Machine translation requires at least one [configured translation provider](configure_translations_management.md#configure-translation-providers).
+However, editors can still start a bulk translation without a provider.
+The job then creates empty drafts in the target language, which editors translate themselves in the side-by-side view.
 Bulk translation jobs run in the background, so a [worker process must be running](configure_translations_hub.md#process-bulk-translation-jobs-in-the-background).
 
 ## How it works
@@ -63,6 +65,9 @@ For each item, the system sends the translatable fields to the provider, if the 
 When the job ends, the editor who started it receives a notification that links to the job details.
 
 Reviewers then approve or reject the drafts, one by one in the side-by-side view, or many at once.
+Approving a draft marks it as "Translated", which means that it's ready to be published.
+Rejecting it keeps it in the "For review" state and records that the machine translation needed corrections.
+For more information, see [Translation review](#translation-review).
 Drafts of content that the side-by-side view doesn't support, such as Page Builder pages, open for review in the content editor.
 Failed items can be translated again, and a job can be deleted together with the drafts that it created, or, if it didn't finish, without them.
 Published translations aren't affected.
@@ -74,7 +79,7 @@ Published translations aren't affected.
 While editors work, [[= product_name =]] collects data about translations: which content items exist in which languages, whether the source content was published again after it was translated, the review status of machine translations, the state of bulk translation jobs, and the result of every request sent to a translation provider.
 
 The **Analytics** screen of Translations hub turns this data into coverage, backlog, and quality figures.
-When you select a website in the back office top bar, the screen refreshes to display only the content and languages of that website.
+When you select a website in the **Context** drop-down list in the top bar, the screen shows only the content and languages of that website.
 
 ## Capabilities
 
@@ -116,6 +121,9 @@ When a draft translation of a content item or product is created by going throug
 The console command bypasses this and drafts created with command-line translation aren't assigned a review status.
 Editors can [accept or reject the translation]([[= user_doc =]]/translations/translate_content/#review-automatic-translation) directly in the side-by-side view.
 Accepted drafts are marked as "Translated".
+The status means that a person reviewed the machine translation, and either corrected it or confirmed it as good enough without changes.
+It doesn't mean that the translation is published.
+Organizations that must check translations before publication, for example, for legal reasons, can use the status to see which translations a person has reviewed.
 
 When the editor rejects the translation, the status doesn't change, but the system records that the draft translation required corrections.
 Rejections are counted in the [provider statistics](#translation-analytics) in Translations hub.
@@ -146,13 +154,13 @@ Editors can:
 
 - find content items that don't have a published version in a selected language, filter them, and search for them on a **Missing** tab
 - start a job that translates up to 500 selected content items into one target language
-- see translations that became outdated because the source content was published again, and update them in the side-by-side view on the **Outdated** tab
+- see translations that became outdated, because the content in its main language was changed and published after the translation, so the language versions no longer match, and update them in the side-by-side view on the **Outdated** tab
 - approve or reject machine translations, one by one or many at once on the **For review** tab
-- see accepted translations that aren't published yet, and delete them on the **Translated** tab
-- follow the status and items of each job, see why items failed, translate failed items again, and delete a job on the **History** tab
+- see approved translations that aren't published yet on the **Translated** tab, and delete their drafts there - deleting a draft doesn't delete the content item or its published versions
+- follow the status and items of each job, translate failed items again, and delete a job on the **History** tab
 
 Editors receive a notification when a job is completed, finishes with errors, or fails.
-To retry or delete a job, a user must be able to edit all the content items in it.
+To delete a job, a user must be able to edit all the content items in it.
 
 !!! note "Products"
 
