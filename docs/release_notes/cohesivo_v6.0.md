@@ -19,6 +19,7 @@ month_change: true
     ['Cohesivo', 'New feature', 'First release']
 ) =]]
 
+<!-- markdownlint-disable-next-line heading-increment -->
 ### Full changelog
 
 [[% include 'snippets/release_60.md' %]]
