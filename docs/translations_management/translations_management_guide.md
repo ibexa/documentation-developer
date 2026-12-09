@@ -56,7 +56,6 @@ In Translations hub, the **Missing** tab lists content items from the content st
 An editor selects the items, chooses the source and target language, and starts a bulk translation job.
 The provider assigned to the language pair is pre-selected, and the editor can choose another one.
 If no language pair matches, the default provider is pre-selected.
-If no provider supports the language pair, the job can still start: it creates empty drafts for editors to translate.
 If some of the selected items already have a version in the target language, the job creates a new version of that translation.
 Only one job per target language can be waiting or in progress at a time.
 
@@ -76,7 +75,7 @@ Published translations aren't affected.
 
 ### Translation data and analytics
 
-While editors work, [[= product_name =]] collects data about translations: which content items exist in which languages, whether the source content was published again after it was translated, the review status of machine translations, the state of bulk translation jobs, and the result of every request sent to a translation provider.
+While editors work, [[= product_name =]] collects data about translations: which content items exist in which languages, whether the main language version was published again after it was translated, the review status of machine translations, the state of bulk translation jobs, and the result of every request sent to a translation provider.
 
 The **Analytics** screen of Translations hub turns this data into coverage, backlog, and quality figures.
 When you select a website in the **Context** drop-down list in the top bar, the screen shows only the content and languages of that website.
@@ -128,7 +127,7 @@ Organizations that must check translations before publication, for example, for 
 When the editor rejects the translation, the status doesn't change, but the system records that the draft translation required corrections.
 Rejections are counted in the [provider statistics](#translation-analytics) in Translations hub.
 
-Drafts created by [bulk translation](#bulk-translations) get the same review status, and reviewers can approve or reject many of them at once.
+Drafts created by [bulk translation](#bulk-translations) get the same review status.
 A draft translation in the "Translated" state can't be rejected anymore.
 
 The `ibexa_auto_translation_review` workflow is separate from the [editorial workflow](workflow.md).
