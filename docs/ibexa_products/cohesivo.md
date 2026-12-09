@@ -41,12 +41,11 @@ The difference is who runs the infrastructure:
   Your developers build the front end on your own stack and get content through the REST API or MCP.
   For more information, see [[[= product_name =]] SaaS](https://doc.ibexa.co/en/saas/).
 - PaaS - you get the product with its full code base, and the infrastructure is managed for you.
-  Implementation partners or your own developers extend and customize the product, and they control the release schedule. 
+  Implementation partners or your own developers extend and customize the product, and they control the release schedule.
   [[= product_name_base =]] runs the infrastructure in cooperation with [Upsun](https://upsun.com/).
   For more information, see [[[= product_name_cloud =]]](../ibexa_cloud/ibexa_cloud_guide.md).
 - On-premises - you get the same product and code base as in PaaS, but it runs entirely on your own infrastructure.
   You or your implementation partner handle all operations, from deployment to disaster recovery. For more information, see [Install [[= product_name =]]](../getting_started/install_cohesivo.md).
-
 
 ![Three ways to deploy Cohesivo](three_ways_to_deploy.png "Three ways to deploy Cohesivo")
 
@@ -124,8 +123,7 @@ There are many paths to access the content in many shapes:
 - A design engine and a view controller offer to create plain text content views (such as HTML, JSON, XML, CSS, JS, CSV, or Markdown),
   and to factorize those views by using theme cascades.
   This design engine is used in the back office which is equally extendable.
-- Multichannel, content can be accessed through several channel configurations,
-  such as the domain name it replies to, the sub-part of the content tree it starts from, the users rights, or the design theme.
+- Multichannel, content can be accessed through several channel configurations, such as the domain name it replies to, the sub-part of the content tree it starts from, the users rights, or the design theme.
   The back office itself is such a channel.
 - Multi-repository, the same platform can use separate databases if data isolation is needed between channel groups.
 
@@ -137,7 +135,7 @@ There are many paths to access the content in many shapes:
 
 [Page Builder](page_builder_guide.md) is a powerful visual tool that helps you design and modify pages, without requiring advanced technical skills.
 With its intuitive and user-friendly interface, you can develop pages, tailor content, and create perfectly targeted landing pages.
-You build pages from ready-to-use elements called blocks, which can be easily configured and customized to suit your needs.
+You build pages from ready-to-use elements called blocks, which can be configured and customized to suit your needs.
 Before you start building a page, you also need to select a layout. It has a significant impact on how the content pieces in the drop zones are arranged.
 
 ![Page Builder](page_builder.png)
@@ -163,7 +161,7 @@ Additionally, together with localized information and tailored product catalogs 
 
 You can [customize the dashboard]([[= user_doc =]]/getting_started/dashboard/work_with_dashboard/#customize-dashboard) with the Dashboard Builder.
 You can tailor dashboard to your specific needs by choosing from a set of widgets.
-You can easily preview the sections that you use more often and omit the less significant ones.
+You can preview the sections that you use more often and omit the less significant ones.
 
 ![Customizable dashboard](customizable_dashboard.png)
 
@@ -172,7 +170,7 @@ You can easily preview the sections that you use more often and omit the less si
 You can take complete control of where and when your content blocks are visible to your predefined audiences and [schedule content publication]([[= user_doc =]]/content_management/schedule_publishing/).
 The Publish Later feature allows you to schedule personalized content and reach different user groups at optimal dates and times to boost performance.
 What's more, you can turn specific content pages and blocks on and off to meet the needs of your marketing campaigns and promotions.
-Publish Later feature combined with Page Builder allows you to see all changes that you plan for the future. To do it, just use the slider to see all the upcoming changes.
+Publish Later feature combined with Page Builder allows you to see all changes that you plan for the future. To do it, use the slider to see all the upcoming changes.
 
 Visitors can discover new content at midnight, during weekends or vacations, even when the editorial team is absent or reduced.
 A calendar summarises those scheduled content events.
@@ -227,7 +225,7 @@ Several features help end users collaborate on the content, such as:
 ##### Intranets and extranets
 
 - [[= product_name_connect =]]'s role is to create application interconnections with low code and drag-and-drop, in a compelling visual interface.
-  Complex data flows can be easily implemented with a huge library of connectors and actions for famous to specific applications.
+  Complex data flows can be implemented with a huge library of connectors and actions for famous to specific applications.
   For more information, see [[[= product_name_connect =]] product guide]([[= connect_doc =]]/general/ibexa_connect/).
 - An OAuth 2 client supports authentication with a third-party OAuth 2 server.
 - A DAM Connector, previously mentioned, helps to access any image repository when needing to illustrate a content.
