@@ -19,7 +19,8 @@ The following example shows how to create a block that showcases an event.
 First, add the following [YAML configuration](configuration.md#configuration-files):
 
 ``` yaml
-[[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 0, 6) =]][[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 16, 49) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 1, 6) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 17, 54) =]]
 ```
 
 And provide the translations for the labels:
@@ -38,7 +39,7 @@ event_block.event.name: Event
 - in `translations/ibexa_page_fieldtype.en.yaml`:
 
 ``` yaml
-custom_category.name: Custom category
+calendar.name: Calendar
 event_block.name: Event
 ```
 
@@ -53,8 +54,10 @@ validators.message.event_block.embed.validator.content_item: Event content shoul
 
 `event` is the internal name for the block, and `name` indicates the name under which the block is available in the interface.
 You also set up the category in the **Page blocks** toolbox that the block appears in.
-In this case, it doesn't show up with the rest of the built-in blocks, but in a separate "Custom category" category.
-The thumbnail for the block can be one of the pre-existing icons, like in the example above, or you can use a custom SVG file.
+In this case, it shows up in a separate custom "Calendar" category with a high priority to appear at the top.
+The thumbnail for the block or the category can be one of the [pre-existing icons](icon_twig_functions.md#icons-reference), like in the example above, or you can use a custom SVG file.
+
+![Page blocks Calendar category](create_custom_page_block.png "Page blocks: Calendar category with Event block")
 
 A block can have multiple attributes that you edit when adding it to a page.
 In this example, you configure three attributes: name of the event, category it belongs to, and an event content item that you select and embed.
@@ -69,7 +72,7 @@ The `regexp` validator ensure that the final value looks like a content ID.
 The following UDW configuration is used with the `udw_config_name` key so only an event typed content item can be selected:
 
 ``` yaml
-[[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 50, 59) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 56) =]]
 ```
 
 For more information, see [UDW configuration](browser.md#udw-configuration).
@@ -81,7 +84,8 @@ A block can have different templates that you select when adding it to a page.
 To configure block templates, add them to block configuration:
 
 ``` yaml
-[[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 0, 3) =]][[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 7, 16) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 1, 3) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 8, 16) =]]
 ```
 
 Provide the templates in the indicated folder, in this case in `templates/themes/<your_theme>/blocks/event`.
@@ -150,7 +154,7 @@ You can also customize the template for the block settings modal.
 Do this under the `configuration_template` [configuration key](configuration.md#configuration-files):
 
 ``` yaml
-[[= include_file('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 0, 7) =]]
+[[= include_code('code_samples/page/custom_page_block/config/packages/page_blocks.yaml', 1, 7) =]]
 ```
 
 Place the edit template in `templates/themes/<your_theme>/blocks/event/config.html.twig`:
