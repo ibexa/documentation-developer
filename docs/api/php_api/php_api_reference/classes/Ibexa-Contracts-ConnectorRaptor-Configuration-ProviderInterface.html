@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>ProviderInterface | PHP API Reference (Ibexa Documentation)</title>
+            <title>ProviderInterface | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="Provides contextualized (dynamic) tracking configuration. Use this service at runtime only." />
@@ -42,7 +42,7 @@
    aria-label="PHP API Reference"
    class="md-header__button md-logo"
 >
-    <img src="./images/ibexa-dxp-logo.png">
+    <img src="./images/cohesivo-logo.svg">
 </a>
         <div class="md-header__switcher push">
     <div class="md-flex__ellipsis md-header__title switcher docs-switcher" data-md-component="title">
@@ -274,7 +274,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">
         <abbr title="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">ProviderInterface.php</abbr>
                 :
-        <span title="at line 43">43</span>
+        <span title="at line 60">60</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -325,7 +325,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">
         <abbr title="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">ProviderInterface.php</abbr>
                 :
-        <span title="at line 23">23</span>
+        <span title="at line 40">40</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -376,7 +376,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">
         <abbr title="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">ProviderInterface.php</abbr>
                 :
-        <span title="at line 33">33</span>
+        <span title="at line 50">50</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -427,7 +427,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">
         <abbr title="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">ProviderInterface.php</abbr>
                 :
-        <span title="at line 38">38</span>
+        <span title="at line 55">55</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -478,7 +478,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">
         <abbr title="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">ProviderInterface.php</abbr>
                 :
-        <span title="at line 28">28</span>
+        <span title="at line 45">45</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -529,10 +529,11 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">
         <abbr title="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">ProviderInterface.php</abbr>
                 :
-        <span title="at line 18">18</span>
+        <span title="at line 21">21</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
+    <p>Tells whether the connector is enabled for the current SiteAccess scope.</p>
 
 <div class="highlight">
     <table class="highlighttable">
@@ -554,6 +555,115 @@
 </div>
 <div class="phpdocumentor-label-line">
     </div>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type">bool</p>
+                        
+    
+                <div class="content-header">
+        <h3 id="method_isEnabledForAnySiteAccess">
+                <img src="./images/public.svg" alt="public" title="public" />isEnabledForAnySiteAccess()
+            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorRaptor-Configuration-ProviderInterface.html#method_isEnabledForAnySiteAccess" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">
+        <abbr title="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">ProviderInterface.php</abbr>
+                :
+        <span title="at line 35">35</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+    <p>Tells whether the connector is enabled for at least one SiteAccess of the installation, static or dynamic.</p>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">isEnabledForAnySiteAccess</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <section class="phpdocumentor-description">
+        <p>Meant for SiteAccess-independent contexts such as the Back Office, which cannot rely on its own scope
+because the connector is configured per front-end SiteAccess.</p>
+
+    </section>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type">bool</p>
+                        
+    
+                <div class="content-header">
+        <h3 id="method_isEnabledForSiteAccess">
+                <img src="./images/public.svg" alt="public" title="public" />isEnabledForSiteAccess()
+            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorRaptor-Configuration-ProviderInterface.html#method_isEnabledForSiteAccess" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">
+        <abbr title="vendor/ibexa/connector-raptor/src/contracts/Configuration/ProviderInterface.php">ProviderInterface.php</abbr>
+                :
+        <span title="at line 27">27</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+    <p>Tells whether the connector is enabled for the given SiteAccess, with the usual scope fallback
+(global, SiteAccess, its groups, default). A SiteAccess without any connector configuration is not enabled.</p>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">isEnabledForSiteAccess</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$siteAccessName</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $siteAccessName
+                    </td>
+                    <td>
+                        string
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
     <h4>Return values</h4>
     <p class="phpdocumentor-signature__response_type">bool</p>
                         
@@ -606,6 +716,16 @@
                                                     <li class="md-nav__item level-2">
                                 <a href="classes/Ibexa-Contracts-ConnectorRaptor-Configuration-ProviderInterface.html#method_isEnabled" title="isEnabled" class="md-nav__link">
                                     isEnabled()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-ConnectorRaptor-Configuration-ProviderInterface.html#method_isEnabledForAnySiteAccess" title="isEnabledForAnySiteAccess" class="md-nav__link">
+                                    isEnabledForAnySiteAccess()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-ConnectorRaptor-Configuration-ProviderInterface.html#method_isEnabledForSiteAccess" title="isEnabledForSiteAccess" class="md-nav__link">
+                                    isEnabledForSiteAccess()
                                 </a>
                             </li>
                                             </ul>

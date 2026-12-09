@@ -5,7 +5,7 @@ month_change: false
 
 # Install and configure [[= product_name_cdp_base =]]
 
-To configure the [[[= product_name_cdp_base =]]](https://www.raptorservices.com/) integration add-on, follow the step-by-step procedure below.
+To configure the [[[= product_name_cdp_base =]]](https://raptorservices.com/en) integration add-on, follow the step-by-step procedure below.
 
 ## Install [[= product_name_cdp_base =]] connector
 

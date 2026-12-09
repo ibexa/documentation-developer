@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>FormSubmission | PHP API Reference (Ibexa Documentation)</title>
+            <title>FormSubmission | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="" />
@@ -42,7 +42,7 @@
    aria-label="PHP API Reference"
    class="md-header__button md-logo"
 >
-    <img src="./images/ibexa-dxp-logo.png">
+    <img src="./images/cohesivo-logo.svg">
 </a>
         <div class="md-header__switcher push">
     <div class="md-flex__ellipsis md-header__title switcher docs-switcher" data-md-component="title">
@@ -296,7 +296,7 @@
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$id</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$userId</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$languageCode</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;int|string, <a href="classes/Ibexa-Contracts-FormBuilder-FieldType-Model-FieldValue.html"><abbr title="\Ibexa\Contracts\FormBuilder\FieldType\Model\FieldValue">FieldValue</abbr></a>|null&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$values</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type"><abbr title="\DateTimeInterface">DateTimeInterface</abbr>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$created</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$id</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$contentId</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$userId</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$languageCode</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;int|string, <a href="classes/Ibexa-Contracts-FormBuilder-FieldType-Model-FieldValue.html"><abbr title="\Ibexa\Contracts\FormBuilder\FieldType\Model\FieldValue">FieldValue</abbr></a>|null&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$values</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type"><abbr title="\DateTimeInterface">DateTimeInterface</abbr>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$created</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -319,6 +319,20 @@
                             <tr>
                     <td>
                         $id
+                    </td>
+                    <td>
+                        int
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                            <tr>
+                    <td>
+                        $contentId
                     </td>
                     <td>
                         int
@@ -412,7 +426,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/form-builder/src/contracts/FieldType/Model/FormSubmission.php">
         <abbr title="vendor/ibexa/form-builder/src/contracts/FieldType/Model/FormSubmission.php">FormSubmission.php</abbr>
                 :
-        <span title="at line 64">64</span>
+        <span title="at line 70">70</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -428,7 +442,7 @@
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__static">static </span><span class="phpdocumentor-signature__name">fromRawData</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$id</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$userId</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$languageCode</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$data</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type"><abbr title="\DateTimeInterface">DateTimeInterface</abbr>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$created</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">self</span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__static">static </span><span class="phpdocumentor-signature__name">fromRawData</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$id</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$contentId</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$userId</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$languageCode</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$data</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type"><abbr title="\DateTimeInterface">DateTimeInterface</abbr>|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$created</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">self</span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -451,6 +465,20 @@
                             <tr>
                     <td>
                         $id
+                    </td>
+                    <td>
+                        int
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                            <tr>
+                    <td>
+                        $contentId
                     </td>
                     <td>
                         int
@@ -539,6 +567,43 @@
                                                                                     </dl>
     
                 <div class="content-header">
+        <h3 id="method_getContentId">
+                <img src="./images/public.svg" alt="public" title="public" />getContentId()
+            <a class="headerlink" href="classes/Ibexa-Contracts-FormBuilder-FieldType-Model-FormSubmission.html#method_getContentId" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/form-builder/src/contracts/FieldType/Model/FormSubmission.php">
+        <abbr title="vendor/ibexa/form-builder/src/contracts/FieldType/Model/FormSubmission.php">FormSubmission.php</abbr>
+                :
+        <span title="at line 39">39</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getContentId</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">int</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type">int</p>
+                        
+    
+                <div class="content-header">
         <h3 id="method_getCreated">
                 <img src="./images/public.svg" alt="public" title="public" />getCreated()
             <a class="headerlink" href="classes/Ibexa-Contracts-FormBuilder-FieldType-Model-FormSubmission.html#method_getCreated" title="Permanent link">¶</a>
@@ -546,7 +611,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/form-builder/src/contracts/FieldType/Model/FormSubmission.php">
         <abbr title="vendor/ibexa/form-builder/src/contracts/FieldType/Model/FormSubmission.php">FormSubmission.php</abbr>
                 :
-        <span title="at line 56">56</span>
+        <span title="at line 62">62</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -583,7 +648,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/form-builder/src/contracts/FieldType/Model/FormSubmission.php">
         <abbr title="vendor/ibexa/form-builder/src/contracts/FieldType/Model/FormSubmission.php">FormSubmission.php</abbr>
                 :
-        <span title="at line 33">33</span>
+        <span title="at line 34">34</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -620,7 +685,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/form-builder/src/contracts/FieldType/Model/FormSubmission.php">
         <abbr title="vendor/ibexa/form-builder/src/contracts/FieldType/Model/FormSubmission.php">FormSubmission.php</abbr>
                 :
-        <span title="at line 51">51</span>
+        <span title="at line 57">57</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -657,7 +722,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/form-builder/src/contracts/FieldType/Model/FormSubmission.php">
         <abbr title="vendor/ibexa/form-builder/src/contracts/FieldType/Model/FormSubmission.php">FormSubmission.php</abbr>
                 :
-        <span title="at line 46">46</span>
+        <span title="at line 52">52</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -694,7 +759,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/form-builder/src/contracts/FieldType/Model/FormSubmission.php">
         <abbr title="vendor/ibexa/form-builder/src/contracts/FieldType/Model/FormSubmission.php">FormSubmission.php</abbr>
                 :
-        <span title="at line 41">41</span>
+        <span title="at line 47">47</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -751,6 +816,11 @@
                                                     <li class="md-nav__item level-2">
                                 <a href="classes/Ibexa-Contracts-FormBuilder-FieldType-Model-FormSubmission.html#method_fromRawData" title="fromRawData" class="md-nav__link">
                                     fromRawData()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-FormBuilder-FieldType-Model-FormSubmission.html#method_getContentId" title="getContentId" class="md-nav__link">
+                                    getContentId()
                                 </a>
                             </li>
                                                     <li class="md-nav__item level-2">
