@@ -64,10 +64,25 @@ The following example prints the translation coverage of a language and the firs
 - `findJobItems()` lists the items of a job, optionally filtered by item status, review status, target language, or content type, by using a [`JobItemQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html)
 - `reviewBulkTranslationJobItems()` approves or rejects the translations of many job items at once
 - `retryBulkTranslationJob()` translates the failed items of a finished job again
-- `retranslateJobItem()` translates a single item of a finished job again, and removes its previous draft
-- `removeBulkTranslationJob()` removes a job together with the drafts that it created, or cancels it first if it's pending or in progress
+- `retranslateJobItem()` translates a single item of a finished job again, and removes its previous draft.
+  The job then returns to the "For review" status
+- `removeBulkTranslationJob()` removes a job, or cancels it first if it's pending or in progress.
+  Its `keepDrafts` argument decides whether the drafts that the job created are removed (`false`) or kept (`true`).
+  You can keep the drafts only for a job that didn't create all its translations, for example, a cancelled job
 
 Retrying, translating again, and removing happen in the [background](configure_translations_management.md#process-bulk-translation-jobs-in-background).
+
+A job has one of the following statuses, defined in [`JobStatus`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobStatus.html): `pending`, `in_progress`, `for_review`, `completed`, `failed`, or `cancelled`.
+A job is `cancelled` when you remove it while it's pending or in progress.
+Items of a job use [`JobItemStatus`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemStatus.html): `pending`, `in_progress`, `completed`, `failed`, `cancelled`, or `not_created`.
+
+When an item fails, its reason is one of the [`TranslationFailureReason`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html) values, returned as `errorCode` by the REST API.
+It's the reason of the last attempt, and it stays until the item is retried.
+
+When a content item of a job is moved to the trash, the item gets the `content_removed` reason.
+Items of trashed content don't count as failed or waiting for review, so a job can be completed even if it contains them.
+When the content item is restored from the trash, the item gets the `content_restored` reason, and the job is recalculated.
+Whether the content item is in the trash now is a separate `removed` flag of the item, returned by the `/job/{id}/items` endpoint of the REST API.
 
 The following example lists the jobs that wait for review or failed, together with their failed items, and can retry the failed items or approve all translations of a job:
 
@@ -81,6 +96,7 @@ The following example lists the jobs that wait for review or failed, together wi
 Unlike `JobServiceInterface::findJobItems()`, it includes translations that editors created one by one, outside of bulk translation jobs.
 
 Pass a [`ReviewItemQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemQuery.html) with criteria from the `Ibexa\Contracts\TranslationsManagement\ReviewQueue\Values\Criterion` namespace, for example `ReviewStatusCriterion`, `TargetLanguageCriterion`, `JobIdCriterion`, or `ProviderCriterion`, and combine them with `LogicalAnd` and `LogicalOr`.
+Published translations aren't returned.
 Each returned [`ReviewItem`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItem.html) contains the content ID, version number, languages, provider, review status, and, for translations from a bulk translation job, the job context.
 
 ## REST API
@@ -102,8 +118,8 @@ Its endpoints are available under `/api/ibexa/translations-hub/bulk-translation/
 | `GET` | `/job/{id}` | Get the summary of a job |
 | `GET` | `/job/{id}/items` | List the items of a job |
 | `POST` | `/job/{id}/retry` | Retry the failed items of a job |
-| `DELETE` | `/job/{id}` | Remove a job |
-| `POST` | `/job-items/{id}/retranslate` | Translate a single job item again |
+| `DELETE` | `/job/{id}` | Remove a job, with the required `keepDrafts` query parameter set to `true` or `false`, like [`removeBulkTranslationJob()`](#work-with-bulk-translation-jobs) |
+| `POST` | `/job-items/{id}/retranslate` | Translate a single job item again. Fails with `409 Conflict` when the content item is in the trash |
 | `POST` | `/job-items/bulk-review` | Approve or reject the translations of many job items |
 | `GET` | `/for-review` | List translations that wait for review |
 | `GET` | `/for-review/filters` | List the filter choices of the review list |
@@ -124,9 +140,12 @@ If no enabled translation provider supports the language pair, omit `provider` o
 The job then creates empty drafts in the target languages, with the "For review" status, for editors to translate.
 
 The response says whether a job was started, its ID, and how many content items were accepted or skipped.
-The job leaves out content items that don't exist, products, and content items that the user can't translate, and, unless `includeExistingTranslations` is `true`, content items that already have all the target translations.
+The job leaves out content items that don't exist, products, content items that don't have a version in the source language, and content items that the user can't translate, and, unless `includeExistingTranslations` is `true`, content items that already have all the target translations.
 One job can contain at most 500 translations, counted as content items multiplied by target languages.
 If a job for one of the target languages is already pending or in progress, the request fails with the `409 Conflict` status.
+
+Errors are returned as [error documents](/api/php_api/php_api_reference/classes/Ibexa-Contracts-ApiPlatform-Error-IbexaError.html) that contain a machine-readable `code` and a `localizedMessage` translated into the user's language.
+Validation errors also list the `violations`.
 
 These endpoints use the same [authentication](rest_api_authentication.md) as the rest of the REST API.
 With session authentication, requests that change data must contain the `X-CSRF-Token` header.

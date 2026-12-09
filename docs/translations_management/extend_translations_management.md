@@ -29,7 +29,7 @@ The `translate()` method receives a [`TranslationDataInterface`](/api/php_api/ph
 ```
 
 When a request to the translation service fails, throw [`TranslationProviderException`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TranslationProviderException.html), or one of the more specific exceptions: [`TranslationProviderAuthenticationFailedException`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TranslationProviderAuthenticationFailedException.html) when the service rejects your credentials, or [`TranslationProviderQuotaExceededException`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TranslationProviderQuotaExceededException.html) when you reach the service's usage limit.
-The system shows the matching failure reason in the [bulk translation job]([[= user_doc =]]/translations/bulk_translations/#track-bulk-translation-jobs) details, and counts the failure in the [provider statistics]([[= user_doc =]]/translations/translation_analytics/#provider-statistics).
+The matching failure reason, `provider_authentication_failed`, `provider_quota_exceeded`, or `service_unavailable`, is returned as the `errorCode` of the job item by the [REST API](translations_management_api.md#work-with-bulk-translation-jobs), and the failure is counted in the [provider statistics]([[= user_doc =]]/translations/translation_analytics/#provider-statistics).
 Other exceptions are reported as unexpected failures.
 
 Register the provider with the `ibexa.translations_management.auto_translate.provider` tag.

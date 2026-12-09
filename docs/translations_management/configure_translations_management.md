@@ -241,11 +241,13 @@ php bin/console messenger:consume ibexa.messenger.transport --bus=ibexa.messenge
 ```
 
 If the worker doesn't run, new jobs stay in the "Pending" state.
-Only one job per target language can be pending or in progress, therefore editors can't start another job for that language.
+A job can have one or more target languages, and only one job per target language can be pending or in progress at a time.
 Jobs and drafts that editors delete stay marked for removal.
 If removals don't finish, use the [maintenance commands](translations_management_api.md#reset-stuck-removals).
 
 The worker processes a job with the permissions of the user who started it.
+This user needs the `content/versionread` policy, also for jobs without a translation provider.
+Otherwise, every item of the job fails with the `permission_denied` reason.
 
 When the worker stops making progress on a job, for example because the worker process was restarted, the job is resumed automatically after 10 minutes.
 After three resumes without progress, the remaining items of the job are marked as failed, and the editor can retry them.
@@ -280,6 +282,13 @@ The following settings are available, all with the default limit of 10 and the d
 
 If the default limit isn't one of the allowed limits, the first allowed limit is used.
 The [REST API](translations_management_api.md#rest-api) accepts only the allowed limits, too.
+
+!!! caution "Settings ignored by other tabs"
+
+    The back office applies these settings only to the **Missing** tab.
+    The other tabs and the job details always show 10 rows.
+    If 10 isn't one of the allowed limits of a list, that list doesn't load in the back office.
+    The REST API applies the settings to all lists.
 
 ### Configure notifications
 

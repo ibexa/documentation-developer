@@ -65,3 +65,4 @@ They're informative: you can't use them to change the job.
 `BulkTranslationJobStartedEvent` isn't dispatched again when a job resumes after the worker stopped, so listeners might miss the start of a job.
 `BulkTranslationJobFinishedEvent` carries the final status and the number of failed items.
 `BulkTranslationJobRemovedEvent` carries the number of remaining items: if some drafts couldn't be removed, the job stays listed with these items.
+If the number is 0, the job was removed completely.
