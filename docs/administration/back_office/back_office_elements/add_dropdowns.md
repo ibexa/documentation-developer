@@ -125,8 +125,6 @@ The following attributes are available:
 |`has_select_all_toggler`|true<br>false|Allows showing a "Select all" option if the minimum number of items is reached.|
 |`min_select_all_toggler_items`|number, default 5|Minimum number of items the dropdown must have for the "Select all" option to appear.|
 
-![Drop-down expanded state](dropdown_expanded_state.png)
-
 ## Extend drop-down templates
 
 ### Initialize

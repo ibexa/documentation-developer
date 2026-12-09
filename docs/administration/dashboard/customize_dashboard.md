@@ -13,6 +13,16 @@ edition: experience
 You can customize the dashboard depending on your needs using Dashboard Builder.
 Customized dashboard displays a set of widgets selected by the user.
 
+## Dashboard navigation
+
+You can expand or collapse the main menu panel.
+Its state is retained while you switch between tabs and sections, and resets to default (expanded) when you log out and log in again.
+
+The app switcher (the **three dots icon**) is available beside the sidebar on the login page and the dashboard.
+Select a product icon to open that product's page.
+
+To open the AI assistant chat, select **Ask AI** in the header or the **AI** button in the right corner.
+
 !!! tip
 
      For detailed instruction on how to customize dashboards with the Dashboard Builder, see [User Documentation]([[= user_doc =]]/getting_started/dashboard/work_with_dashboard/#customize-dashboard).

@@ -24,8 +24,6 @@ Even in such a case, one of these places is always the main location.
 You can change the main location in the back office in the **Locations** tab,
 or [through the API](managing_content.md#changing-the-main-location).
 
-![Locations](content_management_locations.png "Locations")
-
 ## Top level locations
 
 The content tree is hierarchical. It has an empty root location at the top and a structure of dependent locations below it.
@@ -62,7 +60,7 @@ It contains a Folder content item.
 
 **Users** is the top level location that contains the built-in system for managing user accounts.
 
-![Users in Admin panel](admin_panel_users.png "Users in Admin panel")
+![Users in Admin panel](administration_users.png "Users in Admin panel")
 
 A user is simply a content item of the user account content type.
 The users are organized within user group content items below this location.

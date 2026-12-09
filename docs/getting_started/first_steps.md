@@ -43,7 +43,7 @@ module.exports = [ eZConfig, ibexaConfig, ...customConfigs ];
 
 2\. In the upper-right corner, click the avatar icon and in the drop-down menu disable the [Focus mode]([[= user_doc =]]/getting_started/discover_ui/#focus-mode).
 
-3\. Select content and go to content types.
+3\. In the main menu, go to **Content** -> **Configuration** -> **Content types**.
 
 4\. Enter the content group and create a new content type.
 
