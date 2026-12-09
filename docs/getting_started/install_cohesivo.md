@@ -233,7 +233,6 @@ You may choose to replace the [default search engine](legacy_search_overview.md)
 
 ### Create a database
 
-
 ``` bash
 php bin/console ibexa:install
 ```
