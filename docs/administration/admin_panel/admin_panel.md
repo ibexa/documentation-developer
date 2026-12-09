@@ -3,12 +3,14 @@ description: Ibexa DXP back office contains managements options for permissions,
 page_type: landing_page
 ---
 
-# Admin panel
+# Administration panel
 
 Once you set up your environment you can start your work as an administrator.
-You can find key tools in **Admin** panel.
+You can find key tools in **Administration** panel.
 
-To access **Admin** panel, click the icon: ![Admin panel Icon](admin_panel_icon.png){.inline-image}.
+You can access the **Administration** panel from the main menu.
+
+![Administration panel](administration_panel.png)
 
 [[= cards([
     "administration/admin_panel/users_admin_panel",

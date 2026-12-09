@@ -77,12 +77,12 @@ You can easily preview the sections that you use more often and omit the less si
 
 ![Customizable dashboard](customizable_dashboard.png)
 
-#### Publish Later
+#### Publish later
 
 You can take complete control of where and when your content blocks are visible to your predefined audiences and [schedule content publication]([[= user_doc =]]/content_management/schedule_publishing/).
-[[= product_name_exp =]] comes with a Publish Later feature that allows you to schedule personalized content and reach different user groups at optimal dates and times to boost performance.
+[[= product_name_exp =]] comes with a **Publish later** feature that allows you to schedule personalized content and reach different user groups at optimal dates and times to boost performance.
 What's more, you can turn specific content pages and blocks on and off to meet the needs of your marketing campaigns and promotions.
-Publish Later feature combined with Page Builder allows you to see all changes that you plan for the future. To do it, just use the slider to see all the upcoming changes.
+**Publish later** feature combined with Page Builder allows you to see all changes that you plan for the future. To do it, just use the slider to see all the upcoming changes.
 
 #### Customer Portal
 

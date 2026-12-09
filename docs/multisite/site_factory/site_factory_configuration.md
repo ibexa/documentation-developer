@@ -74,7 +74,7 @@ With user group skeletons you can define policies and limitations that apply to 
 You can create many user group skeletons and associate them with many templates.
 One template can have many user group skeletons assigned.
 
-To create a user group skeleton, first go to **Admin** -> **Site skeletons** and add a user group to the list of available skeletons.
+To create a user group skeleton, first go to **Administration** -> **Site skeletons** and add a user group to the list of available skeletons.
 Then, review the detailed information of the newly created user group skeleton, copy the location ID or the Location remote ID, and add a configuration key to the site template definition:
 
 ``` yaml

@@ -6,9 +6,9 @@ month_change: false
 
 # Other events
 
-## Bookmarks
+## Favourites
 
-The following events are dispatched when adding content items to bookmarks.
+The following events are dispatched when adding content items to favourites.
 
 | Event | Dispatched by | Properties |
 |---|---|---|
