@@ -79,9 +79,9 @@ Items of a job use [`JobItemStatus`](/api/php_api/php_api_reference/classes/Ibex
 When an item fails, its reason is one of the [`TranslationFailureReason`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html) values, returned as `errorCode` by the REST API.
 It's the reason of the last attempt, and it stays until the item is retried.
 
-When a content item of a job is moved to the trash, the item gets the `content_removed` reason.
-Items of trashed content don't count as failed or waiting for review, so a job can be completed even if it contains them.
-When the content item is restored from the trash, the item gets the `content_restored` reason, and the job is recalculated.
+When a content item of a job is moved to the trash, its items don't count as failed or waiting for review anymore, so a job can be completed even if it contains them.
+If such an item failed, it gets the `content_removed` reason.
+When the content item is restored from the trash, the failed item gets the `content_restored` reason, and the job is recalculated.
 Whether the content item is in the trash now is a separate `removed` flag of the item, returned by the `/job/{id}/items` endpoint of the REST API.
 
 The following example lists the jobs that wait for review or failed, together with their failed items, and can retry the failed items or approve all translations of a job:
