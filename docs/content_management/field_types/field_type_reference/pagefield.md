@@ -19,3 +19,9 @@ Pages are normally built with Page Builder rather than assembled by hand.
     If you create content type with both `ibexa_landing_page` and `ibexa_user` field types, you aren't redirected to Page Builder after selecting `Edit` or `Create`.
     This is caused by `ibexa_user` field type which requires separate handling.
     You're redirected to the standard back office edit or create mode.
+
+## Headless rendering
+
+The front-end has to fetch the page data and render the zones and blocks by itself.
+The front-end can provide a URL that communicates with the Page Builder and displays a preview in it.
+See [Headless front-end preview in Page Builder](headless_page_builder.md) for more information.
