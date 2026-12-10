@@ -24,8 +24,6 @@ Even in such a case, one of these places is always the main location.
 You can change the main location in the back office in the **Locations** tab,
 or [through the API](managing_content.md#changing-the-main-location).
 
-![Locations](content_management_locations.png "Locations")
-
 ## Top level locations
 
 The content tree is hierarchical. It has an empty root location at the top and a structure of dependent locations below it.
@@ -62,13 +60,13 @@ It contains a Folder content item.
 
 **Users** is the top level location that contains the built-in system for managing user accounts.
 
-![Users in Admin panel](admin_panel_users.png "Users in Admin panel")
+![Users in Admin panel](administration_users.png "Users in Admin panel")
 
 A user is simply a content item of the user account content type.
 The users are organized within user group content items below this location.
 
 In other words, the **Users** location contains the actual users and user groups,
-which can be viewed by selecting the **Users** tab in the **Admin** Panel.
+which can be viewed by selecting the **Users** tab in the **Administration** Panel.
 
 The default ID number of the **Users** location is 5.
 It contains user group content items.
@@ -99,7 +97,7 @@ When the location of a content item is hidden, the system doesn't display it on 
     It isn't permission-based, and **doesn't restrict access to content**. Hidden content can be read through other means, like the REST API.
 
     If you need to restrict access to a given content item, you could create a role that grants read access for a given [**Section**](sections.md) or
-    [**Object State**](object_states.md), and set a different section or object state for the given content.
+    [**Object state**](object_states.md), and set a different section or object state for the given content.
     Or use other permission-based [**Limitations**](limitations.md).
 
 If a content item is hidden, it's invisible in all its locations.

@@ -11,6 +11,8 @@ For example, it can provide recommendations to product customers and content rea
 The platform is also open to external AI integrations through [MCP (Model Context Protocol) servers](mcp_guide.md), which allow AI agents to interact with the system in a standardized way.
 AI solutions are extensible. You can create [custom AI actions](extend_ai_actions.md) or expose [new MCP server capabilities](mcp_usage.md).
 
+In the back office, select **Ask AI** in the header or the **Ask AI** button in the right corner to open the AI assistant chat.
+
 AI integration goes even further:
 
 - Some AI agents can learn how to use the [REST](rest_api_usage.md) or [GraphQL](graphql.md) APIs.

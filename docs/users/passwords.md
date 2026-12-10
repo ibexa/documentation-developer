@@ -9,6 +9,7 @@ description: Set up user password rules.
 The user may request to change their password, or may forget it and ask to have it reset.
 
 To change password, the user must have the `user/password` permission.
+When a user changes their password in User Settings, the form displays the password requirements configured for that user content type.
 
 When the user requests a reset of a forgotten password, an email is sent to them with a token.
 It allows them to create a new password.
@@ -58,7 +59,7 @@ You can change the [password attributes](#password-attributes) or [password expi
 
 To access the password settings:
 
-1. In the back office, go to **Content** -> **Content types**.
+1. In the back office, go to **Content** -> **Configuration** -> **Content types**.
 1. In the **Content type groups** table, click **Users**.
 1. Edit the **User** content type.
 1. In the **Field definitions** list, view the settings for **User account (ibexa_user)**.

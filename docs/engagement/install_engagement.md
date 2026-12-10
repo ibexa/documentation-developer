@@ -5,7 +5,8 @@ edition: experience
 
 # [[= product_name_engage =]]
 
-[[= product_name_engage =]] is a data collection tool. It enables you to engage your audiences by using the [Qualifio](https://qualifio.com/en) tools.
+[[= product_name_engage =]] is a data collection tool. 
+It enables you to engage your audiences by using the [Qualifio](https://qualifio.com/en) tools.
 You can use interactive content to gather valuable data, for example, customer data or recent orders list, and create connections.
 
 For more information, see [Qualifio Developers documentation](https://developers.qualifio.com/docs/engage/).
@@ -16,21 +17,19 @@ To use [[= product_name_engage =]], you must make arrangements with [[= product_
 [[= product_name_base =]] team creates and provides user account.
 An invitation link is sent during the setup process.
 
-For more information, see [[[= product_name_engage =]] in User Documentation]([[= user_doc =]]/ibexa_engage/ibexa_engage/#request-access).
-
 ## Install [[= product_name_engage =]]
 
 [[= product_name_engage =]] comes from v4.6.6 of [[= product_name_exp=]].
 If you have different version, run the following command to install the bundle:
 
 ``` bash
-composer require ibexa/engage
+composer require ibexa/connector-qualifio
 ```
 
 You can check for its presence by using the following command:
 
 ``` bash
-composer show | grep "ibexa/engage"
+composer show | grep "ibexa/connector-qualifio"
 ```
 
 This command adds to your project configuration files required for using [[= product_name_engage =]].
@@ -40,7 +39,7 @@ This command adds to your project configuration files required for using [[= pro
 In `config/packages` directory add the following `ibexa_connector_qualifio.yaml` [YAML configuration](configuration.md#configuration-files):
 
 ``` yaml
-[[= include_file('code_samples/ibexa_engage/config/packages/ibexa_connector_qualifio.yaml') =]]
+[[= include_file('code_samples/engagement/config/packages/ibexa_connector_qualifio.yaml') =]]
 ```
 
 - `client_id` - an identifier of the user.
