@@ -70,14 +70,14 @@ Users can also enable or disable payment methods, change payment details, and ca
 
 #### Shipping management
 
-With the [Shipping](shipping_management.md) component users can create and manage shipments, search for shipments, filter search results, and define and manage various shipping methods.
+With the [Shipping](shipping_management.md) component, users can create and manage shipments, search for shipments, filter search results, and define and manage various shipping methods.
 Depending on their role, users can also enable or disable shipping methods, change status of shipments, and cancel shipments.
 
 ![Shipping management](shipping_management.png)
 
 #### Storefront
 
-The [Storefront](storefront.md) package includes a starter kit for developers.
+The [Storefront](storefront.md) component includes a starter kit for developers.
 It's a foundational set of components that developers can customize and extend to create their own web store implementations.
 It contains default UI components and widgets that can be modified to [create a customized web store](customize_storefront_layout.md).
 
@@ -105,7 +105,7 @@ Transactional emails are messages that [[= product_name =]] can send through the
 
 ## Use cases
 
-#### Create personalized shopping experience
+### Create personalized shopping experience
 
 Use the [Raptor connector](raptor_connector_guide.md) [add-on](cohesivo_products.md#add-ons) to transform your online stores and give your consumers great buying experiences, from initial contact to post-purchase support.
 No matter how complicated your product or sales process are, you can present your offer in an approachable way.
@@ -113,7 +113,7 @@ Creating engaging and personalized shopping experiences with targeted offers and
 Within eCommerce, product recommendations can assist users in finding the exact item that meets their needs.
 Recommendations can be used to propose related, alternative, or complimentary products to users who are unsure what to buy.
 
-#### Use effective merchandising
+### Use effective merchandising
 
 Merchandising assists in keeping the consistency of the brand and providing customized product recommendations with captivating visuals and powerful search features.
 You can engage your customers with eye-catching graphics and information.
@@ -121,17 +121,17 @@ The search engine makes it easy to find what they're looking for by providing qu
 
 The customer experience takes an important step forward by facilitating financial transactions through the use of individualized product suggestions and unique pricing for various customer groups.
 
-#### Launch consumer-facing web stores
+### Launch consumer-facing web stores
 
 [[= product_name_commerce_sdk =]] comes with all the features you need to launch and manage your web store, like storefront starter kit, real-time cart management, discounts, and more.
 Together with the [product catalog](product_catalog_guide.md) of [[= product_name =]], it enables you to design flawless sales experiences regardless of the complexity of your business model.
 You can create online store that really fits your needs.
 
-#### Increase B2B sales
+### Increase B2B sales
 
 Together with the corporate account management and Customer Portal of [[= product_name =]], [[= product_name_commerce_sdk =]] helps you speed up your B2B digital transformation with tailored catalogs, customized workflows, effortless reordering, quick orders, custom pricing, and more.
 
-#### Automate business processes
+### Automate business processes
 
 With [[= product_name_commerce_sdk =]], the automation process becomes easier, which is essential if your company wants to do more with less effort.
 It comes with order management and integrates with the customer data and custom pricing of [[= product_name =]].
