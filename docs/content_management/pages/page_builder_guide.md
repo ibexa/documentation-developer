@@ -60,27 +60,27 @@ Page Builder has plain and intuitive interface. You can create a Page without ha
 
 Page Builder user interface consists of:
 
-A. Drop zone
+A. **Fields** - to access main properties of the page, like title and description.
 
-B. Page blocks / Structure view toolbar
+B. **Layout** - to change layout for the page.
 
-C. Settings toolbar (including Fields, Visibility and Schedule settings)
+C. **Visibility** - to preview page for selected audience group.
 
-D. Mode toolbar (including PC, tablet and mobile mode)
+D. **Schedule** - to access the timeline and preview how the page changes with time. You can also view the list of all upcoming scheduled events.
 
-E. Buttons:
+E. **Brand context** - to see current brand context for the page.
 
-|Button|Description|
-|------|-----------|
-|![Edit and preview switch](page_builder_toolbar_editpreview.png)|Access main properties of the page, like title and description.|
-|![Preview segments](page_builder_toolbar_preview_segment.png)|Access preview of the page for a given segment.|
-|![Timeline button](page_builder_toolbartimelinetoggler.png)|Access the timeline to preview how the page changes with time. You can also view the list of all upcoming scheduled events.|
-|![View toggler](page_builder_toolbar_devicestoggler.png)|Toggle through to see how the page is rendered on different devices.|
-|![Page blocks menu](page_builder_toolbarelements.png)|Move Page blocks / Structure view to the other side of the screen.|
-|![Undo](page_builder_undo.png)|Undo latest change.|
-|![Redo](page_builder_redo.png)|Redo latest change.|
+F. **Mode toolbar** - to see how the page is rendered on different devices, including PC, tablet and mobile mode.
 
-F. Saving options
+G. **Open in a new tab** - to open page preview in a new tab.
+
+H. **Copy link** - to copy link to the page.
+
+I. **Undo / Redo** - to undo / redo latest change.
+
+J. **Drop zone** - to drag and drop blocks from the toolbar to build the page.
+
+K. **Saving options** - to save, schedule, or discard your changes (to help you preserve your work, system saves drafts of content items automatically, for more information, see [Autosave]([[= user_doc =]]/content_management/content_versions/#autosave)).
 
 |Option|Description|
 |------|-----------|
@@ -90,21 +90,19 @@ F. Saving options
 |Save draft|Save the page draft*.|
 |Delete draft|Delete the page draft.|
 
-*To help you preserve your work, system saves drafts of content items automatically.
+L. **Page blocks / Structure view toolbar** - to switch between main views:
 
-For more information, see [Autosave]([[= user_doc =]]/content_management/content_versions/#autosave).
-
-Page Builder has two main views that you can use while creating a page:
-
-- Page blocks toolbar - consists of all available elements that you can use by dragging them and dropping on a drop zone.
+- **Page blocks** - consists of all available elements that you can use by dragging them and dropping on a drop zone.
 
 ![Page blocks](page_blocks_toolbar.png)
 
-- Structure view - shows a structure of the page, including its division into zones and the blocks that it contains.
+- **Structure view** - shows a structure of the page, including its division into zones and the blocks that it contains.
 It follows the behavior of the content tree.
 Structure view has ability to reorder blocks using drag and drop.
 
 ![Structure view](structure_view.png)
+
+M. **Move** - to move Page blocks / Structure view to the other side of the screen.
 
 <!--ARCADE EMBED START--><div style="position: relative; padding-bottom: calc(51.27314814814815% + 41px); height: 0; width: 100%;"><iframe src="https://demo.arcade.software/kbdnGkdrkXL2VAJW6c3O?embed&embed_mobile=tab&embed_desktop=inline&show_copy_link=true" title="Page Builder interface" frameborder="0" loading="lazy" webkitallowfullscreen mozallowfullscreen allowfullscreen allow="clipboard-write" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; color-scheme: light;" ></iframe></div><!--ARCADE EMBED END-->
 
@@ -167,7 +165,7 @@ Available settings are:
 
 While configuring blocks that include Rich Text section, for example, Text block, you can switch to distraction free mode that expands the workspace to full screen.
 
-![Distraction free mode](distraction_free_mode.png)
+![Distraction free mode](distraction_free_mode_pb.png)
 
 For more information, see [Distraction free mode]([[= user_doc =]]/content_management/create_edit_content_items/#distraction-free-mode).
 
