@@ -62,7 +62,7 @@ A JavaScript message protocol allows any frontend page renderer to interact with
 
 Page Builder interface has been reworked, for example, to take advantage of brand context, or to ease the navigation into blocks library.
 
-#### AI Agents / MCP tools
+#### MCP tools
 
 Agentic oriented, Cohesivo introduces several built-in MCP tools.
 Extend with your own MCP resources.
