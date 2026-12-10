@@ -105,7 +105,7 @@ jobs:
               if: inputs.use_dev_version == true
               uses: actions/create-github-app-token@v3
               with:
-                  app-id: ${{ secrets.AUTOMATION_CLIENT_ID }}
+                  client-id: ${{ secrets.AUTOMATION_CLIENT_ID }}
                   private-key: ${{ secrets.AUTOMATION_CLIENT_SECRET }}
                   owner: ibexa
 

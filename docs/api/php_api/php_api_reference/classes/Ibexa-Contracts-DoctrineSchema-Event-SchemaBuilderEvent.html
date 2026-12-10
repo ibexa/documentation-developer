@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>SchemaBuilderEvent | PHP API Reference (Ibexa Documentation)</title>
+            <title>SchemaBuilderEvent | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Event is the base class for classes containing event data." />
+        <meta name="description" content="Gives subscribers the editor of the schema being built. DBAL 4.5 deprecated changing a schema or a table in place,
+so subscribers add and change tables and sequences with a schema editor, which the schema builder creates the
+schema from once the event has been dispatched." />
         
     <base href="../">
     <link rel="icon" href="images/favicon.png"/>
@@ -42,7 +44,7 @@
    aria-label="PHP API Reference"
    class="md-header__button md-logo"
 >
-    <img src="./images/ibexa-dxp-logo.png">
+    <img src="./images/cohesivo-logo.svg">
 </a>
         <div class="md-header__switcher push">
     <div class="md-flex__ellipsis md-header__title switcher docs-switcher" data-md-component="title">
@@ -241,7 +243,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/doctrine-schema/src/contracts/Event/SchemaBuilderEvent.php">
         <abbr title="vendor/ibexa/doctrine-schema/src/contracts/Event/SchemaBuilderEvent.php">SchemaBuilderEvent.php</abbr>
                 :
-        <span title="at line 15">15</span>
+        <span title="at line 20">20</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
                             
@@ -251,16 +253,11 @@
         
         
                 </div>
-        <p>Event is the base class for classes containing event data.</p>
+        <p>Gives subscribers the editor of the schema being built. DBAL 4.5 deprecated changing a schema or a table in place,
+so subscribers add and change tables and sequences with a schema editor, which the schema builder creates the
+schema from once the event has been dispatched.</p>
 
 
-    <section class="phpdocumentor-description">
-        <p>This class contains no event data. It is used by events that do not pass
-state information to an event handler when an event is raised.</p>
-<p>You can call the method stopPropagation() to abort the execution of
-further listeners in your event listener.</p>
-
-    </section>
 
                     
 
@@ -285,7 +282,7 @@ further listeners in your event listener.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/doctrine-schema/src/contracts/Event/SchemaBuilderEvent.php">
         <abbr title="vendor/ibexa/doctrine-schema/src/contracts/Event/SchemaBuilderEvent.php">SchemaBuilderEvent.php</abbr>
                 :
-        <span title="at line 21">21</span>
+        <span title="at line 22">22</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -301,7 +298,7 @@ further listeners in your event listener.</p>
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type"><a href="classes/Ibexa-Contracts-DoctrineSchema-Builder-SchemaBuilderInterface.html"><abbr title="\Ibexa\Contracts\DoctrineSchema\Builder\SchemaBuilderInterface">SchemaBuilderInterface</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$schemaBuilder</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type"><abbr title="\Doctrine\DBAL\Schema\Schema">Schema</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$schema</span></span><span>)</span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type"><a href="classes/Ibexa-Contracts-DoctrineSchema-Builder-SchemaBuilderInterface.html"><abbr title="\Ibexa\Contracts\DoctrineSchema\Builder\SchemaBuilderInterface">SchemaBuilderInterface</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$schemaBuilder</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type"><abbr title="\Doctrine\DBAL\Schema\SchemaEditor">SchemaEditor</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$schemaEditor</span></span><span>)</span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -337,10 +334,10 @@ further listeners in your event listener.</p>
                 </tr>
                             <tr>
                     <td>
-                        $schema
+                        $schemaEditor
                     </td>
                     <td>
-                        <abbr title="\Doctrine\DBAL\Schema\Schema">Schema</abbr>
+                        <abbr title="\Doctrine\DBAL\Schema\SchemaEditor">SchemaEditor</abbr>
                     </td>
                     <td class="empty">
                                                     -
@@ -354,43 +351,6 @@ further listeners in your event listener.</p>
                     
     
                 <div class="content-header">
-        <h3 id="method_getSchema">
-                <img src="./images/public.svg" alt="public" title="public" />getSchema()
-            <a class="headerlink" href="classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_getSchema" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/doctrine-schema/src/contracts/Event/SchemaBuilderEvent.php">
-        <abbr title="vendor/ibexa/doctrine-schema/src/contracts/Event/SchemaBuilderEvent.php">SchemaBuilderEvent.php</abbr>
-                :
-        <span title="at line 29">29</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getSchema</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><abbr title="\Doctrine\DBAL\Schema\Schema">Schema</abbr></span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-<div class="phpdocumentor-label-line">
-    </div>
-    <h4>Return values</h4>
-    <p class="phpdocumentor-signature__response_type"><abbr title="\Doctrine\DBAL\Schema\Schema">Schema</abbr></p>
-                        
-    
-                <div class="content-header">
         <h3 id="method_getSchemaBuilder">
                 <img src="./images/public.svg" alt="public" title="public" />getSchemaBuilder()
             <a class="headerlink" href="classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_getSchemaBuilder" title="Permanent link">¶</a>
@@ -398,7 +358,7 @@ further listeners in your event listener.</p>
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/doctrine-schema/src/contracts/Event/SchemaBuilderEvent.php">
         <abbr title="vendor/ibexa/doctrine-schema/src/contracts/Event/SchemaBuilderEvent.php">SchemaBuilderEvent.php</abbr>
                 :
-        <span title="at line 34">34</span>
+        <span title="at line 36">36</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -425,6 +385,173 @@ further listeners in your event listener.</p>
     </div>
     <h4>Return values</h4>
     <p class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-DoctrineSchema-Builder-SchemaBuilderInterface.html"><abbr title="\Ibexa\Contracts\DoctrineSchema\Builder\SchemaBuilderInterface">SchemaBuilderInterface</abbr></a></p>
+                        
+    
+                <div class="content-header">
+        <h3 id="method_getSchemaEditor">
+                <img src="./images/public.svg" alt="public" title="public" />getSchemaEditor()
+            <a class="headerlink" href="classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_getSchemaEditor" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/doctrine-schema/src/contracts/Event/SchemaBuilderEvent.php">
+        <abbr title="vendor/ibexa/doctrine-schema/src/contracts/Event/SchemaBuilderEvent.php">SchemaBuilderEvent.php</abbr>
+                :
+        <span title="at line 31">31</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+    <p>The editor of the schema being built. Tables and sequences added or changed with it end up in the built schema,
+the tables with the schema&#039;s default table options under their own.</p>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getSchemaEditor</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><abbr title="\Doctrine\DBAL\Schema\SchemaEditor">SchemaEditor</abbr></span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type"><abbr title="\Doctrine\DBAL\Schema\SchemaEditor">SchemaEditor</abbr></p>
+                        
+    
+                <div class="content-header">
+        <h3 id="method_hasSequence">
+                <img src="./images/public.svg" alt="public" title="public" />hasSequence()
+            <a class="headerlink" href="classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_hasSequence" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/doctrine-schema/src/contracts/Event/SchemaBuilderEvent.php">
+        <abbr title="vendor/ibexa/doctrine-schema/src/contracts/Event/SchemaBuilderEvent.php">SchemaBuilderEvent.php</abbr>
+                :
+        <span title="at line 46">46</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">hasSequence</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$name</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $name
+                    </td>
+                    <td>
+                        string
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type">bool</p>
+                        
+    
+                <div class="content-header">
+        <h3 id="method_hasTable">
+                <img src="./images/public.svg" alt="public" title="public" />hasTable()
+            <a class="headerlink" href="classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_hasTable" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/doctrine-schema/src/contracts/Event/SchemaBuilderEvent.php">
+        <abbr title="vendor/ibexa/doctrine-schema/src/contracts/Event/SchemaBuilderEvent.php">SchemaBuilderEvent.php</abbr>
+                :
+        <span title="at line 41">41</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">hasTable</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$name</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
+    <h4>Parameters</h4>
+    <table class="method-parameters">
+        <thead>
+            <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Type</th>
+                <th scope="col">Default value</th>
+                <th scope="col">Description</th>
+            </tr>
+        </thead>
+        <tbody>
+                            <tr>
+                    <td>
+                        $name
+                    </td>
+                    <td>
+                        string
+                    </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                    <td class="empty">
+                                                    -
+                                            </td>
+                </tr>
+                    </tbody>
+    </table>
+    <h4>Return values</h4>
+    <p class="phpdocumentor-signature__response_type">bool</p>
                         
     
                 <div class="content-header">
@@ -532,13 +659,23 @@ stopPropagation().</p>
                                 </a>
                             </li>
                                                     <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_getSchema" title="getSchema" class="md-nav__link">
-                                    getSchema()
+                                <a href="classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_getSchemaBuilder" title="getSchemaBuilder" class="md-nav__link">
+                                    getSchemaBuilder()
                                 </a>
                             </li>
                                                     <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_getSchemaBuilder" title="getSchemaBuilder" class="md-nav__link">
-                                    getSchemaBuilder()
+                                <a href="classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_getSchemaEditor" title="getSchemaEditor" class="md-nav__link">
+                                    getSchemaEditor()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_hasSequence" title="hasSequence" class="md-nav__link">
+                                    hasSequence()
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_hasTable" title="hasTable" class="md-nav__link">
+                                    hasTable()
                                 </a>
                             </li>
                                                     <li class="md-nav__item level-2">
