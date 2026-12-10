@@ -41,6 +41,8 @@ The following rules apply:
 - a website can belong to only one brand context
 - all websites that belong to one brand context share the same content tree root
 
+For more information, see [Work with brand contexts]([[= user_doc =]]/website_organization/work_with_brand_contexts/).
+
 ### Website selection in back office
 
 In the top bar, editors select the website that they work with.
@@ -81,6 +83,8 @@ By default, [[= product_name =]] comes with the following attribute groups:
 
 Administrators can add attribute definitions to any group, including AI Context, and create new attribute groups.
 Attributes can be translatable, so you can provide their values in every language of the brand's websites.
+
+For more information, see [Work with brand context attributes]([[= user_doc =]]/website_organization/work_with_brand_context_attributes/).
 
 ### Brand context and AI
 
