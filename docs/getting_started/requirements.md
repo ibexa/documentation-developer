@@ -162,6 +162,8 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
 === "[[= product_name =]] v6.0"
 
+    TODO: Is Solr 9 supported?
+
     |Name|Version|
     |---|---|
     |Solr|10.0.0+|
