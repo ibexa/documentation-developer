@@ -49,7 +49,7 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 
 | Deprecated since | Entity | Change |
 | --- | --- | --- |
-| v4.6.34 | `\Ibexa\Contracts\Collaboration\RealTimeEditing\HandlerInterface` | Removed, because real-time collaborative editing is discontinued. |
+| v5.0.12 | `\Ibexa\Contracts\Collaboration\RealTimeEditing\HandlerInterface` | Removed, because real-time collaborative editing is discontinued. |
 
 ### ibexa/core
 
@@ -69,7 +69,7 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 
 | Deprecated since | Entity | Change |
 | --- | --- | --- |
-| v4.6.34 | `\Ibexa\Contracts\Share\Collaboration\ContentSessionScope::EDIT` | Removed. Content can only be shared for preview, so use `ContentSessionScope::VIEW`. Existing participants and `share_scope` policy limitations with the `edit` scope are changed to `view` by a database migration. |
+| v5.0.12 | `\Ibexa\Contracts\Share\Collaboration\ContentSessionScope::EDIT` | Removed. Content can only be shared for preview, so use `ContentSessionScope::VIEW`. Existing participants and `share_scope` policy limitations with the `edit` scope are changed to `view` by a database migration. |
 
 ### ibexa/user
 
