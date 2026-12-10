@@ -82,9 +82,9 @@ The `ContentSessionScope::VIEW` constant defines the type of access granted to a
 For content collaboration sessions, `VIEW` is the only available scope.
 It grants read-only access, used for preview purposes.
 
-!!! caution "Removed `EDIT` scope"
+!!! caution "Deprecated `EDIT` scope"
 
-    The `ContentSessionScope::EDIT` constant is removed in [[= product_name =]] v4.6.34.
+    The `ContentSessionScope::EDIT` constant is deprecated as of [[= product_name =]] v4.6.34.
 
 ### Get and update participant
 

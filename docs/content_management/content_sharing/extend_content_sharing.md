@@ -10,12 +10,6 @@ editions:
 Thanks to the ability to extend the [Content sharing](content_sharing_guide.md) feature, you can introduce additional functionalities to enhance workflows not only in the context of content items but also when working with products.
 The example below demonstrates how to extend the feature to enable a shared Cart functionality in the Commerce system.
 
-!!! tip
-
-    If you prefer learning from videos, watch the Ibexa Summit 2025 presentation that covers this feature, then called Collaborative editing:
-
-    [_Collaboration: greater than the sum of the parts_](https://www.youtube.com/watch?v=dRB-SDlgX0I) by Marek Nocoń
-
 ## Create tables to hold Cart session data
 
 First, set up the database layer and define the collaboration context, in this example, Cart.

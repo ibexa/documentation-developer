@@ -63,6 +63,8 @@ Users can also join a collaboration session using the **Join** button, available
 
 The **Join** button opens the preview of the draft.
 The owner of the draft is taken to the editing screen instead.
+If the draft has been published, moved to trash, or deleted in the meantime, the collaboration session ends.
+Users are then taken to the published content item, or to the dashboard if the draft no longer exists.
 
 ### Editing shared drafts
 

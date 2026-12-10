@@ -21,36 +21,21 @@ composer require ibexa/share
 
 ## Add tables to the database
 
-Add the tables to the database:
-Create the `ibexa_share.sql` file that contains the following code:
+Preview the changes to the database before you apply them:
 
-=== "MySQL"
+```bash
+php bin/console ibexa:doctrine:migrations:migrate --dry-run --write-sql=var/migration-preview.sql
+```
 
-    ``` sql
-    [[= include_file('code_samples/collaboration/config/mysql/ibexa_share.sql', 0, None, '    ') =]]
-    ```
+[[% include 'snippets/update/db/doctrine_migration_preview_caution.md' %]]
 
-=== "PostgreSQL"
+Add the tables required by the packages by running [[= product_name_base =]] Doctrine migrations:
 
-    ``` sql
-    [[= include_file('code_samples/collaboration/config/postgresql/ibexa_share.sql', 0, None, '    ') =]]
-    ```
+```bash
+php bin/console ibexa:doctrine:migrations:migrate
+```
 
-Then, run the following command, where `<database_name>` is the same name that you defined when you [installed](install_ibexa_dxp.md#change-installation-parameters) [[= product_name =]]:
-
-=== "MySQL"
-
-    ``` bash
-    mysql -u <username> -p <password> <database_name> < ibexa_share.sql
-    ```
-
-=== "PostgreSQL"
-
-    ``` bash
-    psql <database_name> < ibexa_share.sql
-    ```
-
-This command modifies the existing database schema by adding database configuration required for using Content sharing.
+This command does more than create the Content sharing tables - it applies all pending migrations for the project.
 
 ## Modify the bundles file
 
@@ -163,4 +148,4 @@ In the example configuration above, the **Share** button is displayed for any co
 You can also control which user content types can use the feature through the `ibexa.share.permission_check_context.content.user_content_type_identifiers` container parameter.
 It accepts an array of content type identifiers and the default value is `['editor']`.
 
-You can now restart you application and start [working with the Content sharing feature]([[= user_doc =]]/content_management/collaborative_editing/).
+You can now restart you application and start [working with the Content sharing feature]([[= user_doc =]]/content_management/content_sharing/).
