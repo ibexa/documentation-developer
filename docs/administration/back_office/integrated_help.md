@@ -9,7 +9,7 @@ month_change: false
 Integrated help is an [LTS Update](editions.md#lts-updates) that brings documentation, training resources, and product roadmap-related information into the back office, together with user onboarding capabilities.
 With this feature installed, users can click the ![Help icon](about-info.png){.inline-image} icon to access relevant content straight from the UI.
 
-![Integrated help menu](5_0_integrated_help_menu.png)
+![Integrated help menu](integrated_help_menu.png)
 
 Integrated help is contextual, therefore, apart from user documentation, release notes, and partner guidelines, which are available to editors and store managers, developers can access API references, the GraphQL console, or the support portal.
 
