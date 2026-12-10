@@ -197,13 +197,10 @@ ddev composer create-project ibexa/cohesivo-skeleton:<version>
 
 #### Commerce SDK
 
-If you want commerce functionality, you have to add the Commerce SDK package now, before the installation.
+If you want commerce functionality, it's easier to add the Commerce SDK package now, before the installation.
 
 ```bash
 ddev composer require ibexa/cohesivo-commerce-sdk:~6.0.x-dev -W
-```
-
-!!! tip
 
     Consider adding the Symfony Debug bundle which fixes memory outage when dumping objects with circular references.
     `ddev composer require --dev symfony/debug-bundle`
