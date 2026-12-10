@@ -77,6 +77,15 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
 ## DBMS
 
+=== "[[= product_name =]] v6.0"
+
+    - MariaDB 11.8 or 12.3 LTS
+    - MySQL 8.4 or 9.7+
+    - PostgreSQL 16, 17, or 18
+
+    If you see a "+" next to the product version, it indicates a recommended version or higher within the same major release.
+    For example, "1.18+" means any 1.x version equal to or higher than 1.18, but not 2.x.
+
 === "[[= product_name =]] v5.0"
 
     - MariaDB 10.11+ or 11.4
@@ -162,12 +171,10 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
 === "[[= product_name =]] v6.0"
 
-    TODO: Is Solr 9 supported?
-
     |Name|Version|
     |---|---|
     |Solr|10.0.0+|
-    |Elasticsearch| 7.16.2+ or 8.19+ |
+    |Elasticsearch| 8.19+ or 9.x |
 
     If you see a "+" next to the product version, it indicates a recommended version or higher within the same major release.
     For example, "1.18+" means any 1.x version equal to or higher than 1.18, but not 2.x.
@@ -226,6 +233,16 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
     - cwebp
 
 ## [Clustering](clustering.md)
+
+=== "[[= product_name =]] v6.0"
+
+    - Linux NFS or S3/EFS (for IO, aka binary files stored in content repository, not supported with legacy)
+    - Redis 8.4+, or Valkey 9.0+ (separate instances for session and cache, both using a `volatile-*` [eviction policy](https://redis.io/docs/latest/develop/reference/eviction/), session instance configured for persistence)
+    - [Varnish](https://www.varnish.org/) 8.0 with [varnish-modules](https://github.com/varnish/varnish-modules/blob/main/README.md), [Vinyl Cache](https://vinyl-cache.org/) 9 with the same [VMODs](https://vinyl-cache.org/vmods/), or [Fastly](https://www.fastly.com/) using [the provided bundle](http_cache.md) (for HTTP Cache)
+
+    If you see a "+" next to the product version, it indicates a recommended version or higher within the same major release.
+    For example, "1.18+" means any 1.x version equal to or higher than 1.18, but not 2.x.
+
 
 === "[[= product_name =]] v5.0"
 
