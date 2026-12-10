@@ -47,6 +47,7 @@ class DashboardCommand extends Command
             ->addArgument('group', InputArgument::REQUIRED | InputArgument::IS_ARRAY, 'User Group Content ID(s)');
     }
 
+    #[\Override]
     protected function execute(
         InputInterface $input,
         OutputInterface $output

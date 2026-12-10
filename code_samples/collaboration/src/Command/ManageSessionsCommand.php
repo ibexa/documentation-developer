@@ -38,6 +38,7 @@ final class ManageSessionsCommand extends Command
         parent::__construct();
     }
 
+    #[\Override]
     public function execute(
         InputInterface $input,
         OutputInterface $output
@@ -100,7 +101,7 @@ final class ManageSessionsCommand extends Command
             ->getParticipants()
             ->getByEmail($user->email);
 
-        $internalParticipantUpdateStruct = new InternalParticipantUpdateStruct(ContentSessionScope::EDIT);
+        $internalParticipantUpdateStruct = new InternalParticipantUpdateStruct(ContentSessionScope::VIEW);
         $this->sessionService->updateParticipant($session, $participant, $internalParticipantUpdateStruct);
 
         // Remove participant

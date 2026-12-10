@@ -83,7 +83,7 @@ provide the best recommendations.
 
 ## [[= product_name_connect =]]
 
-You can now take advantage of [[[= product_name_connect =]]](https://www.ibexa.co/products/features/integration-and-automation),
+You can now take advantage of [[[= product_name_connect =]]](https://doc.ibexa.co/projects/connect/en/latest/general/ibexa_connect/),
 an iPaaS (integration platform-as-a-service) which allows you to connect Ibexa DXP with third-party applications.
 [[= product_name_connect =]] features a low-code drag-and-drop interface and hundreds of connectors to different services that help you automate business processes.
 
