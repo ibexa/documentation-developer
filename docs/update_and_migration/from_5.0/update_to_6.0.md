@@ -9,9 +9,7 @@ month_change: false
 
 Before you update to v6.0, you need to [update to the latest maintenance release of v5.0 (v[[= latest_tag_5_0 =]])](update_from_5.0.md).
 
-TODO: Do Ibexa DXP 5.0 Headless to Ibexa DXP 5.0 Experience should be done first or Ibexa DXP 5.0 Headless to Cohesivo 6.0 can be done directly?
-
-### TODO: Doctrine migrations
+### Doctrine migrations
 
 Ensure your Database schema is maintained by [Doctrine migrations that was introduced in v5.0.11](update_from_5.0.md#database-update_5).
 
@@ -36,9 +34,7 @@ Cohesivo 6.0 isn't distributed in various editions like Ibexa DXP used to be.
 
 Your infrastructure must match the [Cohesivo 6.0 requirements](requirements.md).
 
-PHP 8.5 is the minimum required version for Cohesivo 6.0. Upgrade your webserver.
-
-TODO: What about PHP 8.6?
+Most important is that PHP 8.5 is the minimum required version for Cohesivo 6.0.
 
 ### Update composer.json
 
@@ -65,34 +61,24 @@ composer sync-recipes --reset --force --yes --no-interaction
 
 ### Check config/bundles.php
 
-The recipes can update the `config/bundles.php` file, but bundle declaration could be incomplete or need sorting.
+The recipes can update the `config/bundles.php` file, but bundle declaration could be incomplete, needing sorting or cleaning.
 
 - Ensure `TwigBundle` is before `GregwarCaptchaBundle` in the list. If not, move that last one down.
+- Ensure `IbexaAppSwitcherBundle` is removed from the list.
 
-TODO: Merge "Remove IbexaAppSwitcher bundle" into this
-
-### TODO: Doctrine migrations
-
-TODO: right position? Maybe latter. After custom code update?
-
-```bash
-php bin/console ibexa:doctrine:migrations:migrate --no-interaction
-```
-
-TODO: Missing experience content when comming from headless
-
-### Update custom code for Cohesivo v6.0
+### Minimal custom code update for Cohesivo v6.0
 
 See [Cohesivo v6.0 renames, deprecations and removals](cohesivo_v6.0_deprecations.md) for the full list of changes.
 
-#### Remove IbexaAppSwitcher bundle
+Main goal is to allow `php bin/console` to be usable.
+You can then continue to upgrade to have a working Cohesivo 6.0 core and back office before continuing the update of your custom code.
 
-The `IbexaAppSwitcherBundle` bundle, part of the `ibexa/app-switcher` package, is removed in 6.0.
+### Doctrine migrations
 
-Remove the entry from `config/bundles.php`:
+Update your database schema thanks to Ibexa Doctrine Migrations:
 
-``` diff
--     Ibexa\Bundle\AppSwitcher\IbexaAppSwitcherBundle::class => ['all' => true],
+```bash
+php bin/console ibexa:doctrine:migrations:migrate --no-interaction
 ```
 
 ### Empty the background task queue
@@ -100,4 +86,18 @@ Remove the entry from `config/bundles.php`:
 The message format used for [background task deduplication](cohesivo_v6.0_deprecations.md#ibexamessenger) changed between v5.0 and v6.0.
 Before you update, process or manually remove pending messages stored in the `ibexa_messenger_messages` table, so no message in the old format remains.
 
-TODO: add how-to
+### Provision
+
+The provision command detects the current version and installs missing base content.
+
+Especially if you went from Ibexa DXP 5.0 Headless edition to Cohesivo 6.0, you need to run the provisioning command to ensure all required default content is present.
+
+```bash
+php bin/console ibexa:install:provision
+```
+
+### Final custom code update
+
+Continue with upgrading you own code.
+
+TODO: Rector and other helpers
