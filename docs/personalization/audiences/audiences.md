@@ -97,9 +97,10 @@ For each audience built in [[= product_name_cdp =]], [[= product_name =]] retrie
 Audience metadata is synced from [[= product_name_cdp =]] and persisted on the [[= product_name =]] side.
 It's exposed through APIs, rather than being fetched from [[= product_name_cdp =]] on every request.
 
-This means that components, such as the [Targeting block](audience_targeting_block.md), [audience preview](audiences.md#audience-preview-in-page-builder), and the [Audiences view](audiences.md#audiences-view), read metadata from [[= product_name =]] directly, instead of making a runtime request to [[= product_name_cdp =]].
+This means that components, such as the [Audience targeting block](audience_targeting_block.md), [audience preview](audiences.md#audience-preview-in-page-builder), and the [Audiences view](audiences.md#audiences-view), read metadata from [[= product_name =]] directly, instead of making a runtime request to [[= product_name_cdp =]].
 This makes setting up targeting rules and browsing audiences faster.
 
-Metadata refreshes automatically, without editors having to manually trigger an update.
+Metadata refreshes automatically, without editors having to manually trigger an update, but only after you configure the [synchronization schedule](../raptor_cdp/raptor_cdp_activation/raptor_cdp_synchronization_schedule.md#synchronization-schedule) and set up the `ibexa:cron:run` command as a recurring cron job.
+Without a schedule, you must run the [`ibexa:cdp:sync-segment-metadata` command](../raptor_cdp/raptor_cdp_activation/raptor_cdp_synchronization_schedule.md#synchronization-command) manually.
 
-To retrieve audience metadata through the API, use the `SegmentationService`, as described in [Segment API](segment_api.md#getting-segment-information).
+To retrieve audience metadata through the API, use the `SegmentMetadataServiceInterface`, as described in [Segment API](segment_api.md#getting-segment-information).

@@ -9,6 +9,10 @@ Segments enable you to profile the content displayed to specific users.
 
 To manage segments, use the `SegmentationService`.
 
+!!! note
+
+    Segments in the API are represented as **Audiences** in the back office.
+
 ## Getting segment information
 
 To load a segment group, use `SegmentationService::loadSegmentGroupByIdentifier()`.

@@ -228,7 +228,7 @@ Additionally, Page Builder offers you a selection of ready-to-use page blocks th
 
 A. **Default** blocks:
 
-- Audience targeting - embeds a content item based on the segment the user belongs to.
+- Audience targeting - embeds a content item based on the audience the user belongs to.
 
 B. **PIM** blocks:
 

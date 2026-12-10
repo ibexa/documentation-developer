@@ -93,7 +93,7 @@ Using this tool, your customers can change their organization details, invite an
 #### Audiences
 
 [Audiences](audiences.md) allows you to split up the user base.
-By assigning users to audience groups, you can display specific content to selected visitors and tailor the content that they can see.
+By assigning users to audiences, you can display specific content to selected visitors and tailor the content that they can see.
 One of the tools that you can use right out of the box is the [Audience targeting block](audience_targeting_block.md) that is available in the Page Builder.
 It's also useful with the [Recommendations](recommendations.md).
 You can assign users to different recommendation groups and create advanced logic with operators to provide your audience with the best recommendations.

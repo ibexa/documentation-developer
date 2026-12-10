@@ -40,24 +40,26 @@ To configure an Audience targeting block:
 
 ## Permissions
 
-Audience evaluation takes content permissions into account.
-The system checks if the visitor can access the content for each audience.
+Variant selection is based on audiences only.
+The system picks the first variant whose audiences match the visitor and doesn't evaluate the remaining variants.
 
-If a visitor belongs to multiple audiences:
+Permissions are checked only after a variant is selected, when the system loads its content item.
+If the visitor cannot access that content:
 
-- the system checks audiences in the configured order
-- the system checks the next matching audience if the visitor cannot access the content for the first one
-- the system stops when it finds content the visitor can access
+- the block renders empty
+- the next matching variant isn't tried
+- the [fallback content](#fallback-content) isn't displayed
 
-If a visitor belongs to only one audience and cannot access the associated content, the system shows the [fallback content](#fallback-content).
+When you configure the block, make sure that all visitors who can match a variant's audiences have permission to read the content item assigned to that variant.
 
 ## Fallback content
 
-Fallback content is rendered:
+Fallback content is rendered when the visitor doesn't belong to any of the configured audiences.
 
-- if a visitor belongs to only one audience and the associated content is not accessible,
-- whenever no accessible content variation can be displayed across all audiences the visitor belongs to,
-- the visitor doesn't belong to any of the configured audiences.
+!!! caution
+
+    Fallback content isn't used when a visitor matches a variant but cannot access its content.
+    In that case, the block renders empty.
 
 You can find the fallback selector at the bottom of the configuration screen.
 If fallback content is not selected, as it's optional, the block appears empty to all other audiences.

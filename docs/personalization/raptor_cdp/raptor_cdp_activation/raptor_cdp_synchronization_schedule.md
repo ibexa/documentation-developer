@@ -15,7 +15,6 @@ For each matched segment, the command updates:
 - Description
 - Profile count (audience size)
 - Last modified author and timestamp (aligned with [[= product_name_cdp =]])
-- Scope and limitations
 
 This command only enriches existing records.
 It doesn't create new segments, delete obsolete ones, or rename existing ones (those operations remain handled by the webhook).
@@ -29,7 +28,7 @@ php bin/console ibexa:cdp:sync-segment-metadata --siteaccess=site
 
 !!! note
 
-    Providing the `--siteaccess` option is important because CDP configuration, such as the API key and account ID, is defined per SiteAccess.
+    Providing the `--siteaccess` option is important because CDP configuration, such as the API key and account number, is defined per SiteAccess.
     If omitted, the command falls back to the default SiteAccess.
 
 ### Command output
