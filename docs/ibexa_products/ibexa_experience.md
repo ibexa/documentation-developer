@@ -90,19 +90,19 @@ Use the [Customer Portal](customer_portal.md) and customer management capabiliti
 With the help of this feature, you can create customized areas that give users a smooth, integrated experience and provide them with access to a variety of resources, apps, and services from a single point of entry.
 Using this tool, your customers can change their organization details, invite and see members, self-register, and more.
 
-#### Segments
+#### Audiences
 
-[Segmentation](segments_admin_panel.md) allows you to split up the user base.
-By assigning users to segments, you can display specific content to selected visitors and tailor the content that they can see.
-One of the tools that you can use right out of the box is the Targeting block that is available in the Page Builder.
-Segmentation is also useful with the [Recommendations](raptor_connector_guide.md).
+[Audiences](audiences.md) allows you to split up the user base.
+By assigning users to audience groups, you can display specific content to selected visitors and tailor the content that they can see.
+One of the tools that you can use right out of the box is the [Audience targeting block](audience_targeting_block.md) that is available in the Page Builder.
+It's also useful with the [Recommendations](recommendations.md).
 You can assign users to different recommendation groups and create advanced logic with operators to provide your audience with the best recommendations.
 
-![Segments](segments.png)
+![Audiences](audiences.png)
 
 #### [[= product_name_cdp =]] (Customer Data Platform)
 
-[[[= product_name_cdp =]]](/raptor_cdp/raptor_cdp_guide.md) is an add-on available for both Experience and [Commerce](ibexa_commerce.md) editions of [[= product_name =]].
+[[[= product_name_cdp =]]](/personalization/raptor_cdp/raptor_cdp_guide.md) is an add-on available for both Experience and [Commerce](ibexa_commerce.md) editions of [[= product_name =]].
 To use it, you must make arrangements with [[= product_name_base =]] to define the initial configuration.
 Once you activate [[= product_name_cdp =]], you can create complete customer profiles, including their interactions, behavior, and preferences.
 It helps you improve user engagement, conversion rates, and return on investment by segmenting your audience and delivering tailored campaigns and experiences.
@@ -110,7 +110,7 @@ Additionally, you can manage and analyze campaigns, evaluate customer data, and 
 By using [[= product_name_cdp =]] you can store and manage large volumes of customer data in a structured manner.
 This central data storage supports business growth with a scalable infrastructure, helping to futureproof your business.
 
-![CDP](../raptor_cdp/img/cdp.png)
+![CDP](/personalization/raptor_cdp/img/cdp.png)
 
 #### [[= product_name_engage =]]
 

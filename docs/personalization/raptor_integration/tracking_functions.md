@@ -33,14 +33,18 @@ The [tracking Twig function](#embed-tracking-script) outputs different content d
 # Server-side tracking
 connector_raptor:
     tracking_type: 'server'  # Returns nothing (prod) or HTML comments (dev)
+```
 
+``` yaml
 # Client-side tracking
 connector_raptor:
     tracking_type: 'client'  # Returns <script> tags
+```
 
+``` yaml
 # Hybrid tracking
 connector_raptor:
-    tracking_type: 'hybrid'  # # Returns <script> tags (loads a first-party proxy shim, not the Raptor SaaS script)
+    tracking_type: 'hybrid'  # Returns <script> tags (loads a first-party proxy shim, not the Raptor SaaS script)
 ```
 
 - **server** - doesn't return anything in the `prod` environment, while returns HTML comments in the `dev` environment or any environment where `kernel.debug` Symfony container parameter is set to `true`. Tracking is performed server-side.
