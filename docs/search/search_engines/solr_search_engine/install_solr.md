@@ -13,70 +13,45 @@ For configuring Solr in other ways, including examples, see [Solr configuration 
 
 !!! note "Solr versions"
 
-    Supported Solr versions are Solr 8 and 9.
+    Supported Solr version is Solr 10.
     Using the most recent version of Solr is recommended.
 
-Download and extract Solr:
+Download Solr at https://archive.apache.org/dist/solr/solr/.
+Pick a `solr-10.x.y.tgz` tarball, for example: 
 
-- [solr-8.11.2.tgz](https://www.apache.org/dyn/closer.lua/lucene/solr/8.11.2/solr-8.11.2.tgz) or [solr-8.11.2.zip](https://www.apache.org/dyn/closer.lua/lucene/solr/8.11.2/solr-8.11.2.zip)
-- [solr-9.8.1.tgz](https://archive.apache.org/dist/solr/solr/9.8.1/solr-9.8.1.tgz)
+
+- [solr-10.1.0.tgz](https://archive.apache.org/dist/solr/solr/10.1.0/solr-10.1.0.tgz)
 
 Copy the necessary configuration files.
 The examples below copy from the root of your [[= product_name =]] project to the place you've extracted Solr:
 
-=== "Solr 9"
+TODO: Update the following instructions:
 
-    [[= product_name =]] provides the following required configuration files:
+[[= product_name =]] provides the following required configuration files:
 
-    - `vendor/ibexa/solr/src/lib/Resources/config/solr/solr.languages` directory
-    - `vendor/ibexa/solr/src/lib/Resources/config/solr/managed-schema.xml`
-    - `vendor/ibexa/solr/src/lib/Resources/config/solr/custom-fields-types-solr9.xml`
-    - `vendor/ibexa/solr/src/lib/Resources/config/solr/language-fieldtypes.xml`
+- `vendor/ibexa/solr/src/lib/Resources/config/solr/solr.languages` directory
+- `vendor/ibexa/solr/src/lib/Resources/config/solr/managed-schema.xml`
+- `vendor/ibexa/solr/src/lib/Resources/config/solr/custom-fields-types-solr9.xml`
+- `vendor/ibexa/solr/src/lib/Resources/config/solr/language-fieldtypes.xml`
 
 
-    ``` bash
-    # Make sure to replace the /opt/solr/ path with where you have placed Solr
-    cd /opt/solr
-    mkdir -p server/ibexa/template/conf
-    cp -R <project_root>/vendor/ibexa/solr/src/lib/Resources/config/solr/solr.languages server/ibexa/template/conf
-    cp -R <project_root>/vendor/ibexa/solr/src/lib/Resources/config/solr/{managed-schema.xml,custom-fields-types-solr9.xml,language-fieldtypes.xml} server/ibexa/template/conf
-    cp server/solr/configsets/_default/conf/{solrconfig.xml,stopwords.txt,synonyms.txt} server/ibexa/template/conf
-    cp server/solr/solr.xml server/ibexa
+``` bash
+# Make sure to replace the /opt/solr/ path with where you have placed Solr
+cd /opt/solr
+mkdir -p server/ibexa/template/conf
+cp -R <project_root>/vendor/ibexa/solr/src/lib/Resources/config/solr/solr.languages server/ibexa/template/conf
+cp -R <project_root>/vendor/ibexa/solr/src/lib/Resources/config/solr/{managed-schema.xml,custom-fields-types-solr9.xml,language-fieldtypes.xml} server/ibexa/template/conf
+cp server/solr/configsets/_default/conf/{solrconfig.xml,stopwords.txt,synonyms.txt} server/ibexa/template/conf
+cp server/solr/solr.xml server/ibexa
 
-    # Modify solrconfig.xml to remove the section that doesn't agree with your schema
-    sed -i.bak '/<updateRequestProcessorChain name="add-unknown-fields-to-the-schema".*/,/<\/updateRequestProcessorChain>/d' server/ibexa/template/conf/solrconfig.xml
+# Modify solrconfig.xml to remove the section that doesn't agree with your schema
+sed -i.bak '/<updateRequestProcessorChain name="add-unknown-fields-to-the-schema".*/,/<\/updateRequestProcessorChain>/d' server/ibexa/template/conf/solrconfig.xml
 
-    # Start Solr (but apply autocommit settings below first if you need to)
-    # The configuration path is an absolute path
-    bin/solr -s ibexa
-    bin/solr create_core -c collection1 -d /opt/solr/server/ibexa/template
-    ```
-
-=== "Solr 8"
-
-    [[= product_name =]] provides the following required configuration files:
-
-    - `vendor/ibexa/solr/src/lib/Resources/config/solr/solr.languages` directory
-    - `vendor/ibexa/solr/src/lib/Resources/config/solr/schema.xml`
-    - `vendor/ibexa/solr/src/lib/Resources/config/solr/custom-fields-types.xml`
-    - `vendor/ibexa/solr/src/lib/Resources/config/solr/language-fieldtypes.xml`
-
-    ``` bash
-    # Make sure to replace the /opt/solr/ path with where you have placed Solr
-    cd /opt/solr
-    mkdir -p server/ibexa/template
-    cp -R <project_root>/vendor/ibexa/solr/src/lib/Resources/config/solr/solr.languages server/ibexa/template
-    cp -R <project_root>/vendor/ibexa/solr/src/lib/Resources/config/solr/{schema.xml,custom-fields-types.xml,language-fieldtypes.xml} server/ibexa/template
-    cp server/solr/configsets/_default/conf/{solrconfig.xml,stopwords.txt,synonyms.txt} server/ibexa/template
-    cp server/solr/solr.xml server/ibexa
-
-    # Modify solrconfig.xml to remove the section that doesn't agree with your schema
-    sed -i.bak '/<updateRequestProcessorChain name="add-unknown-fields-to-the-schema".*/,/<\/updateRequestProcessorChain>/d' server/ibexa/template/solrconfig.xml
-
-    # Start Solr (but apply autocommit settings below first if you need to)
-    bin/solr -s ibexa
-    bin/solr create_core -c collection1 -d server/ibexa/template
-    ```
+# Start Solr (but apply autocommit settings below first if you need to)
+# The configuration path is an absolute path
+bin/solr -s ibexa
+bin/solr create_core -c collection1 -d /opt/solr/server/ibexa/template
+```
 
 #### Set up SolrCloud
 
