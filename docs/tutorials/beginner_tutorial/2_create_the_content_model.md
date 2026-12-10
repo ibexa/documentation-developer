@@ -68,11 +68,11 @@ Confirm the creation of the content type by clicking **Save and close**.
 
 !!! note
 
-    If you're using [[= product_name_exp =]], the root content item in your installation is a Page called "Ibexa Digital Experience Platform".
+    The root content item in your installation is a Page called "[[= product_name =]]".
 
     For this tutorial, swap it with its child, a Folder called "Ibexa Platform".
 
-    To do this, in the main menu go to **Content** -> **Content structure** -> **Ibexa Digital Experience Platform**, select the **Locations** tab and in the **Swap Locations** section navigate to "Ibexa Platform".
+    To do this, in the main menu go to **Content** -> **Content structure** -> **[[= product_name =]]**, select the **Locations** tab and in the **Swap Locations** section navigate to "Ibexa Platform".
 
     You can learn how to work with Pages in [another tutorial](page_and_form_tutorial.md).
 

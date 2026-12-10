@@ -189,10 +189,10 @@ If you want to reuse an existing `auth.json` file, see [Using `auth.json`](#usin
 ### 5. Create project
 
 Once DDEV is running, use Composer to create a new [[= product_name =]] project.
-Remember to replace `<edition>` and `<version>` with your desired edition and version.
+Remember to replace `<version>` with your desired version.
 
 ```bash
-ddev composer create-project ibexa/<edition>-skeleton:<version>
+ddev composer create-project ibexa/cohesivo-skeleton:<version>
 ```
 
 !!! tip
