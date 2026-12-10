@@ -304,7 +304,7 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
 === "Ibexa DXP v5.0"
 
-    [[= product_name =]] is developed to work with *any* web browser that supports modern standards, on *any* screen resolution suitable for web, running on *any* device.
+    Ibexa DXP is developed to work with *any* web browser that supports modern standards, on *any* screen resolution suitable for web, running on *any* device.
     However, for the Editorial and Administration User Interfaces, you need: a minimum of 1366-by-768 screen resolution, a desktop or tablet device, and a recommended/supported browser among the ones found below.
 
     - Mozilla® Firefox® most recent stable version (recommended)
@@ -314,7 +314,7 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
 === "Ibexa DXP v4.6"
 
-    [[= product_name =]] is developed to work with *any* web browser that supports modern standards, on *any* screen resolution suitable for web, running on *any* device.
+    Ibexa DXP is developed to work with *any* web browser that supports modern standards, on *any* screen resolution suitable for web, running on *any* device.
     However for the Editorial and Administration User Interfaces you need: a minimum of 1366-by-768 screen resolution, a desktop or tablet device, and a recommended/supported browser among the ones found below.
 
     - Mozilla® Firefox® most recent stable version (recommended)
@@ -328,18 +328,18 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
     ### Cloud hosting with [[= product_name_cloud =]] and Upsun
 
-    In general, [[= product_name_cloud =]] supports all features and services of [Upsun](https://fixed.docs.upsun.com/add-services.html#available-services) that are compatible and supported by the [[= product_name =]] version you use.
+    In general, [[= product_name_cloud =]] supports all features and services of [Upsun](https://fixed.docs.upsun.com/add-services.html#available-services) that are compatible and supported by the Ibexa DXP version you use.
 
     For example:
 
-    - Upsun provides Redis support for versions 7.2, 7.0, and 6.2. [[= product_name =]] supports Redis version 7.2.
+    - Upsun provides Redis support for versions 7.2, 7.0, and 6.2. Ibexa DXP supports Redis version 7.2.
     As a result, Redis is supported on [[= product_name_cloud =]] in versions 7.2.
 
-    Features or services supported by [[= product_name =]] but not covered by Upsun may be possible by means of a [custom integration](#custom-integrations).
+    Features or services supported by Ibexa DXP but not covered by Upsun may be possible by means of a [custom integration](#custom-integrations).
 
     ### [[= product_name_cloud =]] Setup support matrix
 
-    All [[= product_name =]] features are supported in accordance with the example above.
+    All Ibexa DXP features are supported in accordance with the example above.
 
     !!! note
 
@@ -353,39 +353,39 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
     ### Supported [[= product_name_cloud =]] setup
 
-    Because of the large range of possible configurations of [[= product_name =]], there are many possibilities beyond what is provided in the default recommended configuration.
+    Because of the large range of possible configurations of Ibexa DXP, there are many possibilities beyond what is provided in the default recommended configuration.
 
     Make sure to set aside time and budget for:
 
     - Verifying your requirements and ensuring they're supported by Upsun
     - Additional time for adaptation and configuration work, and testing by your development team
-    - Additional consulting/onboarding time with Upsun, Ibexa technical services, and/or one of the many partners with prior experience in using Upsun with [[= product_name =]]
+    - Additional consulting/onboarding time with Upsun, Ibexa technical services, and/or one of the many partners with prior experience in using Upsun with Ibexa DXP
 
     The cost and effort of this isn't included in [[= product_name_cloud =]] subscription and is vary depending on the project.
 
     ### Custom integrations
 
-    Features supported by [[= product_name =]], but not natively by Upsun, can in many cases be used by means of custom integrations with external services.
+    Features supported by Ibexa DXP, but not natively by Upsun, can in many cases be used by means of custom integrations with external services.
 
-    For example, you can create an integration with S3 by means of setting up your own S3 bucket and configuring the relevant parts of [[= product_name =]].
+    For example, you can create an integration with S3 by means of setting up your own S3 bucket and configuring the relevant parts of Ibexa DXP.
     We recommend giving the development team working on the project access to the bucket to ensure work is done in a DevOps way without depending on external teams when changes are needed.
 
 === "Ibexa DXP v4.6"
 
     ### Cloud hosting with [[= product_name_cloud =]] and Upsun
 
-    In general, [[= product_name_cloud =]] supports all features and services of [Upsun](https://fixed.docs.upsun.com/add-services.html#available-services) that are compatible and supported by the [[= product_name =]] version you use.
+    In general, [[= product_name_cloud =]] supports all features and services of [Upsun](https://fixed.docs.upsun.com/add-services.html#available-services) that are compatible and supported by the Ibexa DXP version you use.
 
     For example:
 
-    - Upsun provides Redis support for versions 7.2, 7.0, and 6.2. [[= product_name =]] supports Redis in versions 4.0, 5.0, and 7.2.
+    - Upsun provides Redis support for versions 7.2, 7.0, and 6.2. Ibexa DXP supports Redis in versions 4.0, 5.0, and 7.2.
     As a result, Redis is supported on [[= product_name_cloud =]] in version 7.2.
 
-    Features or services supported by [[= product_name =]] but not covered by Upsun may be possible by means of a [custom integration](#custom-integrations).
+    Features or services supported by Ibexa DXP but not covered by Upsun may be possible by means of a [custom integration](#custom-integrations).
 
     ### [[= product_name_cloud =]] Setup support matrix
 
-    All [[= product_name =]] features are supported in accordance with the example above.
+    All Ibexa DXP features are supported in accordance with the example above.
     For example: As Legacy Bridge isn't supported with v3, it's not supported on [[= product_name_cloud =]] either.
 
     !!! note
@@ -400,19 +400,19 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
     ### Supported [[= product_name_cloud =]] setup
 
-    Because of the large range of possible configurations of [[= product_name =]], there are many possibilities beyond what is provided in the default recommended configuration.
+    Because of the large range of possible configurations of Ibexa DXP, there are many possibilities beyond what is provided in the default recommended configuration.
 
     Make sure to set aside time and budget for:
 
     - Verifying your requirements and ensuring they're supported by Upsun
     - Additional time for adaptation and configuration work, and testing by your development team
-    - Additional consulting/onboarding time with Upsun, Ibexa technical services, and/or one of the many partners with prior experience in using Upsun with [[= product_name =]]
+    - Additional consulting/onboarding time with Upsun, Ibexa technical services, and/or one of the many partners with prior experience in using Upsun with Ibexa DXP
 
     The cost and effort of this isn't included in [[= product_name_cloud =]] subscription and is vary depending on the project.
 
     ### Custom integrations
 
-    Features supported by [[= product_name =]], but not natively by Upsun, can in many cases be used by means of custom integrations with external services.
+    Features supported by Ibexa DXP, but not natively by Upsun, can in many cases be used by means of custom integrations with external services.
 
-    For example, you can create an integration with S3 by means of setting up your own S3 bucket and configuring the relevant parts of [[= product_name =]].
+    For example, you can create an integration with S3 by means of setting up your own S3 bucket and configuring the relevant parts of Ibexa DXP.
     We recommend giving the development team working on the project access to the bucket to ensure work is done in a DevOps way without depending on external teams when changes are needed.
