@@ -1,7 +1,7 @@
 ---
 description: Cohesivo v6.0 incorporates features brought by LTS Updates from previous versions, brings upgrades to the tech stack and improvements to developer experience.
 title: Cohesivo v6.0 LTS
-month_change: true
+month_change: true 
 ---
 
 <!-- vale Ibexa.VariablesVersion = NO -->
@@ -26,8 +26,16 @@ This repackaged version incorporates into the product numerous features brought 
 
 #### New packaging
 
-Unlike Ibexa DXP editions, Cohesivo is now packaged as a single product with all features inherited from Ibexa DXP Experience (and, so, includes Ibexa DXP Headless as well).
-A Cohesivo Commerce SDK additional package covers the additional features from Ibexa DXP Commerce edition.
+[[= product_name =]] replaces the Ibexa DXP editions with a single product.
+It includes all the features of the former Headless and Experience editions, and capabilities that used to be installed separately as LTS Updates, for example, Translations management, the Help center, and MCP servers.
+There's no separate open-source edition anymore.
+
+Commerce capabilities, such as cart, checkout, order management, payments, shipping, discounts, storefront, and shopping list, are available in the [Commerce SDK](https://doc.ibexa.co/en/6.0/ibexa_products/commerce_sdk/), which you [install on top of Cohesivo](https://doc.ibexa.co/en/6.0/commerce/install_commerce_sdk/).
+The product catalog, corporate accounts, and Customer Portal remain part of Cohesivo.
+
+You can extend Cohesivo further with add-ons, for example, connectors to Raptor, Actito, Qualifio, or Quable.
+
+For more information, see [Cohesivo products](https://doc.ibexa.co/en/6.0/ibexa_products/cohesivo_products/).
 
 #### Harmonization
 
@@ -36,9 +44,28 @@ You won't be lost.
 
 It's also goes with a global harmonization with other Ibexa products.
 
-#### Translations Management
+#### Translations hub
 
-Translations hub is a new area of the back office, where editors and localization managers can work with translations across the whole content tree instead of one content item at a time.
+Translations hub is a new area of the back office, where editors and localization managers work with translations across the whole repository instead of one content item at a time.
+It extends [[= product_name =]]'s existing translation capabilities with translation analytics and bulk translations.
+
+##### Translation analytics
+
+The **Analytics** screen helps understand your current situation with regard to content translation by showing translation coverage per language, outdated translations, translations that wait for review, the status of bulk translation jobs, and statistics for each translation provider and model.
+
+For more information, see [Translation analytics](https://doc.ibexa.co/en/5.0/multisite/translations_management/translations_management_guide/#translation-data-and-analytics).
+
+##### Bulk translations
+
+The **Translations** screen of Translations hub lists content items that don't have a published version in a language, translations whose source content was published again after the translation, machine translations that wait for review, and approved translations that aren't published yet.
+
+Here, you can:
+
+- translate up to 500 content items into a target language in one job
+- approve or reject many machine translations at once
+- follow the status of each job
+
+For more information, see [Bulk translations](https://doc.ibexa.co/en/5.0/multisite/translations_management/translations_management_guide/#bulk-translation-jobs)
 
 #### Data Intelligence Layer
 
@@ -47,7 +74,18 @@ Editors and AI agents can use those metrics to identify possible content improve
 
 #### Brand context
 
-A brand context holds the brand’s name, logo, and colors, information about its market and communication channels, and guidelines for AI-generated content.
+With brand context, you can describe a brand once and reuse that business perspective in all the websites that represent the brand.
+A brand context holds the brand's name, logo, and colors, information about its market and communication channels, and guidelines for AI-generated content.
+
+You can assign websites to a brand context, so when editors select one of these websites in the **Context** drop-down list in the top bar, AI actions follow the brand's guidelines, for example, its writing style, persona, and topics to avoid.
+
+When you define a brand context, you can:
+
+- fill in the basic information and attribute values of each brand, and translate them into the languages of the brand's websites
+- assign websites to brand contexts, and see which brand each website belongs to in the **Context** drop-down list, the content tree, and the **Sites** list
+- track how complete each brand context is, and how many of its AI guidelines are populated
+
+For more information, see [Brand context](https://doc.ibexa.co/en/6.0/multisite/brand_context/brand_context_guide/).
 
 #### CDP Integration Revisit
 
@@ -80,6 +118,97 @@ You can now really go world-wide, adapt your content to any locale, or even cove
 #### Webhooks
 
 This new included Web API allows Cohesivo to push repository events to external applications.
+
+### Developer experience
+
+#### New packages
+
+The following packages have been introduced in Ibexa DXP v6.0.0:
+
+- `ibexa/admin-ui-extras`
+- `ibexa/cohesivo` - replaces the edition metapackages
+- `ibexa/cohesivo-skeleton` - the project skeleton
+- `ibexa/api-platform`
+- `ibexa/data-intelligence-layer`
+- `ibexa/featured`
+- `ibexa/translations`
+- `ibexa/integrated-help`
+- `ibexa/mcp`
+- `ibexa/translations-management`
+- `ibexa/webhooks`
+
+#### REST APIs
+
+Ibexa DXP v6.0.0 adds REST API coverage for the following features:
+
+- [Translations management](https://doc.ibexa.co/en/6.0/translations_management/translations_management_api/#rest-api)
+
+#### PHP API
+
+The PHP API has been expanded with the following classes and interfaces:
+
+??? note "Translations management"
+
+    - [`Ibexa\Contracts\TranslationsManagement\BulkTranslations\ContentDiscoveryServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryServiceInterface.html)
+    - [`Ibexa\Contracts\TranslationsManagement\BulkTranslations\JobServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html)
+    - [`Ibexa\Contracts\TranslationsManagement\ReviewQueue\ReviewItemServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html)
+    - [`Ibexa\Contracts\TranslationsManagement\Analytics\TranslationCoverageProviderInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-Analytics-TranslationCoverageProviderInterface.html)
+    - [`Ibexa\Contracts\TranslationsManagement\Analytics\TranslationBacklogProviderInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-Analytics-TranslationBacklogProviderInterface.html)
+    - [`Ibexa\Contracts\TranslationsManagement\Analytics\TranslationStaleOwnersProviderInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-Analytics-TranslationStaleOwnersProviderInterface.html)
+
+??? note "Brand context"
+
+    - [`Ibexa\Contracts\SiteContext\BrandContextServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-BrandContextServiceInterface.html)
+    - [`Ibexa\Contracts\SiteContext\BrandContextAssignmentServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-BrandContextAssignmentServiceInterface.html)
+    - [`Ibexa\Contracts\SiteContext\AttributeGroupServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-AttributeGroupServiceInterface.html)
+    - [`Ibexa\Contracts\SiteContext\AttributeDefinitionServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-AttributeDefinitionServiceInterface.html)
+    - [`Ibexa\Contracts\SiteContext\BrandContextAiContextResolverInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-BrandContextAiContextResolverInterface.html)
+
+#### Search Criteria
+
+The following search criteria have been added in the v5.0 release:
+
+
+
+#### Sort Clauses
+
+The following sort clauses have been added in the v6.0 release:
+
+
+
+#### Events
+
+The following events have been added in the v5.0 release:
+
+??? note "Translation management"
+
+    - [`TranslationAttemptSucceededEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptSucceededEvent.html)
+    - [`TranslationAttemptFailedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptFailedEvent.html)
+    - [`TranslationDraftCreationFailedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationDraftCreationFailedEvent.html)
+    - [`AutoTranslationReviewStatusUpdatedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-AutoTranslationReviewStatusUpdatedEvent.html)
+    - [`BulkTranslationJobStartedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobStartedEvent.html)
+    - [`BulkTranslationJobFinishedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobFinishedEvent.html)
+    - [`BulkTranslationJobRemovedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobRemovedEvent.html)
+
+??? note "Brand context"
+
+    - [`BrandContextAttributeRenderEvent`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-Event-BrandContextAttributeRenderEvent.html)
+
+#### Twig functions
+
+The following Twig functions have been added in the v5.0 release:
+
+
+
+#### Other upgrades
+
+This release brings other minor upgrades intended to improve the developer's experience:
+
+
+
+### Deprecations
+
+Refer to [Cohesivo v6.0 renames, deprecations and removals](https://doc.ibexa.co/en/5.0/release_notes/cohesivo_v6.0_deprecations/) for a full list of changes and how they influence your project.
 
 ### Full changelog
 
