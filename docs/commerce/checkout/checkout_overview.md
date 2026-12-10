@@ -32,7 +32,7 @@ For more information, see [Configure checkout](configure_checkout.md).
 
 As far as shipping details are concerned, checkout can behave differently, depending on whether the buyer is a corporate account member, a registered customer, or an individual.
 
-- Corporate account members can see a company's billing address, and several shipping addresses to pick from, as predefined in the company profile.
+- Corporate account members can see a company's billing address, and several shipping addresses to pick from, as predefined in the company profile
 - Registered customers are able see and modify the addresses that they defined at registration
 - Individuals are able to enter both addresses at checkout
 
