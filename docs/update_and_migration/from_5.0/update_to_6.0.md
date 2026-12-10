@@ -66,12 +66,15 @@ The recipes can update the `config/bundles.php` file, but bundle declaration cou
 - Ensure `TwigBundle` is before `GregwarCaptchaBundle` in the list. If not, move that last one down.
 - Ensure `IbexaAppSwitcherBundle` is removed from the list.
 
-### Minimal custom code update for Cohesivo v6.0
+### Minimal custom code update
 
 See [Cohesivo v6.0 renames, deprecations and removals](cohesivo_v6.0_deprecations.md) for the full list of changes.
 
 Main goal is to allow `php bin/console` to be usable.
 You can then continue to upgrade to have a working Cohesivo 6.0 core and back office before continuing the update of your custom code.
+
+[Ibexa Rector](rector.md) can help with some of the code changes.
+Update or create a `rector.php` file in your project root with `IBEXA_60`, and PHP 8.5 rule sets.
 
 ### Doctrine migrations
 
@@ -99,5 +102,3 @@ php bin/console ibexa:install:provision
 ### Final custom code update
 
 Continue with upgrading you own code.
-
-TODO: Rector and other helpers
