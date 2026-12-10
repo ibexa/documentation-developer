@@ -40,9 +40,10 @@ Most important is that PHP 8.5 is the minimum required version for Cohesivo 6.0.
 
 - Increase the minimal PHP version constraint to `>=8.5`.
 - Increase Symfony packages and `extra.symfony.require` constraints to `8.1.*`.
-- Change the Ibexa DXP edition package to a Cohesivo package:
+- Change the Ibexa DXP v5 edition package to a Cohesivo v6 package:
     - Replace `ibexa/headless` or `ibexa/experience` with `ibexa/cohesivo`
     - Replace `ibexa/commerce` with `ibexa/cohesivo-commerce-sdk`
+- Remove now included LTS Update package and change other Ibexa add-on packages to v6.
 
 | Before (5.0) | After (6.0) |
 | --- | --- |
@@ -52,10 +53,15 @@ Most important is that PHP 8.5 is the minimum required version for Cohesivo 6.0.
 | `"ibexa\/(headless|experience)": "[^"]+"` | `"ibexa\/cohesivo": "6.0.0"` |
 | `"ibexa\/commerce": "[^"]+"` | `"ibexa\/cohesivo-commerce-sdk": "6.0.0"` |
 
-TODO: Update packages, recipes, config:
+Update packages:
 
 ```bash
 composer update
+```
+
+To update your configs, make sure their versionned, start with resetting the recipes before merging back yur custom settings:
+
+```bash
 composer sync-recipes --reset --force --yes --no-interaction
 ```
 
@@ -64,6 +70,7 @@ composer sync-recipes --reset --force --yes --no-interaction
 The recipes can update the `config/bundles.php` file, but bundle declaration could be incomplete, needing sorting or cleaning.
 
 - Ensure `TwigBundle` is before `GregwarCaptchaBundle` in the list. If not, move that last one down.
+- Ensure `IbexaCoreBundle` is before `IbexaContentFormsBundle` in the list. If not, move that last one down.
 - Ensure `IbexaAppSwitcherBundle` is removed from the list.
 
 ### Minimal custom code update
