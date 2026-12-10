@@ -73,12 +73,16 @@ Published translations aren't affected.
 
 ![Bulk translation flow](bulk_translation_flow.png "Bulk translation flow")
 
+For more information, see [Bulk translations]([[= user_doc =]]/translations/bulk_translations/) in user documentation.
+
 ### Translation data and analytics
 
 While editors work, [[= product_name =]] collects data about translations: which content items exist in which languages, whether the main language version was published again after it was translated, the review status of machine translations, the state of bulk translation jobs, and the result of every request sent to a translation provider.
 
 The **Analytics** screen of Translations hub turns this data into coverage, backlog, and quality figures.
 When you select a website in the **Context** drop-down list in the top bar, the screen shows only the content and languages of that website.
+
+For more information, see [Translation analytics]([[= user_doc =]]/translations/translation_analytics/) in user documentation.
 
 ## Capabilities
 
