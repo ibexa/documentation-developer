@@ -28,6 +28,7 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 
 - The `ibexa/app-switcher` package, and its `IbexaAppSwitcherBundle`, is no longer part of the 6.0.
 - The `ibexa/automated-translation` package is no longer available as an opt-in. Use [Translations management](configure_translations_management.md) instead.
+- The `ibexa/fieldtype-richtext-rte` and `ibexa/ckeditor-premium` packages are removed, because real-time collaborative editing is discontinued. Content can only be shared for preview with [Content sharing](content_sharing.md). Remove the `rte/edit` policy from your roles.
 
 ## PHP API changes
 
@@ -44,6 +45,12 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 | N/A | `\Ibexa\HttpCache\ResponseTagger\Delegator\DispatcherTagger`  | With `kernel.debug` enabled, [`DispatcherTagger`](content_aware_cache.md#dispatchertagger) will throw an exception when you pass an unsupported value instead of silently ignoring it. |
 | v5.0.7 | [`ResponseTagger::supports`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-HttpCache-ResponseTagger-ResponseTagger.html#) | Method added to the interface. All implementations must specify [the value they support for tagging](content_aware_cache.md#delegator-and-value-taggers). |
 
+### ibexa/collaboration
+
+| Deprecated since | Entity | Change |
+| --- | --- | --- |
+| v4.6.34 | `\Ibexa\Contracts\Collaboration\RealTimeEditing\HandlerInterface` | Removed, because real-time collaborative editing is discontinued. |
+
 ### ibexa/core
 
 | Deprecated since | Entity                                                                                                                                                      | Change                                                                                                                                                          |
@@ -57,6 +64,12 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 | v5.0.9 | [`\Ibexa\Contracts\Messenger\Stamp\SudoStamp`](background_tasks.md#sudostamp)     | No longer attached automatically to every dispatched message. For messages that should be processed without taking permissions into account, always attach the SudoStamp manually.                                             |
 | v5.0.9 | <nobr>`\Ibexa\Bundle\Messenger\Stamp\DeduplicateStamp`</nobr>                                     | Moved to `\Ibexa\Contracts\Messenger\Stamp\DeduplicateStamp`. Covered by [[[= product_name_base =]] Rector](../resources/rector.md) refactoring rules. |
 | v5.0.10 | <nobr>[`\Ibexa\Contracts\Messenger\Stamp\DeduplicateStamp`](https://doc.ibexa.co/en/5.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Messenger-Stamp-DeduplicateStamp.html)</nobr>                               | Replaced in v6.0 with [`\Symfony\Component\Messenger\Stamp\DeduplicateStamp`]([[= symfony_doc =]]/messenger.html#message-deduplication). A Rector rule will be available for the Cohesivo 6.0 upgrade. Until then, keep using the deprecated `\Ibexa\Contracts\Messenger\Stamp\DeduplicateStamp`, as Ibexa DXP 5.0 doesn't handle the native Symfony stamp. |
+
+### ibexa/share
+
+| Deprecated since | Entity | Change |
+| --- | --- | --- |
+| v4.6.34 | `\Ibexa\Contracts\Share\Collaboration\ContentSessionScope::EDIT` | Removed. Content can only be shared for preview, so use `ContentSessionScope::VIEW`. Existing participants and `share_scope` policy limitations with the `edit` scope are changed to `view` by a database migration. |
 
 ### ibexa/user
 
