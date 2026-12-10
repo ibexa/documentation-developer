@@ -114,7 +114,8 @@ To use Composer to instantly create a project in the current folder with all the
 composer create-project ibexa/cohesivo-skeleton .
 ```
 
-TODO: When to add the Commerce SDK `composer require ibexa/cohesivo-commerce-sdk`?
+You can install [Commerce SDK](commerce_sdk.md) right now by running `composer require ibexa/cohesivo-commerce-sdk`.
+Or you can do it after finishing this installation then follow [Install Commerce SDK instructions](install_commerce_sdk.md).
 
 !!! tip "Authentication token"
 
