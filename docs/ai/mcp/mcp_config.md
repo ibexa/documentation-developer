@@ -127,40 +127,56 @@ MCP Servers LTS Update comes with the following **experimental** built-in tools:
     - `update_content` - sets field values on a draft, in the draft's initial language (unless `initialLanguageCode` is given)
     - `publish_version` - publishes a draft
 - `Ibexa\Mcp\Tool\ContentType\ContentTypeGroupTools`
-    - `get_content_type_groups` - gets all content type groups
+    - `list_content_type_groups` - lists content type groups
 - `Ibexa\Mcp\Tool\ContentType\ContentTypeTools`
-    - `get_content_type` - gets a content type by its ID or identifier
-    - `get_content_type_list` - gets content types by their IDs
+    - `get_content_type` - gets a published content type by its ID or identifier
+    - `list_content_types` - lists published content types with their field definitions, paginated
     - `create_content_type` - creates a draft for a new content type
+- `Ibexa\Mcp\Tool\ContentType\ContentTypeDraftTools`
     - `create_content_type_draft` - creates a draft for an existing content type
     - `get_content_type_draft` - gets a content type draft by content type ID
-    - `publish_content_type_draft` - publishes a content type draft by content type ID
+    - `publish_content_type_draft` - publishes a content type draft by content type ID and returns the published content type
 - `Ibexa\Mcp\Tool\ContentType\FieldDefinitionTools`
-    - `add_field_definition` - adds a field definition to a content type draft
+    - `create_field_definition` - adds a field definition to a content type draft
     - `update_field_definition` - updates a field definition in a content type draft
     - `remove_field_definition` - removes a field definition from a content type draft
-    - `get_field_type_list` - lists all available field types with identifiers, empty value structure, settings, and validator configuration
+    - `list_field_types` - lists available field types with identifiers, empty value structure, settings, and validator configuration
 - `Ibexa\Mcp\Tool\Language\LanguageTools`
     - `get_language` - gets a language by its language code, together with information whether it is enabled
     - `get_default_language_code` - gets the first configured language of the current SiteAccess
+    - `list_languages` - lists all languages in the repository, with the current SiteAccess languages first, together with information whether each is enabled, paginated
+    - `list_non_translated_content_ids` - lists IDs of content which have missing translations for a given language code
 - `Ibexa\Mcp\Tool\Location\LocationTools`
     - `list_locations` - lists direct children of a parent location, and/or locations that match a pattern, paginated
     - `get_root_location` - gets the root location of the content tree of a SiteAccess (current if no SiteAccess name is given)
 - `Ibexa\Mcp\Tool\RichText\RichTextTools`
     - `convert_to_richtext_xml` - converts plain text, HTML fragments or complete DocBook / XHTML5 edit documents into the DocBook XML stored in RichText fields
 - `Ibexa\Mcp\Tool\SeoTools`
-    - `get_non_seo_content_ids` - returns IDs of content items that are missing SEO optimization (no meta title tag). You can use it to identify content that needs SEO attention
-- `Ibexa\Mcp\Tool\TranslationTools`
-    - `list_languages` - lists all languages in the current SiteAccess
-    - `list_content_languages` - lists languages which have translations for a given content item
-    - `list_non_translated_content_ids` - lists IDs of content which have missing translations for a given language code
-- `Ibexa\Mcp\Tool\User\UserTools`
+    - `list_non_seo_content_ids` - lists IDs of content items of a given content type that have no SEO meta title, paginated. You can use it to identify content that needs SEO attention
+- `Ibexa\Mcp\Tool\User\UserGroupTools`
     - `list_user_groups` - lists user groups, paginated
+- `Ibexa\Mcp\Tool\User\UserTools`
     - `list_users` - lists user accounts, paginated
     - `get_user` - gets one user account by `id` or `login`
 
-The following tools are included with their respective packages, [Taxonomy](taxonomy.md) and [Workflow](workflow.md):
+The following tools are included with their respective packages, [Page Builder](pages.md), [Product Catalog](product_catalog.md), [Taxonomy](taxonomy.md), and [Workflow](workflow.md):
 
+- `Ibexa\PageBuilder\Tool\PageStructureTools`
+    - `get_page_builder_structure` - lists the available layouts and block types
+- `Ibexa\ProductCatalog\Mcp\Tool\Catalog\CatalogTools`
+    - `list_catalogs` - lists the catalogs
+    - `create_catalog` - creates a new catalog draft
+    - `publish_catalog` - publishes a catalog
+- `Ibexa\ProductCatalog\Mcp\Tool\Product\ProductTools`
+    - `list_products` - lists base products and products without variants (variants aren't listed), can be filtered by categories
+    - `get_product` - gets a product by code
+    - `update_product` - updates a product
+- `Ibexa\ProductCatalog\Mcp\Tool\Product\ProductAvailabilityTools`
+    - `set_product_availability` - sets the availability and stock of products without variants and of variants
+- `Ibexa\ProductCatalog\Mcp\Tool\ProductCategory\ProductCategoryTools`
+    - `list_product_categories` - lists the product categories
+- `Ibexa\ProductCatalog\Mcp\Tool\Product\ProductPriceTools`
+    - `set_product_price` - creates or updates a price for a product
 - `Ibexa\Taxonomy\Mcp\Tool\TaxonomyTools`
     - `list_taxonomies` - lists the taxonomies
     - `list_taxonomy_entries` - lists entries of a taxonomy, paginated and ordered by entry ID

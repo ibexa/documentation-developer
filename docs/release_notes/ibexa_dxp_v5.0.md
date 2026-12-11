@@ -10,6 +10,53 @@ month_change: false
 
 <div class="release-notes" markdown="1">
 
+[[% set version = 'v5.0.12' %]]
+[[% set date = '2026-12-TODO' %]]
+
+[[= release_note_entry_begin(
+    'MCP Servers ' + version,
+    date,
+    ['Headless', 'Experience', 'Commerce', 'LTS Update']
+) =]]
+
+<!-- markdownlint-disable-next-line heading-increment -->
+### Renamed tools
+
+Several tools have been moved or renamed in the [MCP package](https://doc.ibexa.co/en/5.0/ai/mcp/mcp_config/#built-in-tools):
+
+- Class `ContentTypeDraftTools` has been added and receives tools previously from `ContentTypeTools`
+    - `create_content_type_draft`
+    - `get_content_type_draft`
+    - `publish_content_type_draft`
+- Class `TranslationTools` is removed and its tools are merged into `LanguageTools`
+    - `list_languages`
+    - `list_non_translated_content_ids`
+- `get_content_type_groups` → `list_content_type_groups`
+- `get_content_type_list` → `list_content_types`
+- `add_field_definition` → `create_field_definition`
+- `get_field_type_list` → `list_field_types`
+- `get_non_seo_content_ids` → `list_non_seo_content_ids`
+
+And in the [Page Builder](https://doc.ibexa.co/en/5.0/content_management/pages/pages/) package:
+
+- `page_builder_get_page_structure` → `get_page_builder_structure`
+
+### Removed tools
+
+- `list_content_languages` is removed. Use `get_content_version_info` (`languageCodes`, `initialLanguageCode`) instead - maybe combined with `get_language` to get language names from language codes.
+
+### Schemas
+
+Input and output formats have been optimized for several tools.
+If you have prompts, skill files, or other resources to help your agents produce inputs or interpret outputs, you must adapt them to those format changes.
+
+### New tool sets
+
+Several tools about product and catalogs are added.
+Look in [Built-in tools](mcp_config.md#built-in-tools) to the `Ibexa\ProductCatalog\Mcp\Tool` namespace's tools classes.
+
+[[= release_note_entry_end() =]]
+
 [[% set version = 'v5.0.11' %]]
 [[% set date = '2026-10-27' %]]
 
@@ -41,9 +88,11 @@ Several new tools have been added to the [MCP package](https://doc.ibexa.co/en/5
 - `list_users`
 - `get_user`
 
-The following tools were added to their respective packages: [Taxonomy](https://doc.ibexa.co/en/5.0/content_management/taxonomy/taxonomy/) and [Workflow](https://doc.ibexa.co/en/5.0/content_management/workflow/workflow/):
+The following tools were added to their respective packages: [Page Builder](https://doc.ibexa.co/en/5.0/content_management/pages/pages/), [Taxonomy](https://doc.ibexa.co/en/5.0/content_management/taxonomy/taxonomy/) and [Workflow](https://doc.ibexa.co/en/5.0/content_management/workflow/workflow/):
 
+- `page_builder_get_page_structure`
 - `list_taxonomies`
+- `list_taxonomy_entries`
 - `assign_to_taxonomy_entry`
 - `list_taxonomy_entry_content`
 - `unassign_from_taxonomy_entry`
