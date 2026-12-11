@@ -281,6 +281,16 @@ The [discount](discounts.md) policies decide which actions can be executed by gi
 | <nobr>`comparison`</nobr> | <nobr>`view`</nobr>         | view version comparison                |                                                                               |
 | <nobr>`workflow`</nobr>   | <nobr>`change_stage`</nobr> | change stage in the specified workflow | [Workflow Transition](limitation_reference.md#workflow-transition-limitation) |
 
+#### Webhooks
+
+| Module                 | Function              | Effect                                                                                                    | Possible limitations |
+|------------------------|-----------------------|-----------------------------------------------------------------------------------------------------------|----------------------|
+| <nobr>`webhook`</nobr> | <nobr>`create`</nobr> | create [webhooks](webhooks_guide.md)                                                                      |                      |
+|                        | <nobr>`delete`</nobr> | delete webhooks together with their delivery log                                                          |                      |
+|                        | <nobr>`read`</nobr>   | view the **Webhooks** item in the **Admin** menu, the webhook list, webhook details, and the delivery log |                      |
+|                        | <nobr>`test`</nobr>   | send test deliveries                                                                                      |                      |
+|                        | <nobr>`update`</nobr> | edit, enable, and disable webhooks, regenerate signing secrets, and re-send deliveries                    |                      |
+
 ### Product catalog
 
 #### Catalogs
