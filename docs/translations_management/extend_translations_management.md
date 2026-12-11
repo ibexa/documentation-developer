@@ -23,9 +23,13 @@ It extends `TranslationProviderInterface` and adds `getConfiguration()` and `isC
 
 The `translate()` method receives a [`TranslationDataInterface`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationDataInterface.html) object that carries the text to translate along with the source and target [language codes](configure_translations_management.md#advanced-translation-provider-options):
 
-``` php hl_lines="36-49"
+``` php hl_lines="35-48"
 [[= include_code('code_samples/translations_management/src/TranslationsManagement/MyCustomProvider.php') =]]
 ```
+
+When a request to the translation service fails, throw [`TranslationProviderException`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TranslationProviderException.html), or one of the more specific exceptions: [`TranslationProviderAuthenticationFailedException`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TranslationProviderAuthenticationFailedException.html) when the service rejects your credentials, or [`TranslationProviderQuotaExceededException`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TranslationProviderQuotaExceededException.html) when you reach the service's usage limit.
+The matching failure reason, `provider_authentication_failed`, `provider_quota_exceeded`, or `service_unavailable`, is returned as the `errorCode` of the job item by the [REST API](translations_management_api.md#work-with-bulk-translation-jobs), and the failure is counted in the [provider statistics]([[= user_doc =]]/translations/translation_analytics/#provider-statistics).
+Other exceptions are reported as unexpected failures.
 
 Register the provider with the `ibexa.translations_management.auto_translate.provider` tag.
 Both `identifier` and [`validation_profile`](#validation-profiles) attributes are required.
@@ -40,7 +44,7 @@ To connect a translation service that uses the [AI Actions](ai_actions.md) frame
 This interface extends `ConfigurableProviderInterface` and serves as a type marker for AI-based providers.
 The system uses the `getConfiguration()` and `isConfigured()` methods to determine whether the provider is available before displaying selectable options in the **Create a new translation** modal:
 
-``` php hl_lines="53 60"
+``` php hl_lines="52 59"
 [[= include_code('code_samples/translations_management/src/TranslationsManagement/MyCustomAiProvider.php') =]]
 ```
 
@@ -112,7 +116,7 @@ The constructor takes the extracted string as its first argument and an optional
 
 The following example adds support for automatically translating the alternative text of an image:
 
-``` php hl_lines="21 31 37 46-58"
+``` php hl_lines="21 31 37 49-61"
 [[= include_code('code_samples/translations_management/src/TranslationsManagement/ImageAltTextTransformer.php') =]]
 ```
 

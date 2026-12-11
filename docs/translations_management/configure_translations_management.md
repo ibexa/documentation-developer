@@ -1,5 +1,5 @@
 ---
-description: Configure translation providers, language pairs, and more for translations management.
+description: Configure translation providers, language pairs, Translations hub, and more for translations management.
 month_change: true
 ---
 
@@ -147,17 +147,110 @@ The `supportedLanguageCodes` setting controls which languages are available when
 
 Language pair definitions decide which provider handles each source-to-target language combination by default.
 For example, you can decide that English to French translations should use DeepL.
-When an editor [opens the translation modal]([[= user_doc =]]/content_management/translate_content/#add-translations) and selects a matching language combination, the provider that you chose is pre-selected in the dropdown.
+When an editor [opens the translation modal]([[= user_doc =]]/translations/translate_content/#add-translation) and selects a matching language combination, the provider that you chose is pre-selected in the dropdown.
 The editor can override the pre-selection.
 
 The list of languages available when creating a language pair is determined by what each provider supports.
 You can only select the languages that are present in a provider's [supported list](#advanced-translation-provider-options) for that provider's pairs.
 
-You [manage language pairs in the back office]([[= user_doc =]]/content_management/translate_content/#manage-translation-services-and-language-pairs).
+You [manage language pairs in the back office]([[= user_doc =]]/translations/translate_content/#manage-translation-services-and-language-pairs).
+
+## Configure Translations hub
+
+[Translations hub]([[= user_doc =]]/translations/translations_hub/) uses the translation providers and language pairs that you configure for translations management.
+Beyond that setup, it needs a running background worker.
+You can also adjust list pagination and notifications.
+
+Translation analytics has no settings of its own.
+Translation coverage is updated when content is published, and recalculated in the background when languages change.
+
+### Process bulk translation jobs in background
+
+Translations hub uses [[= product_name_base =]] Messenger to process work as [background tasks](background_tasks.md).
+The worker handles the following tasks:
+
+- running bulk translation jobs and retrying their failed items
+- translating a single job item again
+- removing bulk translation jobs and the drafts that they created
+- removing translation drafts from the **Translated** tab
+- measuring how much reviewers changed a machine translation, which [provider statistics]([[= user_doc =]]/translations/translation_analytics/#provider-statistics) use
+- recalculating translation coverage for all content items after you add, enable, disable, or remove a language
+
+To process these tasks, make sure that the transport is [configured](background_tasks.md#configure-package), and that the [worker starts](background_tasks.md#start-worker) together with the application:
+
+``` bash
+php bin/console messenger:consume ibexa.messenger.transport --bus=ibexa.messenger.bus
+```
+
+If the worker doesn't run, new jobs stay in the "Pending" state.
+A job can have one or more target languages, and only one job per target language can be pending or in progress at a time.
+Jobs and drafts that editors delete stay marked for removal.
+If removals don't finish, use the [maintenance commands](translations_management_api.md#reset-stuck-removals).
+
+The worker processes a job with the permissions of the user who started it.
+This user needs the `content/versionread` policy, also for jobs without a translation provider.
+Otherwise, every item of the job fails with the `permission_denied` reason.
+
+When the worker stops making progress on a job, for example because the worker process was restarted, the job is resumed automatically after 10 minutes.
+After three resumes without progress, the remaining items of the job are marked as failed, and the editor can retry them.
+This check uses delayed messages, so use a transport that supports them.
+
+### Configure pagination
+
+You can set the number of rows that each list in Translations hub shows by default, and the page sizes that users can choose from.
+Use the [SiteAccess-aware](siteaccess_aware_configuration.md) `translations_management.bulk_translations.pagination` configuration key, for example, in the `config/packages/translations_management.yaml` file:
+
+``` yaml
+ibexa:
+    system:
+        admin_group:
+            translations_management:
+                bulk_translations:
+                    pagination:
+                        missing_limit: 25
+                        missing_allowed_limits: [25, 50, 100, 200]
+```
+
+The following settings are available, all with the default limit of 10 and the default allowed limits of 10, 25, 50, and 100:
+
+| List | Default limit | Allowed limits |
+|---|---|---|
+| **Missing** tab | `missing_limit` | `missing_allowed_limits` |
+| **Outdated** tab | `outdated_limit` | `outdated_allowed_limits` |
+| **For review** tab | `for_review_limit` | `for_review_allowed_limits` |
+| **Translated** tab | `translated_limit` | `translated_allowed_limits` |
+| **History** tab | `history_limit` | `history_allowed_limits` |
+| Items of a job, in the job details | `job_items_limit` | `job_items_allowed_limits` |
+
+If the default limit isn't one of the allowed limits, the first allowed limit is used.
+The [REST API](translations_management_api.md#rest-api) accepts only the allowed limits, too.
+
+!!! caution "Settings ignored by other tabs"
+
+    The back office applies these settings only to the **Missing** tab.
+    The other tabs and the job details always show 10 rows.
+    If 10 isn't one of the allowed limits of a list, that list doesn't load in the back office.
+    The REST API applies the settings to all lists.
+
+### Configure notifications
+
+Translations hub sends [notifications](notification_channels.md) when a bulk translation job ends, when a job is deleted, and when drafts are deleted from the **Translated** tab.
+By default, they're delivered as back office notifications, through the `ibexa` channel.
+
+| Notification type | Sent when |
+|---|---|
+| `ibexa_translations_management.bulk_translation.job_completed` | A job completes without errors |
+| `ibexa_translations_management.bulk_translation.job_finished_with_errors` | A job ends and some of its items failed |
+| `ibexa_translations_management.bulk_translation.job_failed` | A job fails |
+| `ibexa_translations_management.bulk_translation.job_removed` | The removal of a job ends |
+| `ibexa_translations_management.bulk_translation.translated_drafts_removed` | The removal of drafts from the **Translated** tab ends |
+
+To deliver them through other channels, change the [subscriptions configuration](notification_channels.md#subscriptions-configuration).
+The notifications are sent to the user who started the job or deleted the drafts.
 
 ## Side-by-side translation view
 
-The [side-by-side translation view]([[= user_doc =]]/content_management/translate_content/#side-by-side-translation-view) is a two-column content editing interface where the source column is read-only and the target column is an editable form.
+The [side-by-side translation view]([[= user_doc =]]/translations/translate_content/#side-by-side-translation-view) is a two-column content editing interface where the source column is read-only and the target column is an editable form.
 
 Content types that contain the `ibexa_landing_page` or `ibexa_form` fields can't be opened in the side-by-side translation view.
 Editors can open them in the standard single-language editor.
@@ -169,7 +262,7 @@ To do it, [define custom exclusion rules](extend_translations_management.md#defi
 
     Fields marked with [`meta: true`](content_tab_switcher.md#add-meta-tab) and fields that belong to groups listed in [`admin_ui_forms.content_edit.meta_field_groups_list`](content_tab_switcher.md#configure-field-groups-for-meta-tab) aren't rendered in the side-by-side translation view.
 
-For a description of the side-by-side view and its functions from the editor's perspective, see [User Documentation]([[= user_doc =]]/content_management/translate_content/#side-by-side-translation-view).
+For a description of the side-by-side view and its functions from the editor's perspective, see [User Documentation]([[= user_doc =]]/translations/translate_content/#side-by-side-translation-view).
 
 ### User settings
 
