@@ -13,7 +13,7 @@ The REST API uses HTTP methods (such as `GET` and `PUBLISH`), and HTTP headers t
 
 ## OpenAPI support
 
-The REST API is built on top of [API Platform](https://api-platform.com/docs/symfony/) and meets the [OpenAPI](https://www.openapis.org/) standard.
+The REST API is built on top of [API Platform](https://api-platform.com/docs/symfony/) and meets the [OpenAPI](https://openapis.org/) standard.
 
 You can download the OpenAPI specification in:
 
