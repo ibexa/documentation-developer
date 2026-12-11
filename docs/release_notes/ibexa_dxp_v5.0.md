@@ -1311,7 +1311,7 @@ With performance, coding safety and security in mind, with this version, Ibexa D
 
 #### OpenAPI support
 
-Adding support for generating the [OpenAPI](https://www.openapis.org/) specification for our REST API makes future changes more manageable, and helps our partners automatically generate REST API clients.
+Adding support for generating the [OpenAPI](https://openapis.org/ ) specification for our REST API makes future changes more manageable, and helps our partners automatically generate REST API clients.
 
 For more information, see [REST API usage](https://doc.ibexa.co/en/5.0/api/rest_api/rest_api_usage/rest_api_usage/#openapi-support).
 
