@@ -160,14 +160,12 @@ MCP Servers feature comes with the following **experimental** built-in tools:
 The following tools are included with their respective packages, [Data Intelligence Layer](data_intelligence_layer.md), [Taxonomy](taxonomy.md) and [Workflow](workflow.md):
 
 - `Ibexa\Bundle\DataIntelligenceLayer\Mcp\MetricDiscoveryTools`
-    - `dil_discover_metrics` - TODO
+    - `dil_discover_metrics` - lists the available content metrics, with what each one measures and the identifiers of its reports, and all the available reports with their parameter schemas
 - `Ibexa\Bundle\DataIntelligenceLayer\Mcp\MetricReaderTools`
-    - `dil_get_metric` - TODO
-    - `dil_list_entity_metrics` - TODO
-    - `dil_query_metrics` - TODO
-    - `dil_count_metrics` - TODO
-    - `dil_get_translation_backlog` - TODO
-    - `dil_get_translation_subtree_coverage` - TODO
+    - `dil_get_metric` - gets the pre-computed value of one metric for a content item (`null` if not computed yet)
+    - `dil_list_entity_metrics` - lists all the pre-computed metric values of a content item
+- `Ibexa\Bundle\DataIntelligenceLayer\Mcp\ReportTools`
+    - `dil_run_report` - runs a report by its identifier (as listed by `dil_discover_metrics`), for example to filter or compare metrics across content items
 - `Ibexa\Taxonomy\Mcp\Tool\TaxonomyTools`
     - `list_taxonomies` - lists the taxonomies
     - `list_taxonomy_entries` - lists entries of a taxonomy, paginated and ordered by entry ID
