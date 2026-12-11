@@ -123,7 +123,7 @@ This new included Web API allows Cohesivo to push repository events to external 
 
 #### New packages
 
-The following packages have been introduced in Ibexa DXP v6.0.0:
+The following packages have been introduced in [[= product_name =]] v6.0.0:
 
 - `ibexa/admin-ui-extras`
 - `ibexa/cohesivo` - replaces the edition metapackages
