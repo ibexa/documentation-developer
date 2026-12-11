@@ -640,6 +640,7 @@ To use the [latest features](https://doc.ibexa.co/en/5.0/release_notes/ibexa_dxp
 
     - [MCP server's session storage configuration](https://doc.ibexa.co/en/5.0/ai/mcp/mcp_config/#session-storage) now has a default value.
     - `create_content_type_draft` is added.
+
     #### v5.0.11
 
     - `get_content_type_by_identifier` is removed, `get_content_type` accepts an identifier as parameter.
