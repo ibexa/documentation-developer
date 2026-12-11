@@ -23,7 +23,7 @@ To use the [[= product_name_cdp_base =]] integration, you must first make arrang
 
 ## [[= product_name_cdp_base =]] tracking
 
-To start [tracking](https://content.raptorservices.com/help-center/introduction-to-tracking-documentation) user interactions, the tracking script needs to be added to the website’s layout.
+To start [tracking](https://content.raptorservices.com/help-center/introduction-to-raptor-tracking) user interactions, the tracking script needs to be added to the website’s layout.
 
 ## Capabilities
 
