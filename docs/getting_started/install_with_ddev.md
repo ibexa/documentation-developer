@@ -12,7 +12,7 @@ DDEV is an open-source tool that simplifies the process of setting up local PHP 
 
 Before you start the installation, ensure that you have the following software installed:
 
-- [Docker](https://docs.docker.com/get-started/get-docker/)
+- [Docker](https://docs.docker.com/get-docker/)
 - [DDEV](https://docs.ddev.com/en/stable/users/install/ddev-installation/)
 
 ## Installation
