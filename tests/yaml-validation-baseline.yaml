@@ -18,13 +18,18 @@ ignoreErrors:
         hash: a175941a4e4cbbe79f633b159475487bc5afa6f345afe7f9aaac81ff4d9eae95
         message: '~The value "\<psr16\|file\>" is not allowed for path "ibexa\.repositories\.\<repository_identifier\>\.mcp\.\<server_identifier\>\.session\.type"\. Permissible values\: "file", "psr16"\.~'
     -
+        path: code_samples/page/headless/config/packages/ibexa_page_builder.yaml
+        line: 0
+        hash: bfe59b04b7c0bab62fbfdb14c12201246b75c652c7470caff185d56a07eb265d
+        message: '~Cannot create configuration for extension "jms_translation"~'
+    -
         path: code_samples/workflow/custom_workflow/config/packages/workflows.yaml
         line: 0
         hash: 48b8c1ee7a1f481c5c83d1d90ed43723cc8dd59fac24adc798f0492d7fac7a89
         message: '~The child config "stages" under "ibexa\.system\.default\.workflows\.quick_review" must be configured\.~'
     -
         path: docs/administration/back_office/back_office_elements/extending_thumbnails.md
-        line: 108
+        line: 110
         hash: 65a44481f05186cf38bb2efd4583c49faf2b58dc4c197d40a611cd8610a77d97
         message: '~Unable to parse at line 1 \(near "    App\\Thumbnails\\FieldValueUrl\:"\)\.~'
     -
@@ -33,43 +38,23 @@ ignoreErrors:
         hash: 4cfc5ac559eb8db38edb6c8a29872883a95886b61cdae2b343a5ebaf4a9bca8e
         message: '~The value "\<general\|targetable\>" is not allowed for path "ibexa\.system\.\<scope\>\>\.product_tour\.\<scenario_identifier\>\.type"\. Permissible values\: "general", "targetable"\.~'
     -
-        path: docs/commerce/checkout/customize_checkout.md
-        line: 130
-        hash: fb889cba0ffc081e7d0b0387d32835ae8e5d3c033f26144cb4d54b3e121f428a
-        message: '~Invalid configuration for path "framework\.workflows\.workflows\.ibexa_checkout"\: "supports" or "support_strategy" should be configured\.~'
+        path: docs/api/webhooks/configure_webhooks.md
+        line: 53
+        hash: b332cf6a427847edca58a7f2061af275f6d0fe0f381e4835d85d58348af72600
+        message: '~The child config "secret_key" under "ibexa_webhooks" must be configured\: Raw 32\-byte key used to encrypt webhook secrets at rest\. Keep the base64\-encoded key outside the config tree and reference it with ''%env\(base64\:WEBHOOK_SECRET_KEY\)%''\. Generate one with base64_encode\(sodium_crypto_secretbox_keygen\(\)\)\.~'
     -
-        path: docs/commerce/order_management/configure_order_management.md
-        line: 51
-        hash: 30a04aef21c825d6b59c938c2b5bb4078abd7156526a7f9f1b7b13203ff56ed7
-        message: '~The child config "transitions" under "framework\.workflows\.workflows\.ibexa_order" must be configured\.~'
-    -
-        path: docs/commerce/payment/enable_paypal_payments.md
-        line: 40
-        hash: bc714d63a541c63d24e2a882cc8c67b685fcee24feb0d80a327f02a4c3b0bef8
-        message: '~Unrecognized option "payment_method" under "ibexa"\. Available options are "http_cache", "image_placeholder", "imagemagick", "installer", "locale_conversion", "orm", "repositories", "router", "siteaccess", "system", "ui", "url_alias", "url_wildcards"\.~'
-    -
-        path: docs/commerce/payment/enable_stripe_payments.md
-        line: 41
-        hash: 09750e5c042fe1d6abc20d4088674195d78ca70ce113f8869818a76de1a8023a
-        message: '~Unrecognized option "payment_method" under "ibexa"\. Available options are "http_cache", "image_placeholder", "imagemagick", "installer", "locale_conversion", "orm", "repositories", "router", "siteaccess", "system", "ui", "url_alias", "url_wildcards"\.~'
-    -
-        path: docs/commerce/payment/payum_integration.md
-        line: 55
-        hash: c3f14ff441a95545c360aaab308050a2629a81f07d76d4fb65133ab89a6ad30d
-        message: '~Unrecognized option "payment_method" under "ibexa"\. Available options are "http_cache", "image_placeholder", "imagemagick", "installer", "locale_conversion", "orm", "repositories", "router", "siteaccess", "system", "ui", "url_alias", "url_wildcards"\.~'
-    -
-        path: docs/commerce/transactional_emails/extend_transactional_emails.md
-        line: 17
-        hash: f7073192f3b22201fe8d86bb71c76b4026f14efbfe6bb28ddbed657d93eca29c
-        message: '~The child config "transitions" under "framework\.workflows\.workflows\.ibexa_payment" must be configured\.~'
+        path: docs/api/webhooks/configure_webhooks.md
+        line: 61
+        hash: cd1cde6282b5bbb7d2fe03f25018ef873189c269c86be41924f6755e3c421932
+        message: '~The child config "secret_key" under "ibexa_webhooks" must be configured\: Raw 32\-byte key used to encrypt webhook secrets at rest\. Keep the base64\-encoded key outside the config tree and reference it with ''%env\(base64\:WEBHOOK_SECRET_KEY\)%''\. Generate one with base64_encode\(sodium_crypto_secretbox_keygen\(\)\)\.~'
     -
         path: docs/content_management/collaborative_editing/configure_collaborative_editing.md
-        line: 48
+        line: 50
         hash: 629d37dcc688c9b11daec8de8c601522830f3b2175ac6ac692db3f17b89a01d7
         message: '~The child config "firewalls" under "security" must be configured\.~'
     -
         path: docs/content_management/collaborative_editing/configure_collaborative_editing.md
-        line: 78
+        line: 80
         hash: c6488fad354e039350fd0c18bdd0b6dc2a1ff7300dbae9151155490278b840a0
         message: '~Invalid type for path "ibexa\.repositories\.\<repository_name\>\.collaboration\.participants\.auto_invite"\. Expected "bool", but got "string"\.~'
     -
@@ -138,11 +123,6 @@ ignoreErrors:
         hash: c94bdd7b27818ae0138b8c5bdba1ff33d77e25918609c1741f2c4d4236dcaff1
         message: '~Unable to parse at line 1 \(near "        \-   fieldDefIdentifier\: image"\)\.~'
     -
-        path: docs/content_management/taxonomy/taxonomy.md
-        line: 195
-        hash: 968846dbeb558b9eb914194845153634b45d8a993977bc321fc9df8e3d29d9cb
-        message: '~The child config "default_embedding_max_tokens" under "ibexa_taxonomy\.text_to_taxonomy" must be configured\: Maximum number of tokens sent when generating embeddings~'
-    -
         path: docs/content_management/workflow/workflow.md
         line: 135
         hash: 0fdf8c632c4f5abed2f8af4fa177bf8afd9b129a48ff1fb611923135b856f865
@@ -204,12 +184,12 @@ ignoreErrors:
         message: '~The child config "default_siteaccess" under "ibexa\.siteaccess" must be configured\: Name of the default siteaccess~'
     -
         path: docs/infrastructure_and_maintenance/cache/http_cache/reverse_proxy.md
-        line: 148
+        line: 151
         hash: 15a7e49dc68c59afa39e10276a448edf6f9e501374b2a75d43c0edaa7882f5e2
         message: '~The child config "fastly" under "ibexa\.system\.my_siteaccess_group\.http_cache" must be configured\.~'
     -
         path: docs/infrastructure_and_maintenance/cache/http_cache/reverse_proxy.md
-        line: 131
+        line: 134
         hash: 68ea24e38b23f9efbfe4d689cffb5eb147ea6f332dc334fecc3f25f0117c4fb8
         message: '~The child config "fastly" under "ibexa\.system\.my_siteaccess_group\.http_cache" must be configured\.~'
     -
@@ -219,7 +199,7 @@ ignoreErrors:
         message: '~Unrecognized option "require_previous_session" under "security\.firewalls\.ibexa_front\.form_login"\. Available options are "always_use_default_target_path", "check_path", "csrf_parameter", "csrf_token_id", "default_target_path", "enable_csrf", "failure_forward", "failure_handler", "failure_path", "failure_path_parameter", "form_only", "login_path", "password_parameter", "post_only", "provider", "remember_me", "success_handler", "target_path_parameter", "use_forward", "use_referer", "username_parameter"\.~'
     -
         path: docs/infrastructure_and_maintenance/security/security_checklist.md
-        line: 142
+        line: 133
         hash: 65986b42415e23ed46aec11a3fb7398b138665b9fb75432e1457c7ebf89d18ec
         message: '~The child config "firewalls" under "security" must be configured\.~'
     -
@@ -339,7 +319,7 @@ ignoreErrors:
         message: '~Unrecognized option "require_previous_session" under "security\.firewalls\.ezpublish_front\.form_login"\. Available options are "always_use_default_target_path", "check_path", "csrf_parameter", "csrf_token_id", "default_target_path", "enable_csrf", "failure_forward", "failure_handler", "failure_path", "failure_path_parameter", "form_only", "login_path", "password_parameter", "post_only", "provider", "remember_me", "success_handler", "target_path_parameter", "use_forward", "use_referer", "username_parameter"\.~'
     -
         path: docs/release_notes/ibexa_dxp_v5.0.md
-        line: 190
+        line: 293
         hash: 7d4a5637a3e036ebcdc5a4be8282aebe2bfcbaee3222981b81f739ae773111d0
         message: '~The child config "path" under "ibexa\.repositories\.\<repository\>\.mcp\.\<server\>" must be configured\: MCP server path~'
     -
@@ -347,11 +327,6 @@ ignoreErrors:
         line: 16
         hash: 00526df40a7b678b4caa97a887e2c6a47689cf3e2e3d52ff42b7ef1b9a74aa0d
         message: '~The child config "match" under "ibexa\.siteaccess" must be configured\: Siteaccess match configuration\. First key is the matcher class, value is passed to the matcher\. Key can be a service identifier \(prepended by "@"\), or a FQ class name \(prepended by "\\"\)~'
-    -
-        path: docs/templating/templates/template_configuration.md
-        line: 99
-        hash: 2c225195371a55292ddf28e3ab7ef44855d194211bf48753fc65da1a93ef112c
-        message: '~Duplicate key "match" detected at line 3 \(near "match\: \[\]"\)\.~'
     -
         path: docs/update_and_migration/from_3.3/to_4.0.md
         line: 237
@@ -364,19 +339,9 @@ ignoreErrors:
         message: '~The child config "list" under "ibexa\.siteaccess" must be configured\: Available SiteAccess list~'
     -
         path: docs/update_and_migration/from_4.6/update_from_4.6.md
-        line: 524
-        hash: a773b166515790f4dbce61a47e2553e73de5c4040e3aa3c21d8b63b3e8bfb688
-        message: '~Unrecognized option "trace" under "ibexa_elasticsearch\.connections\.default"\. Available options are "authentication", "connection_pool", "connection_selector", "debug", "elastic_cloud_id", "hosts", "index_templates", "node_pool_resurrect", "node_pool_selector", "retries", "ssl"\.~'
-    -
-        path: docs/update_and_migration/from_4.6/update_from_4.6.md
         line: 84
         hash: be04e17ca47844960603374e75d17e91e15afb8d6a74be42a7fab5b156121ab6
         message: '~Unrecognized option "Ibexa\\Contracts\\Shipping\\Notification\\ShipmentStatusChange" under "ibexa\.system\.my_siteacces_name\.notifications\.subscriptions"\. Available option is "timeout"\.~'
-    -
-        path: docs/update_and_migration/from_5.0/update_from_5.0.md
-        line: 238
-        hash: 105a4065685d2da256b76b8b6f35f0893e0b04e278ed03445c3df07de6b6182f
-        message: '~Unrecognized option "trace" under "ibexa_elasticsearch\.connections\.default"\. Available options are "authentication", "connection_pool", "connection_selector", "debug", "elastic_cloud_id", "hosts", "index_templates", "node_pool_resurrect", "node_pool_selector", "retries", "ssl"\.~'
     -
         path: docs/update_and_migration/migrate_to_ibexa_dxp/migrating_from_ez_publish_platform.md
         line: 537
@@ -389,11 +354,6 @@ ignoreErrors:
         message: '~Unable to parse at line 1 \(near "    ezpublish\.persistence\.slug_converter\:"\)\.~'
     -
         path: docs/users/oauth_server.md
-        line: 78
+        line: 64
         hash: 44b149828628395857cf579b36ec8b838e136e016e372061af2499c567c408ae
         message: '~The child config "firewalls" under "security" must be configured\.~'
-    -
-        path: docs/users/user_authentication.md
-        line: 41
-        hash: e2b6b72606d335bd6ea3e22e20264ec836ef310e253d9fb371474f35dc8a3c75
-        message: '~Unrecognized option "encoders" under "security"\. Available options are "access_control", "access_decision_manager", "access_denied_url", "erase_credentials", "expose_security_errors", "firewalls", "hide_user_not_found", "password_hashers", "providers", "role_hierarchy", "session_fixation_strategy"\.~'

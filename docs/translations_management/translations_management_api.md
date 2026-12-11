@@ -1,6 +1,5 @@
 ---
 description: Use the PHP API, REST API, and console commands to translate content, work with bulk translation jobs, read translation analytics, and maintain translation data.
-edition: lts-update
 month_change: true
 ---
 
@@ -176,7 +175,7 @@ php bin/console ibexa:translations:auto-translate-content \
     You can use `ibexa:translations:translate-content` as an alias.
 
 The command uses the same provider configuration and field value transformers as the UI.
-Therefore, depending on the specific command options used, the result can be the same as if an editor [triggered the automated translation manually]([[= user_doc =]]/translations/translate_content/#add-translations).
+Therefore, depending on the specific command options used, the result can be the same as if an editor [triggered the automated translation manually]([[= user_doc =]]/translations/translate_content/#add-translation).
 
 Without the `--draft-only` option, the translation generated with a CLI command is instantly published, while a manual one requires that a human publishes it.
 
