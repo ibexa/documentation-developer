@@ -9,23 +9,103 @@ month_change: false
 
 Before you update to v6.0, you need to [update to the latest maintenance release of v5.0 (v[[= latest_tag_5_0 =]])](update_from_5.0.md).
 
+### Doctrine migrations
+
+Ensure your Database schema is maintained by [Doctrine migrations that was introduced in v5.0.11](update_from_5.0.md#database-update_5).
+
+```bash
+php bin/console ibexa:doctrine:migrations:up-to-date
+php bin/console ibexa:doctrine:migrations:migrate --no-interaction
+```
+
 ## Update from v5.0.latest to v6.0.0
 
-### Update custom code for Cohesivo v6.0
+### Rebranding and repackaging
+
+Cohesivo 6.0 isn't distributed in various editions like Ibexa DXP used to be.
+
+- Ibexa DXP 5.0 Experience evolved into Cohesivo 6.0.
+- Ibexa DXP 5.0 Headless is included in Cohesivo 6.0 too.
+- Ibexa DXP 5.0 Commerce is covered by Cohesivo 6.0 with the Commerce SDK package.
+
+![Mapping Ibexa DXP 5.0 editions to Cohesivo 6.0 and Commerce SDK](editions-mapping.png)
+
+### Match Cohesivo 6.0 requirements
+
+Your infrastructure must match the [Cohesivo 6.0 requirements](requirements.md).
+
+Most important is that PHP 8.5 is the minimum required version for Cohesivo 6.0.
+
+### Update composer.json
+
+- Increase the minimal PHP version constraint to `>=8.5`.
+- Increase Symfony packages and `extra.symfony.require` constraints to `8.1.*`.
+- Change the Ibexa DXP v5 edition package to a Cohesivo v6 package:
+    - Replace `ibexa/headless` or `ibexa/experience` with `ibexa/cohesivo`
+    - Replace `ibexa/commerce` with `ibexa/cohesivo-commerce-sdk`
+- Remove now included LTS Update package and change other Ibexa add-on packages to v6.
+
+| Before (5.0) | After (6.0) |
+| --- | --- |
+| `"php": ">=8.3"` | `"php": ">=8.5"` |
+| `"symfony\/([^"]+)": "7.4.*"` | `"symfony\/\1": "8.1.*"` |
+| `"require": "7.4.*"` | `"require": "8.1.*"` |
+| `"ibexa\/(headless|experience)": "[^"]+"` | `"ibexa\/cohesivo": "6.0.0"` |
+| `"ibexa\/commerce": "[^"]+"` | `"ibexa\/cohesivo-commerce-sdk": "6.0.0"` |
+
+Update packages:
+
+```bash
+composer update
+```
+
+To update your configs, make sure their versionned, start with resetting the recipes before merging back yur custom settings:
+
+```bash
+composer sync-recipes --reset --force --yes --no-interaction
+```
+
+### Check config/bundles.php
+
+The recipes can update the `config/bundles.php` file, but bundle declaration could be incomplete, needing sorting or cleaning.
+
+- Ensure `TwigBundle` is before `GregwarCaptchaBundle` in the list. If not, move that last one down.
+- Ensure `IbexaCoreBundle` is before `IbexaContentFormsBundle` in the list. If not, move that last one down.
+- Ensure `IbexaAppSwitcherBundle` is removed from the list.
+
+### Minimal custom code update
 
 See [Cohesivo v6.0 renames, deprecations and removals](cohesivo_v6.0_deprecations.md) for the full list of changes.
 
-#### Remove IbexaAppSwitcher bundle
+Main goal is to allow `php bin/console` to be usable.
+You can then continue to upgrade to have a working Cohesivo 6.0 core and back office before continuing the update of your custom code.
 
-The `IbexaAppSwitcherBundle` bundle, part of the `ibexa/app-switcher` package, is removed in 6.0.
+[Ibexa Rector](rector.md) can help with some of the code changes.
+Update or create a `rector.php` file in your project root with `IBEXA_60`, and PHP 8.5 rule sets.
 
-Remove the entry from `config/bundles.php`:
+### Doctrine migrations
 
-``` diff
--     Ibexa\Bundle\AppSwitcher\IbexaAppSwitcherBundle::class => ['all' => true],
+Update your database schema thanks to Ibexa Doctrine Migrations:
+
+```bash
+php bin/console ibexa:doctrine:migrations:migrate --no-interaction
 ```
 
 ### Empty the background task queue
 
 The message format used for [background task deduplication](cohesivo_v6.0_deprecations.md#ibexamessenger) changed between v5.0 and v6.0.
 Before you update, process or manually remove pending messages stored in the `ibexa_messenger_messages` table, so no message in the old format remains.
+
+### Provision
+
+The provision command detects the current version and installs missing base content.
+
+Especially if you went from Ibexa DXP 5.0 Headless edition to Cohesivo 6.0, you need to run the provisioning command to ensure all required default content is present.
+
+```bash
+php bin/console ibexa:install:provision
+```
+
+### Final custom code update
+
+Continue with upgrading you own code.

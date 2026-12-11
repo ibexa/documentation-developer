@@ -33,6 +33,8 @@ It's recommended to activate one rule set at a time and preview the output befor
 An example configuration looks as follows:
 
 ``` php
+<?php
+
 use Ibexa\Contracts\Rector\Sets\IbexaSetList;
 use Rector\Config\RectorConfig;
 
@@ -44,10 +46,10 @@ return RectorConfig::configure()
     )
     ->withSets(
         [
-            IbexaSetList::IBEXA_50->value,
+            IbexaSetList::IBEXA_60->value,
         ]
     )
-    ->withPhpSets(php83: true)
+    ->withPhpSets(php85: true)
     ->withComposerBased(symfony: true)
 ;
 ```
