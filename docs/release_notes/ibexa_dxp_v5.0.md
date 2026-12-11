@@ -50,6 +50,11 @@ And in the [Page Builder](https://doc.ibexa.co/en/5.0/content_management/pages/p
 Input and output formats have been optimized for several tools.
 If you have prompts, skill files, or other resources to help your agents produce inputs or interpret outputs, you must adapt them to those format changes.
 
+### New tool sets
+
+Several tools about product and catalogs are added.
+Look in [Built-in tools](mcp_config.md#built-in-tools) to the `Ibexa\ProductCatalog\Mcp\Tool` namespace's tools classes.
+
 [[= release_note_entry_end() =]]
 
 [[% set version = 'v5.0.11' %]]
