@@ -159,7 +159,7 @@ MCP Servers LTS Update comes with the following **experimental** built-in tools:
     - `list_users` - lists user accounts, paginated
     - `get_user` - gets one user account by `id` or `login`
 
-The following tools are included with their respective packages, [Page Builder](pages.md), [Product Catalog](product_catalog.md),  [Taxonomy](taxonomy.md), and [Workflow](workflow.md):
+The following tools are included with their respective packages, [Page Builder](pages.md), [Product Catalog](product_catalog.md), [Taxonomy](taxonomy.md), and [Workflow](workflow.md):
 
 - `Ibexa\PageBuilder\Tool\PageStructureTools`
     - `get_page_builder_structure` - lists the available layouts and block types
@@ -169,14 +169,14 @@ The following tools are included with their respective packages, [Page Builder](
     - `publish_catalog` - publishes a catalog
 - `Ibexa\ProductCatalog\Mcp\Tool\Product\ProductTools`
     - `list_products` - lists base products and products without variants (variants aren't listed), can be filtered by categories
-    - `get_product` - get a product by code
+    - `get_product` - gets a product by code
     - `update_product` - updates a product
 - `Ibexa\ProductCatalog\Mcp\Tool\Product\ProductAvailabilityTools`
     - `set_product_availability` - sets the availability and stock of products without variants and of variants
 - `Ibexa\ProductCatalog\Mcp\Tool\ProductCategory\ProductCategoryTools`
     - `list_product_categories` - lists the product categories
 - `Ibexa\ProductCatalog\Mcp\Tool\Product\ProductPriceTools`
-    - `set_product_price` - create or update a price for a product
+    - `set_product_price` - creates or updates a price for a product
 - `Ibexa\Taxonomy\Mcp\Tool\TaxonomyTools`
     - `list_taxonomies` - lists the taxonomies
     - `list_taxonomy_entries` - lists entries of a taxonomy, paginated and ordered by entry ID
