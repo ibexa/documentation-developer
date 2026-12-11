@@ -42,5 +42,5 @@ Notice:
 ### Prompt examples
 
 > How the French translation is covered?
-> 
+>
 > Pick me one random folder that need translation into French.

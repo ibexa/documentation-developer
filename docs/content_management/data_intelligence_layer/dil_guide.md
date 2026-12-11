@@ -32,7 +32,7 @@ Those metrics can be consulted through various APIs including MCP tools for AI a
 ### Return to old content
 
 While focusing on writing new content for current and future events, those metrics offers to step back and have a concise overview of the whole existing content.
-From those metrics, content needing update can be easily fetched. 
+From those metrics, content needing update can be easily fetched.
 
 ### Monitor translation coverage
 
