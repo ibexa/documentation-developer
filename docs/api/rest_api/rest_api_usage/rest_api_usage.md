@@ -13,7 +13,7 @@ The REST API uses HTTP methods (such as `GET` and `PUBLISH`), and HTTP headers t
 
 ## OpenAPI support
 
-The REST API meets the [OpenAPI](https://www.openapis.org/) standard.
+The REST API meets the [OpenAPI](https://openapis.org/) standard.
 
 You can download the OpenAPI specification in:
 
