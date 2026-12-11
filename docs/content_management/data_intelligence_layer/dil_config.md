@@ -18,18 +18,55 @@ php bin/console ibexa:dil:translation:backfill-baseline
 
 ## Background tasks
 
-Metric data are computed as a [background task using Ibexa Messenger](background_tasks.md), so, make sure it's running.
+Metrics are computed when content changes.
+Heavier recomputations, such as after adding a language or copying a subtree, run as [background tasks using Ibexa Messenger](background_tasks.md), so, make sure it's running.
 
-You can set the interval between computations of metrics with the following parameters:
+## Content freshness
 
-- `ibexa.data_intelligence_layer.freshness.default_interval_days`: Number of days between computation of the metrics - default is 90 days
-- `ibexa.data_intelligence_layer.freshness.content_type_intervals`: Custom number of days per content type - default is empty
+the freshness score is `1 - (days since last update / interval)`, with a minimum of 0, and, so, goes from 1 (just updated) to 0 (stale)
+The score is calculated when it's read, so no recomputation is needed for it to decrease over time.
+
+You can set the expected update interval with the following settings:
+
+- `ibexa_data_intelligence_layer.freshness.default_interval_days`: Number of days after which content is considered stale - default is 90 days
+- `ibexa_data_intelligence_layer.freshness.content_type_intervals`: Custom number of days per content type identifier - default is empty
 
 ```yaml
-parameters:
-    ibexa.data_intelligence_layer.freshness.default_interval_days: 30 # Increase frequency to every 30 days for all content types
-    ibexa.data_intelligence_layer.freshness.content_type_intervals: # Map content type identifier to custom interval in days
-        article: 15 # Compute metrics for articles every 15 days
+ibexa_data_intelligence_layer:
+    freshness:
+        default_interval_days: 30 # Content is stale after 30 days without update
+        content_type_intervals: # Map content type identifier to custom interval in days
+            article: 15 # Articles are stale after 15 days without update
+```
+
+With this configuration, for example, those content items have the following freshness scores, sorted from fresher to staler:
+
+| Content type   | Days since last update | Interval | Freshness score                    |
+|----------------|------------------------|----------|------------------------------------|
+| `landing_page` | 15                     | 30       | 1 - 15 / 30 = 0.5                  |
+| `landing_page` | 30                     | 30       | 1 - 30 / 30 = 0                    |
+| `article`      | 15                     | 15       | 1 - 15 / 15 = 0                    |
+| `article`      | 30                     | 15       | 1 - 30 / 15 = -1, so 0 (minimum)   |
+
+## Field completeness
+
+- `ibexa_data_intelligence_layer.field_completeness.excluded_field_types`: Field types ignored by field completeness, their fields count neither as filled nor as missing - default is `ibexa_boolean`
+- `ibexa_data_intelligence_layer.field_completeness.draftable_field_types`: Field types whose missing fields are flagged as draftable (`can_draft`) in metrics and reports - default is `ibexa_string`, `ibexa_text`, and `ibexa_richtext`
+
+A draftable field is a field, when empty, an AI agent can draft a suggestion to fill it.
+
+Setting a list replaces the default one, so repeat the default field types you want to keep:
+
+```yaml
+ibexa_data_intelligence_layer:
+    field_completeness:
+        excluded_field_types: # Field types not counted in field completeness
+            - ibexa_boolean # Default
+            - app_my_custom_fieldtype # Also ignore a custom field type
+        draftable_field_types: # Missing fields of these types are flagged as draftable
+            - ibexa_string # Default
+            - ibexa_text # Default
+            - ibexa_richtext # Default
 ```
 
 ## MCP server configuration
