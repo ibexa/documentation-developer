@@ -1,6 +1,5 @@
 ---
 description: Learn how to build a Page with a custom layout.
-edition: experience
 ---
 
 # Step 2 — Prepare the Page
@@ -24,10 +23,10 @@ However, you can still use the menu and look around the existing content in the 
     `yarn encore <dev|prod>`
 
 Log in to the back office. Go to **Content Structure**.
-The **Ibexa Digital Experience Platform** content item is the first page that is shown to the visitor.
+The **Cohesivo** content item is the first page that is shown to the visitor.
 Here you can check what content type it belongs to: it's a *Landing page*.
 
-![Ibexa Digital Experience Platform is a landing page](enterprise_tut_home_is_an_lp.png)
+![Cohesivo is a landing page](enterprise_tut_home_is_an_lp.png)
 
 The page is displayed without any template.
 Click **Edit** to enter a mode that enables you to work with pages.
@@ -40,7 +39,7 @@ Change the Title of the page to "Home".
 Then, publish the page to update its name.
 
 The design for the website you're making needs a layout with two zones: a main column and a narrower sidebar.
-[[= product_name_exp =]] provides only a one-zone default layout, so you need to create a new one.
+[[= product_name =]] provides only a one-zone default layout, so you need to create a new one.
 
 Preparing a new layout requires three things:
 
