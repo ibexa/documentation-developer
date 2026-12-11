@@ -14,6 +14,37 @@ month_change: true
 [[% set date = '2026-12-TODO' %]]
 
 [[= release_note_entry_begin(
+    'Commerce SDK ' + version,
+    date,
+    ['Commerce SDK', 'New feature', 'First release']
+) =]]
+
+<!-- markdownlint-disable-next-line heading-increment -->
+### [[= product_name_commerce_sdk =]]
+
+The e-commerce capabilities are now the [[[= product_name_commerce_sdk =]]](https://doc.ibexa.co/en/6.0/ibexa_products/commerce_sdk/), a package that you install on top of [[= product_name =]].
+[[= product_name =]] covers content management, customer experience, and the product catalog, while the [[= product_name_commerce_sdk =]] adds everything that you need to sell online:
+
+- [Cart](https://doc.ibexa.co/en/6.0/commerce/cart/cart/), including Quick order
+- [Checkout](https://doc.ibexa.co/en/6.0/commerce/checkout/checkout/), including Reorder
+- [Payment](https://doc.ibexa.co/en/6.0/commerce/payment/payment/), with the Payum integration
+- [Shipping](https://doc.ibexa.co/en/6.0/commerce/shipping_management/shipping_management/)
+- [Order management](https://doc.ibexa.co/en/6.0/commerce/order_management/order_management/)
+- [Discounts](https://doc.ibexa.co/en/6.0/discounts/discounts/), including discount codes
+- [Storefront](https://doc.ibexa.co/en/6.0/commerce/storefront/storefront/)
+- [Shopping list](https://doc.ibexa.co/en/6.0/commerce/shopping_list/shopping_list/)
+
+To send [transactional emails](https://doc.ibexa.co/en/6.0/commerce/transactional_emails/transactional_emails/), extend the [[= product_name_commerce_sdk =]] with the Actito connector.
+
+If your Ibexa DXP 5.0 project used the Commerce edition, and you're migrating to [[= product_name =]] with [[= product_name_commerce_sdk =]] to keep its e-commerce features, make sure you follow the [update guide](https://doc.ibexa.co/en/6.0/update_and_migration/from_5.0/update_to_6.0/).
+
+Otherwise, you can start with [[= product_name =]] and [add the Commerce SDK](https://doc.ibexa.co/en/6.0/commerce/install_commerce_sdk/) whenever your project needs it.
+
+For more information, see [Cohesivo products](https://doc.ibexa.co/en/6.0/ibexa_products/cohesivo_products/).
+
+[[= release_note_entry_end() =]]
+
+[[= release_note_entry_begin(
     product_name + ' ' + version,
     date,
     ['Cohesivo', 'New feature', 'First release']
@@ -105,10 +136,6 @@ Page Builder interface has been reworked, for example, to take advantage of bran
 Agentic oriented, Cohesivo introduces several built-in MCP tools.
 Extend with your own MCP resources.
 Set up your own MCP servers with built-in or custom resources.
-
-#### AI Assistant
-
-Integrated to the back office, the AI Assistant helps editors and content managers in their tasks, like to create, optimize, or translate content.
 
 #### Unlimited languages
 
