@@ -114,6 +114,9 @@ To use Composer to instantly create a project in the current folder with all the
 composer create-project ibexa/cohesivo-skeleton .
 ```
 
+You can install [Commerce SDK](commerce_sdk.md) right now by running `composer require ibexa/cohesivo-commerce-sdk`.
+Or you can do it after finishing this installation then follow [Install Commerce SDK instructions](install_commerce_sdk.md).
+
 !!! tip "Authentication token"
 
     <a id="authentication-token"></a>If you added credentials to the `COMPOSER_AUTH` variable, at this point add this variable to `auth.json` (for example, by running `echo $COMPOSER_AUTH > auth.json`).
@@ -230,24 +233,6 @@ You may choose to replace the [default search engine](legacy_search_overview.md)
 
 ### Create a database
 
-!!! note "Installing with Doctrine migrations"
-
-    By default, `ibexa:install` creates the database schema directly, without tracking individual changes.
-    To have [[= product_name_base =]] [Doctrine migrations](update_from_5.0.md#database-update_5) manage your schema from the moment of product installation, so that you can install future upgrades with a single command, enable it before you run `ibexa:install`.
-    Create `config/packages/ibexa_installer.yaml`:
-
-    ```yaml
-    ibexa:
-        installer:
-            doctrine_migrations: true
-    ```
-
-    Both methods, direct and Doctrine-based, produce the same database.
-    However, with [[= product_name_base =]] Doctrine migrations enabled, each migration is recorded as already applied.
-    This way, every applied migration is tracked, so future updates bring your database to the expected schema with a single command, and you don't have to work out which upgrade scripts to run.
-
-Install [[= product_name =]] and create a database with:
-
 ``` bash
 php bin/console ibexa:install
 php bin/console ibexa:graphql:generate-schema
@@ -282,7 +267,7 @@ composer run post-install-cmd
 
 ## Use PHP's built-in server
 
-For development you can use the built-in PHP server.
+For development, you can use the built-in PHP server.
 
 ```bash
 php -S 127.0.0.1:8000 -t public

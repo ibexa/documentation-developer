@@ -189,13 +189,18 @@ If you want to reuse an existing `auth.json` file, see [Using `auth.json`](#usin
 ### 5. Create project
 
 Once DDEV is running, use Composer to create a new [[= product_name =]] project.
-Remember to replace `<version>` with your desired version.
+Remember to replace `<version>` with your desired version (for example `6.0` or `6.0.x-dev`).
 
 ```bash
 ddev composer create-project ibexa/cohesivo-skeleton:<version>
 ```
 
-!!! tip
+#### Commerce SDK
+
+If you want commerce functionality, it's easier to add the Commerce SDK package now, before the installation.
+
+```bash
+ddev composer require ibexa/cohesivo-commerce-sdk:~6.0.x-dev -W
 
     Consider adding the Symfony Debug bundle which fixes memory outage when dumping objects with circular references.
     `ddev composer require --dev symfony/debug-bundle`
@@ -224,6 +229,7 @@ Once the above steps are completed, open the [[= product_name =]]'s webpage by r
 !!! tip
 
     You can also see the project URL in the `ddev start` output.
+    You can directly open the back office with `ddev launch /admin`.
 
 ### 8. Start using [[= product_name =]]
 
