@@ -1,0 +1,244 @@
+---
+description: Cohesivo v6.0 incorporates features brought by LTS Updates from previous versions, brings upgrades to the tech stack and improvements to developer experience.
+title: Cohesivo v6.0 LTS
+month_change: true 
+---
+
+<!-- vale Ibexa.VariablesVersion = NO -->
+
+[[= release_notes_filters('Cohesivo v6.0 LTS', ['Cohesivo', 'Commerce SDK', 'LTS Update', 'New feature', 'First release']) =]]
+
+<div class="release-notes" markdown="1">
+
+[[% set version = 'v6.0.0' %]]
+[[% set date = '2026-12-TODO' %]]
+
+[[= release_note_entry_begin(
+    'Commerce SDK ' + version,
+    date,
+    ['Commerce SDK', 'New feature', 'First release']
+) =]]
+
+<!-- markdownlint-disable-next-line heading-increment -->
+### [[= product_name_commerce_sdk =]]
+
+The e-commerce capabilities are now the [[[= product_name_commerce_sdk =]]](https://doc.ibexa.co/en/6.0/ibexa_products/commerce_sdk/), a package that you install on top of [[= product_name =]].
+[[= product_name =]] covers content management, customer experience, and the product catalog, while the [[= product_name_commerce_sdk =]] adds everything that you need to sell online:
+
+- [Cart](https://doc.ibexa.co/en/6.0/commerce/cart/cart/), including Quick order
+- [Checkout](https://doc.ibexa.co/en/6.0/commerce/checkout/checkout/), including Reorder
+- [Payment](https://doc.ibexa.co/en/6.0/commerce/payment/payment/), with the Payum integration
+- [Shipping](https://doc.ibexa.co/en/6.0/commerce/shipping_management/shipping_management/)
+- [Order management](https://doc.ibexa.co/en/6.0/commerce/order_management/order_management/)
+- [Discounts](https://doc.ibexa.co/en/6.0/discounts/discounts/), including discount codes
+- [Storefront](https://doc.ibexa.co/en/6.0/commerce/storefront/storefront/)
+- [Shopping list](https://doc.ibexa.co/en/6.0/commerce/shopping_list/shopping_list/)
+
+To send [transactional emails](https://doc.ibexa.co/en/6.0/commerce/transactional_emails/transactional_emails/), extend the [[= product_name_commerce_sdk =]] with the Actito connector.
+
+If your Ibexa DXP 5.0 project used the Commerce edition, and you're migrating to [[= product_name =]] with [[= product_name_commerce_sdk =]] to keep its e-commerce features, make sure you follow the [update guide](https://doc.ibexa.co/en/6.0/update_and_migration/from_5.0/update_to_6.0/).
+
+Otherwise, you can start with [[= product_name =]] and [add the Commerce SDK](https://doc.ibexa.co/en/6.0/commerce/install_commerce_sdk/) whenever your project needs it.
+
+For more information, see [Cohesivo products](https://doc.ibexa.co/en/6.0/ibexa_products/cohesivo_products/).
+
+[[= release_note_entry_end() =]]
+
+[[= release_note_entry_begin(
+    product_name + ' ' + version,
+    date,
+    ['Cohesivo', 'New feature', 'First release']
+) =]]
+
+<!-- markdownlint-disable-next-line heading-increment -->
+### Notable changes
+¶
+This repackaged version incorporates into the product numerous features brought by LTS Updates from previous versions, brings upgrades to the tech stack and improvements to developer experience.
+
+#### New packaging
+
+[[= product_name =]] replaces the Ibexa DXP editions with a single product.
+It includes all the features of the former Headless and Experience editions, and capabilities that used to be installed separately as LTS Updates, for example, Translations management, the Help center, and MCP servers.
+There's no separate open-source edition anymore.
+
+Commerce capabilities, such as cart, checkout, order management, payments, shipping, discounts, storefront, and shopping list, are available in the [Commerce SDK](https://doc.ibexa.co/en/6.0/ibexa_products/commerce_sdk/), which you [install on top of Cohesivo](https://doc.ibexa.co/en/6.0/commerce/install_commerce_sdk/).
+The product catalog, corporate accounts, and Customer Portal remain part of Cohesivo.
+
+You can extend Cohesivo further with add-ons, for example, connectors to Raptor, Actito, Qualifio, or Quable.
+
+For more information, see [Cohesivo products](https://doc.ibexa.co/en/6.0/ibexa_products/cohesivo_products/).
+
+#### Harmonization
+
+The Back Office is enhanced, made easier to use, new layout and color scheme.
+You won't be lost.
+
+It's also goes with a global harmonization with other Ibexa products.
+
+#### Translations hub
+
+Translations hub is a new area of the back office, where editors and localization managers work with translations across the whole repository instead of one content item at a time.
+It extends [[= product_name =]]'s existing translation capabilities with translation analytics and bulk translations.
+
+##### Translation analytics
+
+The **Analytics** screen helps understand your current situation with regard to content translation by showing translation coverage per language, outdated translations, translations that wait for review, the status of bulk translation jobs, and statistics for each translation provider and model.
+
+For more information, see [Translation analytics](https://doc.ibexa.co/en/5.0/multisite/translations_management/translations_management_guide/#translation-data-and-analytics).
+
+##### Bulk translations
+
+The **Translations** screen of Translations hub lists content items that don't have a published version in a language, translations whose source content was published again after the translation, machine translations that wait for review, and approved translations that aren't published yet.
+
+Here, you can:
+
+- translate up to 500 content items into a target language in one job
+- approve or reject many machine translations at once
+- follow the status of each job
+
+For more information, see [Bulk translations](https://doc.ibexa.co/en/5.0/multisite/translations_management/translations_management_guide/#bulk-translation-jobs)
+
+#### Data Intelligence Layer
+
+The Data Intelligence Layer (DIL) systematically collects, aggregates, and exposes editorial and content-centric metrics.
+Editors and AI agents can use those metrics to identify possible content improvements.
+
+#### Brand context
+
+With brand context, you can describe a brand once and reuse that business perspective in all the websites that represent the brand.
+A brand context holds the brand's name, logo, and colors, information about its market and communication channels, and guidelines for AI-generated content.
+
+You can assign websites to a brand context, so when editors select one of these websites in the **Context** drop-down list in the top bar, AI actions follow the brand's guidelines, for example, its writing style, persona, and topics to avoid.
+
+When you define a brand context, you can:
+
+- fill in the basic information and attribute values of each brand, and translate them into the languages of the brand's websites
+- assign websites to brand contexts, and see which brand each website belongs to in the **Context** drop-down list, the content tree, and the **Sites** list
+- track how complete each brand context is, and how many of its AI guidelines are populated
+
+For more information, see [Brand context](https://doc.ibexa.co/en/6.0/multisite/brand_context/brand_context_guide/).
+
+#### CDP Integration Revisit
+
+Raptor CDP integration within Cohesivo have been revisited.
+
+#### Headless Page Builder
+
+The Page Builder can edit in WYSIWYG pages that are not hosted by Cohesivo.
+A JavaScript message protocol allows any frontend page renderer to interact with the Page Builder.
+
+#### Page Builder UX
+
+Page Builder interface has been reworked, for example, to take advantage of brand context, or to ease the navigation into blocks library.
+
+#### MCP tools
+
+Agentic oriented, Cohesivo introduces several built-in MCP tools.
+Extend with your own MCP resources.
+Set up your own MCP servers with built-in or custom resources.
+
+#### Unlimited languages
+
+The languages limit as been increased from 62 to infinity.
+You can now really go world-wide, adapt your content to any locale, or even cover fictional languages.
+
+#### Webhooks
+
+This new included Web API allows Cohesivo to push repository events to external applications.
+
+### Developer experience
+
+#### New packages
+
+The following packages have been introduced in [[= product_name =]] v6.0.0:
+
+- `ibexa/admin-ui-extras`
+- `ibexa/cohesivo` - replaces the edition metapackages
+- `ibexa/cohesivo-skeleton` - the project skeleton
+- `ibexa/api-platform`
+- `ibexa/data-intelligence-layer`
+- `ibexa/featured`
+- `ibexa/translations`
+- `ibexa/integrated-help`
+- `ibexa/mcp`
+- `ibexa/translations-management`
+- `ibexa/webhooks`
+
+#### REST APIs
+
+Ibexa DXP v6.0.0 adds REST API coverage for the following features:
+
+- [Translations management](https://doc.ibexa.co/en/6.0/translations_management/translations_management_api/#rest-api)
+
+#### PHP API
+
+The PHP API has been expanded with the following classes and interfaces:
+
+??? note "Translations management"
+
+    - [`Ibexa\Contracts\TranslationsManagement\BulkTranslations\ContentDiscoveryServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryServiceInterface.html)
+    - [`Ibexa\Contracts\TranslationsManagement\BulkTranslations\JobServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html)
+    - [`Ibexa\Contracts\TranslationsManagement\ReviewQueue\ReviewItemServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html)
+    - [`Ibexa\Contracts\TranslationsManagement\Analytics\TranslationCoverageProviderInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-Analytics-TranslationCoverageProviderInterface.html)
+    - [`Ibexa\Contracts\TranslationsManagement\Analytics\TranslationBacklogProviderInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-Analytics-TranslationBacklogProviderInterface.html)
+    - [`Ibexa\Contracts\TranslationsManagement\Analytics\TranslationStaleOwnersProviderInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-Analytics-TranslationStaleOwnersProviderInterface.html)
+
+??? note "Brand context"
+
+    - [`Ibexa\Contracts\SiteContext\BrandContextServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-BrandContextServiceInterface.html)
+    - [`Ibexa\Contracts\SiteContext\BrandContextAssignmentServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-BrandContextAssignmentServiceInterface.html)
+    - [`Ibexa\Contracts\SiteContext\AttributeGroupServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-AttributeGroupServiceInterface.html)
+    - [`Ibexa\Contracts\SiteContext\AttributeDefinitionServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-AttributeDefinitionServiceInterface.html)
+    - [`Ibexa\Contracts\SiteContext\BrandContextAiContextResolverInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-BrandContextAiContextResolverInterface.html)
+
+#### Search Criteria
+
+The following search criteria have been added in the v5.0 release:
+
+
+
+#### Sort Clauses
+
+The following sort clauses have been added in the v6.0 release:
+
+
+
+#### Events
+
+The following events have been added in the v5.0 release:
+
+??? note "Translation management"
+
+    - [`TranslationAttemptSucceededEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptSucceededEvent.html)
+    - [`TranslationAttemptFailedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptFailedEvent.html)
+    - [`TranslationDraftCreationFailedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationDraftCreationFailedEvent.html)
+    - [`AutoTranslationReviewStatusUpdatedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-AutoTranslationReviewStatusUpdatedEvent.html)
+    - [`BulkTranslationJobStartedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobStartedEvent.html)
+    - [`BulkTranslationJobFinishedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobFinishedEvent.html)
+    - [`BulkTranslationJobRemovedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobRemovedEvent.html)
+
+??? note "Brand context"
+
+    - [`BrandContextAttributeRenderEvent`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-Event-BrandContextAttributeRenderEvent.html)
+
+#### Twig functions
+
+The following Twig functions have been added in the v5.0 release:
+
+
+
+#### Other upgrades
+
+This release brings other minor upgrades intended to improve the developer's experience:
+
+
+
+### Deprecations
+
+Refer to [Cohesivo v6.0 renames, deprecations and removals](https://doc.ibexa.co/en/5.0/release_notes/cohesivo_v6.0_deprecations/) for a full list of changes and how they influence your project.
+
+### Full changelog
+
+[[% include 'snippets/release_60.md' %]]
+
+[[= release_note_entry_end() =]]
