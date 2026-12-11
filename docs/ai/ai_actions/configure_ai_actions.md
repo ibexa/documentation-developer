@@ -5,7 +5,7 @@ month_change: false
 
 # Configure AI Actions
 
-AI Actions are available in [[= product_name =]] regardless of its edition.
+AI Actions are part of [[= product_name =]].
 To use this feature you must first configure the built-in service connectors or build your own ones.
 
 Once the framework is configured, before you can start using AI Actions, you can configure access to [[= product_name_base =]]-made service connectors by following the instructions below, or [create your own](extend_ai_actions.md#create-custom-action-handler).
@@ -70,7 +70,7 @@ ANTHROPIC_API_KEY=<your_api_key>
 ###< ibexa/connector-anthropic ###
 ```
 
-By default, when reaching out for responses, the Anthropic connector uses the [Claude Sonnet 4](https://platform.claude.com/docs/en/about-claude/models/overview) model.
+By default, when reaching out for responses, the Anthropic connector uses the [Claude Sonnet 4](https://platform.claude.com/docs/en/models/overview) model.
 Users can override this setting at runtime when they [edit or create an AI action]([[= user_doc =]]/ai_actions/work_with_ai_actions/#edit-existing-ai-actions).
 You can also change the default values globally.
 To do it, in `config/packages` folder, create a YAML file similar to this example:
@@ -93,7 +93,7 @@ You can now use the Anthropic connector in your project.
 !!! note "Current model availability"
 
     Anthropic regularly releases new models and deprecates older ones.
-    Before you configure the connector, check the [Anthropic models overview](https://platform.claude.com/docs/en/about-claude/models/overview) for the current list of supported model identifiers.
+    Before you configure the connector, check the [Anthropic models overview](https://platform.claude.com/docs/en/models/overview) for the current list of supported model identifiers.
 
 ## Install Google Gemini connector [[% include 'snippets/lts-update_badge.md' %]]
 
@@ -106,9 +106,11 @@ composer require ibexa/connector-gemini
 Then, if not using Symfony Flex, enable the bundle in `config/bundles.php`:
 
 ``` php
+use Ibexa\Bundle\ConnectorGemini\IbexaConnectorGeminiBundle;
+
 return [
     // ...
-    Ibexa\Bundle\ConnectorGemini\IbexaConnectorGeminiBundle::class => ['all' => true],
+    IbexaConnectorGeminiBundle::class => ['all' => true],
 ];
 ```
 
@@ -174,7 +176,7 @@ GEMINI_API_KEY=<your_api_key>
 
 ### Configure default models
 
-By default, when reaching out for responses, the Gemini connector uses the Gemini Pro [model](https://ai.google.dev/gemini-api/docs/models) for text refinement and Gemini Flash model for alternative text generation.
+By default, when reaching out for responses, the Gemini connector uses the Gemini Pro [model]( https://aistudio.google.com/docs/models) for text refinement and Gemini Flash model for alternative text generation.
 Users can override this setting at runtime when they [edit or create an AI action]([[= user_doc =]]/ai_actions/work_with_ai_actions/#edit-existing-ai-actions).
 You can also change the default values globally.
 To do it, in `config/packages` folder, create a YAML file similar to this example:

@@ -29,7 +29,7 @@ Discounts are applied in two places, listed in the [`DiscountType`](/api/php_api
 Regardless of activation place, discounts always apply to products and reduce their base price.
 
 To define when a discount activates and how the price is reduced, use rules and conditions.
-They use the [Symfony Expression language]([[= symfony_doc=]]/components/expression_language.html) to express their logic.
+They use the [Symfony Expression language]([[= symfony_doc=]]/expression_language.html) to express their logic.
 
 ### Rules
 
@@ -155,7 +155,7 @@ The example below contains a Command creating a cart discount. The discount:
     - 2 products
     - a `summer10` [discount code](#discount-codes) which can be used only 10 times, but a single customer can use the code multiple times
 
-``` php hl_lines="46-53 55-81 83"
+``` php hl_lines="47-54 56-82 84"
 [[= include_code('code_samples/discounts/src/Command/ManageDiscountsCommand.php') =]]
 ```
 
@@ -180,6 +180,6 @@ The example below shows how you can use:
 - [`PriceEnvelopeInterface`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-ProductCatalog-Values-Price-PriceEnvelopeInterface.html) to retrieve applied discounts
 - [`OrderServiceInterface`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-OrderManagement-OrderServiceInterface.html) to display discount details for [orders](order_management.md)
 
-``` php hl_lines="51-52 58-59 61-74 78-104"
+``` php hl_lines="52-53 59-60 62-75 79-105"
 [[= include_code('code_samples/discounts/src/Command/OrderPriceCommand.php') =]]
 ```

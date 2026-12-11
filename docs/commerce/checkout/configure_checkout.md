@@ -9,11 +9,11 @@ When you work with your Commerce implementation, you can review and modify the c
 
 !!! note "Permissions"
 
-    When you modify the workflow configuration, make sure you properly set user [permissions](permission_use_cases.md#commerce) to the checkout component.
+    When you modify the workflow configuration, make sure you properly set user [permissions](permission_use_cases.md#commerce) to the Checkout component.
 
 ## Configure checkout workflow
 
-Checkout workflow relies on [Symfony Workflow]([[= symfony_doc =]]/components/workflow.html).
+Checkout workflow relies on [Symfony Workflow]([[= symfony_doc =]]/workflow.html).
 Each transition represents a separate checkout step.
 
 By default, the checkout process is configured to render each step based on a separate set of libraries and templates.

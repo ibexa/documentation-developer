@@ -1,5 +1,5 @@
 ---
-description: Install Ibexa DXP with Docker and DDEV to use it for development.
+description: Install Cohesivo with Docker and DDEV to use it for development.
 month_change: false
 ---
 
@@ -12,7 +12,7 @@ DDEV is an open-source tool that simplifies the process of setting up local PHP 
 
 Before you start the installation, ensure that you have the following software installed:
 
-- [Docker](https://docs.docker.com/get-started/get-docker/)
+- [Docker](https://docs.docker.com/get-docker/)
 - [DDEV](https://docs.ddev.com/en/stable/users/install/ddev-installation/)
 
 ## Installation
@@ -32,10 +32,10 @@ mkdir my-ddev-project && cd my-ddev-project
 Next, configure your DDEV environment with the following command:
 
 ```bash
-ddev config --project-type=php --php-version 8.4 --nodejs-version 22 --docroot=public
+ddev config --project-type=php --php-version 8.5 --nodejs-version 24 --docroot=public
 ```
 
-This command sets the project type to PHP, the PHP version to 8.4, the document root to `public` directory, and creates the document root if it doesn't exist.
+This command sets the project type to PHP, the PHP version to 8.5, the document root to `public` directory, and creates the document root if it doesn't exist.
 
 #### Use another database type (optional)
 
@@ -63,7 +63,7 @@ Depending on your database of choice (MySQL or PostgreSQL), use the appropriate 
 
 !!! note
 
-    Those commands set a `DATABASE_URL` environment variable inside the container which overrides [the variable from `.env`](install_ibexa_dxp.md#change-installation-parameters).
+    Those commands set a `DATABASE_URL` environment variable inside the container which overrides [the variable from `.env`](install_cohesivo.md#change-installation-parameters).
 
     To use `.env.local` file instead of server-level environment variables, see [Using dotenv](#using-dotenv).
 
@@ -99,7 +99,7 @@ ddev config --web-environment-add MAILER_DSN=smtp://localhost:1025
 
 #### Configure scheduled tasks (optional)
 
-You can [schedule tasks](install_ibexa_dxp.md#schedule-tasks) using [DDEV Cron add-on](https://addons.ddev.com/addons/ddev/ddev-cron).
+You can [schedule tasks](install_cohesivo.md#schedule-tasks) using [DDEV Cron add-on](https://addons.ddev.com/addons/ddev/ddev-cron).
 
 ```bash
 ddev add-on get ddev/ddev-cron
@@ -108,7 +108,7 @@ echo "* * * * * cd $basedir && php bin/console ibexa:cron:run --quiet --env=prod
 ddev restart
 ```
 
-For more schedulable tasks and ways to schedule them, see [Additional scheduled tasks and advanced usage](install_ibexa_dxp.md#additional-scheduled-tasks-and-advanced-usage).
+For more schedulable tasks and ways to schedule them, see [Additional scheduled tasks and advanced usage](install_cohesivo.md#additional-scheduled-tasks-and-advanced-usage).
 
 You can run the following command to check Cron:
 
@@ -169,7 +169,7 @@ ddev start
 
 ### 4. Composer authentication
 
-Next, you need to [set up authentication tokens](install_ibexa_dxp.md#set-up-authentication-tokens) by modifying the Composer configuration.
+Next, you need to [set up authentication tokens](install_cohesivo.md#set-up-authentication-tokens) by modifying the Composer configuration.
 You must run the following command **after** executing `ddev start`, because the command runs inside the container.
 Replace `<installation-key>` and `<token-password>` with your actual installation key and token password.
 
@@ -189,10 +189,10 @@ If you want to reuse an existing `auth.json` file, see [Using `auth.json`](#usin
 ### 5. Create project
 
 Once DDEV is running, use Composer to create a new [[= product_name =]] project.
-Remember to replace `<edition>` and `<version>` with your desired edition and version.
+Remember to replace `<version>` with your desired version.
 
 ```bash
-ddev composer create-project ibexa/<edition>-skeleton:<version>
+ddev composer create-project ibexa/cohesivo-skeleton:<version>
 ```
 
 !!! tip
@@ -271,7 +271,7 @@ The following example shows the use of `.env.local` with database configuration:
 - Modify step [5. Create [[= product_name =]] project](#5-create-project) to insert the database setting:
 
   ```bash
-  ddev composer create-project ibexa/commerce-skeleton --no-install;
+  ddev composer create-project ibexa/cohesivo-skeleton --no-install;
   echo "DATABASE_URL=mysql://db:db@db:3306/db" >> .env.local;
   ddev composer install;
   ```
@@ -425,15 +425,15 @@ To run an existing project, you need to:
     - getting a clean database with `ddev php bin/console ibexa:install` and adding some data with [Ibexa data migration](importing_data.md), or
     - injecting a dump with [`ddev import-db`](https://docs.ddev.com/en/stable/users/usage/commands/#import-db) and copying related binary files into `public/var`.
 
-The following examples run an already [version-controlled project](install_ibexa_dxp.md#add-project-to-version-control) and have the right content structure (but no content):
+The following examples run an already [version-controlled project](install_cohesivo.md#add-project-to-version-control) and have the right content structure (but no content):
 
 ```bash
 # Clone the version-controlled project and enter its local directory
 git clone <repository> my-ddev-project && cd my-ddev-project
 # Exclude the whole `.ddev/` directory from version control (some DDEV config could have been committed and shared, see notice below)
-.ddev/ >> .gitignore
+echo .ddev/ >> .gitignore
 # Configure the DDEV project then start it
-ddev config --project-type=php --php-version 8.3 \
+ddev config --project-type=php --php-version 8.5 \
   --docroot=public \
   --web-environment-add DATABASE_URL=mysql://db:db@db:3306/db \
   --http-port=8080 --https-port=8443
@@ -451,11 +451,18 @@ ddev launch
 ```
 
 Notice that the example adds the whole `.ddev/` directory to `.gitignore`, but you can also version parts of it.
-Some DDEV configs can be shared among developers. For example, a common `.ddev/config.yaml` can be committed for everyone and [locally extended or overridden](https://docs.ddev.com/en/stable/users/extend/customization-extendibility/#extending-configyaml-with-custom-configyaml-files).
+Some DDEV configs can be shared among developers.
+For example, a common `.ddev/config.yaml` can be committed for everyone and [locally extended or overridden](https://docs.ddev.com/en/stable/users/extend/customization-extendibility/#extending-configyaml-with-custom-configyaml-files).
+But be carful with sensitive information like credentials, authentication tokens, or API keys, that could be stored in `.ddev` directory.
+For example, be sure to not commit an `.auth.json`:
 
-Compared to running a clean install like described in [Installation steps](#installation), you can proceed as follows:
+```bash
+echo auth.json >> .gitignore
+```
 
-- In [1. Create a DDEV project directory](#1-create-a-ddev-project-directory), you can use an existing directory that contains an [[= product_name =]] project instead of creating an empty directory.
+Compared to running a clean installation like described in [Installation steps](#installation), you can proceed as follows:
+
+- In [1. Create a DDEV project directory](#1-create-a-ddev-project-directory), you can use an existing directory that contains a [[= product_name =]] project instead of creating an empty directory.
 - In [5. Create [[= product_name =]] project](#5-create-project), use only `ddev composer install` instead of `ddev composer create-project`.
 - Populate the database with [Ibexa data migration](importing_data.md) or [`ddev import-db`](https://docs.ddev.com/en/stable/users/usage/commands/#import-db).
 
@@ -472,7 +479,7 @@ If the local project needs to answer to real production domains (for example, to
 You can use DDEV to locally simulate a production cluster.
 
 - See [Clustering with DDEV](clustering_with_ddev.md) to add Elasticsearch, Solr, or Redis to your DDEV installation.
-- See [DDEV and Ibexa Cloud](ddev_and_ibexa_cloud.md) to locally run an [[= product_name =]] project by using DDEV.
+- See [DDEV and Ibexa Cloud](ddev_and_ibexa_cloud.md) to locally run a [[= product_name =]] project by using DDEV.
 
 ## Stop or remove the project
 

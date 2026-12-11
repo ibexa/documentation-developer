@@ -1,6 +1,6 @@
 ---
 description: Update your installation to the latest v4.6 version from an earlier v4.6 version.
-month_change: true
+month_change: false
 ---
 
 # Update from v4.6.x to v4.6.latest
@@ -165,7 +165,7 @@ merge with your custom settings if needed, and commit them to Git.
 
 If the new bundle `ibexa/core-search` has not been added by the recipes, enable it by adding the following line in `config/bundles.php`:
 
-``` php
+``` php {skip-validation}
 return [
     // ...
     Ibexa\Bundle\CoreSearch\IbexaCoreSearchBundle::class => ['all' => true],
@@ -205,7 +205,7 @@ If so, take appropriate action, for example by [revoking passwords](https://doc.
 
 The [BREACH](https://www.breachattack.com/) attack is a security vulnerability against HTTPS when using HTTP compression.
 
-If you're using Varnish, update the VCL configuration to stop compressing both the [[= product_name =]]'s REST API and JSON responses from your backend.
+If you're using Varnish, update the VCL configuration to stop compressing both the Ibexa DXP's REST API and JSON responses from your backend.
 Fastly users are not affected.
 
 === "Varnish on [[= product_name_cloud =]]"
@@ -330,7 +330,7 @@ You can use it to get rid of PHP code deprecations and start preparing your proj
 !!! note
 
     [[= product_name_base =]] Rector requires PHP 8.3 and you must upgrade your codebase first.
-    To do it, you can use Rector and the [existing PHP upgrade sets](https://getrector.com/documentation/integration-to-new-project#content-2-upgrade-php-first).
+    To do it, you can use Rector and the [existing PHP upgrade sets](https://getrector.com/documentation/integration-to-new-project#content-3-upgrade-php-first).
 
 To get started with [[= product_name_base =]] Rector, execute the following steps:
 
@@ -362,7 +362,7 @@ No additional steps needed.
 
 ### Security
 
-This security advisory resolves XSS vulnerabilities in several parts of the back office of the DXP.
+This security advisory resolves XSS vulnerabilities in several parts of the back office of Ibexa DXP.
 Back office access and varying levels of editing and management permissions are required to exploit these vulnerabilities.
 
 For more information, see the [security advisory IBEXA-SA-2025-003](https://developers.ibexa.co/security-advisories/ibexa-sa-2025-003-xss-vulnerabilities-in-back-office).
@@ -393,9 +393,9 @@ Run the following scripts:
 
 This release adds support for [Solr 9](requirements.md#search).
 
-To update Solr within an existing [[= product_name =]] project, first refer to the [Solr 9 upgrade planning](https://solr.apache.org/guide/solr/latest/upgrade-notes/major-changes-in-solr-9.html) instructions.
+To update Solr within an existing Ibexa DXP project, first refer to the [Solr 9 upgrade planning](https://solr.apache.org/guide/solr/latest/upgrade-notes/major-changes-in-solr-9.html) instructions.
 
-Then, follow the [instructions for setting up Solr 9 with [[= product_name =]]](/search/search_engines/solr_search_engine/install_solr.md#configure-and-start-solr) and merge them with your custom configuration.
+Then, follow the [instructions for setting up Solr 9 with Ibexa DXP](https://doc.ibexa.co/en/4.6/search/search_engines/solr_search_engine/install_solr/#configure-and-start-solr) and merge them with your custom configuration.
 
 Changes include:
 
@@ -467,9 +467,9 @@ No additional steps needed.
 
 ### Elasticsearch 8 support
 
-As of v4.6.27, [[= product_name =]] adds optional support for Elasticsearch 8.19 or higher through the new `ibexa/elasticsearch8` package.
+As of v4.6.27, Ibexa DXP adds optional support for Elasticsearch 8.19 or higher through the new `ibexa/elasticsearch8` package.
 
-By default, [[= product_name =]] continues to support Elasticsearch 7.16.2+ with the `ibexa/elasticsearch` package.
+By default, Ibexa DXP continues to support Elasticsearch 7.16.2+ with the `ibexa/elasticsearch` package.
 To use Elasticsearch 8, follow these steps:
 
 #### Install Elasticsearch 8 package
@@ -496,7 +496,7 @@ Update your configuration in `config/packages/ibexa_elasticsearch.yaml` as descr
 The `connection_pool` and `connection_selector` settings are ignored when using Elasticsearch 8.
 Replace them with appropriate `node_pool_selector` and `node_pool_resurrect` settings:
 
-``` yaml
+``` yaml {skip-validation}
 # Elasticsearch 7 configuration
 ibexa_elasticsearch:
     connections:
@@ -520,7 +520,7 @@ For more information, see [Connection pool and node pool settings](https://doc.i
 
 The `trace` debugging option is no longer available in Elasticsearch 8:
 
-``` yaml
+``` yaml {skip-validation}
 # Elasticsearch 7 configuration
 ibexa_elasticsearch:
     connections:
@@ -579,7 +579,7 @@ composer require guzzlehttp/guzzle:^6.5 php-http/guzzle6-adapter:^2.0
 
 ### Messenger support in CDP
 
-If you're using [CDP](cdp.md) and haven't configured Ibexa Messenger yet, do so now.
+If you're using [CDP](raptor_cdp.md) and haven't configured Ibexa Messenger yet, do so now.
 Follow the [Messenger setup instructions](https://doc.ibexa.co/en/4.6/infrastructure_and_maintenance/background_tasks/#install-package) to continue.
 
 <!-- End of update instructions -->
@@ -713,7 +713,7 @@ To use these packages in versions not affected by security vulnerabilities, PHP 
 
 For projects meeting this requirement, you can update the packages with Composer.
 
-If you're using PHP 7.4 or 8.0, to do the [[= product_name =]] update, you have two options:
+If you're using PHP 7.4 or 8.0, to do the Ibexa DXP update, you have two options:
 
 #### Update PHP, the custom code, then the platform (recommended)
 
@@ -733,6 +733,87 @@ In addition, consider upgrading your project to one of [the actively supported P
 ## v4.6.31
 
 No additional steps needed.
+
+## v4.6.32
+
+No additional steps needed.
+
+## v4.6.33
+
+### Database update
+
+With v4.6.33, [[= product_name_base =]] introduces Doctrine migrations to manage database schema changes.
+With [[= product_name_base =]] Doctrine migrations, you no longer have to manually run the SQL upgrade scripts.
+The `ibexa/doctrine-migrations` package is installed automatically as a dependency of [[= product_name =]]'s packages, so no separate installation step is required.
+
+[[= product_name_base =]] Doctrine migrations cover every SQL upgrade script previously listed in this guide.
+The only exception is [the activity log character set fix](#set-character-set-for-activity-log-tables), which you still need to run manually, but only if your installation was originally upgraded from v4.5.
+
+[[% include 'snippets/update/db/db_backup_warning.md' %]]
+
+To preview the migrations before you apply them, run:
+
+```bash
+php bin/console ibexa:doctrine:migrations:migrate --dry-run --write-sql=var/migration-preview.sql
+```
+
+[[% include 'snippets/update/db/doctrine_migration_preview_caution.md' %]]
+
+Run the following command to apply all database migrations present in your currently installed code:
+
+```bash
+php bin/console ibexa:doctrine:migrations:migrate
+```
+
+[[% include 'snippets/update/db/doctrine_migration_one_by_one.md' %]]
+
+[[% include 'snippets/update/db/doctrine_migration_multi_repository.md' %]]
+
+[[= product_name_base =]] Doctrine migrations only manage [[= product_name =]]'s own database tables.
+Your custom tables are not affected, even if you manage them with standard Doctrine migrations.
+
+!!! caution "Command scope"
+
+    This command isn't a full schema conformity checker.
+    It checks for the presence of key elements (such as a column or table) to determine whether a change has already been applied.
+    If a past upgrade was partially applied to your database, Doctrine migrations can be misled into marking the migration as complete when it isn't.
+
+    Always back up your database and test the `ibexa:doctrine:migrations:migrate` command in a non-production environment first.
+
+[[% include 'snippets/update/db/doctrine_migration_resolving_conflicts.md' %]]
+
+### Flysystem 3 support
+
+Depending on a [PHP version](requirements.md#php), your [[= product_name =]] supports different Flysystem versions:
+
+- On PHP 8.x, `league/flysystem` installs version 3.36 by default, and Flysystem 2.5 is also supported.
+- On PHP 7.4, only Flysystem 2.5 is supported.
+
+!!! note "Custom and local adapters"
+
+    - If you have a custom adapter, any class that implements `League\Flysystem\FilesystemAdapter` must add `directoryExists(string $path): bool`.
+    Otherwise, Flysystem 3 throws a fatal error.
+
+    - If you use `league/flysystem-aws-s3-v3`, `-azure-blob-storage`, `-google-cloud-storage`, `-sftp-v3`, or a similar cloud adapter, these are versioned together with Flysystem.
+    If your project still requires a `2.x` adapter, Composer silently keeps Flysystem on 2.5, and you must bump the adapter requirement manually to `^3.0` to get Flysystem 3.x.
+
+    - If you use Flysystem's `local` adapter type as an IO handler, it only accepts `mimeTypeDetector` as a string, so a detector service can't be configured through it directly.
+    Flysystem 3.x's default detector returns no MIME type for ambiguous files, such as extensionless text or empty files, which can cause downloads to fail.
+    To preserve the previous behavior, define your own service for `League\Flysystem\Local\LocalFilesystemAdapter` with `$mimeTypeDetector` set to `League\MimeTypeDetection\FinfoMimeTypeDetector`, then configure it as a `custom` adapter pointing to that service instead of `local`.
+    [[= product_name =]]'s own adapters already do this.
+
+### [[= product_name_cloud =]] VCL update
+
+On [[= product_name_cloud =]], [[= product_name =]] now detects requests that come from Fastly and automatically trusts the proxy headers set by the router.
+This works only if `framework.trusted_proxies` isn't empty (`TRUSTED_PROXIES` defaults to `127.0.0.1` in `.env`).
+
+If you're using [[= product_name_cloud =]], regenerate your cloud configuration to get the latest VCL files:
+
+```bash
+composer ibexa:setup --platformsh
+```
+
+For more information, see [Configure Symfony front controller](https://doc.ibexa.co/en/4.6/infrastructure_and_maintenance/cache/http_cache/reverse_proxy/#configure-symfony-front-controller).
 
 ## LTS Updates
 

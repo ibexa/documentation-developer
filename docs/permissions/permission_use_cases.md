@@ -4,7 +4,7 @@ description: Set up permission sets for common use cases.
 
 # Permission use cases
 
-Here are a few examples of sets of policies that you can use to get some common permission configurations.
+Here are a few examples of sets of [policies](policies.md) that you can use to get some common [permission](permissions.md) configurations.
 
 ## Enter back office
 
@@ -18,16 +18,14 @@ To allow the user to enter the back office interface and view all content, set t
 
 These policies are necessary for all other cases below that require access to the content structure.
 
-## Create content without publishing [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+## Create content without publishing
 
-You can use this option together with [[= product_name_exp =]]'s content review options.
+You can use this option together with [[= product_name =]]'s content review options.
 Users assigned with these policies can create content, but cannot publish it.
 To publish, they must send the content for review to another User with proper permissions (for example, senior editor or proofreader).
 
 - `content/create`
 - `content/edit`
-
-Use this setup with [[= product_name_exp =]] or [[= product_name_com =]] only, as [[= product_name_headless =]] doesn't allow the User to continue working with their content.
 
 ## Create and publish content
 
@@ -50,7 +48,7 @@ To move a content item or a subtree to another location, the user must have the 
 
 To send content to Trash, the user needs to have the `content/remove` policy.
 If content has more than one language, the user must have access to all the languages.
-That is, the `content/remove` policy must have either no limitation, or a limitation for all languages of the content item.
+That is, the `content/remove` policy must have either no [limitation](limitation_reference.md), or a limitation for all languages of the content item.
 
 To remove an archived version of content, the user must have the `content/versionremove` policy.
 
@@ -164,7 +162,10 @@ With limitations, you can configure whether permissions apply to Tags, product c
 
 ## Register users
 
-To allow anonymous users to register through the `/register` route, grant the `user/register` policy to the Anonymous user group.
+To allow anonymous users to register through the `/register` or `/from-invite/register` routes, grant the following policies to the Anonymous role:
+
+- `user/register`
+- `content/create`, limited to the User content type and chosen user groups
 
 ## Admin
 
@@ -229,11 +230,11 @@ Permissions for the product catalog override permissions for content, therefore,
 - `product/view`
 - `product/edit`
 
-## Commerce [[% include 'snippets/commerce_badge.md' %]]
+## Commerce [[% include 'snippets/commerce_sdk_badge.md' %]]
 
 To control which commerce functionalities are available to store users, you can grant or prevent them access to individual components.
 
-Out of the box, [[= product_name_com =]] comes with the *Storefront User* role that is assigned to anonymous users and grants them the following permissions:
+Out of the box, the [[= product_name_commerce_sdk =]] comes with the *Storefront User* role that is assigned to anonymous users and grants them the following permissions:
 
 - `product/view`, `product_type/view` and `catalog/view`, to allow them to view a product list and product details
 - `cart/view`, `cart/create` and `cart/edit` with the `CartOwner` limitation set to `self`, to allow them to add items to their own shopping cart, modify their cart, and delete it

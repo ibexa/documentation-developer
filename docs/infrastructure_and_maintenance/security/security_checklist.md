@@ -1,5 +1,5 @@
 ---
-description: Ensure that your Ibexa DXP installation is secure by following our set of recommendations.
+description: Ensure that your Cohesivo installation is secure by following our set of recommendations.
 ---
 
 # Security checklist
@@ -14,7 +14,7 @@ When getting ready to go live with your project for the first time, or when re-l
 
 ### Carefully select admin users
 
-Make sure Admin users and other privileged users who have access to System Information and setup in the back end are vetted and fully trustworthy.
+Make sure [Admin users](permission_use_cases.md#admin) and other privileged users who have access to System Information and setup in the back end are vetted and fully trustworthy.
 
 As administrator, you have access to full information about the system through the `setup/system_info` policy, and also to user data, role editing, and many other critical aspects.
 
@@ -87,7 +87,7 @@ This is currently `bcrypt`, and it's enabled by default.
 
 ### Use secure roles and policies
 
-Use the following checklist to ensure the roles and policies are secure:
+Use the following checklist to ensure the [roles and policies](permission_overview.md) are secure:
 
 - Do roles restrict read/write access to content as they should? Is read/write access to personal data, like User content items, properly restricted?
 - Are the roles and their use properly differentiated and restricted? Is an editor role used for everyday editorial work?
@@ -117,17 +117,8 @@ Reduce your attack surface by exposing only what you must.
 
 - If possible, make the back office unavailable on the open internet.
 - [Symfony FOSJsRoutingBundle](https://github.com/FriendsOfSymfony/FOSJsRoutingBundle) is required in those releases where it's included, to expose routes to JavaScript. It exposes only the required routes, nothing more. It's only required in the back office SiteAccess though, so you can consider blocking it in other SiteAccesses. You should also go through your own custom routes, and decide for each if you need to expose them or not. See the documentation on [YAML route definitions for exposure](https://github.com/FriendsOfSymfony/FOSJsRoutingBundle/blob/master/Resources/doc/usage.rst#generating-uris).
-- By default, a [Powered-By header](update_db_to_2.5.md#powered-by-header) is set. It specifies what version of the DXP is running. For example, `x-powered-by: [[= product_name_exp =]] v4`. This doesn't expose anything that couldn't be detected through other means. But if you wish to obscure this, you can either omit the version number, or disable the header entirely by setting `enabled: false`.
-
-    ```yaml
-    ibexa_system_info:
-      system_info:
-        powered_by:
-          # major => v4 || minor => v4.6 || none
-          release: major
-          # true || false
-          enabled: false
-    ```
+- By default, an `X-Powered-By` header is set.
+This doesn't expose anything that couldn't be detected through other means, but to obscure this information you can [disable the header entirely](devops.md#x-powered-by-header).
 
 - Consider whether certain interfaces must be left available on the open internet. For example:
     - The `/search` and `/graphql` endpoints
@@ -202,7 +193,7 @@ You should also make sure that no stack trace is ever visible to end users of pr
 
 Symfony in production mode prevents exception messages from being visible to end users.
 However, if Symfony fails to boot properly, such exceptions may end up being visible, including stack traces.
-This can be prevented by [disabling error message output in PHP](https://www.php.net/manual/en/language.errors.basics.php).
+This can be prevented by [disabling error message output in PHP](https://www.php.net/manual/en/language.error-handling.diagnostic.php).
 The following `php.ini` configuration values should be used on production sites.
 When using [[= product_name_cloud =]], the same settings can be configured in [[= product_name =]]'s `.platform.app.yaml` file.
 
@@ -223,7 +214,7 @@ For more information, see [PHP's own security manual](https://www.php.net/manual
 ### Block execution of scripts in `var` directory
 
 Make sure that the web server blocks the execution of PHP files and other scripts in the `var` directory.
-See the line below `# Disable .php(3) and other executable extensions in the var directory` in the example virtual host files for Apache and Nginx, provided in the [installation documentation](install_ibexa_dxp.md#set-up-virtual-host).
+See the line below `# Disable .php(3) and other executable extensions in the var directory` in the example virtual host files for Apache and Nginx, provided in the [installation documentation](install_cohesivo.md#set-up-virtual-host).
 
 ### Security headers
 

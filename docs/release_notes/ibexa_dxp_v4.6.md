@@ -1,7 +1,7 @@
 ---
 description: Ibexa DXP v4.6 brings improvements to Commerce, product catalog and Personalization offerings, and a number of changes in CDP and Ibexa Connect.
 title: Ibexa DXP v4.6 LTS
-month_change: true
+month_change: false
 ---
 
 <!-- vale Ibexa.VariablesVersion = NO -->
@@ -9,6 +9,136 @@ month_change: true
 [[= release_notes_filters('Ibexa DXP v4.6 LTS', ['Headless', 'Experience', 'Commerce', 'LTS Update', 'New feature', 'First release']) =]]
 
 <div class="release-notes" markdown="1">
+
+[[% set version = 'v4.6.33' %]]
+
+[[= release_note_entry_begin("Ibexa DXP " + version, '2026-10-27', ['Headless', 'Experience', 'Commerce']) =]]
+
+<!-- markdownlint-disable-next-line heading-increment -->
+### Security
+
+This release includes security fixes.
+To learn more, see the [corresponding security advisory](https://developers.ibexa.co/security-advisories/ibexa-sa-2026-005-vulnerabilities-in-rest-api-image-download-cke-and-flysystem).
+
+### [[= product_name_base =]] Doctrine migrations
+
+Applying database schema upgrades no longer requires that you find and run SQL scripts manually.
+[[= product_name_base =]] Doctrine migrations ship with every [[= product_name =]] package and allows you to manage schema changes through a single console command:
+
+```bash
+php bin/console ibexa:doctrine:migrations:migrate
+```
+
+The command safely detects which changes are already applied to your database and only runs what's missing.
+You can run it at any time, even on an already up-to-date or freshly installed database.
+
+For more information, see [Database update](https://doc.ibexa.co/en/4.6/update_and_migration/from_4.6/update_from_4.6/#database-update_6).
+
+### Flysystem 3 support
+
+[[= product_name =]] now supports Flysystem 3.x for file storage adapters, in addition to Flysystem 2.x.
+On PHP 8, `league/flysystem` now installs as 3.36 or later.
+Projects on PHP 7.4 stay on Flysystem 2.5.
+
+If you use a custom storage adapter, a [custom `local:` IO handler](https://doc.ibexa.co/en/4.6/infrastructure_and_maintenance/clustering/clustering/#configuring-the-dfs-io-handler), or a cloud adapter such as `league/flysystem-aws-s3-v3`, review the [Flysystem 3 support notes](https://doc.ibexa.co/en/4.6/update_and_migration/from_4.6/update_from_4.6/#flysystem-3-support) before updating.
+
+### Infrastructure
+
+#### Fastly on [[= product_name_cloud =]]
+
+[[= product_name =]] now automatically trusts the proxy headers set by the [[= product_name_cloud =]] router for requests coming from Fastly.
+Therefore, you don't need to add Fastly's IP ranges to `framework.trusted_proxies`, as long as `framework.trusted_proxies` isn't empty. (By default, `TRUSTED_PROXIES` is set to 127.0.0.1 in `.env`).
+
+For more information, see [Configure Symfony front controller](https://doc.ibexa.co/en/4.6/infrastructure_and_maintenance/cache/http_cache/reverse_proxy/#configure-symfony-front-controller).
+
+### Developer experience
+
+#### PHP API
+
+The following additions were made to the PHP API:
+
+##### Automated translation
+
+- [`Ibexa\Contracts\AutomatedTranslation\Encoder\MarkupEncoderInterface`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-AutomatedTranslation-Encoder-MarkupEncoderInterface.html)
+
+##### Core
+
+- [`Ibexa\Contracts\Core\Repository\Values\Content\Query\SortClause\Location\Bookmark`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/namespaces/ibexa-contracts-core-repository-values-content-query-sortclause-location-bookmark.html)
+- [`Ibexa\Contracts\Core\Repository\Values\Content\Query\SortClause\Location\Bookmark\Id`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-Values-Content-Query-SortClause-Location-Bookmark-Id.html)
+
+##### [[= product_name_base =]] Doctrine migrations
+
+- [`Ibexa\Contracts\DoctrineMigrations`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/namespaces/ibexa-contracts-doctrinemigrations.html)
+- [`Ibexa\Contracts\DoctrineMigrations\Migrations`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/namespaces/ibexa-contracts-doctrinemigrations-migrations.html)
+- [`Ibexa\Contracts\DoctrineMigrations\Migrations\IbexaMigrationInterface`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaMigrationInterface.html)
+- [`Ibexa\Contracts\DoctrineMigrations\Migrations\IbexaMigrationTag`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaMigrationTag.
+html)
+- [`Ibexa\Contracts\DoctrineMigrations\Migrations\IbexaOnlyDependencyFactory`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaOnly
+DependencyFactory.html)
+- [`Ibexa\Contracts\DoctrineMigrations\Migrations\IbexaOnlyMigrationsRepository`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaOnlyMigrationsRepository.html)
+- [`Ibexa\Contracts\DoctrineMigrations\Migrations\SqlPlatform`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineMigrations-Migrations-SqlPlatform.html)
+
+##### RichText field type
+
+- [`Ibexa\Contracts\FieldTypeRichText\RichText\DOMDocumentLoaderInterface`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-FieldTypeRichText-RichText-DOMDocumentLoad
+erInterface.html)
+
+##### Data migration
+
+- [`Ibexa\Contracts\Migration\Bootstrapper`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/namespaces/ibexa-contracts-migration-bootstrapper.html)
+- [`Ibexa\Contracts\Migration\Bootstrapper\MigrationFilesProviderInterface`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-Migration-Bootstrapper-MigrationFilesProv
+iderInterface.html)
+- [`Ibexa\Contracts\Migration\Bootstrapper\MigrationHook`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-Migration-Bootstrapper-MigrationHook.html)
+
+##### Product catalog
+
+- [`Ibexa\Contracts\ProductCatalog\Iterator\BatchIteratorAdapter\CustomerGroupFetchAdapter`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-ProductCatalog-Iterator-BatchIteratorAdapter-CustomerGroupFetchAdapter.html)
+- [`Ibexa\Contracts\ProductCatalog\Values\Product\Query\SortClause\UpdatedAt`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-ProductCatalog-Values-Product-Query-SortClause-UpdatedAt.html)
+
+### Full changelog
+
+[[% include 'snippets/release_46.md' %]]
+
+[[= release_note_entry_end() =]]
+
+[[% set version = 'v4.6.32' %]]
+
+[[= release_note_entry_begin("Ibexa DXP " + version, '2026-08-20', ['Headless', 'Experience', 'Commerce']) =]]
+
+<!-- markdownlint-disable-next-line heading-increment -->
+### Security
+
+This release includes security fixes.
+To learn more, see the [corresponding security advisory].
+
+### SiteAccess-aware background tasks
+
+[[= product_name_base =]] Messenger now attaches a [`SiteAccessStamp`](https://doc.ibexa.co/en/4.6/infrastructure_and_maintenance/background_tasks/#siteaccessstamp) to every dispatched message.
+With this, one worker process can handle messages coming from different SiteAccesses.
+
+### Labels and descriptions for custom tags
+
+You can now provide the label and description of a Rich Text custom tag, and the labels of its attributes, directly in the custom tag configuration.
+
+For more information, see [Provide translations for custom tags](https://doc.ibexa.co/en/4.6/content_management/rich_text/extend_online_editor/#provide-translations-for-custom-tags).
+
+### Developer experience
+
+#### PHP API
+
+The following additions were made to the PHP API:
+
+- [`Ibexa\Contracts\DoctrineSchema\Database`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/namespaces/ibexa-contracts-doctrineschema-database.html)
+- [`Ibexa\Contracts\DoctrineSchema\Database\DatabasePlatformName`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineSchema-Database-DatabasePlatformName.html)
+- [`Ibexa\Contracts\DoctrineSchema\Database\DatabasePlatformResolver`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-DoctrineSchema-Database-DatabasePlatformResolver.html)
+- [`Ibexa\Contracts\Messenger\Stamp`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/namespaces/ibexa-contracts-messenger-stamp.html)
+- [`Ibexa\Contracts\Messenger\Stamp\SiteAccessStamp`](https://doc.ibexa.co/en/4.6/api/php_api/php_api_reference/classes/Ibexa-Contracts-Messenger-Stamp-SiteAccessStamp.html)
+
+### Full changelog
+
+[[% include 'snippets/release_46.md' %]]
+
+[[= release_note_entry_end() =]]
 
 [[% set version = 'v4.6.31' %]]
 
@@ -83,7 +213,7 @@ For more information, see [Workflow API](https://doc.ibexa.co/en/5.0/content_man
 
 ### Product tour
 
-The product tour is a new Integrated help feature that helps back office contributors to discover [[= product_name =]].
+The product tour is a new Integrated help feature that helps back office contributors to discover Ibexa DXP.
 
 With product tours, you can create customized onboarding journeys.
 This accelerates user adoption, reduces training time, and helps users confidently navigate the platform.
@@ -196,7 +326,7 @@ ibexa_cdp:
     bulk_async_threshold: 100
 ```
 
-When the number of [audience](https://content.raptorservices.com/help-center/how-to-build-audiences-in-the-customer-data-platform) changes coming from [Raptor](https://www.raptorservices.com/) exceeds this number, the changes are sent to the queue and processed in the background.
+When the number of [audience](https://content.raptorservices.com/help-center/how-to-build-audiences-in-the-customer-data-platform) changes coming from [Raptor](https://raptorservices.com/en) exceeds this number, the changes are sent to the queue and processed in the background.
 Otherwise, they are processed synchronously.
 
 ### Improved HTTP caching for Page Builder and dashboard blocks [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
@@ -270,7 +400,7 @@ The PHP API has been enhanced with the following classes and interfaces:
 
 [[= release_note_entry_begin("Integrated help " + version, '2025-12-10', ['Headless', 'Experience', 'Commerce', 'LTS Update', 'New feature', 'First release']) =]]
 
-Integrated help, a new [LTS Update](https://doc.ibexa.co/en/4.6/ibexa_products/editions/#lts-updates), brings contextual documentation, guidance, and partner-specific resources right into the user interface of [[= product_name =]].
+Integrated help, a new [LTS Update](https://doc.ibexa.co/en/4.6/ibexa_products/editions/#lts-updates), brings contextual documentation, guidance, and partner-specific resources right into the user interface of Ibexa DXP.
 It helps editors, store managers, and developers to quickly access relevant content, training and resources without leaving the UI, narrowing the gap between product and documentation.
 
 The default help menu can be modified to include links to internal editorial guidelines, custom tutorials, or support pages.
@@ -290,7 +420,7 @@ Real-time editing is now part of the [Collaborative editing](https://doc.ibexa.c
 By using it, users can edit and review content in real time, making teamwork faster, more efficient, and streamlining the content review process.
 The system automatically tracks changes, allowing seamless collaboration within a single content item.
 
-This extends the already existing capabilities allowing editors to work on the same content created in [[= product_name =]] simultaneously, streamlining the content creation and review process.
+This extends the already existing capabilities allowing editors to work on the same content created in Ibexa DXP simultaneously, streamlining the content creation and review process.
 
 ![Participants list](img/participants_list.png)
 
@@ -428,7 +558,7 @@ With improved reasoning and greater accuracy in mind, the AI Connector package h
 #### Discount indexing
 
 Discounts now allow scheduling a re-indexing of discounted product catalog prices at the most convenient time by using the Ibexa Messenger package.
-Ibexa Messenger is a customization of the Symfony Messenger package, created to adjust it to [[= product_name =]]'s needs.
+Ibexa Messenger is a customization of the Symfony Messenger package, created to adjust it to Ibexa DXP's needs.
 
 Once properly configured, it uses a background queue to trigger price re-indexing, ensuring efficient use of system resources without causing performance disruptions.
 
@@ -461,7 +591,7 @@ Developers can now create and configure their own notification types, while user
 
 ##### New packages
 
-The only package that has been introduced in [[= product_name =]] v4.6.24 is ibexa/messenger.
+The only package that has been introduced in Ibexa DXP v4.6.24 is ibexa/messenger.
 
 ##### New version of PHP Storm Plugin
 
@@ -576,7 +706,7 @@ It uses the [special characters plugin](https://ckeditor.com/docs/ckeditor5/late
 
 #### Support for Solr 9
 
-With this release, [[= product_name =]] starts supporting [Solr 9](https://doc.ibexa.co/en/4.6/getting_started/requirements/#search).
+With this release, Ibexa DXP starts supporting [Solr 9](https://doc.ibexa.co/en/4.6/getting_started/requirements/#search).
 
 Solr 9 comes with support for [Dense Vector Search](https://solr.apache.org/guide/solr/latest/query-guide/dense-vector-search.html), paving the way for incoming improvements to the [AI Actions](https://doc.ibexa.co/en/4.6/ai_actions/ai_actions/) feature.
 
@@ -697,7 +827,7 @@ To update to the latest version, see the [update instructions](https://doc.ibexa
 
 #### Twig Components
 
-- The new [Twig Components](https://doc.ibexa.co/en/4.6/templating/components/) feature allow you to effortlessly build customizable and reusable Twig templates in [[= product_name =]]
+- The new [Twig Components](https://doc.ibexa.co/en/4.6/templating/components/) feature allow you to effortlessly build customizable and reusable Twig templates in Ibexa DXP
 
 #### Extending Sub-items view
 
@@ -1454,16 +1584,16 @@ For more information, see [Ibexa DAM](https://doc.ibexa.co/projects/userguide/en
 
 ##### Remote PIM support
 
-This release introduces a foundation for connecting [[= product_name =]]'s product catalog capabilities to external Product Information Management (PIM) systems.
+This release introduces a foundation for connecting Ibexa DXP's product catalog capabilities to external Product Information Management (PIM) systems.
 You can use it to implement a custom solution and connect to external PIM or ERP systems, import product data, and present it side-by-side with your organization's existing content, while managing product data in a remote system of your choice.
 
 Here are the most important benefits of Remote PIM support:
 
-- Integration with external data sources: your organization can utilize [[= product_name =]]'s features, without having to migrate data to a new environment.
-- Increased accessibility of product information: customers and users can access product data through different channels, including [[= product_name =]].
+- Integration with external data sources: your organization can utilize Ibexa DXP's features, without having to migrate data to a new environment.
+- Increased accessibility of product information: customers and users can access product data through different channels, including Ibexa DXP.
 - Centralized product data management: product information can be maintained and edited in one place, which then serves as a single source of truth for different applications.
 
-Among other things, the Remote PIM support feature allows [[= product_name =]] customers to:
+Among other things, the Remote PIM support feature allows Ibexa DXP customers to:
 
 - let their users purchase products by following a regular or quick order path,
 - manage certain aspects of product data,
@@ -1565,7 +1695,7 @@ For more information, see [Define cancel order](https://doc.ibexa.co/en/5.0/comm
 
 ##### Integrate with payment gateways
 
-[[= product_name =]] can now be configured to integrate with various payment gateways, like Stripe and PayPal, by using the solution provided by [Payum](https://github.com/Payum).
+Ibexa DXP can now be configured to integrate with various payment gateways, like Stripe and PayPal, by using the solution provided by [Payum](https://github.com/Payum).
 
 ##### Shipments
 
@@ -1726,9 +1856,9 @@ For more information, see [[[= product_name_connect =]] scenario block](https://
 
 #### DDEV
 
-[[[= product_name =]] can officially be run on DDEV](https://docs.ddev.com/en/stable/users/quickstart/#ibexa-dxp).
+[Ibexa DXP can officially be run on DDEV](https://docs.ddev.com/en/stable/users/quickstart/#ibexa-dxp).
 
-For more information, see the [DDEV guide](https://doc.ibexa.co/en/5.0/getting_started/install_with_ddev/), which offers a step-by-step walkthrough for installing [[= product_name =]].
+For more information, see the [DDEV guide](https://doc.ibexa.co/en/5.0/getting_started/install_with_ddev/), which offers a step-by-step walkthrough for installing Ibexa DXP.
 
 #### Customer Data Platform (CDP)
 
@@ -1741,7 +1871,7 @@ For more information, see [CDP Activation](https://doc.ibexa.co/en/5.0/cdp/cdp_a
 
 #### New packages
 
-The following packages have been introduced in [[= product_name =]] v4.6.0:
+The following packages have been introduced in Ibexa DXP v4.6.0:
 
 - [ibexa/oauth2-server](https://doc.ibexa.co/en/4.6/users/oauth_server/) (optional)
 - ibexa/site-context
@@ -1762,7 +1892,7 @@ The following packages have been introduced in [[= product_name =]] v4.6.0:
 
 #### REST APIs
 
-[[= product_name =]] v4.6.0 adds REST API coverage for the following features:
+Ibexa DXP v4.6.0 adds REST API coverage for the following features:
 
 - Price engine
 - Shipping
@@ -1927,7 +2057,7 @@ The following events have been added in the v4.6.0 release (39 events in total):
 
 #### View matchers
 
-The following view matchers have been introduced in [[= product_name =]] v4.6.0:
+The following view matchers have been introduced in Ibexa DXP v4.6.0:
 
 - `\Ibexa\Core\MVC\Symfony\Matcher\ContentBased\IsPreview`
 - `\Ibexa\Taxonomy\View\Matcher\TaxonomyEntryBased\Id`

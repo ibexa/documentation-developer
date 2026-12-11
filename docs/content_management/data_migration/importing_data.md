@@ -1,7 +1,7 @@
 ---
 description: Import data into your repository from prepared YAML files.
 page_type: reference
-month_change: false
+month_change: true
 ---
 
 # Importing data
@@ -58,7 +58,7 @@ The following data migration step modes are available:
 | `customer_group`       | &#10004; | &#10004; | &#10004; |          |          |
 | `discount`             | &#10004; | &#10004; |          |          |          |
 | `discount_code`        | &#10004; |          |          |          |          |
-| `language`             | &#10004; |          |          |          |          |
+| `language`             | &#10004; | &#10004; |          |          |          |
 | `location`             |          | &#10004; |          | &#10004; | &#10004; |
 | `object_state`         | &#10004; |          |          |          |          |
 | `object_state_group`   | &#10004; |          |          |          |          |
@@ -398,6 +398,7 @@ The following example shows how to create a role.
 A role requires the `identifier` metadata key.
 
 For each policy assigned to the role, you select the module and function, with optional limitations.
+For the identifiers and values of available limitations, see [Limitation reference](limitation_reference.md).
 
 The following example shows the creation of a `Contributor` role:
 
@@ -473,6 +474,15 @@ The required metadata keys are: `languageCode`, `name`, and `enabled`.
 ``` yaml
 [[= include_file('code_samples/data_migration/examples/create_language.yaml') =]]
 ```
+
+You can also update an existing language to rename it or change its enabled state.
+Both `name` and `enabled` are optional, only the fields you provide are modified.
+
+``` yaml
+[[= include_file('code_samples/data_migration/examples/update_language.yaml') =]]
+```
+
+The example above saves the ID of the updated language as a [reference](managing_migrations.md#references) for further usage.
 
 ### Product catalog
 
@@ -575,7 +585,7 @@ The following example shows how to create a currency:
 [[= include_file('code_samples/data_migration/examples/create_currency.yaml') =]]
 ```
 
-### Commerce [[% include 'snippets/commerce_badge.md' %]]
+### Commerce [[% include 'snippets/commerce_sdk_badge.md' %]]
 
 #### Payment methods
 
@@ -593,7 +603,7 @@ The following example shows how to create a shipping method:
 [[= include_file('code_samples/data_migration/examples/create_shipping_method.yaml') =]]
 ```
 
-### Segments [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+### Segments
 
 The following example shows how to create a segment group and add segments in it:
 

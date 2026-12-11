@@ -174,7 +174,7 @@ Fill in the form and register a user.
 
 ## Set up Permissions
 
-Users created through the registration form are placed in the default user group (_Guest accounts_ for [[= product_name_headless =]] and [[= product_name_exp =]], _Customers_ for [[= product_name_com =]] edition).
+Users created through the registration form are placed in the default user group (_Guest accounts_, or _Customers_ if you installed the [[= product_name_commerce_sdk =]]).
 The user you created has the roles assigned to this group.
 
 !!! tip
@@ -233,9 +233,9 @@ Now you have created your first website with [[= product_name =]].
 **You learned how to:**
 
 - create a content model
-- organize files in an [[= product_name =]] project
+- organize files in a [[= product_name =]] project
 - configure views for different content types
-- add assets to an [[= product_name =]] project
+- add assets to a [[= product_name =]] project
 - use and configure Webpack Encore
 - use Twig templates and controllers to display content
 - enable user registration

@@ -1,6 +1,6 @@
 ---
 description: Manage URL aliases and wildcards, and validate external URLs.
-month_change: true
+month_change: false
 ---
 
 # URL management
@@ -37,7 +37,7 @@ The following protocols are currently supported:
 
 To enable automatic URL validation, set up a scheduled task to run the `ibexa:check-urls` command periodically.
 
-For more information, see [Additional scheduled tasks and advanced usage](install_ibexa_dxp.md#additional-scheduled-tasks-and-advanced-usage).
+For more information, see [Additional scheduled tasks and advanced usage](install_cohesivo.md#additional-scheduled-tasks-and-advanced-usage).
 
 ### Configuration
 
@@ -64,19 +64,23 @@ For details, see the tables below.
 
 #### http/https protocol
 
-| Option             | Description                                                                              |  Default value |
-|----------------------|----------------------------------------------------------------------------------------|-----------------------|
-| enabled            | Enables link validation.                                                      | true          |
-| timeout            | Defines the time that the request is allowed to take (in seconds).                       | 10            |
-| connection_timeout | Defines the time that the connect phase is allowed to take (in seconds).                 | 5             |
-| batch_size         | Defines a maximum number of asynchronous requests.                                     | 10            |
-| ignore_certificate | Decides if the peer's SSL certificate or the certificate name are verified against the host. | false         |
+| Option                            | Description                                                                                  | Default value                                                                                                           |
+|-----------------------------------|----------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
+| `enabled`                         | Enables link validation.                                                                     | true                                                                                                                    |
+| `timeout`                         | Defines the time that the request is allowed to take (in seconds).                           | 10                                                                                                                      |
+| <nobr>`connection_timeout`</nobr> | Defines the time that the connect phase is allowed to take (in seconds).                     | 5                                                                                                                       |
+| `batch_size`                      | Defines a maximum number of asynchronous requests.                                           | 10                                                                                                                      |
+| `ignore_certificate`              | Decides if the peer's SSL certificate or the certificate name are verified against the host. | false                                                                                                                   |
+| `method`                          | Defines the HTTP method used to validate the URL (HEAD or GET).                              | HEAD                                                                                                                    |
+| `fallback_to_get`                 | Decides if the validation is retried with GET when HEAD failed.                              | true                                                                                                                    |
+| `user_agent`                      | Defines the user agent used to request the URL.                                              | Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0                                                  |
+| `headers`                         | Defines the headers used to request the URL.                                                 | <nobr>Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8</nobr><br>Accept-Language: en-US,en;q=0.5 |
 
 #### mailto protocol
 
-| Option             | Description                                                         | Default value |
-|--------------------|---------------------------------------------------------------------|---------------|
-| enabled            | Enables link validation.                                            | true          |
+| Option    | Description              | Default value |
+|-----------|--------------------------|---------------|
+| `enabled` | Enables link validation. | true          |
 
 For more information about [[= product_name_base =]] configuration, see [Configuration](configuration.md).
 
@@ -209,7 +213,9 @@ The **URL wildcards** tab contains all the information about each URL wildcard. 
 You can create URL wildcards with the public PHP API by using the `URLWildcardService` service:
 
 ``` php
-/** @var \Ibexa\Contracts\Core\Repository\Repository $repository */
+use Ibexa\Contracts\Core\Repository\Repository;
+
+/** @var Repository $repository */
 $source = 'pictures/*/*';
 $destination = 'media/images/{1}/{2}';
 $redirect = true;

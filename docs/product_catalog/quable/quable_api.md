@@ -4,12 +4,12 @@ month_change: false
 ---
 
 
-# Quable API
+# [[= pim_product_name =]] API
 
 As [[= pim_product_name =]] products are represented as [[= product_name =]] products, you can use the existing [Product APIs](product_api.md) to retrieve the product information.
 
 [[= pim_product_name =]] is the source of truth about products and categories and you should only use the [[= product_name =]] APIs to read the information coming from [[= pim_product_name =]], but you can't use them to modify it.
-To modify the information, use the [[[= pim_product_name =]] interface](https://www.quable.com) or the dedicated [[[= pim_product_name =]] APIs](https://developers.quable.com/quable-api/).
+To modify the information, use the [[[= pim_product_name =]] interface](https://quable.com/en) or the dedicated [[[= pim_product_name =]] APIs](https://developers.quable.com/quable-api/).
 
 ## REST API Usage
 
@@ -29,7 +29,7 @@ To retrieve product information coming from [[= pim_product_name =]], use the sa
 The following example shows how you can retrieve a single product:
 
 ``` php
-[[= include_code('code_samples/api/product_catalog/src/Command/ProductCommand.php', 55, 57, remove_indent=True) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/ProductCommand.php', 56, 58, remove_indent=True) =]]
 ```
 
 ### Search for products
@@ -37,7 +37,7 @@ The following example shows how you can retrieve a single product:
 Use [`ProductQuery`](product_api.md#getting-product-information) to search for multiple products:
 
 ``` php
-[[= include_code('code_samples/api/product_catalog/src/Command/ProductCommand.php', 59, 69, remove_indent=True) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/ProductCommand.php', 60, 70, remove_indent=True) =]]
 ```
 
 When working with [[= pim_product_name =]] products, the following search criteria are supported:
@@ -68,10 +68,10 @@ For information stored outside of [[= pim_product_name =]], such as [product ava
 
 ``` php hl_lines="6 14"
 // Manage availability
-[[= include_code('code_samples/api/product_catalog/src/Command/ProductCommand.php', 86, 90, remove_indent=True) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/ProductCommand.php', 87, 91, remove_indent=True) =]]
 
 // Manage prices
-[[= include_file('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 69, 75, remove_indent=True) =]]
+[[= include_file('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 70, 76, remove_indent=True) =]]
 ```
 
 For advanced pricing strategies, use the [Discounts API](discounts_api.md) to specify prices for [[= pim_product_name =]]'s products.

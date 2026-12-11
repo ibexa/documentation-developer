@@ -1,5 +1,5 @@
 ---
-description: In Ibexa DXP you store and manage configuration in project files, typically in YAML format.
+description: In Cohesivo you store and manage configuration in project files, typically in YAML format.
 ---
 
 # Configuration
@@ -48,7 +48,7 @@ These files contain additional settings and point to the general (not environmen
 !!! note
 
     Configuration is tightly related to the [service container](php_api.md#service-container).
-    To fully understand it, you must be familiar with the service container and [its configuration]([[= symfony_doc =]]/service_container.html#service-parameters).
+    To fully understand it, you must be familiar with the service container and [its configuration]([[= symfony_doc =]]/service_container.html#service-container-parameters).
 
 Basic configuration handling in [[= product_name =]] is similar to what is commonly possible with Symfony.
 You can define key/value pairs in your configuration files.
@@ -73,8 +73,10 @@ parameters:
 ```
 
 ``` php
+use Symfony\Component\DependencyInjection\ContainerInterface;
+
 // Usage inside a controller
-/** @var \Symfony\Component\DependencyInjection\ContainerInterface $container */
+/** @var ContainerInterface $container */
 $myParameter = $container->getParameter('myapp.parameter.name');
 ```
 

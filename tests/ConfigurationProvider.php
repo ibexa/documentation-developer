@@ -45,7 +45,13 @@ final class ConfigurationProvider
 
     public function createConfiguration(string $alias): ConfigurationInterface
     {
-        return $this->container->getExtension($alias)->getConfiguration([], $this->container);
+        $configuration = $this->container->getExtension($alias)->getConfiguration([], $this->container);
+
+        if ($configuration === null) {
+            throw new \Exception('Cannot create configuration for extension "' . $alias . '"');
+        }
+
+        return $configuration;
     }
 
     /**
@@ -66,8 +72,10 @@ final class ConfigurationProvider
         return $result;
     }
 
-    private function resolveValue(ParameterBagInterface $bag, mixed $value): mixed
-    {
+    private function resolveValue(
+        ParameterBagInterface $bag,
+        mixed $value
+    ): mixed {
         if (is_array($value)) {
             return array_map(fn (mixed $v): mixed => $this->resolveValue($bag, $v), $value);
         }

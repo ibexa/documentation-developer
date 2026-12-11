@@ -1,14 +1,14 @@
 ---
-description: Events that are triggered when working with bookmarks, notifications, settings, forms and others.
+description: Events that are triggered when working with favourites, notifications, settings, forms and others.
 page_type: reference
 month_change: false
 ---
 
 # Other events
 
-## Bookmarks
+## Favourites
 
-The following events are dispatched when adding content items to bookmarks.
+The following events are dispatched when adding content items to Favourites list.
 
 | Event | Dispatched by | Properties |
 |---|---|---|
@@ -71,7 +71,7 @@ For more information, see [Customizing image optimizers with an event](images.md
 |---|---|---|
 |<nobr>[`ConfigureImageOptimizersEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-ImageEditor-Event-ConfigureImageOptimizersEvent.html)</nobr>|`SpatieChainOptimizer::`<br>`optimize`|`array<Spatie\ImageOptimizer\Optimizer> $optimizers`|
 
-## Form Builder [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+## Form Builder
 
 | Event | Dispatched by | Properties |
 |---|---|---|

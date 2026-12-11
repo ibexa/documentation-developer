@@ -8,7 +8,7 @@
         </div>
         <div class="col-12 col-lg-6 col-fhd-3">
             <a class="info-tile" href="getting_started/requirements/">
-                <div class="info-tile__circle" style="background-color: #fff7ec;">
+                <div class="info-tile__circle info-tile__circle--warning">
                     <svg width="20" height="25"><use xlink:href="images/icons.svg#check-requirements" /></svg>
                 </div>
                 <div class="info-tile__content">
@@ -24,7 +24,7 @@
         </div>
         <div class="col-12 col-lg-6 col-fhd-3">
             <a class="info-tile" href="getting_started/install_ibexa_dxp/">
-                <div class="info-tile__circle" style="background-color: #f6e7ef;">
+                <div class="info-tile__circle info-tile__circle--primary">
                     <svg width="25" height="25"><use xlink:href="images/icons.svg#install-dxp" /></svg>
                 </div>
                 <div class="info-tile__content">
@@ -33,14 +33,14 @@
                         <svg class="info-tile__arrow-icon"><use xlink:href="images/icons.svg#arrow" /></svg>
                     </div>
                     <div>
-                        Install <strong>Ibexa DXP</strong>
+                        Install <strong>Cohesivo</strong>
                     </div>
                 </div>
             </a>
         </div>
         <div class="col-12 col-lg-6 col-fhd-3">
             <a class="info-tile" href="ibexa_cloud/install_on_ibexa_cloud/">
-                <div class="info-tile__circle" style="background-color: #ecf8fb;">
+                <div class="info-tile__circle info-tile__circle--info">
                     <svg width="25" height="18"><use xlink:href="images/icons.svg#install-cloud" /></svg>
                 </div>
                 <div class="info-tile__content">
@@ -56,7 +56,7 @@
         </div>
         <div class="col-12 col-lg-6 col-fhd-3">
             <a class="info-tile" href="getting_started/first_steps/">
-                <div class="info-tile__circle" style="background-color: #f3f3f6;">
+                <div class="info-tile__circle info-tile__circle--neutral">
                     <svg width="25" height="24"><use xlink:href="images/icons.svg#first-steps" /></svg>
                 </div>
                 <div class="info-tile__content">
@@ -75,8 +75,8 @@
         <div class="col-12 col-lg-6">
             <div class="notification notification--latest-release" id="tile2">
                 <div class="notification__content">
-                    <h2>The latest Ibexa DXP is v5.0 LTS</h2>
-                    <div>The latest v5.0 LTS release is [[= latest_tag_5_0 =]]. You can now update your application.</div>
+                    <h2>The latest Cohesivo is v6.0 LTS</h2>
+                    <div>The latest v6.0 LTS release is [[= latest_tag_6_0 =]]. You can now update your application.</div>
                 </div>
                 <div class="notification__cta">
                     <a href="release_notes/ibexa_dxp_v5.0/">Release notes</a>
@@ -89,12 +89,12 @@
         <div class="col-12 col-lg-6">
             <div class="notification notification--lts-update" id="tile3">
                 <div class="notification__content">
-                    <h2>The newest LTS Update is MCP Servers</h2>
-                    <div>Set up MCP servers to help AI agents interact with Ibexa DXP.</div>
+                    <h2>The newest LTS Update is Google Gemini connector</h2>
+                    <div>Integrate Google's AI services into Cohesivo.</div>
                 </div>
                 <div class="notification__cta">
-                    <a href="ai/mcp/mcp_guide/">Learn more about this LTS Update</a>
-                    <a href="ibexa_products/editions/#lts-updates">Discover other LTS Updates</a>
+                    <a href="ai/ai_actions/configure_ai_actions/#install-google-gemini-connector">Learn more about this LTS Update</a>
+                    <a href="ibexa_products/cohesivo_products/#lts-updates">Discover other LTS Updates</a>
                 </div>
                 <div class="notification__image">
                     <img src="images/notification-lts-update.svg" alt="" />
@@ -151,8 +151,8 @@
                         <div class="col-12 col-lg-6 col-fhd-3">
                             <ul>
                                 <li><a href="content_management/content_model/">Content model</a></li>
-                                <li><a href="content_management/images/images/">Images</a></li>
                                 <li><a href="content_management/pages/page_blocks/">Page blocks</a></li>
+                                <li><a href="infrastructure_and_maintenance/security/development_security/">Development security</a></li>
                             </ul>
                         </div>
                     </div>
@@ -162,7 +162,7 @@
     </div>
     <div class="row">
         <div class="col-12">
-            <h2>Manage your DXP</h2>
+            <h2>Manage your Cohesivo</h2>
         </div>
         <div class="col-12 col-lg-6 col-fhd-3">
             <div class="info-tile info-tile--link-card">
@@ -192,7 +192,7 @@
                     </h3>
                     <ul>
                         <li><a href="product_catalog/product_catalog_configuration/">Product catalog configuration</a></li>
-                        <li><a href="product_catalog/quable/quable/">Quable PIM Integration</a></li>
+                        <li><a href="product_catalog/quable/quable/">Quable Integration</a></li>
                         <li><a href="product_catalog/catalogs/">Catalogs</a></li>
                         <li><a href="product_catalog/prices/">Prices</a></li>
                     </ul>

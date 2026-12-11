@@ -36,12 +36,12 @@ A reverse proxy can be added to the cluster to enable [HTTP caching](http_cache.
 
 The following sequence of commands:
 
-1. Sets a variable with the desired Varnish version, here Varnish 7.1
+1. Sets a variable with the desired Varnish version, here Varnish 9.0
 2. Copies and customizes `parameters.vcl` file in `.ddev/varnish/` (which is mounted as `/etc/varnish/` into the container):
     - sets `web` container as the backend host and an invalidator (so back office can purge cache)
     - adds "all IPs" CIDR notation to `debuggers` list to allow debugging from any IP
-    - on Varnish 7, enable logging of access control list matching for both `invalidators` and `debuggers` lists
-      (new Varnish 7 syntax, it was enabled by default on previous versions)
+    - on Varnish 9, enable logging of access control list matching for both `invalidators` and `debuggers` lists
+      (new Varnish 7+ syntax, it was enabled by default on previous versions)
 3. Sets main `varnish*.vcl` file to use and "path to VCL directory" argument name depending on Varnish version
 4. Copies the main VCL file to `.ddev/varnish/`
 5. Sets the Varnish version to use and its demon starting parameters to use the files
@@ -50,16 +50,16 @@ The following sequence of commands:
 8. Restarts the DDEV cluster and clear the [[= product_name =]] cache
 
 ```bash
-VARNISH_VERSION=7.1
+VARNISH_VERSION=9.0
 mkdir -p .ddev/varnish
 sed 's/.host = "127.0.0.1";/.host = "web";/' vendor/ibexa/http-cache/docs/varnish/vcl/parameters.vcl > .ddev/varnish/parameters.vcl
 sed -i '/^acl invalidators {$/a \\    "web";' .ddev/varnish/parameters.vcl
 sed -i '/^acl debuggers {$/a \\    "0.0.0.0"/0; \/\/ debug from any IP' .ddev/varnish/parameters.vcl
-if [[ $VARNISH_VERSION == 7.* ]]; then
+if [[ $VARNISH_VERSION == 9.* ]]; then
   sed -i 's/acl invalidators {/acl invalidators +log {/' .ddev/varnish/parameters.vcl
   sed -i 's/acl debuggers {/acl debuggers +log {/' .ddev/varnish/parameters.vcl
   vcl_path=vcl_path
-  vcl_file=varnish7.vcl
+  vcl_file=varnish9.vcl
 elif [[ $VARNISH_VERSION == 6.* ]]; then
   vcl_path=vcl_dir
   vcl_file=varnish6.vcl
@@ -103,14 +103,14 @@ You can see Varnish headers in HTTP responses, for example:
 HTTP/2 200 
 server: Apache/2.4.65 (Debian)
 vary: Origin,X-Editorial-Mode
-via: 1.1 varnish (Varnish/7.1)
+via: 1.1 varnish (Varnish/9.0)
 x-cache: HIT
 x-cache-debug: 1
 x-cache-hits: 5
 x-cache-ttl: 87654.321
 x-debug-token: 012345
 x-debug-token-link: https://<your-project>.ddev.site:<https-port>//_profiler/012345
-x-powered-by: Ibexa Commerce v5
+x-powered-by: Cohesivo CMS
 x-robots-tag: noindex
 x-varnish: 12345 67890
 xkey: ez-all c52 ct42 l2 pl1 p1 p2
@@ -157,15 +157,20 @@ A [search engine](search_engines.md) can be added to the cluster.
 
 ### Elasticsearch
 
-The following sequence of commands:
+The installation of Elasticsearch within a DDEV stack is an adaptation of the [on-premise installation](install_elasticsearch.md) procedure using the [`ddev/ddev-elasticsearch` add-on](https://addons.ddev.com/addons/ddev/ddev-elasticsearch).
+
+For example, the following sequence of commands:
 
 1. Adds the Elasticsearch container
-2. Sets Elasticsearch as the search engine
-3. Restarts the DDEV cluster and clears application cache
-4. Injects the schema and reindexes the content
+2. Sets the Elasticsearch version to 8 (default is 9 which is not supported, 7 is supported) - a full version number is required, see [Elasticsearch Docker image](https://hub.docker.com/_/elasticsearch)
+3. Sets Elasticsearch as the search engine
+4. Restarts the DDEV cluster and clears application cache
+5. Injects the schema and reindexes the content
 
 ```bash
 ddev add-on get ddev/ddev-elasticsearch
+ddev dotenv set .ddev/.env.elasticsearch --elasticsearch-docker-image=elasticsearch:8.19.18
+cp .ddev/elasticsearch/docker-compose.elasticsearch8.yaml .ddev/
 ddev config --web-environment-add SEARCH_ENGINE=elasticsearch
 ddev config --web-environment-add ELASTICSEARCH_DSN=http://elasticsearch:9200
 ddev restart
@@ -182,9 +187,9 @@ For more information on topics such as memory management, see [ddev/ddev-elastic
 
 See [Elasticsearch REST API reference](https://www.elastic.co/docs/reference/elasticsearch/rest-apis) for more request options, like, for example:
 
-- [`_count`](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-count), as seen above
-- [`_cluster/health`](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-health) (don't mind the "yellow" status which is normal in the absence of replicas in the DDEV container)
-- [`_search?size=0"`](https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search), which is another way to get document count
+- [`_count`](https://www.elastic.co/docs/api/elasticsearch/operation/operation-count), as seen above
+- [`_cluster/health`](https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-health) (don't mind the "yellow" status which is normal in the absence of replicas in the DDEV container)
+- [`_search?size=0"`](https://www.elastic.co/docs/api/elasticsearch/operation/operation-search), which is another way to get document count
 
 !!! tip
 
@@ -192,7 +197,9 @@ See [Elasticsearch REST API reference](https://www.elastic.co/docs/reference/ela
 
 ### Solr
 
-The following sequence of commands:
+The installation of Solr within a DDEV stack is an adaptation of the [on-premise installation](install_solr.md) procedure using the [`ddev/ddev-solr` add-on](https://addons.ddev.com/addons/ddev/ddev-solr).
+
+For example, the following sequence of commands:
 
 1. Adds the Solr container
 2. Sets Solr as the search engine

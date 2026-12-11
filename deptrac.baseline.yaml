@@ -2,8 +2,6 @@ deptrac:
   skip_violations:
     AcmeFeatureBundle:
       - Ibexa\Bundle\Core\DependencyInjection\IbexaCoreExtension
-    App\AutomatedTranslation\ImageFieldEncoder:
-      - Ibexa\Core\FieldType\Image\Value
     App\Block\Listener\MyBlockListener:
       - Ibexa\FieldTypePage\FieldType\Page\Block\Renderer\BlockRenderEvents
       - Ibexa\FieldTypePage\FieldType\Page\Block\Renderer\Event\PreRenderEvent
@@ -38,9 +36,6 @@ deptrac:
       - Ibexa\Collaboration\Persistence\Values\AbstractSessionCreateStruct
     App\Collaboration\Cart\Persistence\Values\CartSessionUpdateStruct:
       - Ibexa\Collaboration\Persistence\Values\AbstractSessionUpdateStruct
-    App\Command\AddMissingAltTextCommand:
-      - Ibexa\Core\FieldType\Image\Value
-      - Ibexa\Core\IO\IOBinarydataHandler
     App\Command\CalendarCommand:
       - Ibexa\Scheduler\Calendar\EventAction\RescheduleEventActionContext
     App\Command\CatalogCommand:
@@ -61,9 +56,6 @@ deptrac:
       - Ibexa\ProductCatalog\Money\IntlMoneyFactory
     App\Command\PaymentMethodCommand:
       - Ibexa\Payment\Values\PaymentMethodType
-    App\Command\SegmentCommand:
-      - Ibexa\Segmentation\Value\SegmentCreateStruct
-      - Ibexa\Segmentation\Value\SegmentGroupCreateStruct
     App\Command\ShippingMethodCommand:
       - Ibexa\ProductCatalog\Local\Repository\Values\Region
       - Ibexa\Shipping\Value\ShippingMethodType
@@ -86,6 +78,8 @@ deptrac:
     App\Controller\CustomFilterController:
       - Ibexa\Bundle\Core\Controller
       - Ibexa\Core\MVC\Symfony\View\ContentView
+    App\Controller\CustomLimitationController:
+      - Ibexa\Core\MVC\Symfony\Security\Authorization\Attribute
     App\Controller\PaginationController:
       - Ibexa\Bundle\Core\Controller
       - Ibexa\Core\Pagination\Pagerfanta\ContentSearchAdapter
@@ -96,6 +90,7 @@ deptrac:
       - Ibexa\Core\MVC\Symfony\View\View
     App\Controller\RideController:
       - Ibexa\Bundle\Core\Controller
+      - Ibexa\Core\FieldType\RelationList\Value
       - Ibexa\Core\MVC\Symfony\View\ContentView
     App\Controller\SvgController:
       - Ibexa\Core\Helper\TranslationHelper
@@ -227,9 +222,6 @@ deptrac:
       - Ibexa\Core\QueryType\QueryType
     App\Search\Model\Suggestion\ProductSuggestion:
       - Ibexa\ProductCatalog\Local\Repository\Values\Product
-    App\Security\FormPolicyProvider:
-      - Ibexa\Bundle\Core\DependencyInjection\Configuration\ConfigBuilderInterface
-      - Ibexa\Bundle\Core\DependencyInjection\Security\PolicyProvider\PolicyProviderInterface
     App\Security\FormSubmissionServiceDecorator:
       - Ibexa\Core\Base\Exceptions\NotFoundException
       - Ibexa\Core\Base\Exceptions\UnauthorizedException
@@ -262,11 +254,17 @@ deptrac:
     App\Tab\Dashboard\Everyone\EveryoneArticleTab:
       - Ibexa\AdminUi\Tab\Dashboard\PagerLocationToDataMapper
       - Ibexa\Core\Pagination\Pagerfanta\LocationSearchAdapter
+    App\TranslationsManagement\ImageAltTextTransformer:
+      - Ibexa\Core\Base\Exceptions\InvalidArgumentException
+      - Ibexa\Core\FieldType\Image\Value
+      - Ibexa\Core\FieldType\Value
     App\View\Matcher\Owner:
       - Ibexa\Core\MVC\Symfony\Matcher\ContentBased\MatcherInterface
       - Ibexa\Core\MVC\Symfony\View\ContentValueView
       - Ibexa\Core\MVC\Symfony\View\LocationValueView
       - Ibexa\Core\MVC\Symfony\View\View
+    App\Webhook\ProductExtractor:
+      - Ibexa\Webhooks\Event\Extractor\ExtractorInterface
     AttributeTypeExtension:
       - Ibexa\PageBuilder\Form\Type\Attribute\AttributeType
     CustomRepositoryConfigParser:
@@ -275,3 +273,5 @@ deptrac:
       - Ibexa\AdminUi\UniversalDiscovery\Event\ConfigResolveEvent
     MyMapper:
       - Ibexa\ContentForms\Form\Type\FieldType\CheckboxFieldType
+    NavigationController:
+      - Ibexa\Bundle\Core\Controller

@@ -791,26 +791,6 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-AdminUi-Autosave-AutosaveServiceInterface.html#method_isInProgress"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Component\\Renderable",
-            "name": "Renderable",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-AdminUi-Component-Renderable.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Component\\Renderer\\RendererInterface",
-            "name": "RendererInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-AdminUi-Component-Renderer-RendererInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Component\\Renderer\\RendererInterface\u003A\u003ArenderGroup\u0028\u0029",
-            "name": "renderGroup",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-AdminUi-Component-Renderer-RendererInterface.html#method_renderGroup"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Component\\Renderer\\RendererInterface\u003A\u003ArenderSingle\u0028\u0029",
-            "name": "renderSingle",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-AdminUi-Component-Renderer-RendererInterface.html#method_renderSingle"
-        },                {
             "fqsen": "\\Ibexa\\Contracts\\AdminUi\\ContentType\\ContentTypeFieldsByExpressionServiceInterface",
             "name": "ContentTypeFieldsByExpressionServiceInterface",
             "summary": "",
@@ -1516,6 +1496,56 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-AdminUi-REST-ApplicationConfigRestResolverRegistryInterface.html#method_getResolvers"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Siteaccess\\SiteAccessInfo",
+            "name": "SiteAccessInfo",
+            "summary": "Display\u0020information\u0020of\u0020a\u0020SiteAccess\u003A\u0020a\u0020human\u002Dreadable\u0020name\u0020and,\u0020when\u0020the\u0020SiteAccess\u0020is\u0020reachable\nunder\u0020a\u0020known\u0020address,\u0020its\u0020domain\u0020\u0028host,\u0020optionally\u0020followed\u0020by\u0020a\u0020path\u0029.",
+            "url": "classes/Ibexa-Contracts-AdminUi-Siteaccess-SiteAccessInfo.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Siteaccess\\SiteAccessInfo\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-AdminUi-Siteaccess-SiteAccessInfo.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Siteaccess\\SiteAccessInfo\u003A\u003AgetName\u0028\u0029",
+            "name": "getName",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-AdminUi-Siteaccess-SiteAccessInfo.html#method_getName"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Siteaccess\\SiteAccessInfo\u003A\u003AgetDomain\u0028\u0029",
+            "name": "getDomain",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-AdminUi-Siteaccess-SiteAccessInfo.html#method_getDomain"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Siteaccess\\SiteAccessInfoProviderInterface",
+            "name": "SiteAccessInfoProviderInterface",
+            "summary": "Provides\u0020display\u0020information\u0020for\u0020the\u0020SiteAccesses\u0020a\u0020package\u0020owns.",
+            "url": "classes/Ibexa-Contracts-AdminUi-Siteaccess-SiteAccessInfoProviderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Siteaccess\\SiteAccessInfoProviderInterface\u003A\u003Asupports\u0028\u0029",
+            "name": "supports",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-AdminUi-Siteaccess-SiteAccessInfoProviderInterface.html#method_supports"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Siteaccess\\SiteAccessInfoProviderInterface\u003A\u003Aresolve\u0028\u0029",
+            "name": "resolve",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-AdminUi-Siteaccess-SiteAccessInfoProviderInterface.html#method_resolve"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Siteaccess\\SiteAccessInfoProviderInterface\u003A\u003ASERVICE_TAG",
+            "name": "SERVICE_TAG",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-AdminUi-Siteaccess-SiteAccessInfoProviderInterface.html#constant_SERVICE_TAG"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Siteaccess\\SiteAccessInfoResolverInterface",
+            "name": "SiteAccessInfoResolverInterface",
+            "summary": "Resolves\u0020how\u0020a\u0020SiteAccess\u0020is\u0020presented\u0020to\u0020back\u0020office\u0020users.",
+            "url": "classes/Ibexa-Contracts-AdminUi-Siteaccess-SiteAccessInfoResolverInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Siteaccess\\SiteAccessInfoResolverInterface\u003A\u003Aresolve\u0028\u0029",
+            "name": "resolve",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-AdminUi-Siteaccess-SiteAccessInfoResolverInterface.html#method_resolve"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Tab\\AbstractControllerBasedTab",
             "name": "AbstractControllerBasedTab",
             "summary": "Base\u0020class\u0020for\u0020Tabs\u0020based\u0020on\u0020a\u0020controller\u0020action.",
@@ -1821,90 +1851,135 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-AdminUi-UniversalDiscovery-Provider.html#constant_SORT_CLAUSE_CONTENT_NAME"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Client\\ClientInterface",
-            "name": "ClientInterface",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Endpoint\\EndpointCollector",
+            "name": "EndpointCollector",
+            "summary": "Lists\u0020the\u0020endpoints\u0020an\u0020application\u0020serves\u0020as\u0020sorted\u0020\u0060\u003CMETHOD\u003E\u0020\u003Cpath\u003E\u0020\u003Cmime\u0020types\u003E\u0060\u0020lines.",
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Endpoint-EndpointCollector.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Endpoint\\EndpointCollector\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Client-ClientInterface.html"
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Endpoint-EndpointCollector.html#method___construct"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Client\\ClientInterface\u003A\u003AsetConfiguration\u0028\u0029",
-            "name": "setConfiguration",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Endpoint\\EndpointCollector\u003A\u003AlistEndpoints\u0028\u0029",
+            "name": "listEndpoints",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Client-ClientInterface.html#method_setConfiguration"
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Endpoint-EndpointCollector.html#method_listEndpoints"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Client\\ClientInterface\u003A\u003Atranslate\u0028\u0029",
-            "name": "translate",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Error\\ExceptionMapperInterface",
+            "name": "ExceptionMapperInterface",
+            "summary": "Maps\u0020an\u0020exception\u0020thrown\u0020on\u0020the\u0020v3\u0020prefix\u0020to\u0020an\u0020API\u0020Platform\u0020error\u0020resource,\u0020\u007B\u0040see\u0020IbexaError\u007D\u0020as\u0020a\u0020rule.",
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Error-ExceptionMapperInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Error\\ExceptionMapperInterface\u003A\u003Asupports\u0028\u0029",
+            "name": "supports",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Client-ClientInterface.html#method_translate"
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Error-ExceptionMapperInterface.html#method_supports"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Client\\ClientInterface\u003A\u003AsupportsLanguage\u0028\u0029",
-            "name": "supportsLanguage",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Error\\ExceptionMapperInterface\u003A\u003Amap\u0028\u0029",
+            "name": "map",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Client-ClientInterface.html#method_supportsLanguage"
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Error-ExceptionMapperInterface.html#method_map"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Client\\ClientInterface\u003A\u003AgetServiceAlias\u0028\u0029",
-            "name": "getServiceAlias",
-            "summary": "Use\u0020as\u0020key.",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Client-ClientInterface.html#method_getServiceAlias"
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Error\\IbexaError",
+            "name": "IbexaError",
+            "summary": "RFC\u00207807\u0020error\u0020of\u0020the\u0020v3\u0020API\u003A\u0020API\u0020Platform\u0027s\u0020error\u0020members\u0020plus\u0020a\u0020stable\u0020machine\u0020\u0022code\u0022,\nthe\u0020\u0022localizedMessage\u0022\u0020and,\u0020for\u0020validation\u0020errors,\u0020the\u0020\u0022violations\u0022.",
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Error-IbexaError.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Client\\ClientInterface\u003A\u003AgetServiceFullName\u0028\u0029",
-            "name": "getServiceFullName",
-            "summary": "Use\u0020for\u0020Human.",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Client-ClientInterface.html#method_getServiceFullName"
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Error\\IbexaError\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "The\u0020code\u0020and\u0020the\u0020localized\u0020message\u0020are\u0020optional\u0020because\u0020API\u0020Platform\u0027s\u0020error\u0020provider\u0020instantiates\u0020the\nresource\u0020with\u0020a\u0020title,\u0020a\u0020detail\u0020and\u0020a\u0020status\u0020only,\u0020when\u0020\u0060\/errors\/\u007Bstatus\u007D\u0060\u0020is\u0020requested\u0020directly.",
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Error-IbexaError.html#method___construct"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Encoder\\BlockAttribute\\BlockAttributeEncoderInterface",
-            "name": "BlockAttributeEncoderInterface",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Error\\IbexaError\u003A\u003AfromException\u0028\u0029",
+            "name": "fromException",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Encoder-BlockAttribute-BlockAttributeEncoderInterface.html"
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Error-IbexaError.html#method_fromException"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Encoder\\BlockAttribute\\BlockAttributeEncoderInterface\u003A\u003AcanEncode\u0028\u0029",
-            "name": "canEncode",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Error\\IbexaError\u003A\u003A\u0024errorCode",
+            "name": "errorCode",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Encoder-BlockAttribute-BlockAttributeEncoderInterface.html#method_canEncode"
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Error-IbexaError.html#property_errorCode"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Encoder\\BlockAttribute\\BlockAttributeEncoderInterface\u003A\u003AcanDecode\u0028\u0029",
-            "name": "canDecode",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Error\\IbexaError\u003A\u003A\u0024localizedMessage",
+            "name": "localizedMessage",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Encoder-BlockAttribute-BlockAttributeEncoderInterface.html#method_canDecode"
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Error-IbexaError.html#property_localizedMessage"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Encoder\\BlockAttribute\\BlockAttributeEncoderInterface\u003A\u003Aencode\u0028\u0029",
-            "name": "encode",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Error\\IbexaError\u003A\u003A\u0024violations",
+            "name": "violations",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Encoder-BlockAttribute-BlockAttributeEncoderInterface.html#method_encode"
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Error-IbexaError.html#property_violations"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Encoder\\BlockAttribute\\BlockAttributeEncoderInterface\u003A\u003Adecode\u0028\u0029",
-            "name": "decode",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Encoder-BlockAttribute-BlockAttributeEncoderInterface.html#method_decode"
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Security\\SecurityHeaders",
+            "name": "SecurityHeaders",
+            "summary": "Names\u0020of\u0020the\u0020security\u0020request\u0020headers\u003B\u0020shared\u0020with\u0020v2.",
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Security-SecurityHeaders.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Encoder\\Field\\FieldEncoderInterface",
-            "name": "FieldEncoderInterface",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Security\\SecurityHeaders\u003A\u003ACSRF_TOKEN",
+            "name": "CSRF_TOKEN",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Encoder-Field-FieldEncoderInterface.html"
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Security-SecurityHeaders.html#constant_CSRF_TOKEN"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Encoder\\Field\\FieldEncoderInterface\u003A\u003AcanEncode\u0028\u0029",
-            "name": "canEncode",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Security\\SecurityHeaders\u003A\u003AEXPECTED_USER",
+            "name": "EXPECTED_USER",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Encoder-Field-FieldEncoderInterface.html#method_canEncode"
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Security-SecurityHeaders.html#constant_EXPECTED_USER"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Encoder\\Field\\FieldEncoderInterface\u003A\u003AcanDecode\u0028\u0029",
-            "name": "canDecode",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\State\\Pagination\\PageRange",
+            "name": "PageRange",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Encoder-Field-FieldEncoderInterface.html#method_canDecode"
+            "url": "classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PageRange.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Encoder\\Field\\FieldEncoderInterface\u003A\u003Aencode\u0028\u0029",
-            "name": "encode",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\State\\Pagination\\PageRange\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Encoder-Field-FieldEncoderInterface.html#method_encode"
+            "url": "classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PageRange.html#method___construct"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Encoder\\Field\\FieldEncoderInterface\u003A\u003Adecode\u0028\u0029",
-            "name": "decode",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\State\\Pagination\\PageRange\u003A\u003A\u0024page",
+            "name": "page",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Encoder-Field-FieldEncoderInterface.html#method_decode"
+            "url": "classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PageRange.html#property_page"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Exception\\ClientNotConfiguredException",
-            "name": "ClientNotConfiguredException",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\State\\Pagination\\PageRange\u003A\u003A\u0024offset",
+            "name": "offset",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-AutomatedTranslation-Exception-ClientNotConfiguredException.html"
+            "url": "classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PageRange.html#property_offset"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\State\\Pagination\\PageRange\u003A\u003A\u0024itemsPerPage",
+            "name": "itemsPerPage",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PageRange.html#property_itemsPerPage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\State\\Pagination\\PaginatorFactoryInterface",
+            "name": "PaginatorFactoryInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PaginatorFactoryInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\State\\Pagination\\PaginatorFactoryInterface\u003A\u003AgetRange\u0028\u0029",
+            "name": "getRange",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PaginatorFactoryInterface.html#method_getRange"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\State\\Pagination\\PaginatorFactoryInterface\u003A\u003AcreatePaginator\u0028\u0029",
+            "name": "createPaginator",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PaginatorFactoryInterface.html#method_createPaginator"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Version\\ApiVersion",
+            "name": "ApiVersion",
+            "summary": "Names\u0020shared\u0020with\u0020feature\u0020packages\u003A\u0020the\u0020header\u0020is\u0020read\u0020in\u0020route\u0020conditions,\nthe\u0020request\u0020attribute\u0020by\u0020state\u0020providers.",
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Version-ApiVersion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Version\\ApiVersion\u003A\u003AHEADER",
+            "name": "HEADER",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Version-ApiVersion.html#constant_HEADER"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Version\\ApiVersion\u003A\u003AREQUEST_ATTRIBUTE",
+            "name": "REQUEST_ATTRIBUTE",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ApiPlatform-Version-ApiVersion.html#constant_REQUEST_ATTRIBUTE"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Calendar\\CalendarServiceInterface",
             "name": "CalendarServiceInterface",
@@ -3661,10 +3736,85 @@ Search.appendIndex(
             "summary": "Marker\u0020interface\u0020for\u0020Criterion\u0020classes,\u0020used\u0020to\u0020filter\u0020carts.",
             "url": "classes/Ibexa-Contracts-Cart-Value-Query-CriterionInterface.html"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\AudienceMetadata\\AudienceMetadata",
+            "name": "AudienceMetadata",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-AudienceMetadata-AudienceMetadata.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\AudienceMetadata\\AudienceMetadata\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-AudienceMetadata-AudienceMetadata.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\AudienceMetadata\\AudienceMetadata\u003A\u003A\u0024audienceId",
+            "name": "audienceId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-AudienceMetadata-AudienceMetadata.html#property_audienceId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\AudienceMetadata\\AudienceMetadata\u003A\u003A\u0024tags",
+            "name": "tags",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-AudienceMetadata-AudienceMetadata.html#property_tags"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\AudienceMetadata\\AudienceMetadata\u003A\u003A\u0024numberOfProfiles",
+            "name": "numberOfProfiles",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-AudienceMetadata-AudienceMetadata.html#property_numberOfProfiles"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\AudienceMetadata\\AudienceMetadata\u003A\u003A\u0024description",
+            "name": "description",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-AudienceMetadata-AudienceMetadata.html#property_description"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\AudienceMetadata\\AudienceMetadata\u003A\u003A\u0024updatedAt",
+            "name": "updatedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-AudienceMetadata-AudienceMetadata.html#property_updatedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\AudienceMetadata\\AudienceMetadata\u003A\u003A\u0024updatedBy",
+            "name": "updatedBy",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-AudienceMetadata-AudienceMetadata.html#property_updatedBy"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\AudienceMetadata\\AudienceMetadataClientInterface",
+            "name": "AudienceMetadataClientInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-AudienceMetadata-AudienceMetadataClientInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\AudienceMetadata\\AudienceMetadataClientInterface\u003A\u003AfetchAudienceMetadataList\u0028\u0029",
+            "name": "fetchAudienceMetadataList",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-AudienceMetadata-AudienceMetadataClientInterface.html#method_fetchAudienceMetadataList"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\AudienceMetadata\\AudienceMetadataList",
+            "name": "AudienceMetadataList",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-AudienceMetadata-AudienceMetadataList.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\AudienceMetadata\\AudienceMetadataList\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-AudienceMetadata-AudienceMetadataList.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\AudienceMetadata\\AudienceMetadataList\u003A\u003A\u0024audiences",
+            "name": "audiences",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-AudienceMetadata-AudienceMetadataList.html#property_audiences"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\AudienceMetadata\\AudienceMetadataList\u003A\u003A\u0024invalidCount",
+            "name": "invalidCount",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-AudienceMetadata-AudienceMetadataList.html#property_invalidCount"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Cdp\\Exception\\AttributeValueProcessorException",
             "name": "AttributeValueProcessorException",
             "summary": "",
             "url": "classes/Ibexa-Contracts-Cdp-Exception-AttributeValueProcessorException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\Exception\\AudienceMetadataApiException",
+            "name": "AudienceMetadataApiException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-Exception-AudienceMetadataApiException.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Cdp\\Exception\\FieldValueProcessorException",
             "name": "FieldValueProcessorException",
@@ -4220,6 +4370,16 @@ Search.appendIndex(
             "name": "memberships",
             "summary": "",
             "url": "classes/Ibexa-Contracts-Cdp-Membership-MembershipResponse.html#property_memberships"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\Segmentation\\SegmentSource",
+            "name": "SegmentSource",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-Segmentation-SegmentSource.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\Segmentation\\SegmentSource\u003A\u003ARAPTOR",
+            "name": "RAPTOR",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Cdp-Segmentation-SegmentSource.html#constant_RAPTOR"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Cdp\\Value\\Webhook\\Action\\CreateType",
             "name": "CreateType",
@@ -6155,11 +6315,6 @@ Search.appendIndex(
             "name": "getType",
             "summary": "",
             "url": "classes/Ibexa-Contracts-Collaboration-Participant-ParticipantTypeAwareInterface.html#method_getType"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Collaboration\\RealTimeEditing\\HandlerInterface",
-            "name": "HandlerInterface",
-            "summary": "Marker\u0020interface\u0020for\u0020field\u0020types\u0020supporting\u0020real\u002Dtime\u0020editing.",
-            "url": "classes/Ibexa-Contracts-Collaboration-RealTimeEditing-HandlerInterface.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Collaboration\\REST\\Input\\Parser\\AbstractSessionCreateParser",
             "name": "AbstractSessionCreateParser",
@@ -9191,6 +9346,16 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-ConnectorAi-Action-Event-ExecuteEvent.html#method_getActionResponseResult"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Action\\Exception\\ProviderAuthenticationFailedExceptionInterface",
+            "name": "ProviderAuthenticationFailedExceptionInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Action-Exception-ProviderAuthenticationFailedExceptionInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Action\\Exception\\ProviderQuotaExceededExceptionInterface",
+            "name": "ProviderQuotaExceededExceptionInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Action-Exception-ProviderQuotaExceededExceptionInterface.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Action\\GenerateAltTextAction",
             "name": "GenerateAltTextAction",
             "summary": "",
@@ -10481,6 +10646,736 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-ConnectorAi-AdapterAwareActionInterface.html#method_getAdapter"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModel",
+            "name": "AiModel",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModel.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModel\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModel.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModel\u003A\u003A\u0024identifier",
+            "name": "identifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModel.html#property_identifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModel\u003A\u003A\u0024label",
+            "name": "label",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModel.html#property_label"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModel\u003A\u003A\u0024optionDefinitions",
+            "name": "optionDefinitions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModel.html#property_optionDefinitions"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModelCatalogInterface",
+            "name": "AiModelCatalogInterface",
+            "summary": "Instantiated\u0020by\u0020the\u0020bundle\u0020configuration,\u0020so\u0020it\u0020must\u0020not\u0020depend\u0020on\u0020services.",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModelCatalogInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModelCatalogInterface\u003A\u003AgetOptionDefinitions\u0028\u0029",
+            "name": "getOptionDefinitions",
+            "summary": "The\u0020configured\u0020default\u0020max_tokens\u0020and\u0020temperature\u0020are\u0020applied\u0020on\u0020top\u0020of\u0020these\u0020definitions.",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModelCatalogInterface.html#method_getOptionDefinitions"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModelCatalogInterface\u003A\u003AgetModelOptions\u0028\u0029",
+            "name": "getModelOptions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModelCatalogInterface.html#method_getModelOptions"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModelCatalogInterface\u003A\u003AgetInheritedAdjustments\u0028\u0029",
+            "name": "getInheritedAdjustments",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModelCatalogInterface.html#method_getInheritedAdjustments"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModelCatalogInterface\u003A\u003AvalidateModelOptions\u0028\u0029",
+            "name": "validateModelOptions",
+            "summary": "Checks\u0020the\u0020provider\u0020API\u0020rules\u0020the\u0020option\u0020definitions\u0020cannot\u0020express.",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModelCatalogInterface.html#method_validateModelOptions"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModelProviderFactoryInterface",
+            "name": "AiModelProviderFactoryInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModelProviderFactoryInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModelProviderFactoryInterface\u003A\u003Acreate\u0028\u0029",
+            "name": "create",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModelProviderFactoryInterface.html#method_create"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModelProviderInterface",
+            "name": "AiModelProviderInterface",
+            "summary": "Declares\u0020the\u0020AI\u0020models\u0020an\u0020action\u0020handler\u0020can\u0020use.\u0020Models\u0020of\u0020all\u0020providers\u0020supporting\u0020a\u0020handler\u0020are\u0020combined,\nso\u0020a\u0020model\u0020identifier\u0020must\u0020be\u0020unique\u0020across\u0020them.",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModelProviderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModelProviderInterface\u003A\u003AsupportsActionHandler\u0028\u0029",
+            "name": "supportsActionHandler",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModelProviderInterface.html#method_supportsActionHandler"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModelProviderInterface\u003A\u003AgetModels\u0028\u0029",
+            "name": "getModels",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModelProviderInterface.html#method_getModels"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModelProviderInterface\u003A\u003AgetHandlerOptionDefinitions\u0028\u0029",
+            "name": "getHandlerOptionDefinitions",
+            "summary": "Options\u0020the\u0020handler\u0020accepts\u0020whichever\u0020model\u0020is\u0020selected\u0020\u0028e.g.\u0020a\u0020prompt\u0029.\u0020They\u0020are\u0020merged\u0020with\n\u007B\u0040see\u0020AiModel\u003A\u003A\u0024optionDefinitions\u007D\u0020of\u0020the\u0020selected\u0020model.\u0020Defining\u0020the\u0020same\u0020option\u0020in\u0020both\u0020is\u0020an\u0020error.",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModelProviderInterface.html#method_getHandlerOptionDefinitions"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModelProviderInterface\u003A\u003AgetDefaultModel\u0028\u0029",
+            "name": "getDefaultModel",
+            "summary": "Identifier\u0020of\u0020the\u0020model\u0020used\u0020when\u0020none\u0020is\u0020selected,\u0020or\u0020null\u0020to\u0020leave\u0020the\u0020choice\u0020to\u0020other\u0020providers.",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModelProviderInterface.html#method_getDefaultModel"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\AiModelProviderInterface\u003A\u003ASERVICE_TAG",
+            "name": "SERVICE_TAG",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-AiModelProviderInterface.html#constant_SERVICE_TAG"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Exception\\AiModelExceptionInterface",
+            "name": "AiModelExceptionInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Exception-AiModelExceptionInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Exception\\InvalidAiModelException",
+            "name": "InvalidAiModelException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Exception-InvalidAiModelException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Exception\\InvalidAiModelException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Exception-InvalidAiModelException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Exception\\InvalidModelOptionsException",
+            "name": "InvalidModelOptionsException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Exception-InvalidModelOptionsException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Exception\\NoAiModelsException",
+            "name": "NoAiModelsException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Exception-NoAiModelsException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Exception\\NoAiModelsException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Exception-NoAiModelsException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Exception\\NoDefaultAiModelException",
+            "name": "NoDefaultAiModelException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Exception-NoDefaultAiModelException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Exception\\NoDefaultAiModelException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Exception-NoDefaultAiModelException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Exception\\UnsupportedAiModelException",
+            "name": "UnsupportedAiModelException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Exception-UnsupportedAiModelException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Exception\\UnsupportedAiModelException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Exception-UnsupportedAiModelException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\AiModelOptionsResolverInterface",
+            "name": "AiModelOptionsResolverInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-AiModelOptionsResolverInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\AiModelOptionsResolverInterface\u003A\u003Aresolve\u0028\u0029",
+            "name": "resolve",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-AiModelOptionsResolverInterface.html#method_resolve"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\AiModelOptionsResolverInterface\u003A\u003AMODEL_OPTION",
+            "name": "MODEL_OPTION",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-AiModelOptionsResolverInterface.html#constant_MODEL_OPTION"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\DuplicatedOptionException",
+            "name": "DuplicatedOptionException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-DuplicatedOptionException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\DuplicatedOptionException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-DuplicatedOptionException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionDefinitionException",
+            "name": "InvalidOptionDefinitionException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionDefinitionException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionDefinitionException\u003A\u003AinvalidName\u0028\u0029",
+            "name": "invalidName",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionDefinitionException.html#method_invalidName"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionDefinitionException\u003A\u003AminGreaterThanMax\u0028\u0029",
+            "name": "minGreaterThanMax",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionDefinitionException.html#method_minGreaterThanMax"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionDefinitionException\u003A\u003AnumericChoiceKey\u0028\u0029",
+            "name": "numericChoiceKey",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionDefinitionException.html#method_numericChoiceKey"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionDefinitionException\u003A\u003AnonFiniteBound\u0028\u0029",
+            "name": "nonFiniteBound",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionDefinitionException.html#method_nonFiniteBound"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionDefinitionException\u003A\u003AnegativeScale\u0028\u0029",
+            "name": "negativeScale",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionDefinitionException.html#method_negativeScale"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionDefinitionException\u003A\u003AchoicesRequired\u0028\u0029",
+            "name": "choicesRequired",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionDefinitionException.html#method_choicesRequired"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionDefinitionException\u003A\u003AdefaultNotSatisfied\u0028\u0029",
+            "name": "defaultNotSatisfied",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionDefinitionException.html#method_defaultNotSatisfied"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionDefinitionException\u003A\u003ArangeOnNonNumericType\u0028\u0029",
+            "name": "rangeOnNonNumericType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionDefinitionException.html#method_rangeOnNonNumericType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionDefinitionException\u003A\u003AintegerBoundsMustBeIntegers\u0028\u0029",
+            "name": "integerBoundsMustBeIntegers",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionDefinitionException.html#method_integerBoundsMustBeIntegers"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionDefinitionException\u003A\u003AchoicesOnNonChoiceType\u0028\u0029",
+            "name": "choicesOnNonChoiceType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionDefinitionException.html#method_choicesOnNonChoiceType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionDefinitionException\u003A\u003AunknownChoices\u0028\u0029",
+            "name": "unknownChoices",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionDefinitionException.html#method_unknownChoices"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionDefinitionException\u003A\u003AscaleOnNonFloatType\u0028\u0029",
+            "name": "scaleOnNonFloatType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionDefinitionException.html#method_scaleOnNonFloatType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionDefinitionException\u003A\u003AinvalidPayloadField\u0028\u0029",
+            "name": "invalidPayloadField",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionDefinitionException.html#method_invalidPayloadField"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionValueException",
+            "name": "InvalidOptionValueException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionValueException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionValueException\u003A\u003Acreate\u0028\u0029",
+            "name": "create",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionValueException.html#method_create"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionValueException\u003A\u003AnotCoercible\u0028\u0029",
+            "name": "notCoercible",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionValueException.html#method_notCoercible"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\InvalidOptionValueException\u003A\u003A\u0024option",
+            "name": "option",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-InvalidOptionValueException.html#property_option"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\MissingRequiredOptionException",
+            "name": "MissingRequiredOptionException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-MissingRequiredOptionException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\MissingRequiredOptionException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-MissingRequiredOptionException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\UndefinedOptionException",
+            "name": "UndefinedOptionException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-UndefinedOptionException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception\\UndefinedOptionException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Exception-UndefinedOptionException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Form\\Exception\\NoOptionFieldFactoryException",
+            "name": "NoOptionFieldFactoryException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Form-Exception-NoOptionFieldFactoryException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Form\\Exception\\NoOptionFieldFactoryException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Form-Exception-NoOptionFieldFactoryException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Form\\OptionFieldFactoryInterface",
+            "name": "OptionFieldFactoryInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Form-OptionFieldFactoryInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Form\\OptionFieldFactoryInterface\u003A\u003Asupports\u0028\u0029",
+            "name": "supports",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Form-OptionFieldFactoryInterface.html#method_supports"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Form\\OptionFieldFactoryInterface\u003A\u003AaddField\u0028\u0029",
+            "name": "addField",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Form-OptionFieldFactoryInterface.html#method_addField"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Form\\OptionFieldFactoryInterface\u003A\u003ASERVICE_TAG",
+            "name": "SERVICE_TAG",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-Form-OptionFieldFactoryInterface.html#constant_SERVICE_TAG"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition",
+            "name": "OptionDefinition",
+            "summary": "The\u0020\u007B\u0040see\u0020self\u003A\u003Awith\u002A\u0028\u0029\u007D\u0020methods\u0020return\u0020a\u0020new\u0020instance\u0020validated\u0020as\u0020a\u0020whole,\u0020against\u0020the\u0020current\u0020default\u003A\nto\u0020narrow\u0020the\u0020range\u0020or\u0020choices\u0020so\u0020that\u0020they\u0020exclude\u0020the\u0020default,\u0020clear\u0020it\u0020first,\ne.g.\u0020\u0060\u0024definition\u002D\u003EwithDefault\u0028null\u0029\u002D\u003EwithChoices\u0028\u005B\u0027low\u0027,\u0020\u0027high\u0027\u005D\u0029\u002D\u003EwithDefault\u0028\u0027low\u0027\u0029\u0060.",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003Aof\u0028\u0029",
+            "name": "of",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_of"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003Ainteger\u0028\u0029",
+            "name": "integer",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_integer"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003Afloat\u0028\u0029",
+            "name": "float",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_float"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003Aboolean\u0028\u0029",
+            "name": "boolean",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_boolean"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003Astring\u0028\u0029",
+            "name": "string",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_string"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003Atext\u0028\u0029",
+            "name": "text",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_text"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003Achoice\u0028\u0029",
+            "name": "choice",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_choice"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003Acoerce\u0028\u0029",
+            "name": "coerce",
+            "summary": "Converts\u0020a\u0020value\u0020to\u0020the\u0020option\u0020type,\u0020\u007B\u0040see\u0020self\u003A\u003Aallows\u0028\u0029\u007D\u0020checks\u0020its\u0020range\u0020and\u0020choices.",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_coerce"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003Aallows\u0028\u0029",
+            "name": "allows",
+            "summary": "Whether\u0020a\u0020coerced\u0020value\u0020is\u0020within\u0020the\u0020range\u0020and\u0020among\u0020the\u0020choices\u0020of\u0020the\u0020option.",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_allows"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003Aaccepts\u0028\u0029",
+            "name": "accepts",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_accepts"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003AhasDefault\u0028\u0029",
+            "name": "hasDefault",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_hasDefault"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003AgetPayloadField\u0028\u0029",
+            "name": "getPayloadField",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_getPayloadField"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003AwithDefault\u0028\u0029",
+            "name": "withDefault",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_withDefault"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003AwithRange\u0028\u0029",
+            "name": "withRange",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_withRange"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003AwithChoices\u0028\u0029",
+            "name": "withChoices",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_withChoices"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003AwithPayloadField\u0028\u0029",
+            "name": "withPayloadField",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#method_withPayloadField"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003ADEFAULT_TRANSLATION_DOMAIN",
+            "name": "DEFAULT_TRANSLATION_DOMAIN",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#constant_DEFAULT_TRANSLATION_DOMAIN"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003A\u0024name",
+            "name": "name",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#property_name"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003A\u0024type",
+            "name": "type",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#property_type"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003A\u0024label",
+            "name": "label",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#property_label"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003A\u0024translationDomain",
+            "name": "translationDomain",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#property_translationDomain"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003A\u0024help",
+            "name": "help",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#property_help"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003A\u0024default",
+            "name": "default",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#property_default"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003A\u0024required",
+            "name": "required",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#property_required"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003A\u0024min",
+            "name": "min",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#property_min"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003A\u0024max",
+            "name": "max",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#property_max"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003A\u0024scale",
+            "name": "scale",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#property_scale"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003A\u0024choices",
+            "name": "choices",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#property_choices"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003A\u0024position",
+            "name": "position",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#property_position"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinition\u003A\u003A\u0024payloadField",
+            "name": "payloadField",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinition.html#property_payloadField"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinitionCollection",
+            "name": "OptionDefinitionCollection",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinitionCollection.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinitionCollection\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinitionCollection.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinitionCollection\u003A\u003Ahas\u0028\u0029",
+            "name": "has",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinitionCollection.html#method_has"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinitionCollection\u003A\u003Aget\u0028\u0029",
+            "name": "get",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinitionCollection.html#method_get"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinitionCollection\u003A\u003Anames\u0028\u0029",
+            "name": "names",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinitionCollection.html#method_names"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinitionCollection\u003A\u003Aonly\u0028\u0029",
+            "name": "only",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinitionCollection.html#method_only"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinitionCollection\u003A\u003Amerge\u0028\u0029",
+            "name": "merge",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinitionCollection.html#method_merge"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinitionCollection\u003A\u003Asorted\u0028\u0029",
+            "name": "sorted",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinitionCollection.html#method_sorted"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinitionCollection\u003A\u003AisEmpty\u0028\u0029",
+            "name": "isEmpty",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinitionCollection.html#method_isEmpty"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinitionCollection\u003A\u003Acount\u0028\u0029",
+            "name": "count",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinitionCollection.html#method_count"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinitionCollection\u003A\u003AgetIterator\u0028\u0029",
+            "name": "getIterator",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinitionCollection.html#method_getIterator"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinitionProviderInterface",
+            "name": "OptionDefinitionProviderInterface",
+            "summary": "Adds\u0020options\u0020to\u0020the\u0020catalog\u0020an\u0020action\u0020handler\u0027s\u0020models\u0020pick\u0020their\u0020options\u0020from,\u0020e.g.\u0020a\u0020project\u002Dspecific\n\u0060top_p\u0060,\u0020without\u0020changing\u0020the\u0020connector.\u0020A\u0020model\u0020uses\u0020an\u0020added\u0020option\u0020once\u0020its\u0020configuration\u0020selects\u0020it,\nor\u0020when\u0020it\u0020selects\u0020no\u0020options\u0020and\u0020takes\u0020the\u0020whole\u0020catalog.",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinitionProviderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinitionProviderInterface\u003A\u003AsupportsActionHandler\u0028\u0029",
+            "name": "supportsActionHandler",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinitionProviderInterface.html#method_supportsActionHandler"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinitionProviderInterface\u003A\u003AgetOptionDefinitions\u0028\u0029",
+            "name": "getOptionDefinitions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinitionProviderInterface.html#method_getOptionDefinitions"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionDefinitionProviderInterface\u003A\u003ASERVICE_TAG",
+            "name": "SERVICE_TAG",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionDefinitionProviderInterface.html#constant_SERVICE_TAG"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionType",
+            "name": "OptionType",
+            "summary": "Built\u002Din\u0020option\u0020types.\u0020New\u0020cases\u0020may\u0020be\u0020added\u0020in\u0020minor\u0020releases,\u0020so\u0020code\u0020matching\u0020on\u0020them\u0020needs\u0020a\u0020default\u0020arm.",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionType.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionType\u003A\u003AgetIdentifier\u0028\u0029",
+            "name": "getIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionType.html#method_getIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionType\u003A\u003AisNumberType\u0028\u0029",
+            "name": "isNumberType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionType.html#method_isNumberType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionType\u003A\u003AvalidateDefinition\u0028\u0029",
+            "name": "validateDefinition",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionType.html#method_validateDefinition"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionType\u003A\u003Acoerce\u0028\u0029",
+            "name": "coerce",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionType.html#method_coerce"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionType\u003A\u003AInteger",
+            "name": "Integer",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionType.html#enumcase_Integer"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionType\u003A\u003AFloat",
+            "name": "Float",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionType.html#enumcase_Float"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionType\u003A\u003ABoolean",
+            "name": "Boolean",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionType.html#enumcase_Boolean"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionType\u003A\u003AString",
+            "name": "String",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionType.html#enumcase_String"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionType\u003A\u003AText",
+            "name": "Text",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionType.html#enumcase_Text"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionType\u003A\u003AChoice",
+            "name": "Choice",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionType.html#enumcase_Choice"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionTypeInterface",
+            "name": "OptionTypeInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionTypeInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionTypeInterface\u003A\u003AgetIdentifier\u0028\u0029",
+            "name": "getIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionTypeInterface.html#method_getIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionTypeInterface\u003A\u003AvalidateDefinition\u0028\u0029",
+            "name": "validateDefinition",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionTypeInterface.html#method_validateDefinition"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\OptionTypeInterface\u003A\u003Acoerce\u0028\u0029",
+            "name": "coerce",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-OptionTypeInterface.html#method_coerce"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ReasoningEffort",
+            "name": "ReasoningEffort",
+            "summary": "Provider\u002Dneutral\u0020reasoning\u0020effort\u0020levels.\u0020Not\u0020every\u0020model\u0020supports\u0020every\u0020level\u003A\u0020a\u0020connector\u0020restricts\u0020them\nper\u0020model\u0020\u0028\u007B\u0040see\u0020OptionDefinition\u003A\u003AwithChoices\u0028\u0029\u007D\u0029\u0020and\u0020appends\u0020vendor\u0020levels\u0020to\u0020\u007B\u0040see\u0020self\u003A\u003Achoices\u0028\u0029\u007D.",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ReasoningEffort.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ReasoningEffort\u003A\u003AgetLabelTranslationKey\u0028\u0029",
+            "name": "getLabelTranslationKey",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ReasoningEffort.html#method_getLabelTranslationKey"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ReasoningEffort\u003A\u003Achoices\u0028\u0029",
+            "name": "choices",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ReasoningEffort.html#method_choices"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ReasoningEffort\u003A\u003AoptionDefinition\u0028\u0029",
+            "name": "optionDefinition",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ReasoningEffort.html#method_optionDefinition"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ReasoningEffort\u003A\u003ANone",
+            "name": "None",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ReasoningEffort.html#enumcase_None"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ReasoningEffort\u003A\u003AMinimal",
+            "name": "Minimal",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ReasoningEffort.html#enumcase_Minimal"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ReasoningEffort\u003A\u003ALow",
+            "name": "Low",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ReasoningEffort.html#enumcase_Low"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ReasoningEffort\u003A\u003AMedium",
+            "name": "Medium",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ReasoningEffort.html#enumcase_Medium"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ReasoningEffort\u003A\u003AHigh",
+            "name": "High",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ReasoningEffort.html#enumcase_High"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ResolvedAiModelOptions",
+            "name": "ResolvedAiModelOptions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ResolvedAiModelOptions.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ResolvedAiModelOptions\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ResolvedAiModelOptions.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ResolvedAiModelOptions\u003A\u003AgetDefinition\u0028\u0029",
+            "name": "getDefinition",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ResolvedAiModelOptions.html#method_getDefinition"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ResolvedAiModelOptions\u003A\u003Ahas\u0028\u0029",
+            "name": "has",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ResolvedAiModelOptions.html#method_has"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ResolvedAiModelOptions\u003A\u003Aget\u0028\u0029",
+            "name": "get",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ResolvedAiModelOptions.html#method_get"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ResolvedAiModelOptions\u003A\u003A\u0024model",
+            "name": "model",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ResolvedAiModelOptions.html#property_model"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ResolvedAiModelOptions\u003A\u003A\u0024values",
+            "name": "values",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ResolvedAiModelOptions.html#property_values"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\ResolvedAiModelOptions\u003A\u003A\u0024definitions",
+            "name": "definitions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-ResolvedAiModelOptions.html#property_definitions"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\StandardOptionDefinitions",
+            "name": "StandardOptionDefinitions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-StandardOptionDefinitions.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\StandardOptionDefinitions\u003A\u003Aprompt\u0028\u0029",
+            "name": "prompt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-StandardOptionDefinitions.html#method_prompt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\StandardOptionDefinitions\u003A\u003AmaxTokens\u0028\u0029",
+            "name": "maxTokens",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-StandardOptionDefinitions.html#method_maxTokens"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\StandardOptionDefinitions\u003A\u003Atemperature\u0028\u0029",
+            "name": "temperature",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-StandardOptionDefinitions.html#method_temperature"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\StandardOptionDefinitions\u003A\u003APROMPT",
+            "name": "PROMPT",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-StandardOptionDefinitions.html#constant_PROMPT"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\StandardOptionDefinitions\u003A\u003AMAX_TOKENS",
+            "name": "MAX_TOKENS",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-StandardOptionDefinitions.html#constant_MAX_TOKENS"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\StandardOptionDefinitions\u003A\u003ATEMPERATURE",
+            "name": "TEMPERATURE",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-AiModel-Options-StandardOptionDefinitions.html#constant_TEMPERATURE"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\DataType",
             "name": "DataType",
             "summary": "",
@@ -10610,6 +11505,76 @@ Search.appendIndex(
             "name": "setActionHandler",
             "summary": "",
             "url": "classes/Ibexa-Contracts-ConnectorAi-Events-ResolveActionHandlerEvent.html#method_setActionHandler"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Events\\ResolveGuidelinesEvent",
+            "name": "ResolveGuidelinesEvent",
+            "summary": "Event\u0020is\u0020the\u0020base\u0020class\u0020for\u0020classes\u0020containing\u0020event\u0020data.",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Events-ResolveGuidelinesEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Events\\ResolveGuidelinesEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Events-ResolveGuidelinesEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Events\\ResolveGuidelinesEvent\u003A\u003AgetActionTypeIdentifier\u0028\u0029",
+            "name": "getActionTypeIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Events-ResolveGuidelinesEvent.html#method_getActionTypeIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Events\\ResolveGuidelinesEvent\u003A\u003AgetActionHandlerIdentifier\u0028\u0029",
+            "name": "getActionHandlerIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Events-ResolveGuidelinesEvent.html#method_getActionHandlerIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Events\\ResolveGuidelinesEvent\u003A\u003AgetLanguageCode\u0028\u0029",
+            "name": "getLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Events-ResolveGuidelinesEvent.html#method_getLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Events\\ResolveGuidelinesEvent\u003A\u003AgetGuidelines\u0028\u0029",
+            "name": "getGuidelines",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Events-ResolveGuidelinesEvent.html#method_getGuidelines"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Events\\ResolveGuidelinesEvent\u003A\u003AsetGuideline\u0028\u0029",
+            "name": "setGuideline",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Events-ResolveGuidelinesEvent.html#method_setGuideline"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Events\\ResolveGuidelinesEvent\u003A\u003AremoveGuideline\u0028\u0029",
+            "name": "removeGuideline",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Events-ResolveGuidelinesEvent.html#method_removeGuideline"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Events\\ResolveGuidelinesEvent\u003A\u003AhasGuideline\u0028\u0029",
+            "name": "hasGuideline",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Events-ResolveGuidelinesEvent.html#method_hasGuideline"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Prompt\\Guideline",
+            "name": "Guideline",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Prompt-Guideline.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Prompt\\Guideline\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Prompt-Guideline.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Prompt\\Guideline\u003A\u003AgetIdentifier\u0028\u0029",
+            "name": "getIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Prompt-Guideline.html#method_getIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Prompt\\Guideline\u003A\u003AgetLabel\u0028\u0029",
+            "name": "getLabel",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Prompt-Guideline.html#method_getLabel"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Prompt\\Guideline\u003A\u003AgetText\u0028\u0029",
+            "name": "getText",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorAi-Prompt-Guideline.html#method_getText"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Prompt\\PromptFactory",
             "name": "PromptFactory",
@@ -11051,6 +12016,366 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-ConnectorPayum-Storage-PaymentQueryFactoryInterface.html#method_buildQuery"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Channel\\ChannelLoaderInterface",
+            "name": "ChannelLoaderInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Channel-ChannelLoaderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Channel\\ChannelLoaderInterface\u003A\u003AloadChannels\u0028\u0029",
+            "name": "loadChannels",
+            "summary": "Loads\u0020the\u0020product\u0020catalogs\u0020of\u0020the\u0020Quable\u0020instance,\u0020one\u0020of\u0020which\u0020the\u0020channel\u0020code\u0020names,\u0020e.g.\u0020to\nchoose\u0020it\u0020before\u0020the\u0020settings\u0020are\u0020saved.\u0020Only\u0020the\u0020instance\u0020URL\u0020and\u0020the\u0020API\u0020token\u0020are\u0020used.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Channel-ChannelLoaderInterface.html#method_loadChannels"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Channel\\QuableChannel",
+            "name": "QuableChannel",
+            "summary": "A\u0020product\u0020catalog\u0020of\u0020a\u0020Quable\u0020instance,\u0020which\u0020the\u0020channel\u0020code\u0020of\u0020the\u0020connection\u0020names.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Channel-QuableChannel.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Channel\\QuableChannel\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Channel-QuableChannel.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Channel\\QuableChannel\u003A\u003AgetCode\u0028\u0029",
+            "name": "getCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Channel-QuableChannel.html#method_getCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Channel\\QuableChannel\u003A\u003AgetName\u0028\u0029",
+            "name": "getName",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Channel-QuableChannel.html#method_getName"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfig",
+            "name": "ConnectionConfig",
+            "summary": "Connection\u0020settings\u0020of\u0020a\u0020single\u0020Quable\u0020instance,\u0020as\u0020resolved\u0020for\u0020the\u0020current\u0020SiteAccess\u0020scope.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfig.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfig\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfig.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfig\u003A\u003AisConfigured\u0028\u0029",
+            "name": "isConfigured",
+            "summary": "Whether\u0020all\u0020settings\u0020required\u0020to\u0020talk\u0020to\u0020the\u0020Quable\u0020API\u0020are\u0020present.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfig.html#method_isConfigured"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfig\u003A\u003AgetInstanceUrl\u0028\u0029",
+            "name": "getInstanceUrl",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfig.html#method_getInstanceUrl"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfig\u003A\u003AgetApiToken\u0028\u0029",
+            "name": "getApiToken",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfig.html#method_getApiToken"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfig\u003A\u003AgetChannelCode\u0028\u0029",
+            "name": "getChannelCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfig.html#method_getChannelCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfig\u003A\u003AgetWebhookSecret\u0028\u0029",
+            "name": "getWebhookSecret",
+            "summary": "Returns\u0020null\u0020when\u0020webhooks\u0020are\u0020not\u0020configured,\u0020in\u0020which\u0020case\u0020every\u0020webhook\u0020request\u0020must\u0020be\u0020rejected.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfig.html#method_getWebhookSecret"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfig\u003A\u003AgetLanguageMap\u0028\u0029",
+            "name": "getLanguageMap",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfig.html#method_getLanguageMap"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfig\u003A\u003AgetQuableLocale\u0028\u0029",
+            "name": "getQuableLocale",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfig.html#method_getQuableLocale"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfig\u003A\u003AgetIdentityHash\u0028\u0029",
+            "name": "getIdentityHash",
+            "summary": "Identifies\u0020the\u0020Quable\u0020instance\u0020and\u0020channel\u0020the\u0020data\u0020comes\u0020from,\u0020e.g.\u0020to\u0020keep\u0020cache\u0020entries\u0020apart.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfig.html#method_getIdentityHash"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfig\u003A\u003AINSTANCE_URL",
+            "name": "INSTANCE_URL",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfig.html#constant_INSTANCE_URL"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfig\u003A\u003AAPI_TOKEN",
+            "name": "API_TOKEN",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfig.html#constant_API_TOKEN"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfig\u003A\u003ACHANNEL_CODE",
+            "name": "CHANNEL_CODE",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfig.html#constant_CHANNEL_CODE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfig\u003A\u003AWEBHOOK_SECRET",
+            "name": "WEBHOOK_SECRET",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfig.html#constant_WEBHOOK_SECRET"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfig\u003A\u003ALANGUAGE_MAP",
+            "name": "LANGUAGE_MAP",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfig.html#constant_LANGUAGE_MAP"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfigProviderInterface",
+            "name": "ConnectionConfigProviderInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfigProviderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config\\ConnectionConfigProviderInterface\u003A\u003AgetConnectionConfig\u0028\u0029",
+            "name": "getConnectionConfig",
+            "summary": "Returns\u0020the\u0020Quable\u0020connection\u0020settings\u0020for\u0020the\u0020given\u0020SiteAccess\u0020scope,\u0020the\u0020current\u0020one\u0020by\u0020default.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfigProviderInterface.html#method_getConnectionConfig"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Connection\\ConnectionCheckerInterface",
+            "name": "ConnectionCheckerInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Connection-ConnectionCheckerInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Connection\\ConnectionCheckerInterface\u003A\u003Acheck\u0028\u0029",
+            "name": "check",
+            "summary": "Checks\u0020that\u0020the\u0020given\u0020connection\u0020settings\u0020work,\u0020e.g.\u0020before\u0020they\u0020are\u0020saved\u003A\u0020the\u0020Quable\u0020API\u0020answers\nat\u0020the\u0020instance\u0020URL,\u0020accepts\u0020the\u0020API\u0020token,\u0020and\u0020has\u0020a\u0020catalog\u0020with\u0020the\u0020channel\u0020code.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Connection-ConnectionCheckerInterface.html#method_check"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Connection\\ConnectionFailureMessage",
+            "name": "ConnectionFailureMessage",
+            "summary": "Why\u0020the\u0020product\u0020catalog\u0020failed,\u0020when\u0020the\u0020failure\u0020comes\u0020from\u0020the\u0020Quable\u0020connection\u003A\u0020what\u0020the\u0020back\u0020office\u0020tells\nthe\u0020user,\u0020translated\u0020only\u0020when\u0020it\u0020is\u0020shown.\u0020Recognize\u0020it\u0020with\u0020instanceof,\u0020e.g.\u0020to\u0020offer\u0020a\u0020link\u0020to\u0020the\u0020connection\nsettings\u0020next\u0020to\u0020it.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Connection-ConnectionFailureMessage.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Connection\\ConnectionFailureMessage\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Connection-ConnectionFailureMessage.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Connection\\ConnectionFailureMessage\u003A\u003AgetFailure\u0028\u0029",
+            "name": "getFailure",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Connection-ConnectionFailureMessage.html#method_getFailure"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Connection\\ConnectionFailureMessage\u003A\u003Atrans\u0028\u0029",
+            "name": "trans",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Connection-ConnectionFailureMessage.html#method_trans"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Connection\\ConnectionFailureReason",
+            "name": "ConnectionFailureReason",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Connection-ConnectionFailureReason.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Connection\\ConnectionFailureReason\u003A\u003AUNREACHABLE",
+            "name": "UNREACHABLE",
+            "summary": "Quable\u0020cannot\u0020be\u0020reached\u0020at\u0020the\u0020instance\u0020URL,\u0020e.g.\u0020the\u0020host\u0020does\u0020not\u0020resolve\u0020or\u0020the\u0020connection\u0020times\u0020out.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Connection-ConnectionFailureReason.html#enumcase_UNREACHABLE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Connection\\ConnectionFailureReason\u003A\u003AUNAUTHORIZED",
+            "name": "UNAUTHORIZED",
+            "summary": "Quable\u0020rejects\u0020the\u0020API\u0020token\u003A\u0020it\u0020is\u0020missing\u0020or\u0020invalid.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Connection-ConnectionFailureReason.html#enumcase_UNAUTHORIZED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Connection\\ConnectionFailureReason\u003A\u003AFORBIDDEN",
+            "name": "FORBIDDEN",
+            "summary": "Quable\u0020accepts\u0020the\u0020API\u0020token,\u0020but\u0020denies\u0020it\u0020access\u0020to\u0020data\u0020the\u0020connector\u0020reads.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Connection-ConnectionFailureReason.html#enumcase_FORBIDDEN"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Connection\\ConnectionFailureReason\u003A\u003AUNEXPECTED_RESPONSE",
+            "name": "UNEXPECTED_RESPONSE",
+            "summary": "Something\u0020answers\u0020at\u0020the\u0020instance\u0020URL,\u0020but\u0020not\u0020the\u0020Quable\u0020API.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Connection-ConnectionFailureReason.html#enumcase_UNEXPECTED_RESPONSE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Connection\\ConnectionFailureReason\u003A\u003AUNKNOWN_CHANNEL",
+            "name": "UNKNOWN_CHANNEL",
+            "summary": "Quable\u0020has\u0020no\u0020catalog\u0020with\u0020the\u0020channel\u0020code.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Connection-ConnectionFailureReason.html#enumcase_UNKNOWN_CHANNEL"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Exception\\ConnectionFailedException",
+            "name": "ConnectionFailedException",
+            "summary": "Thrown\u0020when\u0020the\u0020connection\u0020settings\u0020do\u0020not\u0020work,\u0020as\u0020opposed\u0020to\u0020a\u0020single\u0020Quable\u0020API\u0020call\u0020failing\u003A\nevery\u0020other\u0020call\u0020made\u0020with\u0020the\u0020same\u0020settings\u0020fails\u0020the\u0020same\u0020way.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Exception-ConnectionFailedException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Exception\\ConnectionFailedException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Exception-ConnectionFailedException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Exception\\ConnectionFailedException\u003A\u003Aunreachable\u0028\u0029",
+            "name": "unreachable",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Exception-ConnectionFailedException.html#method_unreachable"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Exception\\ConnectionFailedException\u003A\u003Aunauthorized\u0028\u0029",
+            "name": "unauthorized",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Exception-ConnectionFailedException.html#method_unauthorized"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Exception\\ConnectionFailedException\u003A\u003Aforbidden\u0028\u0029",
+            "name": "forbidden",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Exception-ConnectionFailedException.html#method_forbidden"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Exception\\ConnectionFailedException\u003A\u003AunexpectedResponse\u0028\u0029",
+            "name": "unexpectedResponse",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Exception-ConnectionFailedException.html#method_unexpectedResponse"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Exception\\ConnectionFailedException\u003A\u003AinvalidResponse\u0028\u0029",
+            "name": "invalidResponse",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Exception-ConnectionFailedException.html#method_invalidResponse"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Exception\\ConnectionFailedException\u003A\u003AunknownChannel\u0028\u0029",
+            "name": "unknownChannel",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Exception-ConnectionFailedException.html#method_unknownChannel"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Exception\\ConnectionFailedException\u003A\u003AtooManyPages\u0028\u0029",
+            "name": "tooManyPages",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Exception-ConnectionFailedException.html#method_tooManyPages"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Exception\\ConnectionFailedException\u003A\u003AgetReason\u0028\u0029",
+            "name": "getReason",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Exception-ConnectionFailedException.html#method_getReason"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Exception\\ConnectionNotConfiguredException",
+            "name": "ConnectionNotConfiguredException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Exception-ConnectionNotConfiguredException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Exception\\ConnectionNotConfiguredException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Exception-ConnectionNotConfiguredException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Exception\\ConnectionNotConfiguredException\u003A\u003AgetSetting\u0028\u0029",
+            "name": "getSetting",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Exception-ConnectionNotConfiguredException.html#method_getSetting"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMapping",
+            "name": "LanguageMapping",
+            "summary": "How\u0020an\u0020enabled\u0020Ibexa\u0020DXP\u0020language\u0020is\u0020mapped\u0020to\u0020a\u0020Quable\u0020locale.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMapping.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMapping\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMapping.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMapping\u003A\u003AgetLanguage\u0028\u0029",
+            "name": "getLanguage",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMapping.html#method_getLanguage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMapping\u003A\u003AgetQuableLocale\u0028\u0029",
+            "name": "getQuableLocale",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMapping.html#method_getQuableLocale"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMapping\u003A\u003AgetStatus\u0028\u0029",
+            "name": "getStatus",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMapping.html#method_getStatus"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMapping\u003A\u003AisValid\u0028\u0029",
+            "name": "isValid",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMapping.html#method_isValid"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMappingStatus",
+            "name": "LanguageMappingStatus",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMappingStatus.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMappingStatus\u003A\u003AMAPPED",
+            "name": "MAPPED",
+            "summary": "The\u0020language\u0020is\u0020mapped\u0020to\u0020a\u0020locale\u0020which\u0020exists\u0020in\u0020Quable.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMappingStatus.html#enumcase_MAPPED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMappingStatus\u003A\u003AUNMAPPED",
+            "name": "UNMAPPED",
+            "summary": "The\u0020language\u0020has\u0020no\u0020entry\u0020in\u0020the\u0020language\u0020map.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMappingStatus.html#enumcase_UNMAPPED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMappingStatus\u003A\u003AUNKNOWN_LOCALE",
+            "name": "UNKNOWN_LOCALE",
+            "summary": "The\u0020language\u0020is\u0020mapped\u0020to\u0020a\u0020locale\u0020which\u0020does\u0020not\u0020exist\u0020\u0028or\u0020is\u0020not\u0020active\u0029\u0020in\u0020Quable.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMappingStatus.html#enumcase_UNKNOWN_LOCALE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMapValidationResult",
+            "name": "LanguageMapValidationResult",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMapValidationResult.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMapValidationResult\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMapValidationResult.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMapValidationResult\u003A\u003AgetMappings\u0028\u0029",
+            "name": "getMappings",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMapValidationResult.html#method_getMappings"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMapValidationResult\u003A\u003AgetQuableLocales\u0028\u0029",
+            "name": "getQuableLocales",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMapValidationResult.html#method_getQuableLocales"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMapValidationResult\u003A\u003AgetStaleLanguageCodes\u0028\u0029",
+            "name": "getStaleLanguageCodes",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMapValidationResult.html#method_getStaleLanguageCodes"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMapValidationResult\u003A\u003AisValid\u0028\u0029",
+            "name": "isValid",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMapValidationResult.html#method_isValid"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMapValidatorInterface",
+            "name": "LanguageMapValidatorInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMapValidatorInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\LanguageMapValidatorInterface\u003A\u003Avalidate\u0028\u0029",
+            "name": "validate",
+            "summary": "Checks\u0020the\u0020language\u0020map\u0020against\u0020the\u0020enabled\u0020Ibexa\u0020DXP\u0020languages\u0020and\u0020the\u0020active\u0020Quable\u0020locales.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMapValidatorInterface.html#method_validate"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\QuableLocale",
+            "name": "QuableLocale",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-QuableLocale.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\QuableLocale\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-QuableLocale.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\QuableLocale\u003A\u003AgetCode\u0028\u0029",
+            "name": "getCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-QuableLocale.html#method_getCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language\\QuableLocale\u003A\u003AgetName\u0028\u0029",
+            "name": "getName",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Language-QuableLocale.html#method_getName"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Synchronizer\\ClassificationSynchronizationSchedulerInterface",
+            "name": "ClassificationSynchronizationSchedulerInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Synchronizer-ClassificationSynchronizationSchedulerInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Synchronizer\\ClassificationSynchronizationSchedulerInterface\u003A\u003Aschedule\u0028\u0029",
+            "name": "schedule",
+            "summary": "Queues\u0020synchronizing\u0020the\u0020Quable\u0020classification\u0020into\u0020the\u0020\u0022quable\u0022\u0020taxonomy,\u0020as\u0020it\u0020can\u0020take\u0020a\u0020while.",
+            "url": "classes/Ibexa-Contracts-ConnectorQuable-Synchronizer-ClassificationSynchronizationSchedulerInterface.html#method_schedule"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\ConnectorQualifio\\Exception\\CampaignFeedNotFoundException",
             "name": "CampaignFeedNotFoundException",
             "summary": "",
@@ -11153,8 +12478,18 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ConnectorRaptor\\Configuration\\ProviderInterface\u003A\u003AisEnabled\u0028\u0029",
             "name": "isEnabled",
-            "summary": "",
+            "summary": "Tells\u0020whether\u0020the\u0020connector\u0020is\u0020enabled\u0020for\u0020the\u0020current\u0020SiteAccess\u0020scope.",
             "url": "classes/Ibexa-Contracts-ConnectorRaptor-Configuration-ProviderInterface.html#method_isEnabled"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorRaptor\\Configuration\\ProviderInterface\u003A\u003AisEnabledForSiteAccess\u0028\u0029",
+            "name": "isEnabledForSiteAccess",
+            "summary": "Tells\u0020whether\u0020the\u0020connector\u0020is\u0020enabled\u0020for\u0020the\u0020given\u0020SiteAccess,\u0020with\u0020the\u0020usual\u0020scope\u0020fallback\n\u0028global,\u0020SiteAccess,\u0020its\u0020groups,\u0020default\u0029.\u0020A\u0020SiteAccess\u0020without\u0020any\u0020connector\u0020configuration\u0020is\u0020not\u0020enabled.",
+            "url": "classes/Ibexa-Contracts-ConnectorRaptor-Configuration-ProviderInterface.html#method_isEnabledForSiteAccess"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorRaptor\\Configuration\\ProviderInterface\u003A\u003AisEnabledForAnySiteAccess\u0028\u0029",
+            "name": "isEnabledForAnySiteAccess",
+            "summary": "Tells\u0020whether\u0020the\u0020connector\u0020is\u0020enabled\u0020for\u0020at\u0020least\u0020one\u0020SiteAccess\u0020of\u0020the\u0020installation,\u0020static\u0020or\u0020dynamic.",
+            "url": "classes/Ibexa-Contracts-ConnectorRaptor-Configuration-ProviderInterface.html#method_isEnabledForAnySiteAccess"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ConnectorRaptor\\Configuration\\ProviderInterface\u003A\u003AgetCurrentCustomerId\u0028\u0029",
             "name": "getCurrentCustomerId",
@@ -13046,6 +14381,11 @@ Search.appendIndex(
             "summary": "Converts\u0020an\u0020\u0024hash\u0020to\u0020the\u0020Value\u0020defined\u0020by\u0020the\u0020field\u0020type.",
             "url": "classes/Ibexa-Contracts-Core-FieldType-Generic-Type.html#method_fromHash"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\FieldType\\Generic\\Type\u003A\u003AvaluesEqual\u0028\u0029",
+            "name": "valuesEqual",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Core-FieldType-Generic-Type.html#method_valuesEqual"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\FieldType\\Generic\\Type\u003A\u003AtoHash\u0028\u0029",
             "name": "toHash",
             "summary": "Converts\u0020the\u0020given\u0020\u0024value\u0020into\u0020a\u0020plain\u0020hash\u0020format.",
@@ -13855,16 +15195,6 @@ Search.appendIndex(
             "name": "loadUserIdsByLocation",
             "summary": "Get\u0020user\u0020ids\u0020who\u0020have\u0020bookmarked\u0020given\u0020location.",
             "url": "classes/Ibexa-Contracts-Core-Persistence-Bookmark-Handler.html#method_loadUserIdsByLocation"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Bookmark\\Handler\u003A\u003AloadUserBookmarks\u0028\u0029",
-            "name": "loadUserBookmarks",
-            "summary": "Loads\u0020bookmarks\u0020owned\u0020by\u0020user.",
-            "url": "classes/Ibexa-Contracts-Core-Persistence-Bookmark-Handler.html#method_loadUserBookmarks"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Bookmark\\Handler\u003A\u003AcountUserBookmarks\u0028\u0029",
-            "name": "countUserBookmarks",
-            "summary": "Count\u0020bookmarks\u0020owned\u0020by\u0020user.",
-            "url": "classes/Ibexa-Contracts-Core-Persistence-Bookmark-Handler.html#method_countUserBookmarks"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Bookmark\\Handler\u003A\u003AlocationSwapped\u0028\u0029",
             "name": "locationSwapped",
@@ -14926,6 +16256,11 @@ Search.appendIndex(
             "summary": "This\u0020method\u0020returns\u0020the\u0020ordered\u0020list\u0020of\u0020object\u0020states\u0020of\u0020a\u0020group.",
             "url": "classes/Ibexa-Contracts-Core-Persistence-Content-ObjectState-Handler.html#method_loadObjectStates"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Content\\ObjectState\\Handler\u003A\u003AloadDefaultObjectState\u0028\u0029",
+            "name": "loadDefaultObjectState",
+            "summary": "Returns\u0020the\u0020object\u0020state\u0020new\u0020content\u0020gets\u0020in\u0020the\u0020given\u0020group,\u0020the\u0020one\u0020with\u0020the\u0020lowest\u0020priority.",
+            "url": "classes/Ibexa-Contracts-Core-Persistence-Content-ObjectState-Handler.html#method_loadDefaultObjectState"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Content\\ObjectState\\Handler\u003A\u003AupdateGroup\u0028\u0029",
             "name": "updateGroup",
             "summary": "Updates\u0020an\u0020object\u0020state\u0020group.",
@@ -15078,7 +16413,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Content\\Relation\\CreateStruct\u003A\u003A\u0024type",
             "name": "type",
-            "summary": "Type\u0020bitmask.",
+            "summary": "Bitmask\u0020of\u0020\u007B\u0040see\u0020RelationType\u007D\u0020values.",
             "url": "classes/Ibexa-Contracts-Core-Persistence-Content-Relation-CreateStruct.html#property_type"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Content\\Relation",
@@ -15113,7 +16448,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Content\\Relation\u003A\u003A\u0024type",
             "name": "type",
-            "summary": "Type\u0020bitmask.",
+            "summary": "Bitmask\u0020of\u0020\u007B\u0040see\u0020RelationType\u007D\u0020values.",
             "url": "classes/Ibexa-Contracts-Core-Persistence-Content-Relation.html#property_type"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Content\\Section\\Handler",
@@ -16270,6 +17605,36 @@ Search.appendIndex(
             "name": "FilteringQueryBuilder",
             "summary": "Repository\u0020Filtering\u0020query\u0020builder\u0020wrapper\u0020for\u0020\\Doctrine\\DBAL\\Query\\QueryBuilder.",
             "url": "classes/Ibexa-Contracts-Core-Persistence-Filter-Doctrine-FilteringQueryBuilder.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Filter\\Doctrine\\FilteringQueryBuilder\u003A\u003Afrom\u0028\u0029",
+            "name": "from",
+            "summary": "Inherited\u0020from\u0020\\Doctrine\\DBAL\\Query\\QueryBuilder\u003A\u003Afrom.",
+            "url": "classes/Ibexa-Contracts-Core-Persistence-Filter-Doctrine-FilteringQueryBuilder.html#method_from"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Filter\\Doctrine\\FilteringQueryBuilder\u003A\u003Ajoin\u0028\u0029",
+            "name": "join",
+            "summary": "Inherited\u0020from\u0020\\Doctrine\\DBAL\\Query\\QueryBuilder\u003A\u003Ajoin.",
+            "url": "classes/Ibexa-Contracts-Core-Persistence-Filter-Doctrine-FilteringQueryBuilder.html#method_join"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Filter\\Doctrine\\FilteringQueryBuilder\u003A\u003AinnerJoin\u0028\u0029",
+            "name": "innerJoin",
+            "summary": "Inherited\u0020from\u0020\\Doctrine\\DBAL\\Query\\QueryBuilder\u003A\u003AinnerJoin.",
+            "url": "classes/Ibexa-Contracts-Core-Persistence-Filter-Doctrine-FilteringQueryBuilder.html#method_innerJoin"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Filter\\Doctrine\\FilteringQueryBuilder\u003A\u003AleftJoin\u0028\u0029",
+            "name": "leftJoin",
+            "summary": "Inherited\u0020from\u0020\\Doctrine\\DBAL\\Query\\QueryBuilder\u003A\u003AleftJoin.",
+            "url": "classes/Ibexa-Contracts-Core-Persistence-Filter-Doctrine-FilteringQueryBuilder.html#method_leftJoin"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Filter\\Doctrine\\FilteringQueryBuilder\u003A\u003ArightJoin\u0028\u0029",
+            "name": "rightJoin",
+            "summary": "Inherited\u0020from\u0020\\Doctrine\\DBAL\\Query\\QueryBuilder\u003A\u003ArightJoin.",
+            "url": "classes/Ibexa-Contracts-Core-Persistence-Filter-Doctrine-FilteringQueryBuilder.html#method_rightJoin"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Filter\\Doctrine\\FilteringQueryBuilder\u003A\u003AhasFromAlias\u0028\u0029",
+            "name": "hasFromAlias",
+            "summary": "Whether\u0020\u0024alias\u0020has\u0020been\u0020registered\u0020as\u0020a\u0020root\u0020FROM\u0020alias\u0020\u0028via\u0020\u007B\u0040see\u0020from\u0028\u0029\u007D\u0029.",
+            "url": "classes/Ibexa-Contracts-Core-Persistence-Filter-Doctrine-FilteringQueryBuilder.html#method_hasFromAlias"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Persistence\\Filter\\Doctrine\\FilteringQueryBuilder\u003A\u003AjoinOnce\u0028\u0029",
             "name": "joinOnce",
@@ -19241,6 +20606,16 @@ Search.appendIndex(
             "summary": "Loads\u0020the\u0020users\u0020of\u0020a\u0020user\u0020group.",
             "url": "classes/Ibexa-Contracts-Core-Repository-Decorator-UserServiceDecorator.html#method_loadUsersOfUserGroup"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Decorator\\UserServiceDecorator\u003A\u003AfindUsers\u0028\u0029",
+            "name": "findUsers",
+            "summary": "Finds\u0020users\u0020matching\u0020the\u0020given\u0020filter,\u0020using\u0020Location\u0020filtering\u0020\u0028\u007B\u0040see\u0020LocationService\u003A\u003Afind\u0028\u0029\u007D\u0029.",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Decorator-UserServiceDecorator.html#method_findUsers"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Decorator\\UserServiceDecorator\u003A\u003AfindUserGroups\u0028\u0029",
+            "name": "findUserGroups",
+            "summary": "Finds\u0020user\u0020groups\u0020matching\u0020the\u0020given\u0020filter,\u0020using\u0020content\u0020filtering\u0020\u0028\u007B\u0040see\u0020ContentService\u003A\u003Afind\u0028\u0029\u007D\u0029.",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Decorator-UserServiceDecorator.html#method_findUserGroups"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Decorator\\UserServiceDecorator\u003A\u003AisUser\u0028\u0029",
             "name": "isUser",
             "summary": "Checks\u0020if\u0020Content\u0020is\u0020a\u0020user.",
@@ -19248,7 +20623,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Decorator\\UserServiceDecorator\u003A\u003AisUserGroup\u0028\u0029",
             "name": "isUserGroup",
-            "summary": "Checks\u0020if\u0020Content\u0020is\u0020a\u0020user\u0020group.",
+            "summary": "Checks\u0020if\u0020Content\u0020is\u0020a\u0020user\u0020group,\u0020i.e.\u0020its\u0020content\u0020type\u0020is\u0020listed\u0020in\u0020the\u0020\u0060user_group_content_type_identifier\u0060\u0020setting.",
             "url": "classes/Ibexa-Contracts-Core-Repository-Decorator-UserServiceDecorator.html#method_isUserGroup"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Decorator\\UserServiceDecorator\u003A\u003AnewUserCreateStruct\u0028\u0029",
@@ -26311,6 +27686,16 @@ Search.appendIndex(
             "summary": "Loads\u0020the\u0020users\u0020of\u0020a\u0020user\u0020group.",
             "url": "classes/Ibexa-Contracts-Core-Repository-UserService.html#method_loadUsersOfUserGroup"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\UserService\u003A\u003AfindUsers\u0028\u0029",
+            "name": "findUsers",
+            "summary": "Finds\u0020users\u0020matching\u0020the\u0020given\u0020filter,\u0020using\u0020Location\u0020filtering\u0020\u0028\u007B\u0040see\u0020LocationService\u003A\u003Afind\u0028\u0029\u007D\u0029.",
+            "url": "classes/Ibexa-Contracts-Core-Repository-UserService.html#method_findUsers"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\UserService\u003A\u003AfindUserGroups\u0028\u0029",
+            "name": "findUserGroups",
+            "summary": "Finds\u0020user\u0020groups\u0020matching\u0020the\u0020given\u0020filter,\u0020using\u0020content\u0020filtering\u0020\u0028\u007B\u0040see\u0020ContentService\u003A\u003Afind\u0028\u0029\u007D\u0029.",
+            "url": "classes/Ibexa-Contracts-Core-Repository-UserService.html#method_findUserGroups"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\UserService\u003A\u003AisUser\u0028\u0029",
             "name": "isUser",
             "summary": "Checks\u0020if\u0020Content\u0020is\u0020a\u0020user.",
@@ -26318,7 +27703,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\UserService\u003A\u003AisUserGroup\u0028\u0029",
             "name": "isUserGroup",
-            "summary": "Checks\u0020if\u0020Content\u0020is\u0020a\u0020user\u0020group.",
+            "summary": "Checks\u0020if\u0020Content\u0020is\u0020a\u0020user\u0020group,\u0020i.e.\u0020its\u0020content\u0020type\u0020is\u0020listed\u0020in\u0020the\u0020\u0060user_group_content_type_identifier\u0060\u0020setting.",
             "url": "classes/Ibexa-Contracts-Core-Repository-UserService.html#method_isUserGroup"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\UserService\u003A\u003AnewUserCreateStruct\u0028\u0029",
@@ -29396,6 +30781,16 @@ Search.appendIndex(
             "summary": "Custom\u0020fields\u0020to\u0020sort\u0020by\u0020instead\u0020of\u0020the\u0020default\u0020field.",
             "url": "classes/Ibexa-Contracts-Core-Repository-Values-Content-Query-SortClause-Field.html#property_customFields"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Content\\Query\\SortClause\\Location\\Bookmark\\Id",
+            "name": "Id",
+            "summary": "Sets\u0020sort\u0020direction\u0020on\u0020the\u0020bookmark\u0020id\u0020for\u0020a\u0020location\u0020query\u0020containing\u0020IsBookmarked\u0020criterion.",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-Content-Query-SortClause-Location-Bookmark-Id.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Content\\Query\\SortClause\\Location\\Bookmark\\Id\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "Constructs\u0020a\u0020new\u0020SortClause\u0020on\u0020\u0024sortTarget\u0020in\u0020direction\u0020\u0024sortDirection.",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-Content-Query-SortClause-Location-Bookmark-Id.html#method___construct"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Content\\Query\\SortClause\\Location\\Depth",
             "name": "Depth",
             "summary": "Sets\u0020sort\u0020direction\u0020on\u0020the\u0020Location\u0020depth\u0020for\u0020a\u0020Location\u0020query.",
@@ -29766,31 +31161,6 @@ Search.appendIndex(
             "summary": "the\u0020content\u0020of\u0020the\u0020destination\u0020content\u0020of\u0020the\u0020relation.",
             "url": "classes/Ibexa-Contracts-Core-Repository-Values-Content-Relation.html#method_getDestinationContentInfo"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Content\\Relation\u003A\u003ACOMMON",
-            "name": "COMMON",
-            "summary": "The\u0020relation\u0020type\u0020COMMON\u0020is\u0020a\u0020general\u0020relation\u0020between\u0020object\u0020set\u0020by\u0020a\u0020user.",
-            "url": "classes/Ibexa-Contracts-Core-Repository-Values-Content-Relation.html#constant_COMMON"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Content\\Relation\u003A\u003AEMBED",
-            "name": "EMBED",
-            "summary": "the\u0020relation\u0020type\u0020EMBED\u0020is\u0020set\u0020for\u0020a\u0020relation\u0020which\u0020is\u0020anchored\u0020as\u0020embedded\u0020link\u0020in\u0020an\u0020attribute\u0020value.",
-            "url": "classes/Ibexa-Contracts-Core-Repository-Values-Content-Relation.html#constant_EMBED"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Content\\Relation\u003A\u003ALINK",
-            "name": "LINK",
-            "summary": "the\u0020relation\u0020type\u0020LINK\u0020is\u0020set\u0020for\u0020a\u0020relation\u0020which\u0020is\u0020anchored\u0020as\u0020link\u0020in\u0020an\u0020attribute\u0020value.",
-            "url": "classes/Ibexa-Contracts-Core-Repository-Values-Content-Relation.html#constant_LINK"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Content\\Relation\u003A\u003AFIELD",
-            "name": "FIELD",
-            "summary": "the\u0020relation\u0020type\u0020FIELD\u0020is\u0020set\u0020for\u0020a\u0020relation\u0020which\u0020is\u0020part\u0020of\u0020an\u0020relation\u0020attribute\u0020value.",
-            "url": "classes/Ibexa-Contracts-Core-Repository-Values-Content-Relation.html#constant_FIELD"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Content\\Relation\u003A\u003AASSET",
-            "name": "ASSET",
-            "summary": "the\u0020relation\u0020type\u0020ASSET\u0020is\u0020set\u0020for\u0020a\u0020relation\u0020to\u0020asset\u0020in\u0020an\u0020attribute\u0020value.",
-            "url": "classes/Ibexa-Contracts-Core-Repository-Values-Content-Relation.html#constant_ASSET"
-        },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Content\\Relation\u003A\u003A\u0024id",
             "name": "id",
             "summary": "ID\u0020of\u0020the\u0020relation.",
@@ -29803,7 +31173,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Content\\Relation\u003A\u003A\u0024type",
             "name": "type",
-            "summary": "The\u0020relation\u0020type\u0020bitmask.",
+            "summary": "The\u0020relation\u0020type\u0020bitmask\u0020of\u0020\u007B\u0040see\u0020RelationType\u007D\u0020values.",
             "url": "classes/Ibexa-Contracts-Core-Repository-Values-Content-Relation.html#property_type"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Content\\RelationList\\Item\\RelationListItem",
@@ -32291,11 +33661,6 @@ Search.appendIndex(
             "summary": "Readable\u0020string\u0020identifier\u0020of\u0020a\u0020group.",
             "url": "classes/Ibexa-Contracts-Core-Repository-Values-ObjectState-ObjectStateGroup.html#property_identifier"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\ObjectState\\ObjectStateGroup\u003A\u003A\u0024defaultLanguageCode",
-            "name": "defaultLanguageCode",
-            "summary": "The\u0020default\u0020language\u0020code.",
-            "url": "classes/Ibexa-Contracts-Core-Repository-Values-ObjectState-ObjectStateGroup.html#property_defaultLanguageCode"
-        },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\ObjectState\\ObjectStateGroup\u003A\u003A\u0024languageCodes",
             "name": "languageCodes",
             "summary": "The\u0020available\u0020language\u0020codes\u0020for\u0020names\u0020an\u0020descriptions.",
@@ -32491,6 +33856,16 @@ Search.appendIndex(
             "summary": "Construct\u0020a\u0020singular\u0020only\u0020message\u0020from\u0020string\u0020and\u0020optional\u0020value\u0020array.",
             "url": "classes/Ibexa-Contracts-Core-Repository-Values-Translation-Message.html#method___construct"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Translation\\Message\u003A\u003AgetMessageTemplate\u0028\u0029",
+            "name": "getMessageTemplate",
+            "summary": "The\u0020message\u0020template\u0020to\u0020translate,\u0020with\u0020\u0025placeholder\u0025\u0020parameters.",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-Translation-Message.html#method_getMessageTemplate"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Translation\\Message\u003A\u003AgetValues\u0028\u0029",
+            "name": "getValues",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-Translation-Message.html#method_getValues"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Translation\\Message\u003A\u003A__toString\u0028\u0029",
             "name": "__toString",
             "summary": "",
@@ -32516,6 +33891,16 @@ Search.appendIndex(
             "summary": "Construct\u0020plural\u0020message\u0020from\u0020singular,\u0020plural\u0020and\u0020value\u0020array.",
             "url": "classes/Ibexa-Contracts-Core-Repository-Values-Translation-Plural.html#method___construct"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Translation\\Plural\u003A\u003AgetMessageTemplate\u0028\u0029",
+            "name": "getMessageTemplate",
+            "summary": "The\u0020message\u0020template\u0020to\u0020translate,\u0020with\u0020\u0025placeholder\u0025\u0020parameters.",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-Translation-Plural.html#method_getMessageTemplate"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Translation\\Plural\u003A\u003AgetValues\u0028\u0029",
+            "name": "getValues",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-Translation-Plural.html#method_getValues"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Translation\\Plural\u003A\u003A__toString\u0028\u0029",
             "name": "__toString",
             "summary": "",
@@ -32540,6 +33925,16 @@ Search.appendIndex(
             "name": "Translation",
             "summary": "Abstract\u0020for\u0020UI\u0020translation\u0020messages,\u0020use\u0020its\u0020extensions\u003A\u0020Translation\\Message,\u0020Translation\\Plural.",
             "url": "classes/Ibexa-Contracts-Core-Repository-Values-Translation.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Translation\u003A\u003AgetMessageTemplate\u0028\u0029",
+            "name": "getMessageTemplate",
+            "summary": "The\u0020message\u0020template\u0020to\u0020translate,\u0020with\u0020\u0025placeholder\u0025\u0020parameters.",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-Translation.html#method_getMessageTemplate"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Translation\u003A\u003AgetValues\u0028\u0029",
+            "name": "getValues",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-Translation.html#method_getValues"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Trash\\Query\\Criterion",
             "name": "Criterion",
@@ -33621,6 +35016,26 @@ Search.appendIndex(
             "summary": "This\u0020class\u0020is\u0020used\u0020to\u0020create\u0020a\u0020new\u0020user\u0020group\u0020in\u0020the\u0020repository.",
             "url": "classes/Ibexa-Contracts-Core-Repository-Values-User-UserGroupCreateStruct.html"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\User\\UserGroupList",
+            "name": "UserGroupList",
+            "summary": "A\u0020page\u0020of\u0020user\u0020groups\u0020returned\u0020by\u0020\u007B\u0040see\u0020UserService\u003A\u003AfindUserGroups\u0028\u0029\u007D.",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-User-UserGroupList.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\User\\UserGroupList\u003A\u003AgetTotalCount\u0028\u0029",
+            "name": "getTotalCount",
+            "summary": "Get\u0020a\u0020total\u0020number\u0020of\u0020items\u0020matched\u0020by\u0020criteria,\u0020regardless\u0020of\u0020slice\u0020\u0028page,\u0020collection\u0029\u0020size.",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-User-UserGroupList.html#method_getTotalCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\User\\UserGroupList\u003A\u003AgetUserGroups\u0028\u0029",
+            "name": "getUserGroups",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-User-UserGroupList.html#method_getUserGroups"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\User\\UserGroupList\u003A\u003AgetIterator\u0028\u0029",
+            "name": "getIterator",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-User-UserGroupList.html#method_getIterator"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\User\\UserGroupRoleAssignment",
             "name": "UserGroupRoleAssignment",
             "summary": "This\u0020class\u0020represents\u0020a\u0020user\u0020group\u0020to\u0020role\u0020assignment.",
@@ -33645,6 +35060,26 @@ Search.appendIndex(
             "name": "contentMetadataUpdateStruct",
             "summary": "The\u0020update\u0020structure\u0020for\u0020the\u0020profile\u0020meta\u0020data.",
             "url": "classes/Ibexa-Contracts-Core-Repository-Values-User-UserGroupUpdateStruct.html#property_contentMetadataUpdateStruct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\User\\UserList",
+            "name": "UserList",
+            "summary": "A\u0020page\u0020of\u0020users\u0020returned\u0020by\u0020\u007B\u0040see\u0020UserService\u003A\u003AfindUsers\u0028\u0029\u007D.",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-User-UserList.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\User\\UserList\u003A\u003AgetTotalCount\u0028\u0029",
+            "name": "getTotalCount",
+            "summary": "Get\u0020a\u0020total\u0020number\u0020of\u0020items\u0020matched\u0020by\u0020criteria,\u0020regardless\u0020of\u0020slice\u0020\u0028page,\u0020collection\u0029\u0020size.",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-User-UserList.html#method_getTotalCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\User\\UserList\u003A\u003AgetUsers\u0028\u0029",
+            "name": "getUsers",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-User-UserList.html#method_getUsers"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\User\\UserList\u003A\u003AgetIterator\u0028\u0029",
+            "name": "getIterator",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Core-Repository-Values-User-UserList.html#method_getIterator"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\User\\UserReference",
             "name": "UserReference",
@@ -34496,20 +35931,15 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-Core-Validation-Constraint-UniqueIdentifier.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\Core\\Validation\\Constraint\\UniqueIdentifier\u003A\u003AgetDefaultOption\u0028\u0029",
-            "name": "getDefaultOption",
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Validation\\Constraint\\UniqueIdentifier\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-Core-Validation-Constraint-UniqueIdentifier.html#method_getDefaultOption"
+            "url": "classes/Ibexa-Contracts-Core-Validation-Constraint-UniqueIdentifier.html#method___construct"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Validation\\Constraint\\UniqueIdentifier\u003A\u003AgetTargets\u0028\u0029",
             "name": "getTargets",
             "summary": "",
             "url": "classes/Ibexa-Contracts-Core-Validation-Constraint-UniqueIdentifier.html#method_getTargets"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Core\\Validation\\Constraint\\UniqueIdentifier\u003A\u003AgetRequiredOptions\u0028\u0029",
-            "name": "getRequiredOptions",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Core-Validation-Constraint-UniqueIdentifier.html#method_getRequiredOptions"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Validation\\Constraint\\UniqueIdentifier\u003A\u003AgetTranslationMessages\u0028\u0029",
             "name": "getTranslationMessages",
@@ -34900,6 +36330,16 @@ Search.appendIndex(
             "name": "getTranslatableIdColumn",
             "summary": "",
             "url": "classes/Ibexa-Contracts-CorePersistence-Gateway-AbstractTranslationGateway.html#method_getTranslatableIdColumn"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\CorePersistence\\Gateway\\ArrayParameterTypeConverter",
+            "name": "ArrayParameterTypeConverter",
+            "summary": "The\u0020inverse\u0020of\u0020\u007B\u0040see\u0020ArrayParameterType\u003A\u003AtoElementParameterType\u0028\u0029\u007D,\u0020which\u0020DBAL\ndoes\u0020not\u0020provide.",
+            "url": "classes/Ibexa-Contracts-CorePersistence-Gateway-ArrayParameterTypeConverter.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\CorePersistence\\Gateway\\ArrayParameterTypeConverter\u003A\u003AfromParameterType\u0028\u0029",
+            "name": "fromParameterType",
+            "summary": "Every\u0020ParameterType\u0020is\u0020listed\u0020rather\u0020than\u0020defaulted,\u0020so\u0020a\u0020case\u0020DBAL\u0020adds\u0020later\u0020fails\u0020here\ninstead\u0020of\u0020silently\u0020binding\u0020as\u0020a\u0020string.\u0020The\u0020three\u0020without\u0020an\u0020array\u0020counterpart\u0020bind\u0020as\nstring\u003A\u0020the\u0020databases\u0020coerce\u0020string\u0020literals\u0020for\u0020them\u0020in\u0020an\u0020IN\u0020list.",
+            "url": "classes/Ibexa-Contracts-CorePersistence-Gateway-ArrayParameterTypeConverter.html#method_fromParameterType"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\CorePersistence\\Gateway\\DoctrineOneToManyRelationship",
             "name": "DoctrineOneToManyRelationship",
@@ -37470,6 +38910,1076 @@ Search.appendIndex(
             "name": "mainLanguageCode",
             "summary": "",
             "url": "classes/Ibexa-Contracts-Dashboard-Values-DashboardCreateStruct.html#property_mainLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Cleanup\\EntityReference",
+            "name": "EntityReference",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Cleanup-EntityReference.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Cleanup\\EntityReference\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Cleanup-EntityReference.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Cleanup\\EntityReference\u003A\u003A\u0024entityType",
+            "name": "entityType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Cleanup-EntityReference.html#property_entityType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Cleanup\\EntityReference\u003A\u003A\u0024entityId",
+            "name": "entityId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Cleanup-EntityReference.html#property_entityId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Cleanup\\MetricCleanupAdapterInterface",
+            "name": "MetricCleanupAdapterInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Cleanup-MetricCleanupAdapterInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Cleanup\\MetricCleanupAdapterInterface\u003A\u003AgetIdentifier\u0028\u0029",
+            "name": "getIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Cleanup-MetricCleanupAdapterInterface.html#method_getIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Cleanup\\MetricCleanupAdapterInterface\u003A\u003Asupports\u0028\u0029",
+            "name": "supports",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Cleanup-MetricCleanupAdapterInterface.html#method_supports"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Cleanup\\MetricCleanupAdapterInterface\u003A\u003AdeleteForEntity\u0028\u0029",
+            "name": "deleteForEntity",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Cleanup-MetricCleanupAdapterInterface.html#method_deleteForEntity"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\ExternalStorageAwareInterface",
+            "name": "ExternalStorageAwareInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-ExternalStorageAwareInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\ExternalStorageAwareInterface\u003A\u003AgetStorageGateway\u0028\u0029",
+            "name": "getStorageGateway",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-ExternalStorageAwareInterface.html#method_getStorageGateway"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessLanguageResult",
+            "name": "FieldCompletenessLanguageResult",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessLanguageResult.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessLanguageResult\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessLanguageResult.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessLanguageResult\u003A\u003AgetLanguageCode\u0028\u0029",
+            "name": "getLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessLanguageResult.html#method_getLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessLanguageResult\u003A\u003AgetCompletenessRatio\u0028\u0029",
+            "name": "getCompletenessRatio",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessLanguageResult.html#method_getCompletenessRatio"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessLanguageResult\u003A\u003AgetPopulatedFields\u0028\u0029",
+            "name": "getPopulatedFields",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessLanguageResult.html#method_getPopulatedFields"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessLanguageResult\u003A\u003AgetTotalFields\u0028\u0029",
+            "name": "getTotalFields",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessLanguageResult.html#method_getTotalFields"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessLanguageResult\u003A\u003AgetMissingFields\u0028\u0029",
+            "name": "getMissingFields",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessLanguageResult.html#method_getMissingFields"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessLanguageResult\u003A\u003AgetComputedAt\u0028\u0029",
+            "name": "getComputedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessLanguageResult.html#method_getComputedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessMetricValue",
+            "name": "FieldCompletenessMetricValue",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessMetricValue.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessMetricValue\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessMetricValue.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessMetricValue\u003A\u003AgetMetricId\u0028\u0029",
+            "name": "getMetricId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessMetricValue.html#method_getMetricId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessMetricValue\u003A\u003AgetEntityType\u0028\u0029",
+            "name": "getEntityType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessMetricValue.html#method_getEntityType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessMetricValue\u003A\u003AgetEntityId\u0028\u0029",
+            "name": "getEntityId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessMetricValue.html#method_getEntityId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessMetricValue\u003A\u003AgetLanguages\u0028\u0029",
+            "name": "getLanguages",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessMetricValue.html#method_getLanguages"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessMissingField",
+            "name": "FieldCompletenessMissingField",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessMissingField.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessMissingField\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessMissingField.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessMissingField\u003A\u003AgetIdentifier\u0028\u0029",
+            "name": "getIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessMissingField.html#method_getIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessMissingField\u003A\u003AgetName\u0028\u0029",
+            "name": "getName",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessMissingField.html#method_getName"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessMissingField\u003A\u003AgetType\u0028\u0029",
+            "name": "getType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessMissingField.html#method_getType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness\\FieldCompletenessMissingField\u003A\u003AcanDraft\u0028\u0029",
+            "name": "canDraft",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-FieldCompleteness-FieldCompletenessMissingField.html#method_canDraft"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\ContentPublishedInput",
+            "name": "ContentPublishedInput",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-ContentPublishedInput.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\ContentPublishedInput\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-ContentPublishedInput.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\ContentPublishedInput\u003A\u003A\u0024content",
+            "name": "content",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-ContentPublishedInput.html#property_content"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\ContentPublishedInput\u003A\u003A\u0024publishedLanguageCodes",
+            "name": "publishedLanguageCodes",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-ContentPublishedInput.html#property_publishedLanguageCodes"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\ContentPublishedInput\u003A\u003A\u0024initialLanguageCode",
+            "name": "initialLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-ContentPublishedInput.html#property_initialLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\ContentPublishedInput\u003A\u003A\u0024allLanguagesPublished",
+            "name": "allLanguagesPublished",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-ContentPublishedInput.html#property_allLanguagesPublished"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\ContentRecalculationInput",
+            "name": "ContentRecalculationInput",
+            "summary": "Requests\u0020a\u0020rebuild\u0020of\u0020a\u0020metric\u0027s\u0020stored\u0020state\u0020from\u0020the\u0020content\u0020item\u0027s\ncurrent\u0020repository\u0020snapshot,\u0020without\u0020an\u0020originating\u0020repository\u0020event.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-ContentRecalculationInput.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\ContentRecalculationInput\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-ContentRecalculationInput.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\ContentRecalculationInput\u003A\u003A\u0024content",
+            "name": "content",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-ContentRecalculationInput.html#property_content"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\MetricInputInterface",
+            "name": "MetricInputInterface",
+            "summary": "Normalized\u0020input\u0020for\u0020metric\u0020computation,\u0020decoupled\u0020from\u0020repository\u0020events.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-MetricInputInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\MetricInputMapperInterface",
+            "name": "MetricInputMapperInterface",
+            "summary": "Maps\u0020a\u0020source\u0020event\u0020object\u0020to\u0020a\u0020normalized\u0020metric\u0020input.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-MetricInputMapperInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\MetricInputMapperInterface\u003A\u003Asupports\u0028\u0029",
+            "name": "supports",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-MetricInputMapperInterface.html#method_supports"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\MetricInputMapperInterface\u003A\u003Amap\u0028\u0029",
+            "name": "map",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-MetricInputMapperInterface.html#method_map"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\TranslationRemovedInput",
+            "name": "TranslationRemovedInput",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-TranslationRemovedInput.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\TranslationRemovedInput\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-TranslationRemovedInput.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\TranslationRemovedInput\u003A\u003A\u0024contentInfo",
+            "name": "contentInfo",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-TranslationRemovedInput.html#property_contentInfo"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input\\TranslationRemovedInput\u003A\u003A\u0024languageCode",
+            "name": "languageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Input-TranslationRemovedInput.html#property_languageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricInterface",
+            "name": "MetricInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricInterface\u003A\u003AgetIdentifier\u0028\u0029",
+            "name": "getIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricInterface.html#method_getIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricInterface\u003A\u003AgetDescription\u0028\u0029",
+            "name": "getDescription",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricInterface.html#method_getDescription"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricInterface\u003A\u003AgetReadPolicy\u0028\u0029",
+            "name": "getReadPolicy",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricInterface.html#method_getReadPolicy"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricInterface\u003A\u003AgetSupportedInputs\u0028\u0029",
+            "name": "getSupportedInputs",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricInterface.html#method_getSupportedInputs"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricInterface\u003A\u003Acompute\u0028\u0029",
+            "name": "compute",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricInterface.html#method_compute"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricNotFoundException",
+            "name": "MetricNotFoundException",
+            "summary": "This\u0020Exception\u0020is\u0020thrown\u0020if\u0020an\u0020object\u0020referenced\u0020by\u0020an\u0020id\u0020or\u0020identifier\ncould\u0020not\u0020be\u0020found\u0020in\u0020the\u0020repository.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricNotFoundException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricNotFoundException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricNotFoundException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricNotFoundException\u003A\u003AgetTranslatableMessage\u0028\u0029",
+            "name": "getTranslatableMessage",
+            "summary": "Returns\u0020a\u0020translatable\u0020Message.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricNotFoundException.html#method_getTranslatableMessage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricResult",
+            "name": "MetricResult",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricResult.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricResult\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricResult.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricResult\u003A\u003A\u0024metricId",
+            "name": "metricId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricResult.html#property_metricId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricResult\u003A\u003A\u0024entityType",
+            "name": "entityType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricResult.html#property_entityType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricResult\u003A\u003A\u0024entityId",
+            "name": "entityId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricResult.html#property_entityId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricResult\u003A\u003A\u0024value",
+            "name": "value",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricResult.html#property_value"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricResult\u003A\u003A\u0024computedAt",
+            "name": "computedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricResult.html#property_computedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricStorageGatewayInterface",
+            "name": "MetricStorageGatewayInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricStorageGatewayInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricStorageGatewayInterface\u003A\u003Astore\u0028\u0029",
+            "name": "store",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricStorageGatewayInterface.html#method_store"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricStorageGatewayInterface\u003A\u003AfindValue\u0028\u0029",
+            "name": "findValue",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricStorageGatewayInterface.html#method_findValue"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricValueInterface",
+            "name": "MetricValueInterface",
+            "summary": "Identity\u0020contract\u0020for\u0020all\u0020metric\u0020value\u0020objects.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricValueInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricValueInterface\u003A\u003AgetMetricId\u0028\u0029",
+            "name": "getMetricId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricValueInterface.html#method_getMetricId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricValueInterface\u003A\u003AgetEntityType\u0028\u0029",
+            "name": "getEntityType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricValueInterface.html#method_getEntityType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\MetricValueInterface\u003A\u003AgetEntityId\u0028\u0029",
+            "name": "getEntityId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricValueInterface.html#method_getEntityId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationCoverageData",
+            "name": "TranslationCoverageData",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationCoverageData.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationCoverageData\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationCoverageData.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationCoverageData\u003A\u003AgetRatio\u0028\u0029",
+            "name": "getRatio",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationCoverageData.html#method_getRatio"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationCoverageData\u003A\u003AgetExisting\u0028\u0029",
+            "name": "getExisting",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationCoverageData.html#method_getExisting"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationCoverageData\u003A\u003AgetMissing\u0028\u0029",
+            "name": "getMissing",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationCoverageData.html#method_getMissing"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationLanguageState",
+            "name": "TranslationLanguageState",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationLanguageState.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationLanguageState\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationLanguageState.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationLanguageState\u003A\u003AgetLanguageCode\u0028\u0029",
+            "name": "getLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationLanguageState.html#method_getLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationLanguageState\u003A\u003AgetSyncedAtEdit\u0028\u0029",
+            "name": "getSyncedAtEdit",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationLanguageState.html#method_getSyncedAtEdit"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationLanguageState\u003A\u003AgetLastPublishedAt\u0028\u0029",
+            "name": "getLastPublishedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationLanguageState.html#method_getLastPublishedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationLanguageState\u003A\u003AgetDrift\u0028\u0029",
+            "name": "getDrift",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationLanguageState.html#method_getDrift"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationLanguageState\u003A\u003AgetDaysBehind\u0028\u0029",
+            "name": "getDaysBehind",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationLanguageState.html#method_getDaysBehind"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationMetricValue",
+            "name": "TranslationMetricValue",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationMetricValue.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationMetricValue\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationMetricValue.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationMetricValue\u003A\u003AgetMetricId\u0028\u0029",
+            "name": "getMetricId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationMetricValue.html#method_getMetricId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationMetricValue\u003A\u003AgetEntityType\u0028\u0029",
+            "name": "getEntityType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationMetricValue.html#method_getEntityType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationMetricValue\u003A\u003AgetEntityId\u0028\u0029",
+            "name": "getEntityId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationMetricValue.html#method_getEntityId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationMetricValue\u003A\u003AgetMainLanguage\u0028\u0029",
+            "name": "getMainLanguage",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationMetricValue.html#method_getMainLanguage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationMetricValue\u003A\u003AgetSourceEditCount\u0028\u0029",
+            "name": "getSourceEditCount",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationMetricValue.html#method_getSourceEditCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationMetricValue\u003A\u003AgetSourceLastPublishedAt\u0028\u0029",
+            "name": "getSourceLastPublishedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationMetricValue.html#method_getSourceLastPublishedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationMetricValue\u003A\u003AgetCoverage\u0028\u0029",
+            "name": "getCoverage",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationMetricValue.html#method_getCoverage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation\\TranslationMetricValue\u003A\u003AgetLanguages\u0028\u0029",
+            "name": "getLanguages",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-Translation-TranslationMetricValue.html#method_getLanguages"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\UnsupportedMetricQueryException",
+            "name": "UnsupportedMetricQueryException",
+            "summary": "This\u0020exception\u0020is\u0020thrown\u0020if\u0020a\u0020service\u0020method\u0020is\u0020called\u0020with\u0020an\u0020illegal\u0020or\u0020non\u0020appropriate\u0020value.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-UnsupportedMetricQueryException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\UnsupportedMetricQueryException\u003A\u003AvalueOperationWithoutMetricId\u0028\u0029",
+            "name": "valueOperationWithoutMetricId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-UnsupportedMetricQueryException.html#method_valueOperationWithoutMetricId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\UnsupportedMetricQueryException\u003A\u003AderivedMetricWithoutAggregateQueryStrategy\u0028\u0029",
+            "name": "derivedMetricWithoutAggregateQueryStrategy",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-UnsupportedMetricQueryException.html#method_derivedMetricWithoutAggregateQueryStrategy"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\MetricEngineInterface",
+            "name": "MetricEngineInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-MetricEngineInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\MetricEngineInterface\u003A\u003Aprocess\u0028\u0029",
+            "name": "process",
+            "summary": "Computes\u0020every\u0020metric\u0020that\u0020declares\u0020support\u0020for\u0020the\u0020given\u0020input\u0020and\nroutes\u0020the\u0020resulting\u0020values\u0020to\u0020their\u0020stores.\u0020Inputs\u0020are\u0020produced\u0020by\nevent\u0020mappers\u0020\u0028repository\u0020event\u0020path\u0029\u0020or\u0020built\u0020directly\u0020by\u0020non\u002Devent\nsources\u0020\u0028recalculation,\u0020backfill\u0029.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-MetricEngineInterface.html#method_process"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\MetricReaderInterface",
+            "name": "MetricReaderInterface",
+            "summary": "Point\u0020reads\u0020of\u0020metric\u0020values\u0020for\u0020one\u0020entity.\u0020Nothing\u0020is\u0020recomputed,\u0020but\u0020a\nderived\u0020value\u0020can\u0020change\u0020between\u0020two\u0020reads\u0020with\u0020no\u0020write\u0020in\u0020between.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-MetricReaderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\MetricReaderInterface\u003A\u003Afind\u0028\u0029",
+            "name": "find",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-MetricReaderInterface.html#method_find"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\MetricReaderInterface\u003A\u003AfindAllForEntity\u0028\u0029",
+            "name": "findAllForEntity",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-MetricReaderInterface.html#method_findAllForEntity"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Permission\\Policy",
+            "name": "Policy",
+            "summary": "Repository\u0020permission\u0020\u0028module\/function\u0029\u0020pair\u0020against\u0020which\u0020metric\u0020reads\u0020are\u0020checked.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Permission-Policy.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Permission\\Policy\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Permission-Policy.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Permission\\Policy\u003A\u003AcontentRead\u0028\u0029",
+            "name": "contentRead",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Permission-Policy.html#method_contentRead"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Permission\\Policy\u003A\u003A\u0024module",
+            "name": "module",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Permission-Policy.html#property_module"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Permission\\Policy\u003A\u003A\u0024function",
+            "name": "function",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Permission-Policy.html#property_function"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\FieldCompleteness\\FieldCompletenessBacklogItem",
+            "name": "FieldCompletenessBacklogItem",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-FieldCompleteness-FieldCompletenessBacklogItem.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\FieldCompleteness\\FieldCompletenessBacklogItem\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-FieldCompleteness-FieldCompletenessBacklogItem.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\FieldCompleteness\\FieldCompletenessBacklogItem\u003A\u003A\u0024contentId",
+            "name": "contentId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-FieldCompleteness-FieldCompletenessBacklogItem.html#property_contentId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\FieldCompleteness\\FieldCompletenessBacklogItem\u003A\u003A\u0024contentTypeIdentifier",
+            "name": "contentTypeIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-FieldCompleteness-FieldCompletenessBacklogItem.html#property_contentTypeIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\FieldCompleteness\\FieldCompletenessBacklogItem\u003A\u003A\u0024languageCode",
+            "name": "languageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-FieldCompleteness-FieldCompletenessBacklogItem.html#property_languageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\FieldCompleteness\\FieldCompletenessBacklogItem\u003A\u003A\u0024completenessRatio",
+            "name": "completenessRatio",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-FieldCompleteness-FieldCompletenessBacklogItem.html#property_completenessRatio"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\FieldCompleteness\\FieldCompletenessBacklogItem\u003A\u003A\u0024populatedFields",
+            "name": "populatedFields",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-FieldCompleteness-FieldCompletenessBacklogItem.html#property_populatedFields"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\FieldCompleteness\\FieldCompletenessBacklogItem\u003A\u003A\u0024totalFields",
+            "name": "totalFields",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-FieldCompleteness-FieldCompletenessBacklogItem.html#property_totalFields"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\FieldCompleteness\\FieldCompletenessBacklogItem\u003A\u003A\u0024missingFields",
+            "name": "missingFields",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-FieldCompleteness-FieldCompletenessBacklogItem.html#property_missingFields"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\FieldCompleteness\\FieldCompletenessBacklogItem\u003A\u003A\u0024computedAt",
+            "name": "computedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-FieldCompleteness-FieldCompletenessBacklogItem.html#property_computedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ParameterDefinition",
+            "name": "ParameterDefinition",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ParameterDefinition.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ParameterDefinition\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ParameterDefinition.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ParameterDefinition\u003A\u003A\u0024name",
+            "name": "name",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ParameterDefinition.html#property_name"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ParameterDefinition\u003A\u003A\u0024type",
+            "name": "type",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ParameterDefinition.html#property_type"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ParameterDefinition\u003A\u003A\u0024required",
+            "name": "required",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ParameterDefinition.html#property_required"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ParameterDefinition\u003A\u003A\u0024default",
+            "name": "default",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ParameterDefinition.html#property_default"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ParameterDefinition\u003A\u003A\u0024description",
+            "name": "description",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ParameterDefinition.html#property_description"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ParameterDefinition\u003A\u003A\u0024constraints",
+            "name": "constraints",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ParameterDefinition.html#property_constraints"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ParameterType",
+            "name": "ParameterType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ParameterType.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ParameterType\u003A\u003ASTRING",
+            "name": "STRING",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ParameterType.html#enumcase_STRING"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ParameterType\u003A\u003AINT",
+            "name": "INT",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ParameterType.html#enumcase_INT"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ParameterType\u003A\u003AFLOAT",
+            "name": "FLOAT",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ParameterType.html#enumcase_FLOAT"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ParameterType\u003A\u003ABOOL",
+            "name": "BOOL",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ParameterType.html#enumcase_BOOL"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ParameterType\u003A\u003ASTRING_LIST",
+            "name": "STRING_LIST",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ParameterType.html#enumcase_STRING_LIST"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportInterface",
+            "name": "ReportInterface",
+            "summary": "A\u0020named,\u0020parameterized\u0020read\u0020model\u0020over\u0020metric\u0020data.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportInterface\u003A\u003AgetIdentifier\u0028\u0029",
+            "name": "getIdentifier",
+            "summary": "Report\u0020identifier,\u0020by\u0020convention\u0020\u0022\u007Bmetric_id\u007D.\u007Breport\u007D\u0022\n\u0028e.g.\u0020\u0022content.field_completeness.backlog\u0022\u0029.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportInterface.html#method_getIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportInterface\u003A\u003AgetDescription\u0028\u0029",
+            "name": "getDescription",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportInterface.html#method_getDescription"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportInterface\u003A\u003AgetParameterDefinitions\u0028\u0029",
+            "name": "getParameterDefinitions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportInterface.html#method_getParameterDefinitions"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportInterface\u003A\u003AgetRowClass\u0028\u0029",
+            "name": "getRowClass",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportInterface.html#method_getRowClass"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportInterface\u003A\u003Aexecute\u0028\u0029",
+            "name": "execute",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportInterface.html#method_execute"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportNotFoundException",
+            "name": "ReportNotFoundException",
+            "summary": "This\u0020Exception\u0020is\u0020thrown\u0020if\u0020an\u0020object\u0020referenced\u0020by\u0020an\u0020id\u0020or\u0020identifier\ncould\u0020not\u0020be\u0020found\u0020in\u0020the\u0020repository.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportNotFoundException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportNotFoundException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportNotFoundException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportNotFoundException\u003A\u003AgetTranslatableMessage\u0028\u0029",
+            "name": "getTranslatableMessage",
+            "summary": "Returns\u0020a\u0020translatable\u0020Message.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportNotFoundException.html#method_getTranslatableMessage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportQuery",
+            "name": "ReportQuery",
+            "summary": "Coerced\u0020and\u0020validated\u0020report\u0020parameters,\u0020keyed\u0020by\u0020parameter\u0020name.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportQuery.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportQuery\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportQuery.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportQuery\u003A\u003Ahas\u0028\u0029",
+            "name": "has",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportQuery.html#method_has"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportQuery\u003A\u003AgetString\u0028\u0029",
+            "name": "getString",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportQuery.html#method_getString"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportQuery\u003A\u003AgetStringList\u0028\u0029",
+            "name": "getStringList",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportQuery.html#method_getStringList"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportQuery\u003A\u003AgetInt\u0028\u0029",
+            "name": "getInt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportQuery.html#method_getInt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportQuery\u003A\u003AgetFloat\u0028\u0029",
+            "name": "getFloat",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportQuery.html#method_getFloat"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportQuery\u003A\u003AgetBool\u0028\u0029",
+            "name": "getBool",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportQuery.html#method_getBool"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportQuery\u003A\u003AgetLimit\u0028\u0029",
+            "name": "getLimit",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportQuery.html#method_getLimit"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportQuery\u003A\u003AgetOffset\u0028\u0029",
+            "name": "getOffset",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportQuery.html#method_getOffset"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportQuery\u003A\u003APARAMETER_LIMIT",
+            "name": "PARAMETER_LIMIT",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportQuery.html#constant_PARAMETER_LIMIT"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportQuery\u003A\u003APARAMETER_OFFSET",
+            "name": "PARAMETER_OFFSET",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportQuery.html#constant_PARAMETER_OFFSET"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportServiceInterface",
+            "name": "ReportServiceInterface",
+            "summary": "Entry\u0020point\u0020for\u0020every\u0020consumer\u0020of\u0020report\u0020data,\u0020in\u0020and\u0020outside\u0020this\u0020package.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportServiceInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportServiceInterface\u003A\u003AhasReport\u0028\u0029",
+            "name": "hasReport",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportServiceInterface.html#method_hasReport"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportServiceInterface\u003A\u003Arun\u0028\u0029",
+            "name": "run",
+            "summary": "Runs\u0020the\u0020report\u0020with\u0020the\u0020given\u0020identifier.\u0020Parameters\u0020are\u0020coerced\u0020and\u0020validated\nagainst\u0020the\u0020report\u0027s\u0020definitions\u0020before\u0020the\u0020report\u0020executes.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportServiceInterface.html#method_run"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportValidationException",
+            "name": "ReportValidationException",
+            "summary": "This\u0020exception\u0020is\u0020thrown\u0020if\u0020a\u0020service\u0020method\u0020is\u0020called\u0020with\u0020an\u0020illegal\u0020or\u0020non\u0020appropriate\u0020value.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportValidationException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportValidationException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportValidationException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportValidationException\u003A\u003AgetTranslatableMessage\u0028\u0029",
+            "name": "getTranslatableMessage",
+            "summary": "Returns\u0020a\u0020translatable\u0020Message.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportValidationException.html#method_getTranslatableMessage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\ReportValidationException\u003A\u003AgetViolations\u0028\u0029",
+            "name": "getViolations",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportValidationException.html#method_getViolations"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogAction",
+            "name": "TranslationBacklogAction",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogAction.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogAction\u003A\u003Avalues\u0028\u0029",
+            "name": "values",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogAction.html#method_values"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogAction\u003A\u003ACreate",
+            "name": "Create",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogAction.html#enumcase_Create"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogAction\u003A\u003AUpdate",
+            "name": "Update",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogAction.html#enumcase_Update"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogItem",
+            "name": "TranslationBacklogItem",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogItem.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogItem\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogItem.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogItem\u003A\u003A\u0024contentId",
+            "name": "contentId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogItem.html#property_contentId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogItem\u003A\u003A\u0024contentTypeIdentifier",
+            "name": "contentTypeIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogItem.html#property_contentTypeIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogItem\u003A\u003A\u0024mainLanguage",
+            "name": "mainLanguage",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogItem.html#property_mainLanguage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogItem\u003A\u003A\u0024language",
+            "name": "language",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogItem.html#property_language"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogItem\u003A\u003A\u0024action",
+            "name": "action",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogItem.html#property_action"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogItem\u003A\u003A\u0024drift",
+            "name": "drift",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogItem.html#property_drift"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogItem\u003A\u003A\u0024daysBehind",
+            "name": "daysBehind",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogItem.html#property_daysBehind"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogItem\u003A\u003A\u0024sourceEditCount",
+            "name": "sourceEditCount",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogItem.html#property_sourceEditCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogItem\u003A\u003A\u0024sourceLastPublishedAt",
+            "name": "sourceLastPublishedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogItem.html#property_sourceLastPublishedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogItem\u003A\u003A\u0024translationLastPublishedAt",
+            "name": "translationLastPublishedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogItem.html#property_translationLastPublishedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationBacklogItem\u003A\u003A\u0024computedAt",
+            "name": "computedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationBacklogItem.html#property_computedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationPublicationReaderInterface",
+            "name": "TranslationPublicationReaderInterface",
+            "summary": "Narrows\u0020a\u0020caller\u0027s\u0020own\u0020set\u0020of\u0020content\u0020items\u0020to\u0020the\u0020content\/language\u0020pairs\u0020published\u0020in\u0020a\u0020period,\nby\u0020the\u0020same\u0020rule\u0020as\u0020the\u0020\u0022publishedSince\u0022\u0020parameter\u0020of\u0020the\u0020subtree\u0020coverage\u0020report.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationPublicationReaderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationPublicationReaderInterface\u003A\u003AfindPublishedSince\u0028\u0029",
+            "name": "findPublishedSince",
+            "summary": "A\u0020pair\u0020is\u0020published\u0020since\u0020the\u0020date\u0020when\u0020its\u0020source\u0020or\u0020its\u0020translation\u0020was\u0020published\u0020at\u0020or\u0020after\u0020it.",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationPublicationReaderInterface.html#method_findPublishedSince"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationStaleOwner",
+            "name": "TranslationStaleOwner",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationStaleOwner.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationStaleOwner\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationStaleOwner.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationStaleOwner\u003A\u003A\u0024ownerId",
+            "name": "ownerId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationStaleOwner.html#property_ownerId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationSubtreeCoverage",
+            "name": "TranslationSubtreeCoverage",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationSubtreeCoverage.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationSubtreeCoverage\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationSubtreeCoverage.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationSubtreeCoverage\u003A\u003A\u0024language",
+            "name": "language",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationSubtreeCoverage.html#property_language"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationSubtreeCoverage\u003A\u003A\u0024targetItems",
+            "name": "targetItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationSubtreeCoverage.html#property_targetItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationSubtreeCoverage\u003A\u003A\u0024translatedItems",
+            "name": "translatedItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationSubtreeCoverage.html#property_translatedItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationSubtreeCoverage\u003A\u003A\u0024missingItems",
+            "name": "missingItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationSubtreeCoverage.html#property_missingItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationSubtreeCoverage\u003A\u003A\u0024staleItems",
+            "name": "staleItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationSubtreeCoverage.html#property_staleItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationSubtreeCoverage\u003A\u003A\u0024coverageRatio",
+            "name": "coverageRatio",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationSubtreeCoverage.html#property_coverageRatio"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationSubtreeCoverage\u003A\u003A\u0024averageDrift",
+            "name": "averageDrift",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationSubtreeCoverage.html#property_averageDrift"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationSubtreeCoverage\u003A\u003A\u0024averageStalenessDays",
+            "name": "averageStalenessDays",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationSubtreeCoverage.html#property_averageStalenessDays"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation\\TranslationSubtreeCoverage\u003A\u003A\u0024computedAt",
+            "name": "computedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-Translation-TranslationSubtreeCoverage.html#property_computedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\EventCreateStruct",
+            "name": "EventCreateStruct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-EventCreateStruct.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\EventCreateStruct\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-EventCreateStruct.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\EventCreateStruct\u003A\u003AMAX_ENTITY_ID_LENGTH",
+            "name": "MAX_ENTITY_ID_LENGTH",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-EventCreateStruct.html#constant_MAX_ENTITY_ID_LENGTH"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\EventCreateStruct\u003A\u003A\u0024eventId",
+            "name": "eventId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-EventCreateStruct.html#property_eventId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\EventCreateStruct\u003A\u003A\u0024eventType",
+            "name": "eventType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-EventCreateStruct.html#property_eventType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\EventCreateStruct\u003A\u003A\u0024entityType",
+            "name": "entityType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-EventCreateStruct.html#property_entityType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\EventCreateStruct\u003A\u003A\u0024entityId",
+            "name": "entityId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-EventCreateStruct.html#property_entityId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\EventCreateStruct\u003A\u003A\u0024actorId",
+            "name": "actorId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-EventCreateStruct.html#property_actorId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\EventCreateStruct\u003A\u003A\u0024siteContext",
+            "name": "siteContext",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-EventCreateStruct.html#property_siteContext"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\EventCreateStruct\u003A\u003A\u0024timestamp",
+            "name": "timestamp",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-EventCreateStruct.html#property_timestamp"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\EventCreateStruct\u003A\u003A\u0024payload",
+            "name": "payload",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-EventCreateStruct.html#property_payload"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\MetricValueCreateStruct",
+            "name": "MetricValueCreateStruct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-MetricValueCreateStruct.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\MetricValueCreateStruct\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-MetricValueCreateStruct.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\MetricValueCreateStruct\u003A\u003AvalidateStringValueLength\u0028\u0029",
+            "name": "validateStringValueLength",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-MetricValueCreateStruct.html#method_validateStringValueLength"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\MetricValueCreateStruct\u003A\u003AgetMetricId\u0028\u0029",
+            "name": "getMetricId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-MetricValueCreateStruct.html#method_getMetricId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\MetricValueCreateStruct\u003A\u003AgetEntityType\u0028\u0029",
+            "name": "getEntityType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-MetricValueCreateStruct.html#method_getEntityType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\MetricValueCreateStruct\u003A\u003AgetEntityId\u0028\u0029",
+            "name": "getEntityId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-MetricValueCreateStruct.html#method_getEntityId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\MetricValueCreateStruct\u003A\u003AMAX_STRING_VALUE_LENGTH",
+            "name": "MAX_STRING_VALUE_LENGTH",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-MetricValueCreateStruct.html#constant_MAX_STRING_VALUE_LENGTH"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\MetricValueCreateStruct\u003A\u003AMAX_ENTITY_ID_LENGTH",
+            "name": "MAX_ENTITY_ID_LENGTH",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-MetricValueCreateStruct.html#constant_MAX_ENTITY_ID_LENGTH"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\MetricValueCreateStruct\u003A\u003A\u0024metricId",
+            "name": "metricId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-MetricValueCreateStruct.html#property_metricId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\MetricValueCreateStruct\u003A\u003A\u0024entityType",
+            "name": "entityType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-MetricValueCreateStruct.html#property_entityType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\MetricValueCreateStruct\u003A\u003A\u0024entityId",
+            "name": "entityId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-MetricValueCreateStruct.html#property_entityId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\MetricValueCreateStruct\u003A\u003A\u0024value",
+            "name": "value",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-MetricValueCreateStruct.html#property_value"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value\\MetricValueCreateStruct\u003A\u003A\u0024computedAt",
+            "name": "computedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DataIntelligenceLayer-Value-MetricValueCreateStruct.html#property_computedAt"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\DesignEngine\\DesignAwareInterface",
             "name": "DesignAwareInterface",
@@ -41061,6 +43571,81 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-DiscountsCodes-Value-Struct-DiscountCodeUpdateStruct.html#method_getCreatedAt"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations\\IbexaMigrationInterface",
+            "name": "IbexaMigrationInterface",
+            "summary": "Interface\u0020representing\u0020an\u0020Ibexa\u002Dinternal\u0020Doctrine\u0020migration.",
+            "url": "classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaMigrationInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations\\IbexaMigrationInterface\u003A\u003AgetTargetVersion\u0028\u0029",
+            "name": "getTargetVersion",
+            "summary": "Returns\u0020the\u0020target\u0020Ibexa\u0020version\u0020this\u0020migration\u0020is\u0020for\u0020\u0028e.g.\u0020\u00275.0.0\u0027\u0029.",
+            "url": "classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaMigrationInterface.html#method_getTargetVersion"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations\\IbexaMigrationInterface\u003A\u003AgetCreationDate\u0028\u0029",
+            "name": "getCreationDate",
+            "summary": "Returns\u0020the\u0020creation\u0020date\u0020of\u0020this\u0020migration.",
+            "url": "classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaMigrationInterface.html#method_getCreationDate"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations\\IbexaMigrationTag",
+            "name": "IbexaMigrationTag",
+            "summary": "Holds\u0020the\u0020Symfony\u0020service\u0020tag\u0020used\u0020to\u0020register\u0020Ibexa\u002Dinternal\u0020Doctrine\u0020migrations.",
+            "url": "classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaMigrationTag.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations\\IbexaMigrationTag\u003A\u003ATAG",
+            "name": "TAG",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaMigrationTag.html#constant_TAG"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations\\IbexaOnlyDependencyFactory",
+            "name": "IbexaOnlyDependencyFactory",
+            "summary": "Holds\u0020the\u0020service\u0020ID\u0020of\u0020a\u0020\u007B\u0040see\u0020DependencyFactory\u007D\u0020that\u0020behaves\u0020like\u0020the\u0020application\u0027s\u0020own\n\u0022doctrine.migrations.dependency_factory\u0022\u0020\u2014\u0020a\u0020clone\u0020of\u0020its\u0020\u007B\u0040see\u0020Configuration\u007D\u0020\u0028carrying\u0020an\nIbexa\u002Dspecific\u0020migration\u0020template,\u0020so\u0020\u0022ibexa\u003Adoctrine\u003Amigrations\u003Agenerate\u0022\/\u0022...\u003Adiff\u0022\u0020scaffold\nclasses\u0020shaped\u0020like\u0020real\u0020Ibexa\u0020migrations,\u0020never\u0020the\u0020application\u0027s\u0020own\u0020default\u0020stub\u0029\u0020and\u0020the\nsame\u0020logger\u0020\u2014\u0020except\u0020it\u0020always\u0020runs\u0020against\u0020the\u0020\u0022ibexa.persistence.connection\u0022\n\u007B\u0040see\u0020Connection\u007D,\u0020and\u0020its\u0020\u007B\u0040see\u0020MigrationsRepository\u007D\u0020is\u0020always\u0020the\u0020one\u0020identified\u0020by\n\u007B\u0040see\u0020IbexaOnlyMigrationsRepository\u003A\u003ASERVICE_ID\u007D.\u0020Every\u0020other\u0020dependency\u0020it\u0020lazily\u0020builds\n\u0028metadata\u0020storage,\u0020migrator,\u0020plan\u0020calculator,\u0020version\u0020comparator,\u0020...\u0029\u0020is\u0020a\u0020fresh\u0020instance,\nbuilt\u0020from\u0020those,\u0020and\u0020shared\u0020by\u0020nothing\u0020else.",
+            "url": "classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaOnlyDependencyFactory.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations\\IbexaOnlyDependencyFactory\u003A\u003ASERVICE_ID",
+            "name": "SERVICE_ID",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaOnlyDependencyFactory.html#constant_SERVICE_ID"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations\\IbexaOnlyMigrationsRepository",
+            "name": "IbexaOnlyMigrationsRepository",
+            "summary": "Holds\u0020the\u0020service\u0020ID\u0020of\u0020the\u0020\u007B\u0040see\u0020MigrationsRepository\u007D\u0020that\u0020exposes\nONLY\u0020migrations\u0020tagged\u0020with\u0020\u007B\u0040see\u0020IbexaMigrationTag\u003A\u003ATAG\u007D,\u0020without\u0020decorating\u0020any\u0020inner\n\u0028e.g.\u0020project\u002Dlevel\u0029\u0020repository\u0020\u2014\u0020unlike\u0020the\u0020default\u0020repository,\u0020which\u0020combines\u0020both.",
+            "url": "classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaOnlyMigrationsRepository.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations\\IbexaOnlyMigrationsRepository\u003A\u003ASERVICE_ID",
+            "name": "SERVICE_ID",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineMigrations-Migrations-IbexaOnlyMigrationsRepository.html#constant_SERVICE_ID"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations\\SqlPlatform",
+            "name": "SqlPlatform",
+            "summary": "Database\u0020platforms\u0020an\u0020\u007B\u0040see\u0020AbstractSqlMigration\u007D\u0020can\u0020target.",
+            "url": "classes/Ibexa-Contracts-DoctrineMigrations-Migrations-SqlPlatform.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations\\SqlPlatform\u003A\u003Aall\u0028\u0029",
+            "name": "all",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineMigrations-Migrations-SqlPlatform.html#method_all"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations\\SqlPlatform\u003A\u003AMYSQL",
+            "name": "MYSQL",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineMigrations-Migrations-SqlPlatform.html#enumcase_MYSQL"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations\\SqlPlatform\u003A\u003AMARIADB",
+            "name": "MARIADB",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineMigrations-Migrations-SqlPlatform.html#enumcase_MARIADB"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations\\SqlPlatform\u003A\u003APOSTGRESQL",
+            "name": "POSTGRESQL",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineMigrations-Migrations-SqlPlatform.html#enumcase_POSTGRESQL"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations\\SqlPlatform\u003A\u003ASQLITE",
+            "name": "SQLITE",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineMigrations-Migrations-SqlPlatform.html#enumcase_SQLITE"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Builder\\SchemaBuilderInterface",
             "name": "SchemaBuilderInterface",
             "summary": "Doctrine\\DBAL\\Schema\u0020event\u002Ddriven\u0020builder.",
@@ -41076,6 +43661,61 @@ Search.appendIndex(
             "summary": "Import\u0020Schema\u0020from\u0020Yaml\u0020schema\u0020definition\u0020file\u0020into\u0020Schema\u0020object.",
             "url": "classes/Ibexa-Contracts-DoctrineSchema-Builder-SchemaBuilderInterface.html#method_importSchemaFromFile"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Database\\DatabasePlatformName",
+            "name": "DatabasePlatformName",
+            "summary": "Database\u0020platform\u0020identifiers\u0020recognized\u0020by\u0020\u007B\u0040see\u0020DatabasePlatformResolver\u007D.",
+            "url": "classes/Ibexa-Contracts-DoctrineSchema-Database-DatabasePlatformName.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Database\\DatabasePlatformName\u003A\u003AMySQL",
+            "name": "MySQL",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineSchema-Database-DatabasePlatformName.html#enumcase_MySQL"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Database\\DatabasePlatformName\u003A\u003APostgreSQL",
+            "name": "PostgreSQL",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineSchema-Database-DatabasePlatformName.html#enumcase_PostgreSQL"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Database\\DatabasePlatformName\u003A\u003ASQLite",
+            "name": "SQLite",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineSchema-Database-DatabasePlatformName.html#enumcase_SQLite"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Database\\DatabasePlatformResolver",
+            "name": "DatabasePlatformResolver",
+            "summary": "Resolves\u0020a\u0020Doctrine\u0020database\u0020platform\u0020to\u0020one\u0020of\u0020the\u0020\u007B\u0040see\u0020DatabasePlatformName\u007D\u0020cases,\nor\u0020null\u0020if\u0020it\u0020is\u0020not\u0020one\u0020of\u0020the\u0020recognized\u0020platforms.",
+            "url": "classes/Ibexa-Contracts-DoctrineSchema-Database-DatabasePlatformResolver.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Database\\DatabasePlatformResolver\u003A\u003AresolveName\u0028\u0029",
+            "name": "resolveName",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineSchema-Database-DatabasePlatformResolver.html#method_resolveName"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Database\\DefaultTableOptions",
+            "name": "DefaultTableOptions",
+            "summary": "Table\u0020options\u0020applied\u0020to\u0020every\u0020table\u0020Ibexa\u0020generates\u0020from\u0020its\u0020Yaml\u0020schema\u0020definitions.",
+            "url": "classes/Ibexa-Contracts-DoctrineSchema-Database-DefaultTableOptions.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Database\\DefaultTableOptions\u003A\u003ACHARSET",
+            "name": "CHARSET",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineSchema-Database-DefaultTableOptions.html#constant_CHARSET"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Database\\DefaultTableOptions\u003A\u003ACOLLATION",
+            "name": "COLLATION",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineSchema-Database-DefaultTableOptions.html#constant_COLLATION"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Database\\DefaultTableOptions\u003A\u003AENGINE",
+            "name": "ENGINE",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineSchema-Database-DefaultTableOptions.html#constant_ENGINE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Database\\DefaultTableOptions\u003A\u003AAS_ARRAY",
+            "name": "AS_ARRAY",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineSchema-Database-DefaultTableOptions.html#constant_AS_ARRAY"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\DbPlatformFactoryInterface",
             "name": "DbPlatformFactoryInterface",
             "summary": "",
@@ -41088,7 +43728,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Event\\SchemaBuilderEvent",
             "name": "SchemaBuilderEvent",
-            "summary": "Event\u0020is\u0020the\u0020base\u0020class\u0020for\u0020classes\u0020containing\u0020event\u0020data.",
+            "summary": "Gives\u0020subscribers\u0020the\u0020editor\u0020of\u0020the\u0020schema\u0020being\u0020built.\u0020DBAL\u00204.5\u0020deprecated\u0020changing\u0020a\u0020schema\u0020or\u0020a\u0020table\u0020in\u0020place,\nso\u0020subscribers\u0020add\u0020and\u0020change\u0020tables\u0020and\u0020sequences\u0020with\u0020a\u0020schema\u0020editor,\u0020which\u0020the\u0020schema\u0020builder\u0020creates\u0020the\nschema\u0020from\u0020once\u0020the\u0020event\u0020has\u0020been\u0020dispatched.",
             "url": "classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Event\\SchemaBuilderEvent\u003A\u003A__construct\u0028\u0029",
@@ -41096,15 +43736,25 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method___construct"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Event\\SchemaBuilderEvent\u003A\u003AgetSchema\u0028\u0029",
-            "name": "getSchema",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_getSchema"
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Event\\SchemaBuilderEvent\u003A\u003AgetSchemaEditor\u0028\u0029",
+            "name": "getSchemaEditor",
+            "summary": "The\u0020editor\u0020of\u0020the\u0020schema\u0020being\u0020built.\u0020Tables\u0020and\u0020sequences\u0020added\u0020or\u0020changed\u0020with\u0020it\u0020end\u0020up\u0020in\u0020the\u0020built\u0020schema,\nthe\u0020tables\u0020with\u0020the\u0020schema\u0027s\u0020default\u0020table\u0020options\u0020under\u0020their\u0020own.",
+            "url": "classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_getSchemaEditor"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Event\\SchemaBuilderEvent\u003A\u003AgetSchemaBuilder\u0028\u0029",
             "name": "getSchemaBuilder",
             "summary": "",
             "url": "classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_getSchemaBuilder"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Event\\SchemaBuilderEvent\u003A\u003AhasTable\u0028\u0029",
+            "name": "hasTable",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_hasTable"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Event\\SchemaBuilderEvent\u003A\u003AhasSequence\u0028\u0029",
+            "name": "hasSequence",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-DoctrineSchema-Event-SchemaBuilderEvent.html#method_hasSequence"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Exception\\InvalidConfigurationException",
             "name": "InvalidConfigurationException",
@@ -41400,6 +44050,101 @@ Search.appendIndex(
             "name": "hasSeed",
             "summary": "",
             "url": "classes/Ibexa-Contracts-Elasticsearch-Repository-Values-Content-Query-RandomScore.html#method_hasSeed"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\Exception\\ProductNotFoundException",
+            "name": "ProductNotFoundException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Featured-Product-Exception-ProductNotFoundException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\Exception\\ProductNotFoundException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Featured-Product-Exception-ProductNotFoundException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductConfigurationState",
+            "name": "ProductConfigurationState",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductConfigurationState.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductConfigurationState\u003A\u003ACONFIGURED",
+            "name": "CONFIGURED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductConfigurationState.html#enumcase_CONFIGURED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductConfigurationState\u003A\u003ANOT_CONFIGURED",
+            "name": "NOT_CONFIGURED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductConfigurationState.html#enumcase_NOT_CONFIGURED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductConfigurationState\u003A\u003ANOT_INSTALLED",
+            "name": "NOT_INSTALLED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductConfigurationState.html#enumcase_NOT_INSTALLED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductConnectorInterface",
+            "name": "ProductConnectorInterface",
+            "summary": "Implemented\u0020by\u0020the\u0020package\u0020owning\u0020a\u0020product\u0020\u0028its\u0020connector\u0029.\u0020Autoconfiguration\u0020tags\u0020implementations\u0020with\n\u0060ibexa.featured.product.connector\u0060,\u0020and\u0020the\u0020product\u0020provider\u0020looks\u0020them\u0020up\u0020by\u0020the\u0020product\u0020identifier\neach\u0020implementation\u0020declares\u0020with\u0020\u0060\u0023\u005BAsTaggedItem\u0028index\u003A\u0020ProductIdentifier\u003A\u003A\u003CCASE\u003E\u002D\u003Evalue\u0029\u005D\u0060.",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductConnectorInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductConnectorInterface\u003A\u003AisEnabled\u0028\u0029",
+            "name": "isEnabled",
+            "summary": "Tells\u0020whether\u0020the\u0020product\u0020is\u0020enabled\u0020in\u0020the\u0020current\u0020installation,\nwhich\u0020means\u0020its\u0020own\u0020back\u0020office\u0020page\u0020takes\u0020over\u0020from\u0020the\u0020promotional\u0020one.",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductConnectorInterface.html#method_isEnabled"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductConnectorInterface\u003A\u003AgetPage\u0028\u0029",
+            "name": "getPage",
+            "summary": "The\u0020product\u0027s\u0020own\u0020back\u0020office\u0020page,\u0020which\u0020its\u0020main\u0020menu\u0020entry\u0020opens\u0020once\u0020the\u0020product\u0020is\u0020enabled.",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductConnectorInterface.html#method_getPage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductIdentifier",
+            "name": "ProductIdentifier",
+            "summary": "Identifiers\u0020of\u0020the\u0020products\u0020promoted\u0020by\u0020this\u0020package.",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductIdentifier.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductIdentifier\u003A\u003AENGAGEMENT",
+            "name": "ENGAGEMENT",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductIdentifier.html#enumcase_ENGAGEMENT"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductIdentifier\u003A\u003APERSONALIZATION",
+            "name": "PERSONALIZATION",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductIdentifier.html#enumcase_PERSONALIZATION"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductPage",
+            "name": "ProductPage",
+            "summary": "Back\u0020office\u0020page\u0020a\u0020product\u0027s\u0020main\u0020menu\u0020entry\u0020opens.",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductPage.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductPage\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductPage.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductPage\u003A\u003A\u0024route",
+            "name": "route",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductPage.html#property_route"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductPage\u003A\u003A\u0024routeParameters",
+            "name": "routeParameters",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductPage.html#property_routeParameters"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductProviderInterface",
+            "name": "ProductProviderInterface",
+            "summary": "What\u0020other\u0020packages\u0020can\u0020ask\u0020about\u0020a\u0020product,\u0020identified\u0020by\u0020a\u0020\u007B\u0040see\u0020ProductIdentifier\u007D\u0020value.",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductProviderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductProviderInterface\u003A\u003AgetProductState\u0028\u0029",
+            "name": "getProductState",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductProviderInterface.html#method_getProductState"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\ProductProviderInterface\u003A\u003AisPromoted\u0028\u0029",
+            "name": "isPromoted",
+            "summary": "Tells\u0020whether\u0020this\u0020package\u0020promotes\u0020the\u0020product\u003A\u0020it\u0020is\u0020not\u0020enabled\u0020and\u0020its\u0020promotion\u0020is\u0020switched\u0020on.",
+            "url": "classes/Ibexa-Contracts-Featured-Product-ProductProviderInterface.html#method_isPromoted"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\FieldTypeAddress\\Event\\Events",
             "name": "Events",
@@ -41796,6 +44541,16 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockAttributeDefinition.html#method_setName"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockAttributeDefinition\u003A\u003AgetNameHelp\u0028\u0029",
+            "name": "getNameHelp",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockAttributeDefinition.html#method_getNameHelp"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockAttributeDefinition\u003A\u003AsetNameHelp\u0028\u0029",
+            "name": "setNameHelp",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockAttributeDefinition.html#method_setNameHelp"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockAttributeDefinition\u003A\u003AgetConstraints\u0028\u0029",
             "name": "getConstraints",
             "summary": "",
@@ -41851,6 +44606,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockAttributeDefinition.html#property_name"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockAttributeDefinition\u003A\u003A\u0024nameHelp",
+            "name": "nameHelp",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockAttributeDefinition.html#property_nameHelp"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockAttributeDefinition\u003A\u003A\u0024options",
             "name": "options",
             "summary": "",
@@ -41896,6 +44656,26 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockDefinition.html#method_setName"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockDefinition\u003A\u003AgetDescription\u0028\u0029",
+            "name": "getDescription",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockDefinition.html#method_getDescription"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockDefinition\u003A\u003AsetDescription\u0028\u0029",
+            "name": "setDescription",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockDefinition.html#method_setDescription"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockDefinition\u003A\u003AgetTooltip\u0028\u0029",
+            "name": "getTooltip",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockDefinition.html#method_getTooltip"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockDefinition\u003A\u003AsetTooltip\u0028\u0029",
+            "name": "setTooltip",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockDefinition.html#method_setTooltip"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockDefinition\u003A\u003AgetNameHelp\u0028\u0029",
             "name": "getNameHelp",
             "summary": "",
@@ -41915,6 +44695,16 @@ Search.appendIndex(
             "name": "setCategory",
             "summary": "",
             "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockDefinition.html#method_setCategory"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockDefinition\u003A\u003AgetCategoryIdentifier\u0028\u0029",
+            "name": "getCategoryIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockDefinition.html#method_getCategoryIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockDefinition\u003A\u003AsetCategoryIdentifier\u0028\u0029",
+            "name": "setCategoryIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockDefinition.html#method_setCategoryIdentifier"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockDefinition\u003A\u003AgetThumbnail\u0028\u0029",
             "name": "getThumbnail",
@@ -41990,6 +44780,16 @@ Search.appendIndex(
             "name": "name",
             "summary": "",
             "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockDefinition.html#property_name"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockDefinition\u003A\u003A\u0024description",
+            "name": "description",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockDefinition.html#property_description"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockDefinition\u003A\u003A\u0024tooltip",
+            "name": "tooltip",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Block-Definition-BlockDefinition.html#property_tooltip"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\FieldType\\Page\\Block\\Definition\\BlockDefinition\u003A\u003A\u0024nameHelp",
             "name": "nameHelp",
@@ -42100,6 +44900,186 @@ Search.appendIndex(
             "name": "BLOCK_NAME_MAX_LENGTH",
             "summary": "",
             "url": "classes/Ibexa-Contracts-FieldTypePage-FieldType-Page-Service-BlockServiceInterface.html#constant_BLOCK_NAME_MAX_LENGTH"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\PageStructure\\Event\\PageStructureResolveEvent",
+            "name": "PageStructureResolveEvent",
+            "summary": "Allows\u0020amending\u0020the\u0020resolved\u0020Page\u0020structure\u0020before\u0020it\u0020is\u0020returned.",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-PageStructure-Event-PageStructureResolveEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\PageStructure\\Event\\PageStructureResolveEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-PageStructure-Event-PageStructureResolveEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\PageStructure\\Event\\PageStructureResolveEvent\u003A\u003AgetPageStructure\u0028\u0029",
+            "name": "getPageStructure",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-PageStructure-Event-PageStructureResolveEvent.html#method_getPageStructure"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\PageStructure\\Event\\PageStructureResolveEvent\u003A\u003AsetPageStructure\u0028\u0029",
+            "name": "setPageStructure",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-PageStructure-Event-PageStructureResolveEvent.html#method_setPageStructure"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\PageStructure\\Event\\PageStructureResolveEvent\u003A\u003AgetContentType\u0028\u0029",
+            "name": "getContentType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-PageStructure-Event-PageStructureResolveEvent.html#method_getContentType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsage",
+            "name": "BlockUsage",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsage.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsage\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsage.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsage\u003A\u003A\u0024blockType",
+            "name": "blockType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsage.html#property_blockType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsage\u003A\u003A\u0024blockView",
+            "name": "blockView",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsage.html#property_blockView"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsage\u003A\u003A\u0024definitionState",
+            "name": "definitionState",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsage.html#property_definitionState"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsage\u003A\u003A\u0024publicationState",
+            "name": "publicationState",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsage.html#property_publicationState"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsage\u003A\u003A\u0024layout",
+            "name": "layout",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsage.html#property_layout"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsage\u003A\u003A\u0024contentTypeIdentifier",
+            "name": "contentTypeIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsage.html#property_contentTypeIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsage\u003A\u003A\u0024languageCode",
+            "name": "languageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsage.html#property_languageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsage\u003A\u003A\u0024blockCount",
+            "name": "blockCount",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsage.html#property_blockCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsage\u003A\u003A\u0024contentCount",
+            "name": "contentCount",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsage.html#property_contentCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsageContent",
+            "name": "BlockUsageContent",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsageContent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsageContent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsageContent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsageContent\u003A\u003A\u0024contentId",
+            "name": "contentId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsageContent.html#property_contentId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsageContent\u003A\u003A\u0024versionNo",
+            "name": "versionNo",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsageContent.html#property_versionNo"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsageContent\u003A\u003A\u0024contentTypeIdentifier",
+            "name": "contentTypeIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsageContent.html#property_contentTypeIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsageContent\u003A\u003A\u0024languageCode",
+            "name": "languageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsageContent.html#property_languageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsageContent\u003A\u003A\u0024publicationState",
+            "name": "publicationState",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsageContent.html#property_publicationState"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsageContent\u003A\u003A\u0024layout",
+            "name": "layout",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsageContent.html#property_layout"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\BlockUsageContent\u003A\u003A\u0024blockCount",
+            "name": "blockCount",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsageContent.html#property_blockCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\DefinitionState",
+            "name": "DefinitionState",
+            "summary": "Configuration\u0020state\u0020of\u0020a\u0020block\u0020type\u0020stored\u0020on\u0020pages.",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-DefinitionState.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\DefinitionState\u003A\u003AVISIBLE",
+            "name": "VISIBLE",
+            "summary": "Block\u0020is\u0020configured\u0020and\u0020available\u0020in\u0020the\u0020editor\u0027s\u0020block\u0020menu.",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-DefinitionState.html#enumcase_VISIBLE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\DefinitionState\u003A\u003AHIDDEN",
+            "name": "HIDDEN",
+            "summary": "Block\u0020is\u0020configured\u0020with\u0020\u0060visible\u003A\u0020false\u0060\u003A\u0020existing\u0020blocks\u0020render,\u0020editors\u0020can\u0027t\u0020add\u0020new\u0020ones.",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-DefinitionState.html#enumcase_HIDDEN"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\DefinitionState\u003A\u003AUNDEFINED",
+            "name": "UNDEFINED",
+            "summary": "Block\u0020type\u0020is\u0020stored\u0020on\u0020pages,\u0020but\u0020has\u0020no\u0020configuration\u0020anymore.",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-DefinitionState.html#enumcase_UNDEFINED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\PublicationState",
+            "name": "PublicationState",
+            "summary": "Which\u0020version\u0020of\u0020a\u0020content\u0020item\u0020the\u0020block\u0020usage\u0020was\u0020counted\u0020from.",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-PublicationState.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\PublicationState\u003A\u003APUBLISHED",
+            "name": "PUBLISHED",
+            "summary": "Current\u0020published\u0020version.",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-PublicationState.html#enumcase_PUBLISHED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\PublicationState\u003A\u003ADRAFT_ONLY",
+            "name": "DRAFT_ONLY",
+            "summary": "Latest\u0020draft\u0020of\u0020a\u0020content\u0020item\u0020that\u0020has\u0020never\u0020been\u0020published.",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-PublicationState.html#enumcase_DRAFT_ONLY"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\UnusedBlockType",
+            "name": "UnusedBlockType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-UnusedBlockType.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\UnusedBlockType\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-UnusedBlockType.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\UnusedBlockType\u003A\u003A\u0024blockType",
+            "name": "blockType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-UnusedBlockType.html#property_blockType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage\\UnusedBlockType\u003A\u003A\u0024definitionState",
+            "name": "definitionState",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-UnusedBlockType.html#property_definitionState"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\ScheduleBlock\\Timeline\\Event\\EventInterface",
             "name": "EventInterface",
@@ -42226,6 +45206,16 @@ Search.appendIndex(
             "summary": "Converts\u0020a\u0020given\u0020\u0024xmlDoc\u0020into\u0020another\u0020\\DOMDocument\u0020object.",
             "url": "classes/Ibexa-Contracts-FieldTypeRichText-RichText-Converter.html#method_convert"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichText\\RichText\\DOMDocumentLoaderInterface",
+            "name": "DOMDocumentLoaderInterface",
+            "summary": "Loads\u0020already\u0020stored\u0020RichText\u0020XML\u0020documents.\u0020Never\u0020throws,\u0020libxml\u0020errors\u0020are\u0020logged\u0020instead.",
+            "url": "classes/Ibexa-Contracts-FieldTypeRichText-RichText-DOMDocumentLoaderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichText\\RichText\\DOMDocumentLoaderInterface\u003A\u003AloadXML\u0028\u0029",
+            "name": "loadXML",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FieldTypeRichText-RichText-DOMDocumentLoaderInterface.html#method_loadXML"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichText\\RichText\\InputHandlerInterface",
             "name": "InputHandlerInterface",
             "summary": "",
@@ -42290,106 +45280,6 @@ Search.appendIndex(
             "name": "validateDocument",
             "summary": "Validate\u0020the\u0020given\u0020\u0024xmlDocument\u0020and\u0020returns\u0020list\u0020of\u0020errors.",
             "url": "classes/Ibexa-Contracts-FieldTypeRichText-RichText-ValidatorInterface.html#method_validateDocument"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\ChannelIdGeneratorInterface",
-            "name": "ChannelIdGeneratorInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-ChannelIdGeneratorInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\ChannelIdGeneratorInterface\u003A\u003Agenerate\u0028\u0029",
-            "name": "generate",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-ChannelIdGeneratorInterface.html#method_generate"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\Config\\LicenseKeyProviderInterface",
-            "name": "LicenseKeyProviderInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-Config-LicenseKeyProviderInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\Config\\LicenseKeyProviderInterface\u003A\u003AgetLicenseKey\u0028\u0029",
-            "name": "getLicenseKey",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-Config-LicenseKeyProviderInterface.html#method_getLicenseKey"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\Config\\LocalStorageInterface",
-            "name": "LocalStorageInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-Config-LocalStorageInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\Config\\LocalStorageInterface\u003A\u003Asave\u0028\u0029",
-            "name": "save",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-Config-LocalStorageInterface.html#method_save"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\Config\\LocalStorageInterface\u003A\u003Aload\u0028\u0029",
-            "name": "load",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-Config-LocalStorageInterface.html#method_load"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\TokenServiceInterface",
-            "name": "TokenServiceInterface",
-            "summary": "Service\u0020responsible\u0020for\u0020creating\u0020a\u0020token\u0020for\u0020the\u0020collaborative\u0020editing\u0020feature.",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-TokenServiceInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\TokenServiceInterface\u003A\u003AcreateToken\u0028\u0029",
-            "name": "createToken",
-            "summary": "Creates\u0020a\u0020token\u0020for\u0020the\u0020given\u0020user.",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-TokenServiceInterface.html#method_createToken"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\ToS\\LicenseTermsStatusServiceInterface",
-            "name": "LicenseTermsStatusServiceInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-ToS-LicenseTermsStatusServiceInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\ToS\\LicenseTermsStatusServiceInterface\u003A\u003AsendLicenseRequest\u0028\u0029",
-            "name": "sendLicenseRequest",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-ToS-LicenseTermsStatusServiceInterface.html#method_sendLicenseRequest"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\ToS\\NoResponseException",
-            "name": "NoResponseException",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-ToS-NoResponseException.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\ToS\\Status",
-            "name": "Status",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-ToS-Status.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\ToS\\Status\u003A\u003AisAccepted\u0028\u0029",
-            "name": "isAccepted",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-ToS-Status.html#method_isAccepted"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\ToS\\Status\u003A\u003AisInGracePeriod\u0028\u0029",
-            "name": "isInGracePeriod",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-ToS-Status.html#method_isInGracePeriod"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\ToS\\Status\u003A\u003AgetDaysLeftInGracePeriod\u0028\u0029",
-            "name": "getDaysLeftInGracePeriod",
-            "summary": "Returns\u0020the\u0020number\u0020of\u0020days\u0020left\u0020in\u0020the\u0020grace\u0020period.",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-ToS-Status.html#method_getDaysLeftInGracePeriod"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\ToS\\Status\u003A\u003AgetTos\u0028\u0029",
-            "name": "getTos",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-ToS-Status.html#method_getTos"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\ToS\\Status\u003A\u003AsetTos\u0028\u0029",
-            "name": "setTos",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-ToS-Status.html#method_setTos"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\ToS\\ToSServiceInterface",
-            "name": "ToSServiceInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-ToS-ToSServiceInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\ToS\\ToSServiceInterface\u003A\u003AgetStatus\u0028\u0029",
-            "name": "getStatus",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-FieldTypeRichTextRTE-ToS-ToSServiceInterface.html#method_getStatus"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\FormBuilder\\FieldType\\Field\\FieldMapperInterface",
             "name": "FieldMapperInterface",
@@ -42615,6 +45505,11 @@ Search.appendIndex(
             "name": "getId",
             "summary": "",
             "url": "classes/Ibexa-Contracts-FormBuilder-FieldType-Model-FormSubmission.html#method_getId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FormBuilder\\FieldType\\Model\\FormSubmission\u003A\u003AgetContentId\u0028\u0029",
+            "name": "getContentId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-FormBuilder-FieldType-Model-FormSubmission.html#method_getContentId"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\FormBuilder\\FieldType\\Model\\FormSubmission\u003A\u003AgetValues\u0028\u0029",
             "name": "getValues",
@@ -42915,6 +45810,11 @@ Search.appendIndex(
             "name": "ResponseTagger",
             "summary": "Tags\u0020a\u0020Response\u0020based\u0020on\u0020data\u0020from\u0020a\u0020value.",
             "url": "classes/Ibexa-Contracts-HttpCache-ResponseTagger-ResponseTagger.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\HttpCache\\ResponseTagger\\ResponseTagger\u003A\u003Asupports\u0028\u0029",
+            "name": "supports",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-HttpCache-ResponseTagger-ResponseTagger.html#method_supports"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\HttpCache\\ResponseTagger\\ResponseTagger\u003A\u003Atag\u0028\u0029",
             "name": "tag",
@@ -43426,6 +46326,61 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-Mcp-McpServerConfigurationRegistryInterface.html#method_hasServerConfiguration"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Pagination\\AbstractPaginatedResult",
+            "name": "AbstractPaginatedResult",
+            "summary": "Base\u0020of\u0020the\u0020results\u0020returned\u0020by\u0020paginated\u0020tools,\u0020see\u0020\u007B\u0040see\u0020PaginationInput\u007D.",
+            "url": "classes/Ibexa-Contracts-Mcp-Pagination-AbstractPaginatedResult.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Pagination\\AbstractPaginatedResult\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Mcp-Pagination-AbstractPaginatedResult.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Pagination\\AbstractPaginatedResult\u003A\u003A\u0024items",
+            "name": "items",
+            "summary": "Items\u0020on\u0020the\u0020requested\u0020page,\u0020in\u0020the\u0020order\u0020of\u0020the\u0020full\u0020result.",
+            "url": "classes/Ibexa-Contracts-Mcp-Pagination-AbstractPaginatedResult.html#property_items"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Pagination\\AbstractPaginatedResult\u003A\u003A\u0024totalCount",
+            "name": "totalCount",
+            "summary": "Total\u0020number\u0020of\u0020items\u0020across\u0020all\u0020pages,\u0020regardless\u0020of\u0020the\u0020requested\u0020limit\u0020and\u0020offset.",
+            "url": "classes/Ibexa-Contracts-Mcp-Pagination-AbstractPaginatedResult.html#property_totalCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Pagination\\PaginationInput",
+            "name": "PaginationInput",
+            "summary": "Page\u0020of\u0020a\u0020list\u0020tool\u0027s\u0020result\u0020to\u0020return,\u0020shared\u0020by\u0020all\u0020paginated\u0020tools.",
+            "url": "classes/Ibexa-Contracts-Mcp-Pagination-PaginationInput.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Pagination\\PaginationInput\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Mcp-Pagination-PaginationInput.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Pagination\\PaginationInput\u003A\u003AgetMaxLimit\u0028\u0029",
+            "name": "getMaxLimit",
+            "summary": "Upper\u0020bound\u0020of\u0020the\u0020limit.",
+            "url": "classes/Ibexa-Contracts-Mcp-Pagination-PaginationInput.html#method_getMaxLimit"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Pagination\\PaginationInput\u003A\u003ADEFAULT_LIMIT",
+            "name": "DEFAULT_LIMIT",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Mcp-Pagination-PaginationInput.html#constant_DEFAULT_LIMIT"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Pagination\\PaginationInput\u003A\u003AMAX_LIMIT",
+            "name": "MAX_LIMIT",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Mcp-Pagination-PaginationInput.html#constant_MAX_LIMIT"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Pagination\\PaginationInput\u003A\u003A\u0024limit",
+            "name": "limit",
+            "summary": "Maximum\u0020number\u0020of\u0020items\u0020to\u0020return.\u0020Every\u0020page\u0020except\u0020the\u0020last\u0020one\u0020holds\u0020exactly\u0020this\u0020number\u0020of\u0020items.",
+            "url": "classes/Ibexa-Contracts-Mcp-Pagination-PaginationInput.html#property_limit"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Pagination\\PaginationInput\u003A\u003A\u0024offset",
+            "name": "offset",
+            "summary": "Number\u0020of\u0020items\u0020to\u0020skip\u0020from\u0020the\u0020start\u0020of\u0020the\u0020full\u0020result.\u00200\u0020returns\u0020the\u0020first\u0020page.",
+            "url": "classes/Ibexa-Contracts-Mcp-Pagination-PaginationInput.html#property_offset"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Measurement\\Converter\\UnitConverterInterface",
             "name": "UnitConverterInterface",
             "summary": "",
@@ -43495,11 +46450,6 @@ Search.appendIndex(
             "name": "getValue",
             "summary": "",
             "url": "classes/Ibexa-Contracts-Measurement-Product-Query-Criterion-AbstractMeasurementAttribute.html#method_getValue"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Measurement\\Product\\Query\\Criterion\\AbstractMeasurementAttribute\u003A\u003A\u0024identifier",
-            "name": "identifier",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Measurement-Product-Query-Criterion-AbstractMeasurementAttribute.html#property_identifier"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Measurement\\Product\\Query\\Criterion\\RangeMeasurementAttributeMaximum",
             "name": "RangeMeasurementAttributeMaximum",
@@ -43676,30 +46626,25 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-Measurement-Value-ValueInterface.html#method_getUnit"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\Messenger\\Stamp\\DeduplicateStamp",
-            "name": "DeduplicateStamp",
-            "summary": "\u0028c\u0029\u0020Fabien\u0020Potencier\u0020\u003Cfabien\u0040symfony.com\u003E.",
-            "url": "classes/Ibexa-Contracts-Messenger-Stamp-DeduplicateStamp.html"
+            "fqsen": "\\Ibexa\\Contracts\\Messenger\\Stamp\\SiteAccessStamp",
+            "name": "SiteAccessStamp",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Messenger-Stamp-SiteAccessStamp.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\Messenger\\Stamp\\DeduplicateStamp\u003A\u003A__construct\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\Messenger\\Stamp\\SiteAccessStamp\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-Messenger-Stamp-DeduplicateStamp.html#method___construct"
+            "url": "classes/Ibexa-Contracts-Messenger-Stamp-SiteAccessStamp.html#method___construct"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\Messenger\\Stamp\\DeduplicateStamp\u003A\u003AonlyDeduplicateInQueue\u0028\u0029",
-            "name": "onlyDeduplicateInQueue",
+            "fqsen": "\\Ibexa\\Contracts\\Messenger\\Stamp\\SiteAccessStamp\u003A\u003AgetSiteAccess\u0028\u0029",
+            "name": "getSiteAccess",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-Messenger-Stamp-DeduplicateStamp.html#method_onlyDeduplicateInQueue"
+            "url": "classes/Ibexa-Contracts-Messenger-Stamp-SiteAccessStamp.html#method_getSiteAccess"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\Messenger\\Stamp\\DeduplicateStamp\u003A\u003AgetKey\u0028\u0029",
-            "name": "getKey",
+            "fqsen": "\\Ibexa\\Contracts\\Messenger\\Stamp\\SiteAccessStamp\u003A\u003A\u0024siteAccess",
+            "name": "siteAccess",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-Messenger-Stamp-DeduplicateStamp.html#method_getKey"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Messenger\\Stamp\\DeduplicateStamp\u003A\u003AgetTtl\u0028\u0029",
-            "name": "getTtl",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Messenger-Stamp-DeduplicateStamp.html#method_getTtl"
+            "url": "classes/Ibexa-Contracts-Messenger-Stamp-SiteAccessStamp.html#property_siteAccess"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Messenger\\Stamp\\SudoStamp",
             "name": "SudoStamp",
@@ -43731,6 +46676,51 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-Messenger-Transport-MessageProviderInterface.html#method_getHandledClasses"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\Bootstrapper\\MigrationFilesProviderInterface",
+            "name": "MigrationFilesProviderInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Migration-Bootstrapper-MigrationFilesProviderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\Bootstrapper\\MigrationFilesProviderInterface\u003A\u003AgetMigrationFiles\u0028\u0029",
+            "name": "getMigrationFiles",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Migration-Bootstrapper-MigrationFilesProviderInterface.html#method_getMigrationFiles"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\Bootstrapper\\MigrationFilesProviderInterface\u003A\u003ATAG",
+            "name": "TAG",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Migration-Bootstrapper-MigrationFilesProviderInterface.html#constant_TAG"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\Bootstrapper\\MigrationHook",
+            "name": "MigrationHook",
+            "summary": "Executes\u0020the\u0020migration\u0020files\u0020exposed\u0020by\u0020\u007B\u0040see\u0020MigrationFilesProviderInterface\u007D.",
+            "url": "classes/Ibexa-Contracts-Migration-Bootstrapper-MigrationHook.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\Bootstrapper\\MigrationHook\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Migration-Bootstrapper-MigrationHook.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\Bootstrapper\\MigrationHook\u003A\u003AconfigureOptions\u0028\u0029",
+            "name": "configureOptions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Migration-Bootstrapper-MigrationHook.html#method_configureOptions"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\Bootstrapper\\MigrationHook\u003A\u003A__invoke\u0028\u0029",
+            "name": "__invoke",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Migration-Bootstrapper-MigrationHook.html#method___invoke"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\Bootstrapper\\MigrationHook\u003A\u003APRIORITY",
+            "name": "PRIORITY",
+            "summary": "Fixed\u0020tag\u0020priority\u0020this\u0020hook\u0020is\u0020registered\u0020at\u0020\u2014\u0020after\u0020ibexa\/test\u002Dcore\u0027s\u0020FixtureHook\u0020\u0028900\u0029,\nbefore\u0020its\u0020PurgeSearchIndexHook\u0020\u0028\u002D100\u0029.",
+            "url": "classes/Ibexa-Contracts-Migration-Bootstrapper-MigrationHook.html#constant_PRIORITY"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\Bootstrapper\\MigrationHook\u003A\u003AOPTION_RUN_MIGRATIONS",
+            "name": "OPTION_RUN_MIGRATIONS",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Migration-Bootstrapper-MigrationHook.html#constant_OPTION_RUN_MIGRATIONS"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Migration\\Event\\AbstractMigrationEvent",
             "name": "AbstractMigrationEvent",
             "summary": "Event\u0020is\u0020the\u0020base\u0020class\u0020for\u0020classes\u0020containing\u0020event\u0020data.",
@@ -43755,6 +46745,16 @@ Search.appendIndex(
             "name": "MigrationEvent",
             "summary": "Event\u0020is\u0020the\u0020base\u0020class\u0020for\u0020classes\u0020containing\u0020event\u0020data.",
             "url": "classes/Ibexa-Contracts-Migration-Event-MigrationEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\Exception\\DuplicateMigrationException",
+            "name": "DuplicateMigrationException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Migration-Exception-DuplicateMigrationException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\Exception\\DuplicateMigrationException\u003A\u003Anew\u0028\u0029",
+            "name": "new",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Migration-Exception-DuplicateMigrationException.html#method_new"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Migration\\Exception\\InvalidMigrationException",
             "name": "InvalidMigrationException",
@@ -43836,6 +46836,16 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-Migration-Exception-UnhandledMigrationException.html#method___construct"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\Exception\\UnknownMigrationDirectoryException",
+            "name": "UnknownMigrationDirectoryException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Migration-Exception-UnknownMigrationDirectoryException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\Exception\\UnknownMigrationDirectoryException\u003A\u003Anew\u0028\u0029",
+            "name": "new",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Migration-Exception-UnknownMigrationDirectoryException.html#method_new"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Migration\\Metadata\\Storage\\MetadataStorage",
             "name": "MetadataStorage",
             "summary": "Responsible\u0020for\u0020handling\u0020migration\u0020metadata.\u0020In\u0020particular,\u0020what\u0020migrations\u0020are\u0020already\u0020executed\u0020and\u0020when.",
@@ -43860,6 +46870,16 @@ Search.appendIndex(
             "name": "reset",
             "summary": "Resets\u0020gateway\u0020to\u0020it\u0027s\u0020original\u0020state.\u0020Removes\u0020all\u0020information\u0020about\u0020executed\u0020migrations.",
             "url": "classes/Ibexa-Contracts-Migration-Metadata-Storage-MetadataStorage.html#method_reset"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\MigrationComparator",
+            "name": "MigrationComparator",
+            "summary": "Determines\u0020the\u0020order\u0020migrations\u0020are\u0020executed\u0020in,\u0020across\u0020every\u0020configured\u0020migration_directory\nmerged\u0020together\u0020by\u0020\u007B\u0040see\u0020CompositeMigrationStorage\u007D.\u0020Override\u0020the\ndefault\u0020\u007B\u0040see\u0020AlphabeticalMigrationComparator\u007D\u0020service\u0020to\u0020customize\nordering\u0020\u2014\u0020e.g.\u0020to\u0020always\u0020run\u0020one\u0020directory\u0027s\u0020migrations\u0020before\u0020another\u0027s.",
+            "url": "classes/Ibexa-Contracts-Migration-MigrationComparator.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\MigrationComparator\u003A\u003Acompare\u0028\u0029",
+            "name": "compare",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Migration-MigrationComparator.html#method_compare"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Migration\\MigrationException",
             "name": "MigrationException",
@@ -43888,7 +46908,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Migration\\MigrationService\u003A\u003AlistMigrations\u0028\u0029",
             "name": "listMigrations",
-            "summary": "Return\u0020Migrations\u0020ordered\u0020alphabetically\u0020by\u0020their\u0020names.",
+            "summary": "Return\u0020Migrations\u0020ordered\u0020according\u0020to\u0020the\u0020configured\u0020MigrationComparator\n\u0028alphabetically\u0020by\u0020their\u0020names,\u0020by\u0020default\u0029.",
             "url": "classes/Ibexa-Contracts-Migration-MigrationService.html#method_listMigrations"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Migration\\MigrationService\u003A\u003AisMigrationExecuted\u0028\u0029",
@@ -47546,171 +50566,6 @@ Search.appendIndex(
             "summary": "Returns\u0020the\u0020limitation\u0020identifier\u0020\u0028one\u0020of\u0020the\u0020defined\u0020constants\u0029\u0020or\u0020a\u0020custom\u0020limitation.",
             "url": "classes/Ibexa-Contracts-Permissions-Repository-Values-User-Limitation-FieldGroupLimitation.html#method_getIdentifier"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Criteria\\CriteriaInterface",
-            "name": "CriteriaInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Criteria-CriteriaInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Criteria\\CriteriaInterface\u003A\u003AgetItemTypeIdentifiers\u0028\u0029",
-            "name": "getItemTypeIdentifiers",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Criteria-CriteriaInterface.html#method_getItemTypeIdentifiers"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Criteria\\CriteriaInterface\u003A\u003AgetLanguages\u0028\u0029",
-            "name": "getLanguages",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Criteria-CriteriaInterface.html#method_getLanguages"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Criteria\\CriteriaInterface\u003A\u003AgetLimit\u0028\u0029",
-            "name": "getLimit",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Criteria-CriteriaInterface.html#method_getLimit"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Criteria\\CriteriaInterface\u003A\u003AgetOffset\u0028\u0029",
-            "name": "getOffset",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Criteria-CriteriaInterface.html#method_getOffset"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Serializer\\Normalizer\\DestinationValueAwareInterface",
-            "name": "DestinationValueAwareInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Serializer-Normalizer-DestinationValueAwareInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Serializer\\Normalizer\\ValueNormalizerInterface",
-            "name": "ValueNormalizerInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Serializer-Normalizer-ValueNormalizerInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Serializer\\Normalizer\\ValueNormalizerInterface\u003A\u003Anormalize\u0028\u0029",
-            "name": "normalize",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Serializer-Normalizer-ValueNormalizerInterface.html#method_normalize"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Serializer\\Normalizer\\ValueNormalizerInterface\u003A\u003AsupportsValue\u0028\u0029",
-            "name": "supportsValue",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Serializer-Normalizer-ValueNormalizerInterface.html#method_supportsValue"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Storage\\DataSourceInterface",
-            "name": "DataSourceInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Storage-DataSourceInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Storage\\DataSourceInterface\u003A\u003AfetchItems\u0028\u0029",
-            "name": "fetchItems",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Storage-DataSourceInterface.html#method_fetchItems"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Storage\\DataSourceInterface\u003A\u003AcountItems\u0028\u0029",
-            "name": "countItems",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Storage-DataSourceInterface.html#method_countItems"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Storage\\DataSourceInterface\u003A\u003AfetchItem\u0028\u0029",
-            "name": "fetchItem",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Storage-DataSourceInterface.html#method_fetchItem"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemGroupInterface",
-            "name": "ItemGroupInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemGroupInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemGroupInterface\u003A\u003AgetIdentifier\u0028\u0029",
-            "name": "getIdentifier",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemGroupInterface.html#method_getIdentifier"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemGroupInterface\u003A\u003AgetItems\u0028\u0029",
-            "name": "getItems",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemGroupInterface.html#method_getItems"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemGroupListInterface",
-            "name": "ItemGroupListInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemGroupListInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemGroupListInterface\u003A\u003AgetGroups\u0028\u0029",
-            "name": "getGroups",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemGroupListInterface.html#method_getGroups"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemInterface",
-            "name": "ItemInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemInterface\u003A\u003AgetId\u0028\u0029",
-            "name": "getId",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemInterface.html#method_getId"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemInterface\u003A\u003AgetType\u0028\u0029",
-            "name": "getType",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemInterface.html#method_getType"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemInterface\u003A\u003AgetLanguage\u0028\u0029",
-            "name": "getLanguage",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemInterface.html#method_getLanguage"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemInterface\u003A\u003AgetAttributes\u0028\u0029",
-            "name": "getAttributes",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemInterface.html#method_getAttributes"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemListInterface",
-            "name": "ItemListInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemListInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemListInterface\u003A\u003Aget\u0028\u0029",
-            "name": "get",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemListInterface.html#method_get"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemListInterface\u003A\u003Ahas\u0028\u0029",
-            "name": "has",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemListInterface.html#method_has"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemListInterface\u003A\u003Afilter\u0028\u0029",
-            "name": "filter",
-            "summary": "Returns\u0020a\u0020new\u0020ItemInterface\u0020collection\u0020containing\u0020matched\u0020elements.",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemListInterface.html#method_filter"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemListInterface\u003A\u003Aslice\u0028\u0029",
-            "name": "slice",
-            "summary": "Returns\u0020a\u0020new\u0020ItemInterface\u0020collection\u0020sliced\u0020of\u0020\u0024length\u0020elements\u0020starting\u0020at\u0020position\u0020\u0024offset.",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemListInterface.html#method_slice"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemListInterface\u003A\u003Afirst\u0028\u0029",
-            "name": "first",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemListInterface.html#method_first"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemTypeInterface",
-            "name": "ItemTypeInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemTypeInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemTypeInterface\u003A\u003AgetName\u0028\u0029",
-            "name": "getName",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemTypeInterface.html#method_getName"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemTypeInterface\u003A\u003AgetId\u0028\u0029",
-            "name": "getId",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemTypeInterface.html#method_getId"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value\\ItemTypeInterface\u003A\u003AgetIdentifier\u0028\u0029",
-            "name": "getIdentifier",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Personalization-Value-ItemTypeInterface.html#method_getIdentifier"
-        },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\AssetServiceInterface",
             "name": "AssetServiceInterface",
             "summary": "",
@@ -48526,6 +51381,41 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-ProductCatalog-Events-DeletePriceEvent.html#method_getDeleteStruct"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Events\\EngineFailureEvent",
+            "name": "EngineFailureEvent",
+            "summary": "Dispatched\u0020when\u0020the\u0020back\u0020office\u0020cannot\u0020get\u0020data\u0020from\u0020the\u0020product\u0020catalog\u0020engine,\u0020e.g.\u0020a\u0020PIM\u0020which\u0020cannot\u0020be\nreached,\u0020so\u0020that\u0020the\u0020engine\u0020can\u0020recognize\u0020the\u0020failure.",
+            "url": "classes/Ibexa-Contracts-ProductCatalog-Events-EngineFailureEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Events\\EngineFailureEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ProductCatalog-Events-EngineFailureEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Events\\EngineFailureEvent\u003A\u003AgetThrowable\u0028\u0029",
+            "name": "getThrowable",
+            "summary": "The\u0020failure\u0020as\u0020thrown,\u0020which\u0020may\u0020wrap\u0020the\u0020engine\u0027s\u0020own\u0020one.",
+            "url": "classes/Ibexa-Contracts-ProductCatalog-Events-EngineFailureEvent.html#method_getThrowable"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Events\\EngineFailureEvent\u003A\u003AsetReason\u0028\u0029",
+            "name": "setReason",
+            "summary": "Marks\u0020the\u0020failure\u0020as\u0020recognized,\u0020and\u0020stops\u0020the\u0020propagation\u0020of\u0020the\u0020event.",
+            "url": "classes/Ibexa-Contracts-ProductCatalog-Events-EngineFailureEvent.html#method_setReason"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Events\\EngineFailureEvent\u003A\u003AgetReason\u0028\u0029",
+            "name": "getReason",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ProductCatalog-Events-EngineFailureEvent.html#method_getReason"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Events\\EngineFailureEvent\u003A\u003AisRecognized\u0028\u0029",
+            "name": "isRecognized",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ProductCatalog-Events-EngineFailureEvent.html#method_isRecognized"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Events\\EngineFailureReasonInterface",
+            "name": "EngineFailureReasonInterface",
+            "summary": "The\u0020reason\u0020an\u0020engine\u0020gives\u0020for\u0020one\u0020of\u0020its\u0020failures\u0020\u0028see\u0020EngineFailureEvent\u0029,\u0020as\u0020shown\u0020to\u0020the\u0020back\u002Doffice\u0020user.",
+            "url": "classes/Ibexa-Contracts-ProductCatalog-Events-EngineFailureReasonInterface.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Events\\ExecutePriceStructsEvent",
             "name": "ExecutePriceStructsEvent",
             "summary": "Event\u0020emitted\u0020after\u0020action\u0020execution.",
@@ -48810,6 +51700,21 @@ Search.appendIndex(
             "name": "fetch",
             "summary": "",
             "url": "classes/Ibexa-Contracts-ProductCatalog-Iterator-BatchIteratorAdapter-CurrencyFetchAdapter.html#method_fetch"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Iterator\\BatchIteratorAdapter\\CustomerGroupFetchAdapter",
+            "name": "CustomerGroupFetchAdapter",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ProductCatalog-Iterator-BatchIteratorAdapter-CustomerGroupFetchAdapter.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Iterator\\BatchIteratorAdapter\\CustomerGroupFetchAdapter\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ProductCatalog-Iterator-BatchIteratorAdapter-CustomerGroupFetchAdapter.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Iterator\\BatchIteratorAdapter\\CustomerGroupFetchAdapter\u003A\u003Afetch\u0028\u0029",
+            "name": "fetch",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-ProductCatalog-Iterator-BatchIteratorAdapter-CustomerGroupFetchAdapter.html#method_fetch"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Iterator\\BatchIteratorAdapter\\ProductFetchAdapter",
             "name": "ProductFetchAdapter",
@@ -52526,26 +55431,6 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-ProductCatalog-Values-AttributeDefinition-AttributeDefinitionQuery.html#method_and"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\AttributeDefinition\\AttributeDefinitionQuery\u003A\u003AgetAttributesGroups\u0028\u0029",
-            "name": "getAttributesGroups",
-            "summary": "Always\u0020returns\u0020null,\u0020because\u0020it\u0020is\u0020not\u0020feasible\u0020to\u0020recreate\u0020Attribute\u0020Group\u0020from\u0020an\u0020identifier\u0020in\u0020a\u0020Query\u0020object.",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-AttributeDefinition-AttributeDefinitionQuery.html#method_getAttributesGroups"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\AttributeDefinition\\AttributeDefinitionQuery\u003A\u003AsetAttributesGroups\u0028\u0029",
-            "name": "setAttributesGroups",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-AttributeDefinition-AttributeDefinitionQuery.html#method_setAttributesGroups"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\AttributeDefinition\\AttributeDefinitionQuery\u003A\u003AgetNamePrefix\u0028\u0029",
-            "name": "getNamePrefix",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-AttributeDefinition-AttributeDefinitionQuery.html#method_getNamePrefix"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\AttributeDefinition\\AttributeDefinitionQuery\u003A\u003AsetNamePrefix\u0028\u0029",
-            "name": "setNamePrefix",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-AttributeDefinition-AttributeDefinitionQuery.html#method_setNamePrefix"
-        },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\AttributeDefinition\\Query\\AttributeGroupIdentifierCriterion",
             "name": "AttributeGroupIdentifierCriterion",
             "summary": "",
@@ -52765,11 +55650,6 @@ Search.appendIndex(
             "name": "getComputedAvailability",
             "summary": "Returns\u0020the\u0020availability\u0020value\u0020computed\u0020for\u0020the\u0020current\u0020business\u0020context.",
             "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Availability-AvailabilityInterface.html#method_getComputedAvailability"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Availability\\AvailabilityInterface\u003A\u003AisAvailable\u0028\u0029",
-            "name": "isAvailable",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Availability-AvailabilityInterface.html#method_isAvailable"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Availability\\AvailabilityInterface\u003A\u003AgetStock\u0028\u0029",
             "name": "getStock",
@@ -53260,41 +56140,6 @@ Search.appendIndex(
             "name": "value",
             "summary": "",
             "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Common-Percent.html#property_value"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Common\\Query\\AbstractCriterionQuery",
-            "name": "AbstractCriterionQuery",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Common-Query-AbstractCriterionQuery.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Common\\Query\\AbstractSortClause",
-            "name": "AbstractSortClause",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Common-Query-AbstractSortClause.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Common\\Query\\CriterionMapperInterface",
-            "name": "CriterionMapperInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Common-Query-CriterionMapperInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Common\\Query\\SortClause\\FieldValueSortClause",
-            "name": "FieldValueSortClause",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Common-Query-SortClause-FieldValueSortClause.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Common\\Query\\SortClause\\FieldValueSortClause\u003A\u003A__construct\u0028\u0029",
-            "name": "__construct",
-            "summary": "Constructs\u0020a\u0020new\u0020SortClause\u0020on\u0020\u0024sortTarget\u0020in\u0020direction\u0020\u0024sortDirection.",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Common-Query-SortClause-FieldValueSortClause.html#method___construct"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Common\\Query\\SortClause\\FieldValueSortClause\u003A\u003AgetField\u0028\u0029",
-            "name": "getField",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Common-Query-SortClause-FieldValueSortClause.html#method_getField"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Common\\Query\\SortDirection",
-            "name": "SortDirection",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Common-Query-SortDirection.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Content\\Query\\Criterion\\CustomerGroupId",
             "name": "CustomerGroupId",
@@ -53916,11 +56761,6 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Price-Delete-Struct-ProductPriceDeleteStruct.html#method_getPrice"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Price\\Delete\\Struct\\ProductPriceDeleteStruct\u003A\u003AgetId\u0028\u0029",
-            "name": "getId",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Price-Delete-Struct-ProductPriceDeleteStruct.html#method_getId"
-        },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Price\\Delete\\Struct\\ProductPriceDeleteStruct\u003A\u003Aexecute\u0028\u0029",
             "name": "execute",
             "summary": "",
@@ -53940,11 +56780,6 @@ Search.appendIndex(
             "name": "getPrice",
             "summary": "",
             "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Price-Delete-Struct-ProductPriceDeleteStructInterface.html#method_getPrice"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Price\\Delete\\Struct\\ProductPriceDeleteStructInterface\u003A\u003AgetId\u0028\u0029",
-            "name": "getId",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Price-Delete-Struct-ProductPriceDeleteStructInterface.html#method_getId"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Price\\PriceContext",
             "name": "PriceContext",
@@ -54166,11 +57001,6 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Price-Update-Struct-ProductPriceUpdateStruct.html#method_getPrice"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Price\\Update\\Struct\\ProductPriceUpdateStruct\u003A\u003AgetId\u0028\u0029",
-            "name": "getId",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Price-Update-Struct-ProductPriceUpdateStruct.html#method_getId"
-        },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Price\\Update\\Struct\\ProductPriceUpdateStruct\u003A\u003AgetMoney\u0028\u0029",
             "name": "getMoney",
             "summary": "",
@@ -54205,11 +57035,6 @@ Search.appendIndex(
             "name": "getPrice",
             "summary": "",
             "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Price-Update-Struct-ProductPriceUpdateStructInterface.html#method_getPrice"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Price\\Update\\Struct\\ProductPriceUpdateStructInterface\u003A\u003AgetId\u0028\u0029",
-            "name": "getId",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Price-Update-Struct-ProductPriceUpdateStructInterface.html#method_getId"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Price\\Update\\Struct\\ProductPriceUpdateStructInterface\u003A\u003AgetMoney\u0028\u0029",
             "name": "getMoney",
@@ -55446,6 +58271,11 @@ Search.appendIndex(
             "summary": "This\u0020class\u0020is\u0020the\u0020base\u0020for\u0020SortClause\u0020classes,\u0020used\u0020to\u0020set\u0020sorting\u0020of\u0020product\u0020queries.",
             "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Product-Query-SortClause-ProductStock.html"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Product\\Query\\SortClause\\UpdatedAt",
+            "name": "UpdatedAt",
+            "summary": "This\u0020class\u0020is\u0020the\u0020base\u0020for\u0020SortClause\u0020classes,\u0020used\u0020to\u0020set\u0020sorting\u0020of\u0020product\u0020queries.",
+            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Product-Query-SortClause-UpdatedAt.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Product\\Query\\SortClause",
             "name": "SortClause",
             "summary": "This\u0020class\u0020is\u0020the\u0020base\u0020for\u0020SortClause\u0020classes,\u0020used\u0020to\u0020set\u0020sorting\u0020of\u0020product\u0020queries.",
@@ -55890,6 +58720,11 @@ Search.appendIndex(
             "name": "IBEXA_50",
             "summary": "",
             "url": "classes/Ibexa-Contracts-Rector-Sets-IbexaSetList.html#enumcase_IBEXA_50"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Rector\\Sets\\IbexaSetList\u003A\u003AIBEXA_60",
+            "name": "IBEXA_60",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Rector-Sets-IbexaSetList.html#enumcase_IBEXA_60"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Rest\\Event\\BeforeParseEvent",
             "name": "BeforeParseEvent",
@@ -56535,6 +59370,11 @@ Search.appendIndex(
             "name": "setHeader",
             "summary": "Set\u0020HTTP\u0020response\u0020header.",
             "url": "classes/Ibexa-Contracts-Rest-Output-Visitor.html#method_setHeader"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Rest\\Output\\Visitor\u003A\u003AsuppressHeader\u0028\u0029",
+            "name": "suppressHeader",
+            "summary": "Leaves\u0020the\u0020header\u0020out\u0020of\u0020the\u0020response,\u0020also\u0020when\u0020inner\u0020visitors\u0020set\u0020it.",
+            "url": "classes/Ibexa-Contracts-Rest-Output-Visitor.html#method_suppressHeader"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Rest\\Output\\Visitor\u003A\u003AsetStatus\u0028\u0029",
             "name": "setStatus",
@@ -57501,6 +60341,156 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-Segmentation-Exception-ValidationFailedExceptionInterface.html#method_getErrors"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Link\\SegmentLinkProviderInterface",
+            "name": "SegmentLinkProviderInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Link-SegmentLinkProviderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Link\\SegmentLinkProviderInterface\u003A\u003AgetLink\u0028\u0029",
+            "name": "getLink",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Link-SegmentLinkProviderInterface.html#method_getLink"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Metadata\\FilterableMetadataProviderInterface",
+            "name": "FilterableMetadataProviderInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Metadata-FilterableMetadataProviderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Metadata\\FilterableMetadataProviderInterface\u003A\u003AgetIdentifiers\u0028\u0029",
+            "name": "getIdentifiers",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Metadata-FilterableMetadataProviderInterface.html#method_getIdentifiers"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Metadata\\SegmentMetadataServiceInterface",
+            "name": "SegmentMetadataServiceInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Metadata-SegmentMetadataServiceInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Metadata\\SegmentMetadataServiceInterface\u003A\u003AloadMetadataForSegments\u0028\u0029",
+            "name": "loadMetadataForSegments",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Metadata-SegmentMetadataServiceInterface.html#method_loadMetadataForSegments"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Metadata\\SegmentMetadataServiceInterface\u003A\u003AloadMetadata\u0028\u0029",
+            "name": "loadMetadata",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Metadata-SegmentMetadataServiceInterface.html#method_loadMetadata"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Metadata\\SegmentMetadataServiceInterface\u003A\u003AreplaceMetadata\u0028\u0029",
+            "name": "replaceMetadata",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Metadata-SegmentMetadataServiceInterface.html#method_replaceMetadata"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Metadata\\SegmentMetadataServiceInterface\u003A\u003AdeleteMetadata\u0028\u0029",
+            "name": "deleteMetadata",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Metadata-SegmentMetadataServiceInterface.html#method_deleteMetadata"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\Criterion\\LogicalAnd",
+            "name": "LogicalAnd",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-Criterion-LogicalAnd.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\Criterion\\LogicalOr",
+            "name": "LogicalOr",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-Criterion-LogicalOr.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\Criterion\\SegmentGroupCriterion",
+            "name": "SegmentGroupCriterion",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-Criterion-SegmentGroupCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\Criterion\\SegmentGroupCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-Criterion-SegmentGroupCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\Criterion\\SourceCriterion",
+            "name": "SourceCriterion",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-Criterion-SourceCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\Criterion\\SourceCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-Criterion-SourceCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\CriterionInterface",
+            "name": "CriterionInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-CriterionInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\SegmentMetadataFilter",
+            "name": "SegmentMetadataFilter",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-SegmentMetadataFilter.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\SegmentMetadataFilter\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-SegmentMetadataFilter.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\SegmentMetadataFilter\u003A\u003A\u0024identifier",
+            "name": "identifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-SegmentMetadataFilter.html#property_identifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\SegmentMetadataFilter\u003A\u003A\u0024values",
+            "name": "values",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-SegmentMetadataFilter.html#property_values"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\SegmentMetadataFilter\u003A\u003A\u0024namespace",
+            "name": "namespace",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-SegmentMetadataFilter.html#property_namespace"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\SegmentQuery",
+            "name": "SegmentQuery",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-SegmentQuery.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\SegmentQuery\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-SegmentQuery.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\SegmentQuery\u003A\u003A\u0024query",
+            "name": "query",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-SegmentQuery.html#property_query"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\SegmentQuery\u003A\u003A\u0024searchPhrase",
+            "name": "searchPhrase",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-SegmentQuery.html#property_searchPhrase"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\SegmentQuery\u003A\u003A\u0024metadataFilters",
+            "name": "metadataFilters",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-SegmentQuery.html#property_metadataFilters"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\SegmentSearchResult",
+            "name": "SegmentSearchResult",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-SegmentSearchResult.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\SegmentSearchResult\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-SegmentSearchResult.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\SegmentSearchResult\u003A\u003A\u0024segments",
+            "name": "segments",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-SegmentSearchResult.html#property_segments"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\SegmentSearchResult\u003A\u003A\u0024totalCount",
+            "name": "totalCount",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Query-SegmentSearchResult.html#property_totalCount"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Segmentation\\SegmentationServiceDecorator",
             "name": "SegmentationServiceDecorator",
             "summary": "",
@@ -57601,6 +60591,21 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-Segmentation-SegmentationServiceDecorator.html#method_unassignUserFromSegment"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\SegmentationServiceDecorator\u003A\u003AfindSegments\u0028\u0029",
+            "name": "findSegments",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-SegmentationServiceDecorator.html#method_findSegments"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\SegmentationServiceDecorator\u003A\u003AcountSegmentsPerGroup\u0028\u0029",
+            "name": "countSegmentsPerGroup",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-SegmentationServiceDecorator.html#method_countSegmentsPerGroup"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\SegmentationServiceDecorator\u003A\u003AcountSegmentsPerSource\u0028\u0029",
+            "name": "countSegmentsPerSource",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-SegmentationServiceDecorator.html#method_countSegmentsPerSource"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Segmentation\\SegmentationServiceDecorator\u003A\u003A\u0024innerService",
             "name": "innerService",
             "summary": "",
@@ -57700,6 +60705,251 @@ Search.appendIndex(
             "name": "unassignUserFromSegment",
             "summary": "",
             "url": "classes/Ibexa-Contracts-Segmentation-SegmentationServiceInterface.html#method_unassignUserFromSegment"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\SegmentationServiceInterface\u003A\u003AfindSegments\u0028\u0029",
+            "name": "findSegments",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-SegmentationServiceInterface.html#method_findSegments"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\SegmentationServiceInterface\u003A\u003AcountSegmentsPerGroup\u0028\u0029",
+            "name": "countSegmentsPerGroup",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-SegmentationServiceInterface.html#method_countSegmentsPerGroup"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\SegmentationServiceInterface\u003A\u003AcountSegmentsPerSource\u0028\u0029",
+            "name": "countSegmentsPerSource",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-SegmentationServiceInterface.html#method_countSegmentsPerSource"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment",
+            "name": "Segment",
+            "summary": "The\u0020base\u0020class\u0020for\u0020all\u0020value\u0020objects\u0020and\u0020structs.",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "Construct\u0020object\u0020optionally\u0020with\u0020a\u0020set\u0020of\u0020properties.",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003AgetId\u0028\u0029",
+            "name": "getId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#method_getId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003AgetIdentifier\u0028\u0029",
+            "name": "getIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#method_getIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003AgetName\u0028\u0029",
+            "name": "getName",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#method_getName"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003AgetSegmentGroup\u0028\u0029",
+            "name": "getSegmentGroup",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#method_getSegmentGroup"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003AgetSource\u0028\u0029",
+            "name": "getSource",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#method_getSource"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003AgetLastUpdatedBy\u0028\u0029",
+            "name": "getLastUpdatedBy",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#method_getLastUpdatedBy"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003AgetUpdatedAt\u0028\u0029",
+            "name": "getUpdatedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#method_getUpdatedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003ASOURCE_COHESIVO",
+            "name": "SOURCE_COHESIVO",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#constant_SOURCE_COHESIVO"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003A\u0024id",
+            "name": "id",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#property_id"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003A\u0024identifier",
+            "name": "identifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#property_identifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003A\u0024name",
+            "name": "name",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#property_name"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003A\u0024group",
+            "name": "group",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#property_group"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003A\u0024source",
+            "name": "source",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#property_source"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003A\u0024lastUpdatedBy",
+            "name": "lastUpdatedBy",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#property_lastUpdatedBy"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\Segment\u003A\u003A\u0024updatedAt",
+            "name": "updatedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-Segment.html#property_updatedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentCreateStruct",
+            "name": "SegmentCreateStruct",
+            "summary": "The\u0020base\u0020class\u0020for\u0020all\u0020value\u0020objects\u0020and\u0020structs.",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentCreateStruct.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentCreateStruct\u003A\u003A\u0024identifier",
+            "name": "identifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentCreateStruct.html#property_identifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentCreateStruct\u003A\u003A\u0024name",
+            "name": "name",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentCreateStruct.html#property_name"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentCreateStruct\u003A\u003A\u0024group",
+            "name": "group",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentCreateStruct.html#property_group"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentCreateStruct\u003A\u003A\u0024source",
+            "name": "source",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentCreateStruct.html#property_source"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentCreateStruct\u003A\u003A\u0024lastUpdatedBy",
+            "name": "lastUpdatedBy",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentCreateStruct.html#property_lastUpdatedBy"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentCreateStruct\u003A\u003A\u0024updatedAt",
+            "name": "updatedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentCreateStruct.html#property_updatedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentGroup",
+            "name": "SegmentGroup",
+            "summary": "The\u0020base\u0020class\u0020for\u0020all\u0020value\u0020objects\u0020and\u0020structs.",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentGroup.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentGroup\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "Construct\u0020object\u0020optionally\u0020with\u0020a\u0020set\u0020of\u0020properties.",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentGroup.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentGroup\u003A\u003AgetId\u0028\u0029",
+            "name": "getId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentGroup.html#method_getId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentGroup\u003A\u003AgetIdentifier\u0028\u0029",
+            "name": "getIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentGroup.html#method_getIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentGroup\u003A\u003AgetName\u0028\u0029",
+            "name": "getName",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentGroup.html#method_getName"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentGroup\u003A\u003A\u0024id",
+            "name": "id",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentGroup.html#property_id"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentGroup\u003A\u003A\u0024identifier",
+            "name": "identifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentGroup.html#property_identifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentGroup\u003A\u003A\u0024name",
+            "name": "name",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentGroup.html#property_name"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentGroupCreateStruct",
+            "name": "SegmentGroupCreateStruct",
+            "summary": "The\u0020base\u0020class\u0020for\u0020all\u0020value\u0020objects\u0020and\u0020structs.",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentGroupCreateStruct.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentGroupCreateStruct\u003A\u003A\u0024identifier",
+            "name": "identifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentGroupCreateStruct.html#property_identifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentGroupCreateStruct\u003A\u003A\u0024name",
+            "name": "name",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentGroupCreateStruct.html#property_name"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentGroupCreateStruct\u003A\u003A\u0024createSegments",
+            "name": "createSegments",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentGroupCreateStruct.html#property_createSegments"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentGroupUpdateStruct",
+            "name": "SegmentGroupUpdateStruct",
+            "summary": "The\u0020base\u0020class\u0020for\u0020all\u0020value\u0020objects\u0020and\u0020structs.",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentGroupUpdateStruct.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentGroupUpdateStruct\u003A\u003A\u0024identifier",
+            "name": "identifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentGroupUpdateStruct.html#property_identifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentGroupUpdateStruct\u003A\u003A\u0024name",
+            "name": "name",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentGroupUpdateStruct.html#property_name"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentUpdateStruct",
+            "name": "SegmentUpdateStruct",
+            "summary": "The\u0020base\u0020class\u0020for\u0020all\u0020value\u0020objects\u0020and\u0020structs.",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentUpdateStruct.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentUpdateStruct\u003A\u003A\u0024identifier",
+            "name": "identifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentUpdateStruct.html#property_identifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentUpdateStruct\u003A\u003A\u0024name",
+            "name": "name",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentUpdateStruct.html#property_name"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentUpdateStruct\u003A\u003A\u0024group",
+            "name": "group",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentUpdateStruct.html#property_group"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentUpdateStruct\u003A\u003A\u0024source",
+            "name": "source",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentUpdateStruct.html#property_source"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentUpdateStruct\u003A\u003A\u0024lastUpdatedBy",
+            "name": "lastUpdatedBy",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentUpdateStruct.html#property_lastUpdatedBy"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value\\SegmentUpdateStruct\u003A\u003A\u0024updatedAt",
+            "name": "updatedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Segmentation-Value-SegmentUpdateStruct.html#property_updatedAt"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Seo\\Renderer\\Tag\\TagRendererInterface",
             "name": "TagRendererInterface",
@@ -57840,11 +61090,6 @@ Search.appendIndex(
             "name": "VIEW",
             "summary": "",
             "url": "classes/Ibexa-Contracts-Share-Collaboration-ContentSessionScope.html#constant_VIEW"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Share\\Collaboration\\ContentSessionScope\u003A\u003AEDIT",
-            "name": "EDIT",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-Share-Collaboration-ContentSessionScope.html#constant_EDIT"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Share\\Collaboration\\ContentSessionUpdateStruct",
             "name": "ContentSessionUpdateStruct",
@@ -60691,6 +63936,61 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-SiteContext-Attribute-FormTypeMapper-AttributeFormTypeMapperInterface.html#method_map"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Attribute\\OptionsFormMapper\\AttributeOptionsFormMapperInterface",
+            "name": "AttributeOptionsFormMapperInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Attribute-OptionsFormMapper-AttributeOptionsFormMapperInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Attribute\\OptionsFormMapper\\AttributeOptionsFormMapperInterface\u003A\u003AcreateOptionsForm\u0028\u0029",
+            "name": "createOptionsForm",
+            "summary": "Adds\u0020a\u0020form\u0020field\u0020named\u0020\u0024name\u0020exposing\u0020the\u0020attribute\u0020type\u0020options.",
+            "url": "classes/Ibexa-Contracts-SiteContext-Attribute-OptionsFormMapper-AttributeOptionsFormMapperInterface.html#method_createOptionsForm"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Attribute\\OptionsValidator\\AttributeOptionsValidatorInterface",
+            "name": "AttributeOptionsValidatorInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Attribute-OptionsValidator-AttributeOptionsValidatorInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Attribute\\OptionsValidator\\AttributeOptionsValidatorInterface\u003A\u003AvalidateOptions\u0028\u0029",
+            "name": "validateOptions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Attribute-OptionsValidator-AttributeOptionsValidatorInterface.html#method_validateOptions"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Attribute\\OptionsValidator\\OptionsValidatorError",
+            "name": "OptionsValidatorError",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Attribute-OptionsValidator-OptionsValidatorError.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Attribute\\OptionsValidator\\OptionsValidatorError\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Attribute-OptionsValidator-OptionsValidatorError.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Attribute\\OptionsValidator\\OptionsValidatorError\u003A\u003A\u0024target",
+            "name": "target",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Attribute-OptionsValidator-OptionsValidatorError.html#property_target"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Attribute\\OptionsValidator\\OptionsValidatorError\u003A\u003A\u0024message",
+            "name": "message",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Attribute-OptionsValidator-OptionsValidatorError.html#property_message"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Attribute\\OptionsValidator\\OptionsValidatorError\u003A\u003A\u0024parameters",
+            "name": "parameters",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Attribute-OptionsValidator-OptionsValidatorError.html#property_parameters"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Attribute\\TextConverter\\AttributeValueTextConverterInterface",
+            "name": "AttributeValueTextConverterInterface",
+            "summary": "Converts\u0020a\u0020Brand\u0020Context\u0020attribute\u0020value\u0020to\u0020plain\u0020text,\u0020for\u0020example\u0020to\u0020use\u0020it\u0020in\u0020AI\u0020prompts.",
+            "url": "classes/Ibexa-Contracts-SiteContext-Attribute-TextConverter-AttributeValueTextConverterInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Attribute\\TextConverter\\AttributeValueTextConverterInterface\u003A\u003Aconvert\u0028\u0029",
+            "name": "convert",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Attribute-TextConverter-AttributeValueTextConverterInterface.html#method_convert"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteContext\\AttributeDefinitionServiceInterface",
             "name": "AttributeDefinitionServiceInterface",
             "summary": "",
@@ -60791,6 +64091,171 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-SiteContext-AttributeGroupServiceInterface.html#method_isAttributeGroupUsed"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextAiContextResolverInterface",
+            "name": "BrandContextAiContextResolverInterface",
+            "summary": "Resolves\u0020the\u0020AI\u0020Context\u0020\u0028values\u0020of\u0020attribute\u0020groups\u0020marked\u0020as\u0020AI\u0020system\u0020groups\u0029\u0020of\u0020the\u0020Brand\u0020Context\nassigned\u0020to\u0020a\u0020site\u0020access.",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextAiContextResolverInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextAiContextResolverInterface\u003A\u003AresolveForCurrentSiteContext\u0028\u0029",
+            "name": "resolveForCurrentSiteContext",
+            "summary": "Resolves\u0020the\u0020AI\u0020Context\u0020for\u0020the\u0020current\u0020site\u0020context,\nsee\u0020\u007B\u0040see\u0020SiteContextServiceInterface\u003A\u003AgetCurrentContext\u0028\u0029\u007D.",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextAiContextResolverInterface.html#method_resolveForCurrentSiteContext"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextAiContextResolverInterface\u003A\u003AresolveForSiteAccess\u0028\u0029",
+            "name": "resolveForSiteAccess",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextAiContextResolverInterface.html#method_resolveForSiteAccess"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextAssignmentServiceInterface",
+            "name": "BrandContextAssignmentServiceInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextAssignmentServiceInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextAssignmentServiceInterface\u003A\u003AgetAssignments\u0028\u0029",
+            "name": "getAssignments",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextAssignmentServiceInterface.html#method_getAssignments"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextAssignmentServiceInterface\u003A\u003AsetAssignments\u0028\u0029",
+            "name": "setAssignments",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextAssignmentServiceInterface.html#method_setAssignments"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextAssignmentServiceInterface\u003A\u003AremoveAssignment\u0028\u0029",
+            "name": "removeAssignment",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextAssignmentServiceInterface.html#method_removeAssignment"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextAssignmentServiceInterface\u003A\u003AgetAllAssignments\u0028\u0029",
+            "name": "getAllAssignments",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextAssignmentServiceInterface.html#method_getAllAssignments"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextAssignmentServiceInterface\u003A\u003AresolveContextForSiteAccess\u0028\u0029",
+            "name": "resolveContextForSiteAccess",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextAssignmentServiceInterface.html#method_resolveContextForSiteAccess"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextCompletionCalculatorInterface",
+            "name": "BrandContextCompletionCalculatorInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextCompletionCalculatorInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextCompletionCalculatorInterface\u003A\u003Acalculate\u0028\u0029",
+            "name": "calculate",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextCompletionCalculatorInterface.html#method_calculate"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextServiceInterface",
+            "name": "BrandContextServiceInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextServiceInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextServiceInterface\u003A\u003AgetBrandContext\u0028\u0029",
+            "name": "getBrandContext",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextServiceInterface.html#method_getBrandContext"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextServiceInterface\u003A\u003AfindBrandContexts\u0028\u0029",
+            "name": "findBrandContexts",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextServiceInterface.html#method_findBrandContexts"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextServiceInterface\u003A\u003AgetBrandContextsBySiteAccess\u0028\u0029",
+            "name": "getBrandContextsBySiteAccess",
+            "summary": "Returns\u0020summaries\u0020of\u0020Brand\u0020Contexts\u0020assigned\u0020to\u0020the\u0020given\u0020site\u0020accesses\u0020and\u0020visible\u0020to\u0020the\ncurrent\u0020user,\u0020keyed\u0020by\u0020site\u0020access\u0020identifier.",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextServiceInterface.html#method_getBrandContextsBySiteAccess"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextServiceInterface\u003A\u003AcreateBrandContext\u0028\u0029",
+            "name": "createBrandContext",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextServiceInterface.html#method_createBrandContext"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextServiceInterface\u003A\u003AnewBrandContextCreateStruct\u0028\u0029",
+            "name": "newBrandContextCreateStruct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextServiceInterface.html#method_newBrandContextCreateStruct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextServiceInterface\u003A\u003AnewBrandContextUpdateStruct\u0028\u0029",
+            "name": "newBrandContextUpdateStruct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextServiceInterface.html#method_newBrandContextUpdateStruct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextServiceInterface\u003A\u003AupdateBrandContext\u0028\u0029",
+            "name": "updateBrandContext",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextServiceInterface.html#method_updateBrandContext"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextServiceInterface\u003A\u003AdeleteBrandContext\u0028\u0029",
+            "name": "deleteBrandContext",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextServiceInterface.html#method_deleteBrandContext"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\BrandContextServiceInterface\u003A\u003AdeleteBrandContextTranslation\u0028\u0029",
+            "name": "deleteBrandContextTranslation",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-BrandContextServiceInterface.html#method_deleteBrandContextTranslation"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Event\\BrandContextAttributeRenderEvent",
+            "name": "BrandContextAttributeRenderEvent",
+            "summary": "Event\u0020is\u0020the\u0020base\u0020class\u0020for\u0020classes\u0020containing\u0020event\u0020data.",
+            "url": "classes/Ibexa-Contracts-SiteContext-Event-BrandContextAttributeRenderEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Event\\BrandContextAttributeRenderEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Event-BrandContextAttributeRenderEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Event\\BrandContextAttributeRenderEvent\u003A\u003AgetParameters\u0028\u0029",
+            "name": "getParameters",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Event-BrandContextAttributeRenderEvent.html#method_getParameters"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Event\\BrandContextAttributeRenderEvent\u003A\u003AsetParameters\u0028\u0029",
+            "name": "setParameters",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Event-BrandContextAttributeRenderEvent.html#method_setParameters"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Event\\BrandContextAttributeRenderEvent\u003A\u003AgetTemplates\u0028\u0029",
+            "name": "getTemplates",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Event-BrandContextAttributeRenderEvent.html#method_getTemplates"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Event\\BrandContextAttributeRenderEvent\u003A\u003AsetTemplates\u0028\u0029",
+            "name": "setTemplates",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Event-BrandContextAttributeRenderEvent.html#method_setTemplates"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Event\\BrandContextAttributeRenderEvent\u003A\u003AappendTemplate\u0028\u0029",
+            "name": "appendTemplate",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Event-BrandContextAttributeRenderEvent.html#method_appendTemplate"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Event\\BrandContextAttributeRenderEvent\u003A\u003AprependTemplate\u0028\u0029",
+            "name": "prependTemplate",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Event-BrandContextAttributeRenderEvent.html#method_prependTemplate"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Event\\BrandContextAttributeRenderEvent\u003A\u003AaddTemplateBefore\u0028\u0029",
+            "name": "addTemplateBefore",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Event-BrandContextAttributeRenderEvent.html#method_addTemplateBefore"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Event\\BrandContextAttributeRenderEvent\u003A\u003AaddTemplateAfter\u0028\u0029",
+            "name": "addTemplateAfter",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Event-BrandContextAttributeRenderEvent.html#method_addTemplateAfter"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Event\\BrandContextAttributeRenderEvent\u003A\u003AhasTemplate\u0028\u0029",
+            "name": "hasTemplate",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Event-BrandContextAttributeRenderEvent.html#method_hasTemplate"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Event\\BrandContextAttributeRenderEvent\u003A\u003AgetAttributeValue\u0028\u0029",
+            "name": "getAttributeValue",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Event-BrandContextAttributeRenderEvent.html#method_getAttributeValue"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Event\\ResolveLocationPreviewUrlEvent",
             "name": "ResolveLocationPreviewUrlEvent",
             "summary": "Event\u0020is\u0020the\u0020base\u0020class\u0020for\u0020classes\u0020containing\u0020event\u0020data.",
@@ -60836,71 +64301,6 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-SiteContext-PreviewUrlResolver-LocationPreviewUrlResolverInterface.html#method_resolveUrl"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextAssignmentServiceInterface",
-            "name": "SiteContextAssignmentServiceInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-SiteContextAssignmentServiceInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextAssignmentServiceInterface\u003A\u003AgetAssignments\u0028\u0029",
-            "name": "getAssignments",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-SiteContextAssignmentServiceInterface.html#method_getAssignments"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextAssignmentServiceInterface\u003A\u003AsetAssignments\u0028\u0029",
-            "name": "setAssignments",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-SiteContextAssignmentServiceInterface.html#method_setAssignments"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextAssignmentServiceInterface\u003A\u003AresolveContextForSiteAccess\u0028\u0029",
-            "name": "resolveContextForSiteAccess",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-SiteContextAssignmentServiceInterface.html#method_resolveContextForSiteAccess"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextInstanceServiceInterface",
-            "name": "SiteContextInstanceServiceInterface",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-SiteContextInstanceServiceInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextInstanceServiceInterface\u003A\u003AgetSiteContext\u0028\u0029",
-            "name": "getSiteContext",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-SiteContextInstanceServiceInterface.html#method_getSiteContext"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextInstanceServiceInterface\u003A\u003AfindSiteContexts\u0028\u0029",
-            "name": "findSiteContexts",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-SiteContextInstanceServiceInterface.html#method_findSiteContexts"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextInstanceServiceInterface\u003A\u003AcreateSiteContext\u0028\u0029",
-            "name": "createSiteContext",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-SiteContextInstanceServiceInterface.html#method_createSiteContext"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextInstanceServiceInterface\u003A\u003AnewSiteContextCreateStruct\u0028\u0029",
-            "name": "newSiteContextCreateStruct",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-SiteContextInstanceServiceInterface.html#method_newSiteContextCreateStruct"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextInstanceServiceInterface\u003A\u003AnewSiteContextUpdateStruct\u0028\u0029",
-            "name": "newSiteContextUpdateStruct",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-SiteContextInstanceServiceInterface.html#method_newSiteContextUpdateStruct"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextInstanceServiceInterface\u003A\u003AupdateSiteContext\u0028\u0029",
-            "name": "updateSiteContext",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-SiteContextInstanceServiceInterface.html#method_updateSiteContext"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextInstanceServiceInterface\u003A\u003AdeleteSiteContext\u0028\u0029",
-            "name": "deleteSiteContext",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-SiteContextInstanceServiceInterface.html#method_deleteSiteContext"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextInstanceServiceInterface\u003A\u003AdeleteSiteContextTranslation\u0028\u0029",
-            "name": "deleteSiteContextTranslation",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-SiteContextInstanceServiceInterface.html#method_deleteSiteContextTranslation"
-        },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextServiceInterface",
             "name": "SiteContextServiceInterface",
             "summary": "",
@@ -60908,8 +64308,13 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextServiceInterface\u003A\u003AgetCurrentContext\u0028\u0029",
             "name": "getCurrentContext",
-            "summary": "",
+            "summary": "Returns\u0020the\u0020site\u0020access\u0020given\u0020to\u0020\u007B\u0040see\u0020runInContext\u0028\u0029\u007D\u0020while\u0020its\u0020callback\u0020runs,\u0020otherwise\u0020the\u0020one\nthe\u0020current\u0020user\u0020has\u0020selected\u0020in\u0020the\u0020back\u0020office.",
             "url": "classes/Ibexa-Contracts-SiteContext-SiteContextServiceInterface.html#method_getCurrentContext"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextServiceInterface\u003A\u003ArunInContext\u0028\u0029",
+            "name": "runInContext",
+            "summary": "Runs\u0020the\u0020callback\u0020with\u0020the\u0020given\u0020site\u0020access\u0020as\u0020the\u0020current\u0020context\u0020\u0028null,\u0020an\u0020empty\u0020or\u0020unknown\u0020name\u003A\u0020no\nsite\u0020access\u0029,\u0020regardless\u0020of\u0020the\u0020user\u0027s\u0020selection,\u0020and\u0020restores\u0020the\u0020previous\u0020context\u0020afterwards.",
+            "url": "classes/Ibexa-Contracts-SiteContext-SiteContextServiceInterface.html#method_runInContext"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextServiceInterface\u003A\u003AsetCurrentContext\u0028\u0029",
             "name": "setCurrentContext",
@@ -60930,6 +64335,11 @@ Search.appendIndex(
             "name": "resolveContextLanguage",
             "summary": "",
             "url": "classes/Ibexa-Contracts-SiteContext-SiteContextServiceInterface.html#method_resolveContextLanguage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\SiteContextServiceInterface\u003A\u003ACONTEXT_AWARE_ROUTE_ATTRIBUTE",
+            "name": "CONTEXT_AWARE_ROUTE_ATTRIBUTE",
+            "summary": "Route\u0020default\u0020that\u0020makes\u0020an\u0020admin\u0020page\u0020outside\u0020the\u0020content\u0020structure\u0020context\u002Daware,\nso\u0020the\u0020site\u0020context\u0020can\u0020be\u0020changed\u0020from\u0020it.",
+            "url": "classes/Ibexa-Contracts-SiteContext-SiteContextServiceInterface.html#constant_CONTEXT_AWARE_ROUTE_ATTRIBUTE"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeDefinition\\AttributeDefinitionCollectionInterface",
             "name": "AttributeDefinitionCollectionInterface",
@@ -61030,6 +64440,16 @@ Search.appendIndex(
             "name": "setDescription",
             "summary": "",
             "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeDefinition-AttributeDefinitionCreateStruct.html#method_setDescription"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeDefinition\\AttributeDefinitionCreateStruct\u003A\u003AgetOptions\u0028\u0029",
+            "name": "getOptions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeDefinition-AttributeDefinitionCreateStruct.html#method_getOptions"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeDefinition\\AttributeDefinitionCreateStruct\u003A\u003AsetOptions\u0028\u0029",
+            "name": "setOptions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeDefinition-AttributeDefinitionCreateStruct.html#method_setOptions"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeDefinition\\AttributeDefinitionQuery",
             "name": "AttributeDefinitionQuery",
@@ -61156,6 +64576,16 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeDefinition-AttributeDefinitionUpdateStruct.html#method_setDescription"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeDefinition\\AttributeDefinitionUpdateStruct\u003A\u003AgetOptions\u0028\u0029",
+            "name": "getOptions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeDefinition-AttributeDefinitionUpdateStruct.html#method_getOptions"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeDefinition\\AttributeDefinitionUpdateStruct\u003A\u003AsetOptions\u0028\u0029",
+            "name": "setOptions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeDefinition-AttributeDefinitionUpdateStruct.html#method_setOptions"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeDefinition\\Query\\Criterion\\AttributeGroupIdentifierCriterion",
             "name": "AttributeGroupIdentifierCriterion",
             "summary": "",
@@ -61236,6 +64666,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeDefinitionInterface.html#method_isTranslatable"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeDefinitionInterface\u003A\u003AgetOptions\u0028\u0029",
+            "name": "getOptions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeDefinitionInterface.html#method_getOptions"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeDefinitionInterface\u003A\u003AgetDescription\u0028\u0029",
             "name": "getDescription",
             "summary": "",
@@ -61286,15 +64721,15 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeGroup-AttributeGroupCreateStruct.html#method_setIdentifier"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeGroup\\AttributeGroupCreateStruct\u003A\u003AgetIcon\u0028\u0029",
-            "name": "getIcon",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeGroup\\AttributeGroupCreateStruct\u003A\u003AisAiSystem\u0028\u0029",
+            "name": "isAiSystem",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeGroup-AttributeGroupCreateStruct.html#method_getIcon"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeGroup-AttributeGroupCreateStruct.html#method_isAiSystem"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeGroup\\AttributeGroupCreateStruct\u003A\u003AsetIcon\u0028\u0029",
-            "name": "setIcon",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeGroup\\AttributeGroupCreateStruct\u003A\u003AsetIsAiSystem\u0028\u0029",
+            "name": "setIsAiSystem",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeGroup-AttributeGroupCreateStruct.html#method_setIcon"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeGroup-AttributeGroupCreateStruct.html#method_setIsAiSystem"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeGroup\\AttributeGroupCreateStruct\u003A\u003AgetLabels\u0028\u0029",
             "name": "getLabels",
@@ -61371,16 +64806,6 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeGroup-AttributeGroupUpdateStruct.html#method_setIdentifier"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeGroup\\AttributeGroupUpdateStruct\u003A\u003AgetIcon\u0028\u0029",
-            "name": "getIcon",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeGroup-AttributeGroupUpdateStruct.html#method_getIcon"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeGroup\\AttributeGroupUpdateStruct\u003A\u003AsetIcon\u0028\u0029",
-            "name": "setIcon",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeGroup-AttributeGroupUpdateStruct.html#method_setIcon"
-        },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeGroup\\AttributeGroupUpdateStruct\u003A\u003AgetLabels\u0028\u0029",
             "name": "getLabels",
             "summary": "",
@@ -61441,10 +64866,10 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeGroupInterface.html#method_getIdentifier"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeGroupInterface\u003A\u003AgetIcon\u0028\u0029",
-            "name": "getIcon",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeGroupInterface\u003A\u003AisAiSystem\u0028\u0029",
+            "name": "isAiSystem",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeGroupInterface.html#method_getIcon"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeGroupInterface.html#method_isAiSystem"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\AttributeGroupInterface\u003A\u003AgetLabel\u0028\u0029",
             "name": "getLabel",
@@ -61471,530 +64896,630 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-SiteContext-Values-AttributeTypeInterface.html#method_getIdentifier"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\Assignment",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Assignment\\Assignment",
             "name": "Assignment",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-Assignment.html"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Assignment-Assignment.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\Assignment\u003A\u003A__construct\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Assignment\\Assignment\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-Assignment.html#method___construct"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Assignment-Assignment.html#method___construct"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\Assignment\u003A\u003AgetId\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Assignment\\Assignment\u003A\u003AgetId\u0028\u0029",
             "name": "getId",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-Assignment.html#method_getId"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Assignment-Assignment.html#method_getId"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\Assignment\u003A\u003AgetContextId\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Assignment\\Assignment\u003A\u003AgetContextId\u0028\u0029",
             "name": "getContextId",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-Assignment.html#method_getContextId"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Assignment-Assignment.html#method_getContextId"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\Assignment\u003A\u003AgetAssignmentType\u0028\u0029",
-            "name": "getAssignmentType",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Assignment\\Assignment\u003A\u003AgetSiteAccessIdentifier\u0028\u0029",
+            "name": "getSiteAccessIdentifier",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-Assignment.html#method_getAssignmentType"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Assignment-Assignment.html#method_getSiteAccessIdentifier"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\Assignment\u003A\u003AgetAssignmentIdentifier\u0028\u0029",
-            "name": "getAssignmentIdentifier",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-Assignment.html#method_getAssignmentIdentifier"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\Assignment\u003A\u003AisTargetResolved\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Assignment\\Assignment\u003A\u003AisTargetResolved\u0028\u0029",
             "name": "isTargetResolved",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-Assignment.html#method_isTargetResolved"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Assignment-Assignment.html#method_isTargetResolved"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\Assignment\u003A\u003AgetSiteAccessNames\u0028\u0029",
-            "name": "getSiteAccessNames",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-Assignment.html#method_getSiteAccessNames"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\Assignment\u003A\u003AgetTargetResolutionError\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Assignment\\Assignment\u003A\u003AgetTargetResolutionError\u0028\u0029",
             "name": "getTargetResolutionError",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-Assignment.html#method_getTargetResolutionError"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Assignment-Assignment.html#method_getTargetResolutionError"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\AssignmentCreateStruct",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Assignment\\AssignmentCreateStruct",
             "name": "AssignmentCreateStruct",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-AssignmentCreateStruct.html"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Assignment-AssignmentCreateStruct.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\AssignmentCreateStruct\u003A\u003A__construct\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Assignment\\AssignmentCreateStruct\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-AssignmentCreateStruct.html#method___construct"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Assignment-AssignmentCreateStruct.html#method___construct"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\AssignmentCreateStruct\u003A\u003AgetAssignmentType\u0028\u0029",
-            "name": "getAssignmentType",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Assignment\\AssignmentCreateStruct\u003A\u003AgetSiteAccessIdentifier\u0028\u0029",
+            "name": "getSiteAccessIdentifier",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-AssignmentCreateStruct.html#method_getAssignmentType"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Assignment-AssignmentCreateStruct.html#method_getSiteAccessIdentifier"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\AssignmentCreateStruct\u003A\u003AgetAssignmentIdentifier\u0028\u0029",
-            "name": "getAssignmentIdentifier",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextAttributeValueStruct",
+            "name": "BrandContextAttributeValueStruct",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-AssignmentCreateStruct.html#method_getAssignmentIdentifier"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextAttributeValueStruct.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\AssignmentType",
-            "name": "AssignmentType",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-AssignmentType.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\AssignmentType\u003A\u003ASITE_ACCESS",
-            "name": "SITE_ACCESS",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-AssignmentType.html#enumcase_SITE_ACCESS"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment\\AssignmentType\u003A\u003ASITE_ACCESS_GROUP",
-            "name": "SITE_ACCESS_GROUP",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Assignment-AssignmentType.html#enumcase_SITE_ACCESS_GROUP"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Query\\Criterion\\IdCriterion",
-            "name": "IdCriterion",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Query-Criterion-IdCriterion.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Query\\Criterion\\IdCriterion\u003A\u003A__construct\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextAttributeValueStruct\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Query-Criterion-IdCriterion.html#method___construct"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextAttributeValueStruct.html#method___construct"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Query\\Criterion\\IdentifierCriterion",
-            "name": "IdentifierCriterion",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Query-Criterion-IdentifierCriterion.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Query\\Criterion\\IdentifierCriterion\u003A\u003A__construct\u0028\u0029",
-            "name": "__construct",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Query-Criterion-IdentifierCriterion.html#method___construct"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Query\\Criterion\\LogicalAnd",
-            "name": "LogicalAnd",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Query-Criterion-LogicalAnd.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Query\\Criterion\\NameCriterion",
-            "name": "NameCriterion",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Query-Criterion-NameCriterion.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Query\\Criterion\\NameCriterion\u003A\u003A__construct\u0028\u0029",
-            "name": "__construct",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Query-Criterion-NameCriterion.html#method___construct"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Query\\CriterionInterface",
-            "name": "CriterionInterface",
-            "summary": "Marker\u0020interface\u0020for\u0020criteria\u0020used\u0020to\u0020filter\u0020Site\u0020Contexts.",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-Query-CriterionInterface.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextAttributeValueStruct",
-            "name": "SiteContextAttributeValueStruct",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextAttributeValueStruct.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextAttributeValueStruct\u003A\u003A__construct\u0028\u0029",
-            "name": "__construct",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextAttributeValueStruct.html#method___construct"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextAttributeValueStruct\u003A\u003AgetIdentifier\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextAttributeValueStruct\u003A\u003AgetIdentifier\u0028\u0029",
             "name": "getIdentifier",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextAttributeValueStruct.html#method_getIdentifier"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextAttributeValueStruct.html#method_getIdentifier"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextAttributeValueStruct\u003A\u003AgetValue\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextAttributeValueStruct\u003A\u003AgetValue\u0028\u0029",
             "name": "getValue",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextAttributeValueStruct.html#method_getValue"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextAttributeValueStruct.html#method_getValue"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextAttributeValueStruct\u003A\u003AgetLanguageCode\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextAttributeValueStruct\u003A\u003AgetLanguageCode\u0028\u0029",
             "name": "getLanguageCode",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextAttributeValueStruct.html#method_getLanguageCode"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextAttributeValueStruct.html#method_getLanguageCode"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCollectionInterface",
-            "name": "SiteContextCollectionInterface",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCollectionInterface",
+            "name": "BrandContextCollectionInterface",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCollectionInterface.html"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCollectionInterface.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCollectionInterface\u003A\u003AgetSiteContexts\u0028\u0029",
-            "name": "getSiteContexts",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCollectionInterface\u003A\u003AgetBrandContexts\u0028\u0029",
+            "name": "getBrandContexts",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCollectionInterface.html#method_getSiteContexts"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCollectionInterface.html#method_getBrandContexts"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCollectionInterface\u003A\u003AgetTotalCount\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCollectionInterface\u003A\u003AgetTotalCount\u0028\u0029",
             "name": "getTotalCount",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCollectionInterface.html#method_getTotalCount"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCollectionInterface.html#method_getTotalCount"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct",
-            "name": "SiteContextCreateStruct",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct",
+            "name": "BrandContextCreateStruct",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003A__construct\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method___construct"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method___construct"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AgetIdentifier\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AgetIdentifier\u0028\u0029",
             "name": "getIdentifier",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_getIdentifier"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_getIdentifier"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AsetIdentifier\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AsetIdentifier\u0028\u0029",
             "name": "setIdentifier",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_setIdentifier"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_setIdentifier"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AgetLogo\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AgetLogo\u0028\u0029",
             "name": "getLogo",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_getLogo"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_getLogo"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AsetLogo\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AsetLogo\u0028\u0029",
             "name": "setLogo",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_setLogo"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_setLogo"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AgetColor\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AgetColor\u0028\u0029",
             "name": "getColor",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_getColor"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_getColor"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AsetColor\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AsetColor\u0028\u0029",
             "name": "setColor",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_setColor"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_setColor"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AgetRegion\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AgetRegion\u0028\u0029",
             "name": "getRegion",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_getRegion"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_getRegion"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AsetRegion\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AsetRegion\u0028\u0029",
             "name": "setRegion",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_setRegion"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_setRegion"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AgetNames\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AgetNames\u0028\u0029",
             "name": "getNames",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_getNames"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_getNames"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AsetNames\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AsetNames\u0028\u0029",
             "name": "setNames",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_setNames"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_setNames"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AsetName\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AsetName\u0028\u0029",
             "name": "setName",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_setName"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_setName"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AgetDescriptions\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AgetDescriptions\u0028\u0029",
             "name": "getDescriptions",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_getDescriptions"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_getDescriptions"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AsetDescriptions\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AsetDescriptions\u0028\u0029",
             "name": "setDescriptions",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_setDescriptions"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_setDescriptions"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AsetDescription\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AsetDescription\u0028\u0029",
             "name": "setDescription",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_setDescription"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_setDescription"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AgetAttributeValues\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AgetAttributeValues\u0028\u0029",
             "name": "getAttributeValues",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_getAttributeValues"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_getAttributeValues"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AsetAttributeValues\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AsetAttributeValues\u0028\u0029",
             "name": "setAttributeValues",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_setAttributeValues"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_setAttributeValues"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AsetAttributeValue\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AsetAttributeValue\u0028\u0029",
             "name": "setAttributeValue",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_setAttributeValue"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_setAttributeValue"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextCreateStruct\u003A\u003AgetAttributeValue\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextCreateStruct\u003A\u003AgetAttributeValue\u0028\u0029",
             "name": "getAttributeValue",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextCreateStruct.html#method_getAttributeValue"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextCreateStruct.html#method_getAttributeValue"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextQuery",
-            "name": "SiteContextQuery",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextQuery",
+            "name": "BrandContextQuery",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextQuery.html"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextQuery.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextQuery\u003A\u003A__construct\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextQuery\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextQuery.html#method___construct"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextQuery.html#method___construct"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextQuery\u003A\u003AgetQuery\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextQuery\u003A\u003AgetQuery\u0028\u0029",
             "name": "getQuery",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextQuery.html#method_getQuery"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextQuery.html#method_getQuery"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextQuery\u003A\u003AgetOffset\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextQuery\u003A\u003AgetOffset\u0028\u0029",
             "name": "getOffset",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextQuery.html#method_getOffset"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextQuery.html#method_getOffset"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextQuery\u003A\u003AsetOffset\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextQuery\u003A\u003AsetOffset\u0028\u0029",
             "name": "setOffset",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextQuery.html#method_setOffset"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextQuery.html#method_setOffset"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextQuery\u003A\u003AgetLimit\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextQuery\u003A\u003AgetLimit\u0028\u0029",
             "name": "getLimit",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextQuery.html#method_getLimit"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextQuery.html#method_getLimit"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextQuery\u003A\u003AsetLimit\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextQuery\u003A\u003AsetLimit\u0028\u0029",
             "name": "setLimit",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextQuery.html#method_setLimit"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextQuery.html#method_setLimit"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextQuery\u003A\u003ADEFAULT_LIMIT",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextQuery\u003A\u003ADEFAULT_LIMIT",
             "name": "DEFAULT_LIMIT",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextQuery.html#constant_DEFAULT_LIMIT"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextQuery.html#constant_DEFAULT_LIMIT"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct",
-            "name": "SiteContextUpdateStruct",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html"
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextSummary",
+            "name": "BrandContextSummary",
+            "summary": "Lightweight\u0020Brand\u0020Context\u0020representation\u0020for\u0020listing\u0020purposes,\navoiding\u0020full\u0020\u007B\u0040see\u0020BrandContextInterface\u007D\u0020hydration.",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextSummary.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003A__construct\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextSummary\u003A\u003A__construct\u0028\u0029",
             "name": "__construct",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method___construct"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextSummary.html#method___construct"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AgetId\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextSummary\u003A\u003A\u0024id",
+            "name": "id",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextSummary.html#property_id"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextSummary\u003A\u003A\u0024name",
+            "name": "name",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextSummary.html#property_name"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextSummary\u003A\u003A\u0024color",
+            "name": "color",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextSummary.html#property_color"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextSummary\u003A\u003A\u0024logoThumbnail",
+            "name": "logoThumbnail",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextSummary.html#property_logoThumbnail"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct",
+            "name": "BrandContextUpdateStruct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AgetId\u0028\u0029",
             "name": "getId",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_getId"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_getId"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AsetId\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AsetId\u0028\u0029",
             "name": "setId",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_setId"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_setId"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AgetIdentifier\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AgetIdentifier\u0028\u0029",
             "name": "getIdentifier",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_getIdentifier"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_getIdentifier"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AsetIdentifier\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AsetIdentifier\u0028\u0029",
             "name": "setIdentifier",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_setIdentifier"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_setIdentifier"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AgetLogo\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AgetLogo\u0028\u0029",
             "name": "getLogo",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_getLogo"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_getLogo"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AsetLogo\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AsetLogo\u0028\u0029",
             "name": "setLogo",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_setLogo"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_setLogo"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AgetColor\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AgetColor\u0028\u0029",
             "name": "getColor",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_getColor"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_getColor"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AsetColor\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AsetColor\u0028\u0029",
             "name": "setColor",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_setColor"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_setColor"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AgetRegion\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AgetRegion\u0028\u0029",
             "name": "getRegion",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_getRegion"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_getRegion"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AsetRegion\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AsetRegion\u0028\u0029",
             "name": "setRegion",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_setRegion"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_setRegion"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AgetNames\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AgetNames\u0028\u0029",
             "name": "getNames",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_getNames"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_getNames"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AsetNames\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AsetNames\u0028\u0029",
             "name": "setNames",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_setNames"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_setNames"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AsetName\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AsetName\u0028\u0029",
             "name": "setName",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_setName"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_setName"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AgetDescriptions\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AgetDescriptions\u0028\u0029",
             "name": "getDescriptions",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_getDescriptions"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_getDescriptions"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AsetDescriptions\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AsetDescriptions\u0028\u0029",
             "name": "setDescriptions",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_setDescriptions"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_setDescriptions"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AsetDescription\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AsetDescription\u0028\u0029",
             "name": "setDescription",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_setDescription"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_setDescription"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AgetAttributeValues\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AgetAttributeValues\u0028\u0029",
             "name": "getAttributeValues",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_getAttributeValues"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_getAttributeValues"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AsetAttributeValues\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AsetAttributeValues\u0028\u0029",
             "name": "setAttributeValues",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_setAttributeValues"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_setAttributeValues"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AsetAttributeValue\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AsetAttributeValue\u0028\u0029",
             "name": "setAttributeValue",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_setAttributeValue"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_setAttributeValue"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\SiteContextUpdateStruct\u003A\u003AgetAttributeValue\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\BrandContextUpdateStruct\u003A\u003AgetAttributeValue\u0028\u0029",
             "name": "getAttributeValue",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContext-SiteContextUpdateStruct.html#method_getAttributeValue"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-BrandContextUpdateStruct.html#method_getAttributeValue"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextAttributeValueInterface",
-            "name": "SiteContextAttributeValueInterface",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\CompletionSummary",
+            "name": "CompletionSummary",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextAttributeValueInterface.html"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-CompletionSummary.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextAttributeValueInterface\u003A\u003AgetId\u0028\u0029",
-            "name": "getId",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\CompletionSummary\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextAttributeValueInterface.html#method_getId"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-CompletionSummary.html#method___construct"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextAttributeValueInterface\u003A\u003AgetDefinition\u0028\u0029",
-            "name": "getDefinition",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\CompletionSummary\u003A\u003AgetFilledCount\u0028\u0029",
+            "name": "getFilledCount",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextAttributeValueInterface.html#method_getDefinition"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-CompletionSummary.html#method_getFilledCount"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextAttributeValueInterface\u003A\u003AgetLanguageCode\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\CompletionSummary\u003A\u003AgetTotalCount\u0028\u0029",
+            "name": "getTotalCount",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-CompletionSummary.html#method_getTotalCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\CompletionSummary\u003A\u003AgetAiFilledCount\u0028\u0029",
+            "name": "getAiFilledCount",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-CompletionSummary.html#method_getAiFilledCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\CompletionSummary\u003A\u003AgetAiTotalCount\u0028\u0029",
+            "name": "getAiTotalCount",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-CompletionSummary.html#method_getAiTotalCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\CompletionSummary\u003A\u003AgetCompletionPercent\u0028\u0029",
+            "name": "getCompletionPercent",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-CompletionSummary.html#method_getCompletionPercent"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\CompletionSummary\u003A\u003AgetAiReadyPercent\u0028\u0029",
+            "name": "getAiReadyPercent",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-CompletionSummary.html#method_getAiReadyPercent"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\CompletionSummary\u003A\u003AhasAiAttributeDefinitions\u0028\u0029",
+            "name": "hasAiAttributeDefinitions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-CompletionSummary.html#method_hasAiAttributeDefinitions"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Query\\Criterion\\IdCriterion",
+            "name": "IdCriterion",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Query-Criterion-IdCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Query\\Criterion\\IdCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Query-Criterion-IdCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Query\\Criterion\\IdentifierCriterion",
+            "name": "IdentifierCriterion",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Query-Criterion-IdentifierCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Query\\Criterion\\IdentifierCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Query-Criterion-IdentifierCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Query\\Criterion\\LogicalAnd",
+            "name": "LogicalAnd",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Query-Criterion-LogicalAnd.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Query\\Criterion\\NameCriterion",
+            "name": "NameCriterion",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Query-Criterion-NameCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Query\\Criterion\\NameCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Query-Criterion-NameCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Query\\CriterionInterface",
+            "name": "CriterionInterface",
+            "summary": "Marker\u0020interface\u0020for\u0020criteria\u0020used\u0020to\u0020filter\u0020Site\u0020Contexts.",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContext-Query-CriterionInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAi\\BrandContextAiContext",
+            "name": "BrandContextAiContext",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAi-BrandContextAiContext.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAi\\BrandContextAiContext\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAi-BrandContextAiContext.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAi\\BrandContextAiContext\u003A\u003AgetBrandContextIdentifier\u0028\u0029",
+            "name": "getBrandContextIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAi-BrandContextAiContext.html#method_getBrandContextIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAi\\BrandContextAiContext\u003A\u003AgetLanguageCode\u0028\u0029",
             "name": "getLanguageCode",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextAttributeValueInterface.html#method_getLanguageCode"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAi-BrandContextAiContext.html#method_getLanguageCode"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextAttributeValueInterface\u003A\u003AgetValue\u0028\u0029",
-            "name": "getValue",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAi\\BrandContextAiContext\u003A\u003AgetEntries\u0028\u0029",
+            "name": "getEntries",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextAttributeValueInterface.html#method_getValue"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAi-BrandContextAiContext.html#method_getEntries"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface",
-            "name": "SiteContextInterface",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAi\\BrandContextAiContextEntry",
+            "name": "BrandContextAiContextEntry",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAi-BrandContextAiContextEntry.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetId\u0028\u0029",
-            "name": "getId",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAi\\BrandContextAiContextEntry\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getId"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAi-BrandContextAiContextEntry.html#method___construct"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetIdentifier\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAi\\BrandContextAiContextEntry\u003A\u003AgetIdentifier\u0028\u0029",
             "name": "getIdentifier",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getIdentifier"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAi-BrandContextAiContextEntry.html#method_getIdentifier"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetLogo\u0028\u0029",
-            "name": "getLogo",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getLogo"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetLogoThumbnail\u0028\u0029",
-            "name": "getLogoThumbnail",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getLogoThumbnail"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetColor\u0028\u0029",
-            "name": "getColor",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getColor"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetRegion\u0028\u0029",
-            "name": "getRegion",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getRegion"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetName\u0028\u0029",
-            "name": "getName",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getName"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetDescription\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAi\\BrandContextAiContextEntry\u003A\u003AgetDescription\u0028\u0029",
             "name": "getDescription",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getDescription"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAi-BrandContextAiContextEntry.html#method_getDescription"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetLanguages\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAi\\BrandContextAiContextEntry\u003A\u003AgetValue\u0028\u0029",
+            "name": "getValue",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAi-BrandContextAiContextEntry.html#method_getValue"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAttributeValueInterface",
+            "name": "BrandContextAttributeValueInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAttributeValueInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAttributeValueInterface\u003A\u003AgetId\u0028\u0029",
+            "name": "getId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAttributeValueInterface.html#method_getId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAttributeValueInterface\u003A\u003AgetDefinition\u0028\u0029",
+            "name": "getDefinition",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAttributeValueInterface.html#method_getDefinition"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAttributeValueInterface\u003A\u003AgetLanguageCode\u0028\u0029",
+            "name": "getLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAttributeValueInterface.html#method_getLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAttributeValueInterface\u003A\u003AgetValue\u0028\u0029",
+            "name": "getValue",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAttributeValueInterface.html#method_getValue"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAttributeValueInterface\u003A\u003AisEmpty\u0028\u0029",
+            "name": "isEmpty",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextAttributeValueInterface.html#method_isEmpty"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface",
+            "name": "BrandContextInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetId\u0028\u0029",
+            "name": "getId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetIdentifier\u0028\u0029",
+            "name": "getIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetLogo\u0028\u0029",
+            "name": "getLogo",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getLogo"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetLogoThumbnail\u0028\u0029",
+            "name": "getLogoThumbnail",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getLogoThumbnail"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetColor\u0028\u0029",
+            "name": "getColor",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getColor"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetRegion\u0028\u0029",
+            "name": "getRegion",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getRegion"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetName\u0028\u0029",
+            "name": "getName",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getName"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetDescription\u0028\u0029",
+            "name": "getDescription",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getDescription"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetLanguages\u0028\u0029",
             "name": "getLanguages",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getLanguages"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getLanguages"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetNames\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetNames\u0028\u0029",
             "name": "getNames",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getNames"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getNames"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetDescriptions\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetDescriptions\u0028\u0029",
             "name": "getDescriptions",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getDescriptions"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getDescriptions"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetAttributeValues\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetAttributeValues\u0028\u0029",
             "name": "getAttributeValues",
-            "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getAttributeValues"
+            "summary": "Returns\u0020all\u0020attribute\u0020values\u0020grouped\u0020by\u0020definition,\u0020in\u0020definition\u0020position\u0020order,\u0020with\u0020each\ndefinition\u0027s\u0020fallback\u002Dlanguage\u0020value\u0020\u0028per\u0020the\u0020prioritized\u0020languages\u0020the\u0020brand\u0020context\u0020was\nloaded\u0020with\u0029\u0020coming\u0020first\u0020within\u0020its\u0020group.",
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getAttributeValues"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetAttributeValue\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetAttributeValue\u0028\u0029",
             "name": "getAttributeValue",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getAttributeValue"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getAttributeValue"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetCreatedAt\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetCreatedAt\u0028\u0029",
             "name": "getCreatedAt",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getCreatedAt"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getCreatedAt"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetModifiedAt\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetModifiedAt\u0028\u0029",
             "name": "getModifiedAt",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getModifiedAt"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getModifiedAt"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetCreatedBy\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetCreatedBy\u0028\u0029",
             "name": "getCreatedBy",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getCreatedBy"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getCreatedBy"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContextInterface\u003A\u003AgetModifiedBy\u0028\u0029",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextInterface\u003A\u003AgetModifiedBy\u0028\u0029",
             "name": "getModifiedBy",
             "summary": "",
-            "url": "classes/Ibexa-Contracts-SiteContext-Values-SiteContextInterface.html#method_getModifiedBy"
+            "url": "classes/Ibexa-Contracts-SiteContext-Values-BrandContextInterface.html#method_getModifiedBy"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteFactory\\Events\\BeforeCreateSiteEvent",
             "name": "BeforeCreateSiteEvent",
@@ -62391,6 +65916,21 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-SiteFactory-Values-Design-TemplateConfiguration.html#property_userGroupSkeletonLocations"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteFactory\\Values\\Query\\Criterion\\LogicalAnd",
+            "name": "LogicalAnd",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteFactory-Values-Query-Criterion-LogicalAnd.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteFactory\\Values\\Query\\Criterion\\LogicalAnd\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteFactory-Values-Query-Criterion-LogicalAnd.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteFactory\\Values\\Query\\Criterion\\LogicalAnd\u003A\u003A\u0024criteria",
+            "name": "criteria",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteFactory-Values-Query-Criterion-LogicalAnd.html#property_criteria"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteFactory\\Values\\Query\\Criterion\\MatchAll",
             "name": "MatchAll",
             "summary": "",
@@ -62400,6 +65940,21 @@ Search.appendIndex(
             "name": "Matcher",
             "summary": "",
             "url": "classes/Ibexa-Contracts-SiteFactory-Values-Query-Criterion-Matcher.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteFactory\\Values\\Query\\Criterion\\MatchLanguages",
+            "name": "MatchLanguages",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteFactory-Values-Query-Criterion-MatchLanguages.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteFactory\\Values\\Query\\Criterion\\MatchLanguages\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteFactory-Values-Query-Criterion-MatchLanguages.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteFactory\\Values\\Query\\Criterion\\MatchLanguages\u003A\u003A\u0024languages",
+            "name": "languages",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-SiteFactory-Values-Query-Criterion-MatchLanguages.html#property_languages"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteFactory\\Values\\Query\\Criterion\\MatchName",
             "name": "MatchName",
@@ -63806,6 +67361,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-Taxonomy-Service-Decorator-TaxonomyServiceDecorator.html#method_countEntryChildren"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Service\\Decorator\\TaxonomyServiceDecorator\u003A\u003AfindEntries\u0028\u0029",
+            "name": "findEntries",
+            "summary": "Finds\u0020the\u0020entries\u0020matching\u0020the\u0020query\u0020which\u0020the\u0020current\u0020user\u0020can\u0020read.",
+            "url": "classes/Ibexa-Contracts-Taxonomy-Service-Decorator-TaxonomyServiceDecorator.html#method_findEntries"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Service\\Decorator\\TaxonomyServiceDecorator\u003A\u003AgetPath\u0028\u0029",
             "name": "getPath",
             "summary": "",
@@ -63925,6 +67485,11 @@ Search.appendIndex(
             "name": "countEntryChildren",
             "summary": "",
             "url": "classes/Ibexa-Contracts-Taxonomy-Service-TaxonomyServiceInterface.html#method_countEntryChildren"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Service\\TaxonomyServiceInterface\u003A\u003AfindEntries\u0028\u0029",
+            "name": "findEntries",
+            "summary": "Finds\u0020the\u0020entries\u0020matching\u0020the\u0020query\u0020which\u0020the\u0020current\u0020user\u0020can\u0020read.",
+            "url": "classes/Ibexa-Contracts-Taxonomy-Service-TaxonomyServiceInterface.html#method_findEntries"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Service\\TaxonomyServiceInterface\u003A\u003AgetPath\u0028\u0029",
             "name": "getPath",
@@ -64126,6 +67691,66 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-Taxonomy-Value-TaxonomyEntryCreateStruct.html#property_content"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Value\\TaxonomyEntryList",
+            "name": "TaxonomyEntryList",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Taxonomy-Value-TaxonomyEntryList.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Value\\TaxonomyEntryList\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Taxonomy-Value-TaxonomyEntryList.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Value\\TaxonomyEntryList\u003A\u003AgetEntries\u0028\u0029",
+            "name": "getEntries",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Taxonomy-Value-TaxonomyEntryList.html#method_getEntries"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Value\\TaxonomyEntryList\u003A\u003AgetTotalCount\u0028\u0029",
+            "name": "getTotalCount",
+            "summary": "Number\u0020of\u0020all\u0020entries\u0020matching\u0020the\u0020query,\u0020regardless\u0020of\u0020its\u0020limit\u0020and\u0020offset.",
+            "url": "classes/Ibexa-Contracts-Taxonomy-Value-TaxonomyEntryList.html#method_getTotalCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Value\\TaxonomyEntryList\u003A\u003AgetIterator\u0028\u0029",
+            "name": "getIterator",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Taxonomy-Value-TaxonomyEntryList.html#method_getIterator"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Value\\TaxonomyEntryList\u003A\u003Acount\u0028\u0029",
+            "name": "count",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Taxonomy-Value-TaxonomyEntryList.html#method_count"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Value\\TaxonomyEntryQuery",
+            "name": "TaxonomyEntryQuery",
+            "summary": "Query\u0020for\u0020\u007B\u0040see\u0020TaxonomyServiceInterface\u003A\u003AfindEntries\u0028\u0029\u007D.",
+            "url": "classes/Ibexa-Contracts-Taxonomy-Value-TaxonomyEntryQuery.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Value\\TaxonomyEntryQuery\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Taxonomy-Value-TaxonomyEntryQuery.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Value\\TaxonomyEntryQuery\u003A\u003AgetTaxonomy\u0028\u0029",
+            "name": "getTaxonomy",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Taxonomy-Value-TaxonomyEntryQuery.html#method_getTaxonomy"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Value\\TaxonomyEntryQuery\u003A\u003AgetParent\u0028\u0029",
+            "name": "getParent",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Taxonomy-Value-TaxonomyEntryQuery.html#method_getParent"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Value\\TaxonomyEntryQuery\u003A\u003AgetLimit\u0028\u0029",
+            "name": "getLimit",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Taxonomy-Value-TaxonomyEntryQuery.html#method_getLimit"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Value\\TaxonomyEntryQuery\u003A\u003AgetOffset\u0028\u0029",
+            "name": "getOffset",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Taxonomy-Value-TaxonomyEntryQuery.html#method_getOffset"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Taxonomy\\Value\\TaxonomyEntryUpdateStruct",
             "name": "TaxonomyEntryUpdateStruct",
             "summary": "The\u0020base\u0020class\u0020for\u0020all\u0020value\u0020objects\u0020and\u0020structs.",
@@ -64170,6 +67795,3436 @@ Search.appendIndex(
             "name": "content",
             "summary": "",
             "url": "classes/Ibexa-Contracts-Taxonomy-Value-TaxonomyEntryUpdateStruct.html#property_content"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\DuplicateLanguageCoverageException",
+            "name": "DuplicateLanguageCoverageException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-DuplicateLanguageCoverageException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\DuplicateLanguageCoverageException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-DuplicateLanguageCoverageException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\InvalidTranslationMetricsQueryException",
+            "name": "InvalidTranslationMetricsQueryException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-InvalidTranslationMetricsQueryException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\InvalidTranslationMetricsQueryException\u003A\u003AinvalidSubtree\u0028\u0029",
+            "name": "invalidSubtree",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-InvalidTranslationMetricsQueryException.html#method_invalidSubtree"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\InvalidTranslationMetricsQueryException\u003A\u003AemptyLanguageCode\u0028\u0029",
+            "name": "emptyLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-InvalidTranslationMetricsQueryException.html#method_emptyLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\InvalidTranslationMetricsQueryException\u003A\u003AmissingLanguageCode\u0028\u0029",
+            "name": "missingLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-InvalidTranslationMetricsQueryException.html#method_missingLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\InvalidTranslationMetricsQueryException\u003A\u003AemptyLanguageCodeList\u0028\u0029",
+            "name": "emptyLanguageCodeList",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-InvalidTranslationMetricsQueryException.html#method_emptyLanguageCodeList"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\InvalidTranslationMetricsQueryException\u003A\u003AinvalidLimit\u0028\u0029",
+            "name": "invalidLimit",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-InvalidTranslationMetricsQueryException.html#method_invalidLimit"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\InvalidTranslationMetricsQueryException\u003A\u003AnegativeOffset\u0028\u0029",
+            "name": "negativeOffset",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-InvalidTranslationMetricsQueryException.html#method_negativeOffset"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\InvalidTranslationMetricsQueryException\u003A\u003AemptyCriterion\u0028\u0029",
+            "name": "emptyCriterion",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-InvalidTranslationMetricsQueryException.html#method_emptyCriterion"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\InvalidTranslationMetricsQueryException\u003A\u003AemptyContentTypeIdentifier\u0028\u0029",
+            "name": "emptyContentTypeIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-InvalidTranslationMetricsQueryException.html#method_emptyContentTypeIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\InvalidTranslationMetricsQueryException\u003A\u003AinvalidOwnerId\u0028\u0029",
+            "name": "invalidOwnerId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-InvalidTranslationMetricsQueryException.html#method_invalidOwnerId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\InvalidTranslationMetricsQueryException\u003A\u003AemptyContentName\u0028\u0029",
+            "name": "emptyContentName",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-InvalidTranslationMetricsQueryException.html#method_emptyContentName"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\InvalidTranslationMetricsQueryException\u003A\u003AduplicateCriterion\u0028\u0029",
+            "name": "duplicateCriterion",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-InvalidTranslationMetricsQueryException.html#method_duplicateCriterion"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\InvalidTranslationMetricsQueryException\u003A\u003ArejectedByMetricsSource\u0028\u0029",
+            "name": "rejectedByMetricsSource",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-InvalidTranslationMetricsQueryException.html#method_rejectedByMetricsSource"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\TranslationMetricsUnavailableExceptionInterface",
+            "name": "TranslationMetricsUnavailableExceptionInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-TranslationMetricsUnavailableExceptionInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\UnsupportedCriterionException",
+            "name": "UnsupportedCriterionException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-UnsupportedCriterionException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception\\UnsupportedCriterionException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Exception-UnsupportedCriterionException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\BacklogActionCriterion",
+            "name": "BacklogActionCriterion",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-BacklogActionCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\BacklogActionCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-BacklogActionCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\BacklogActionCriterion\u003A\u003A\u0024actions",
+            "name": "actions",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-BacklogActionCriterion.html#property_actions"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\ContentNameCriterion",
+            "name": "ContentNameCriterion",
+            "summary": "Matches\u0020content\u0020whose\u0020name\u0020in\u0020its\u0020main\u0020language\u0020contains\u0020the\u0020phrase,\u0020case\u002Dinsensitive\u003B\n\u0022\u0025\u0022\u0020and\u0020\u0022_\u0022\u0020match\u0020literally.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-ContentNameCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\ContentNameCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-ContentNameCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\ContentNameCriterion\u003A\u003A\u0024phrase",
+            "name": "phrase",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-ContentNameCriterion.html#property_phrase"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\ContentOwnerCriterion",
+            "name": "ContentOwnerCriterion",
+            "summary": "Scopes\u0020the\u0020backlog\u0020to\u0020content\u0020owned\u0020by\u0020one\u0020of\u0020the\u0020given\u0020users.\u0020Coverage\u0020queries\u0020do\u0020not\u0020support\u0020it.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-ContentOwnerCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\ContentOwnerCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-ContentOwnerCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\ContentOwnerCriterion\u003A\u003A\u0024ownerIds",
+            "name": "ownerIds",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-ContentOwnerCriterion.html#property_ownerIds"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\ContentTypeCriterion",
+            "name": "ContentTypeCriterion",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-ContentTypeCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\ContentTypeCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-ContentTypeCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\ContentTypeCriterion\u003A\u003A\u0024identifiers",
+            "name": "identifiers",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-ContentTypeCriterion.html#property_identifiers"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\CriterionInterface",
+            "name": "CriterionInterface",
+            "summary": "Combine\u0020with\u0020\u007B\u0040see\u0020LogicalAnd\u007D,\u0020one\u0020criterion\u0020per\u0020type.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-CriterionInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\LogicalAnd",
+            "name": "LogicalAnd",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-LogicalAnd.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\LogicalAnd\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-LogicalAnd.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\LogicalAnd\u003A\u003A\u0024criteria",
+            "name": "criteria",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-LogicalAnd.html#property_criteria"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\PublishedSinceCriterion",
+            "name": "PublishedSinceCriterion",
+            "summary": "Scopes\u0020coverage\u0020to\u0020content\u0020item\u0020\u00D7\u0020language\u0020pairs\u0020whose\u0020translation\u0020or\u0020source\u0020was\u0020published\u0020at\u0020or\u0020after\u0020\u0024since.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-PublishedSinceCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\PublishedSinceCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-PublishedSinceCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\PublishedSinceCriterion\u003A\u003A\u0024since",
+            "name": "since",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-PublishedSinceCriterion.html#property_since"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\SubtreeCriterion",
+            "name": "SubtreeCriterion",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-SubtreeCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\SubtreeCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-SubtreeCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion\\SubtreeCriterion\u003A\u003A\u0024pathStrings",
+            "name": "pathStrings",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-SubtreeCriterion.html#property_pathStrings"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationBacklogQuery",
+            "name": "TranslationBacklogQuery",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationBacklogQuery.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationBacklogQuery\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationBacklogQuery.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationBacklogQuery\u003A\u003A\u0024sortDirection",
+            "name": "sortDirection",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationBacklogQuery.html#property_sortDirection"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationBacklogQuery\u003A\u003A\u0024languageCodes",
+            "name": "languageCodes",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationBacklogQuery.html#property_languageCodes"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationBacklogQuery\u003A\u003A\u0024filter",
+            "name": "filter",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationBacklogQuery.html#property_filter"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationBacklogQuery\u003A\u003A\u0024limit",
+            "name": "limit",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationBacklogQuery.html#property_limit"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationBacklogQuery\u003A\u003A\u0024offset",
+            "name": "offset",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationBacklogQuery.html#property_offset"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationBacklogQuery\u003A\u003A\u0024sortBy",
+            "name": "sortBy",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationBacklogQuery.html#property_sortBy"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationCoverageQuery",
+            "name": "TranslationCoverageQuery",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationCoverageQuery.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationCoverageQuery\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationCoverageQuery.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationCoverageQuery\u003A\u003A\u0024filter",
+            "name": "filter",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationCoverageQuery.html#property_filter"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationCoverageQuery\u003A\u003A\u0024languageCodes",
+            "name": "languageCodes",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationCoverageQuery.html#property_languageCodes"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationStaleOwnersQuery",
+            "name": "TranslationStaleOwnersQuery",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationStaleOwnersQuery.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationStaleOwnersQuery\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationStaleOwnersQuery.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationStaleOwnersQuery\u003A\u003A\u0024languageCodes",
+            "name": "languageCodes",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationStaleOwnersQuery.html#property_languageCodes"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\TranslationStaleOwnersQuery\u003A\u003A\u0024filter",
+            "name": "filter",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-TranslationStaleOwnersQuery.html#property_filter"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\TranslationBacklogProviderInterface",
+            "name": "TranslationBacklogProviderInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-TranslationBacklogProviderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\TranslationBacklogProviderInterface\u003A\u003AgetTranslationBacklog\u0028\u0029",
+            "name": "getTranslationBacklog",
+            "summary": "Without\u0020a\u0020subtree\u0020criterion,\u0020lists\u0020items\u0020under\u0020the\u0020content\u0020structure\u0020root,\u0020whatever\u0020the\u0020user\u0027s\u0020access\u0020to\u0020the\u0020root\nitself\u003B\u0020items\u0020are\u0020still\u0020filtered\u0020by\u0020the\u0020user\u0027s\u0020read\u0020access.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-TranslationBacklogProviderInterface.html#method_getTranslationBacklog"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\TranslationCoverageProviderInterface",
+            "name": "TranslationCoverageProviderInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-TranslationCoverageProviderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\TranslationCoverageProviderInterface\u003A\u003AgetTranslationCoverage\u0028\u0029",
+            "name": "getTranslationCoverage",
+            "summary": "Without\u0020a\u0020subtree\u0020criterion,\u0020covers\u0020the\u0020content\u0020structure\u0020root,\u0020whatever\u0020the\u0020user\u0027s\u0020access\u0020to\u0020the\u0020root\u0020itself\u003B\nitems\u0020are\u0020still\u0020filtered\u0020by\u0020the\u0020user\u0027s\u0020read\u0020access.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-TranslationCoverageProviderInterface.html#method_getTranslationCoverage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\TranslationStaleOwnersProviderInterface",
+            "name": "TranslationStaleOwnersProviderInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-TranslationStaleOwnersProviderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\TranslationStaleOwnersProviderInterface\u003A\u003AgetStaleOwnerIds\u0028\u0029",
+            "name": "getStaleOwnerIds",
+            "summary": "Returns\u0020the\u0020owner\u0020IDs\u0020of\u0020content\u0020with\u0020an\u0020outdated\u0020translation,\u0020in\u0020ascending\u0020order.\u0020Without\u0020a\u0020subtree\u0020criterion,\nlooks\u0020under\u0020the\u0020content\u0020structure\u0020root,\u0020whatever\u0020the\u0020user\u0027s\u0020access\u0020to\u0020the\u0020root\u0020itself\u003B\u0020content\u0020is\u0020still\nfiltered\u0020by\u0020the\u0020user\u0027s\u0020read\u0020access.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-TranslationStaleOwnersProviderInterface.html#method_getStaleOwnerIds"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverage",
+            "name": "LanguageCoverage",
+            "summary": "Stale\u003A\u0020translated,\u0020but\u0020the\u0020source\u0020was\u0020published\u0020again\u0020afterwards.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverage.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverage\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverage.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverage\u003A\u003A\u0024languageCode",
+            "name": "languageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverage.html#property_languageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverage\u003A\u003A\u0024targetItems",
+            "name": "targetItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverage.html#property_targetItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverage\u003A\u003A\u0024translatedItems",
+            "name": "translatedItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverage.html#property_translatedItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverage\u003A\u003A\u0024missingItems",
+            "name": "missingItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverage.html#property_missingItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverage\u003A\u003A\u0024staleItems",
+            "name": "staleItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverage.html#property_staleItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverage\u003A\u003A\u0024coverageRatio",
+            "name": "coverageRatio",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverage.html#property_coverageRatio"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverage\u003A\u003A\u0024averageDrift",
+            "name": "averageDrift",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverage.html#property_averageDrift"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverage\u003A\u003A\u0024computedAt",
+            "name": "computedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverage.html#property_computedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverageList",
+            "name": "LanguageCoverageList",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverageList.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverageList\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverageList.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverageList\u003A\u003AgetForLanguage\u0028\u0029",
+            "name": "getForLanguage",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverageList.html#method_getForLanguage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverageList\u003A\u003AgetLanguageCodes\u0028\u0029",
+            "name": "getLanguageCodes",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverageList.html#method_getLanguageCodes"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverageList\u003A\u003AgetIterator\u0028\u0029",
+            "name": "getIterator",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverageList.html#method_getIterator"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverageList\u003A\u003Acount\u0028\u0029",
+            "name": "count",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverageList.html#method_count"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\LanguageCoverageList\u003A\u003A\u0024items",
+            "name": "items",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-LanguageCoverageList.html#property_items"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogAction",
+            "name": "TranslationBacklogAction",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogAction.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogAction\u003A\u003ACreate",
+            "name": "Create",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogAction.html#enumcase_Create"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogAction\u003A\u003AUpdate",
+            "name": "Update",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogAction.html#enumcase_Update"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItem",
+            "name": "TranslationBacklogItem",
+            "summary": "Drift\u003A\u0020source\u0020publications\u0020since\u0020the\u0020translation\u0020was\u0020last\u0020synchronized.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItem.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItem\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItem.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItem\u003A\u003A\u0024contentId",
+            "name": "contentId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItem.html#property_contentId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItem\u003A\u003A\u0024contentTypeIdentifier",
+            "name": "contentTypeIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItem.html#property_contentTypeIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItem\u003A\u003A\u0024mainLanguageCode",
+            "name": "mainLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItem.html#property_mainLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItem\u003A\u003A\u0024languageCode",
+            "name": "languageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItem.html#property_languageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItem\u003A\u003A\u0024action",
+            "name": "action",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItem.html#property_action"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItem\u003A\u003A\u0024drift",
+            "name": "drift",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItem.html#property_drift"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItem\u003A\u003A\u0024sourceLastPublishedAt",
+            "name": "sourceLastPublishedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItem.html#property_sourceLastPublishedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItem\u003A\u003A\u0024translationLastPublishedAt",
+            "name": "translationLastPublishedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItem.html#property_translationLastPublishedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItem\u003A\u003A\u0024computedAt",
+            "name": "computedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItem.html#property_computedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItemList",
+            "name": "TranslationBacklogItemList",
+            "summary": "One\u0020page\u0020of\u0020the\u0020backlog,\u0020ordered\u0020by\u0020drift,\u0020worst\u0020first,\u0020then\u0020by\u0020content\u0020ID\u0020and\u0020language\u0020code.\u0020No\u0020total\u0020count\u003A\npagination\u0020probes\u0020the\u0020next\u0020page.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItemList.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItemList\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItemList.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItemList\u003A\u003AgetIterator\u0028\u0029",
+            "name": "getIterator",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItemList.html#method_getIterator"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItemList\u003A\u003Acount\u0028\u0029",
+            "name": "count",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItemList.html#method_count"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItemList\u003A\u003A\u0024items",
+            "name": "items",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItemList.html#property_items"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItemList\u003A\u003A\u0024limit",
+            "name": "limit",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItemList.html#property_limit"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogItemList\u003A\u003A\u0024offset",
+            "name": "offset",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogItemList.html#property_offset"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogSortField",
+            "name": "TranslationBacklogSortField",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogSortField.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogSortField\u003A\u003ADrift",
+            "name": "Drift",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogSortField.html#enumcase_Drift"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values\\TranslationBacklogSortField\u003A\u003AName",
+            "name": "Name",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Analytics-Values-TranslationBacklogSortField.html#enumcase_Name"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Action\\TranslateTextAction",
+            "name": "TranslateTextAction",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Action-TranslateTextAction.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Action\\TranslateTextAction\u003A\u003AgetActionTypeIdentifier\u0028\u0029",
+            "name": "getActionTypeIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Action-TranslateTextAction.html#method_getActionTypeIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Action\\TranslateTextAction\u003A\u003AACTION_TYPE_IDENTIFIER",
+            "name": "ACTION_TYPE_IDENTIFIER",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Action-TranslateTextAction.html#constant_ACTION_TYPE_IDENTIFIER"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\AutoTranslationReviewOperation",
+            "name": "AutoTranslationReviewOperation",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewOperation.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\AutoTranslationReviewOperation\u003A\u003AgetOperations\u0028\u0029",
+            "name": "getOperations",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewOperation.html#method_getOperations"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\AutoTranslationReviewOperation\u003A\u003AgetExternalOperations\u0028\u0029",
+            "name": "getExternalOperations",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewOperation.html#method_getExternalOperations"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\AutoTranslationReviewOperation\u003A\u003AOPERATION_CREATED",
+            "name": "OPERATION_CREATED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewOperation.html#enumcase_OPERATION_CREATED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\AutoTranslationReviewOperation\u003A\u003AOPERATION_APPROVED",
+            "name": "OPERATION_APPROVED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewOperation.html#enumcase_OPERATION_APPROVED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\AutoTranslationReviewOperation\u003A\u003AOPERATION_REJECTED",
+            "name": "OPERATION_REJECTED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewOperation.html#enumcase_OPERATION_REJECTED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\AutoTranslationReviewOperation\u003A\u003AOPERATION_PUBLISHED",
+            "name": "OPERATION_PUBLISHED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewOperation.html#enumcase_OPERATION_PUBLISHED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\AutoTranslationReviewStatus",
+            "name": "AutoTranslationReviewStatus",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewStatus.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\AutoTranslationReviewStatus\u003A\u003AgetStatuses\u0028\u0029",
+            "name": "getStatuses",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewStatus.html#method_getStatuses"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\AutoTranslationReviewStatus\u003A\u003ASTATUS_FOR_REVIEW",
+            "name": "STATUS_FOR_REVIEW",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewStatus.html#enumcase_STATUS_FOR_REVIEW"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\AutoTranslationReviewStatus\u003A\u003ASTATUS_TRANSLATED",
+            "name": "STATUS_TRANSLATED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewStatus.html#enumcase_STATUS_TRANSLATED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\AutoTranslationReviewStatus\u003A\u003ASTATUS_PUBLISHED",
+            "name": "STATUS_PUBLISHED",
+            "summary": "Set\u0020when\u0020the\u0020translated\u0020version\u0020is\u0020published.\u0020It\u0020is\u0020not\u0020a\u0020review\u0020decision,\u0020so\u0020no\u0020workflow\u0020transition\u0020leads\nto\u0020it,\u0020and\u0020the\u0020item\u0020leaves\u0020the\u0020For\u0020review\u0020and\u0020Translated\u0020queues.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewStatus.html#enumcase_STATUS_PUBLISHED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\AutoTranslationReviewStatusContext",
+            "name": "AutoTranslationReviewStatusContext",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewStatusContext.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\AutoTranslationReviewStatusContext\u003A\u003ACONTENT",
+            "name": "CONTENT",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewStatusContext.html#enumcase_CONTENT"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\AutoTranslationReviewStatusContext\u003A\u003APRODUCT",
+            "name": "PRODUCT",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-AutoTranslationReviewStatusContext.html#enumcase_PRODUCT"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Config\\AiActionConfigurationResolverInterface",
+            "name": "AiActionConfigurationResolverInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Config-AiActionConfigurationResolverInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Config\\AiActionConfigurationResolverInterface\u003A\u003Aresolve\u0028\u0029",
+            "name": "resolve",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Config-AiActionConfigurationResolverInterface.html#method_resolve"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Config\\ProviderConfigurationInterface",
+            "name": "ProviderConfigurationInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Config-ProviderConfigurationInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Config\\ProviderConfigurationInterface\u003A\u003AhasConfigForParameter\u0028\u0029",
+            "name": "hasConfigForParameter",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Config-ProviderConfigurationInterface.html#method_hasConfigForParameter"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Config\\ProviderConfigurationInterface\u003A\u003AgetConfigForParameter\u0028\u0029",
+            "name": "getConfigForParameter",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Config-ProviderConfigurationInterface.html#method_getConfigForParameter"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Config\\ProviderConfigurationInterface\u003A\u003AgetConfiguredIdentifiersForParameter\u0028\u0029",
+            "name": "getConfiguredIdentifiersForParameter",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Config-ProviderConfigurationInterface.html#method_getConfiguredIdentifiersForParameter"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Config\\ProviderConfigurationInterface\u003A\u003APROVIDERS_PARAMETER",
+            "name": "PROVIDERS_PARAMETER",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Config-ProviderConfigurationInterface.html#constant_PROVIDERS_PARAMETER"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\DependencyInjection\\AutoTranslateServiceTags",
+            "name": "AutoTranslateServiceTags",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-DependencyInjection-AutoTranslateServiceTags.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\DependencyInjection\\AutoTranslateServiceTags\u003A\u003APROVIDER",
+            "name": "PROVIDER",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-DependencyInjection-AutoTranslateServiceTags.html#constant_PROVIDER"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\DependencyInjection\\AutoTranslateServiceTags\u003A\u003APROVIDER_IDENTIFIER_ATTRIBUTE",
+            "name": "PROVIDER_IDENTIFIER_ATTRIBUTE",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-DependencyInjection-AutoTranslateServiceTags.html#constant_PROVIDER_IDENTIFIER_ATTRIBUTE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\DependencyInjection\\AutoTranslateServiceTags\u003A\u003APROVIDER_VALIDATION_PROFILE_ATTRIBUTE",
+            "name": "PROVIDER_VALIDATION_PROFILE_ATTRIBUTE",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-DependencyInjection-AutoTranslateServiceTags.html#constant_PROVIDER_VALIDATION_PROFILE_ATTRIBUTE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\DependencyInjection\\AutoTranslateServiceTags\u003A\u003APROVIDER_VALIDATOR",
+            "name": "PROVIDER_VALIDATOR",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-DependencyInjection-AutoTranslateServiceTags.html#constant_PROVIDER_VALIDATOR"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\DependencyInjection\\AutoTranslateServiceTags\u003A\u003APROVIDER_VALIDATOR_PROFILE_ATTRIBUTE",
+            "name": "PROVIDER_VALIDATOR_PROFILE_ATTRIBUTE",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-DependencyInjection-AutoTranslateServiceTags.html#constant_PROVIDER_VALIDATOR_PROFILE_ATTRIBUTE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\DependencyInjection\\AutoTranslateServiceTags\u003A\u003APROVIDER_VALIDATION_POLICIES_PARAMETER",
+            "name": "PROVIDER_VALIDATION_POLICIES_PARAMETER",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-DependencyInjection-AutoTranslateServiceTags.html#constant_PROVIDER_VALIDATION_POLICIES_PARAMETER"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\AutoTranslationReviewStatusUpdatedEvent",
+            "name": "AutoTranslationReviewStatusUpdatedEvent",
+            "summary": "Dispatched\u0020after\u0020the\u0020transaction\u0020updating\u0020the\u0020review\u0020status\u0020of\u0020one\u0020or\u0020more\u0020translations\u0020has\u0020been\u0020committed.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-AutoTranslationReviewStatusUpdatedEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\AutoTranslationReviewStatusUpdatedEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-AutoTranslationReviewStatusUpdatedEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\AutoTranslationReviewStatusUpdatedEvent\u003A\u003A\u0024autoTranslationIds",
+            "name": "autoTranslationIds",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-AutoTranslationReviewStatusUpdatedEvent.html#property_autoTranslationIds"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\AutoTranslationReviewStatusUpdatedEvent\u003A\u003A\u0024context",
+            "name": "context",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-AutoTranslationReviewStatusUpdatedEvent.html#property_context"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\BeforeTranslateEvent",
+            "name": "BeforeTranslateEvent",
+            "summary": "Event\u0020emitted\u0020before\u0020translation\u0020execution.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-BeforeTranslateEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\BeforeTranslateEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-BeforeTranslateEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\BeforeTranslateEvent\u003A\u003A\u0024provider",
+            "name": "provider",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-BeforeTranslateEvent.html#property_provider"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\BeforeTranslateEvent\u003A\u003A\u0024text",
+            "name": "text",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-BeforeTranslateEvent.html#property_text"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\BeforeTranslateEvent\u003A\u003A\u0024sourceLanguage",
+            "name": "sourceLanguage",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-BeforeTranslateEvent.html#property_sourceLanguage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\BeforeTranslateEvent\u003A\u003A\u0024targetLanguage",
+            "name": "targetLanguage",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-BeforeTranslateEvent.html#property_targetLanguage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslateEvent",
+            "name": "TranslateEvent",
+            "summary": "Event\u0020emitted\u0020after\u0020translation\u0020execution.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslateEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslateEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslateEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslateEvent\u003A\u003A\u0024result",
+            "name": "result",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslateEvent.html#property_result"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslateEvent\u003A\u003A\u0024provider",
+            "name": "provider",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslateEvent.html#property_provider"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslateEvent\u003A\u003A\u0024text",
+            "name": "text",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslateEvent.html#property_text"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslateEvent\u003A\u003A\u0024sourceLanguage",
+            "name": "sourceLanguage",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslateEvent.html#property_sourceLanguage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslateEvent\u003A\u003A\u0024targetLanguage",
+            "name": "targetLanguage",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslateEvent.html#property_targetLanguage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationAttemptEventInterface",
+            "name": "TranslationAttemptEventInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptEventInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationAttemptFailedEvent",
+            "name": "TranslationAttemptFailedEvent",
+            "summary": "Dispatched\u0020when\u0020the\u0020translation\u0020provider\u0020call\u0020for\u0020a\u0020content\u0020item\u0020failed.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptFailedEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationAttemptFailedEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptFailedEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationAttemptFailedEvent\u003A\u003A\u0024contentId",
+            "name": "contentId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptFailedEvent.html#property_contentId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationAttemptFailedEvent\u003A\u003A\u0024providerIdentifier",
+            "name": "providerIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptFailedEvent.html#property_providerIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationAttemptFailedEvent\u003A\u003A\u0024sourceLanguageCode",
+            "name": "sourceLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptFailedEvent.html#property_sourceLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationAttemptFailedEvent\u003A\u003A\u0024targetLanguageCode",
+            "name": "targetLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptFailedEvent.html#property_targetLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationAttemptFailedEvent\u003A\u003A\u0024exception",
+            "name": "exception",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptFailedEvent.html#property_exception"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationAttemptSucceededEvent",
+            "name": "TranslationAttemptSucceededEvent",
+            "summary": "Dispatched\u0020after\u0020a\u0020translation\u0020provider\u0020translated\u0020a\u0020content\u0020item.\u0020It\u0020is\u0020dispatched\u0020also\u0020when\u0020the\u0020translated\ndraft\u0020is\u0020discarded\u0020afterwards,\u0020because\u0020the\u0020provider\u0020call\u0020itself\u0020succeeded.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptSucceededEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationAttemptSucceededEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptSucceededEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationAttemptSucceededEvent\u003A\u003A\u0024contentId",
+            "name": "contentId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptSucceededEvent.html#property_contentId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationAttemptSucceededEvent\u003A\u003A\u0024providerIdentifier",
+            "name": "providerIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptSucceededEvent.html#property_providerIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationAttemptSucceededEvent\u003A\u003A\u0024sourceLanguageCode",
+            "name": "sourceLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptSucceededEvent.html#property_sourceLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationAttemptSucceededEvent\u003A\u003A\u0024targetLanguageCode",
+            "name": "targetLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptSucceededEvent.html#property_targetLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationDraftCreationFailedEvent",
+            "name": "TranslationDraftCreationFailedEvent",
+            "summary": "Dispatched\u0020when\u0020the\u0020translation\u0020provider\u0020call\u0020for\u0020a\u0020content\u0020item\u0020succeeded,\u0020but\u0020the\u0020translated\u0020draft\u0020or\u0020its\nreview\u0020status\u0020could\u0020not\u0020be\u0020created.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationDraftCreationFailedEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationDraftCreationFailedEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationDraftCreationFailedEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationDraftCreationFailedEvent\u003A\u003A\u0024contentId",
+            "name": "contentId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationDraftCreationFailedEvent.html#property_contentId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationDraftCreationFailedEvent\u003A\u003A\u0024providerIdentifier",
+            "name": "providerIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationDraftCreationFailedEvent.html#property_providerIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationDraftCreationFailedEvent\u003A\u003A\u0024sourceLanguageCode",
+            "name": "sourceLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationDraftCreationFailedEvent.html#property_sourceLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationDraftCreationFailedEvent\u003A\u003A\u0024targetLanguageCode",
+            "name": "targetLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationDraftCreationFailedEvent.html#property_targetLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event\\TranslationDraftCreationFailedEvent\u003A\u003A\u0024exception",
+            "name": "exception",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationDraftCreationFailedEvent.html#property_exception"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\AutoTranslationDraftCreationFailedException",
+            "name": "AutoTranslationDraftCreationFailedException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-AutoTranslationDraftCreationFailedException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\AutoTranslationDraftCreationFailedException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-AutoTranslationDraftCreationFailedException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\EmptyLanguageCodeException",
+            "name": "EmptyLanguageCodeException",
+            "summary": "This\u0020exception\u0020is\u0020thrown\u0020if\u0020a\u0020service\u0020method\u0020is\u0020called\u0020with\u0020an\u0020illegal\u0020or\u0020non\u0020appropriate\u0020value.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-EmptyLanguageCodeException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\EmptyLanguageCodeException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-EmptyLanguageCodeException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\EmptyTextException",
+            "name": "EmptyTextException",
+            "summary": "This\u0020exception\u0020is\u0020thrown\u0020if\u0020a\u0020service\u0020method\u0020is\u0020called\u0020with\u0020an\u0020illegal\u0020or\u0020non\u0020appropriate\u0020value.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-EmptyTextException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\EmptyTextException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-EmptyTextException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\EmptyTranslatedBlockAttributeException",
+            "name": "EmptyTranslatedBlockAttributeException",
+            "summary": "This\u0020exception\u0020is\u0020thrown\u0020if\u0020a\u0020service\u0020method\u0020is\u0020called\u0020with\u0020an\u0020illegal\u0020or\u0020non\u0020appropriate\u0020value.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-EmptyTranslatedBlockAttributeException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\InvalidAutoTranslateRequestException",
+            "name": "InvalidAutoTranslateRequestException",
+            "summary": "Thrown\u0020when\u0020the\u0020auto\u002Dtranslation\u0020request\u0020payload\u0020is\u0020malformed\u0020\u0028invalid\u0020value\u0020types\u0029,\u0020before\u0020any\ntranslation\u0020is\u0020attempted.\u0020Consumers\u0020should\u0020map\u0020it\u0020to\u0020an\u0020HTTP\u0020400\u0020Bad\u0020Request.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-InvalidAutoTranslateRequestException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\InvalidAutoTranslateRequestException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-InvalidAutoTranslateRequestException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\InvalidLanguageCodeFormatException",
+            "name": "InvalidLanguageCodeFormatException",
+            "summary": "This\u0020exception\u0020is\u0020thrown\u0020if\u0020a\u0020service\u0020method\u0020is\u0020called\u0020with\u0020an\u0020illegal\u0020or\u0020non\u0020appropriate\u0020value.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-InvalidLanguageCodeFormatException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\InvalidLanguageCodeFormatException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-InvalidLanguageCodeFormatException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\LanguageCodeConversionException",
+            "name": "LanguageCodeConversionException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-LanguageCodeConversionException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\LanguageCodeConversionException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-LanguageCodeConversionException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\LanguageNormalizerNotFoundException",
+            "name": "LanguageNormalizerNotFoundException",
+            "summary": "This\u0020exception\u0020is\u0020thrown\u0020if\u0020a\u0020service\u0020method\u0020is\u0020called\u0020with\u0020an\u0020illegal\u0020or\u0020non\u0020appropriate\u0020value.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-LanguageNormalizerNotFoundException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\LanguageNormalizerNotFoundException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-LanguageNormalizerNotFoundException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\NothingToTranslateException",
+            "name": "NothingToTranslateException",
+            "summary": "Thrown\u0020when\u0020the\u0020source\u0020content\u0020has\u0020no\u0020field\u0020that\u0020can\u0020be\u0020translated,\u0020so\u0020nothing\u0020is\u0020sent\u0020to\u0020the\u0020provider.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-NothingToTranslateException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\NothingToTranslateException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-NothingToTranslateException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\SourceLanguageTranslationMissingException",
+            "name": "SourceLanguageTranslationMissingException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-SourceLanguageTranslationMissingException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\SourceLanguageTranslationMissingException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-SourceLanguageTranslationMissingException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\SupportedLanguagesUnavailableException",
+            "name": "SupportedLanguagesUnavailableException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-SupportedLanguagesUnavailableException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\SupportedLanguagesUnavailableException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-SupportedLanguagesUnavailableException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\TargetLanguageUnavailableException",
+            "name": "TargetLanguageUnavailableException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TargetLanguageUnavailableException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\TargetLanguageUnavailableException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TargetLanguageUnavailableException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\TextTooLargeException",
+            "name": "TextTooLargeException",
+            "summary": "This\u0020exception\u0020is\u0020thrown\u0020if\u0020a\u0020service\u0020method\u0020is\u0020called\u0020with\u0020an\u0020illegal\u0020or\u0020non\u0020appropriate\u0020value.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TextTooLargeException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\TextTooLargeException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TextTooLargeException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\TranslatedPayloadStructureViolationException",
+            "name": "TranslatedPayloadStructureViolationException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TranslatedPayloadStructureViolationException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\TranslationHttpClientException",
+            "name": "TranslationHttpClientException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TranslationHttpClientException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\TranslationProviderAuthenticationFailedException",
+            "name": "TranslationProviderAuthenticationFailedException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TranslationProviderAuthenticationFailedException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\TranslationProviderException",
+            "name": "TranslationProviderException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TranslationProviderException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\TranslationProviderNotConfiguredException",
+            "name": "TranslationProviderNotConfiguredException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TranslationProviderNotConfiguredException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\TranslationProviderQuotaExceededException",
+            "name": "TranslationProviderQuotaExceededException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TranslationProviderQuotaExceededException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\TranslatorNotFoundException",
+            "name": "TranslatorNotFoundException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TranslatorNotFoundException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\TranslatorNotFoundException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-TranslatorNotFoundException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\UnsupportedActionInputException",
+            "name": "UnsupportedActionInputException",
+            "summary": "This\u0020exception\u0020is\u0020thrown\u0020if\u0020a\u0020service\u0020method\u0020is\u0020called\u0020with\u0020an\u0020illegal\u0020or\u0020non\u0020appropriate\u0020value.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-UnsupportedActionInputException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\UnsupportedActionInputException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-UnsupportedActionInputException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\UnsupportedLanguageException",
+            "name": "UnsupportedLanguageException",
+            "summary": "This\u0020exception\u0020is\u0020thrown\u0020if\u0020a\u0020service\u0020method\u0020is\u0020called\u0020with\u0020an\u0020illegal\u0020or\u0020non\u0020appropriate\u0020value.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-UnsupportedLanguageException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\UnsupportedLanguageException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-UnsupportedLanguageException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\ValidatorNotFoundException",
+            "name": "ValidatorNotFoundException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-ValidatorNotFoundException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\ValidatorNotFoundException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-ValidatorNotFoundException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Http\\TranslationHttpClientInterface",
+            "name": "TranslationHttpClientInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Http-TranslationHttpClientInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Http\\TranslationHttpClientInterface\u003A\u003AsendTranslationRequest\u0028\u0029",
+            "name": "sendTranslationRequest",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Http-TranslationHttpClientInterface.html#method_sendTranslationRequest"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Policy\\MetadataValidation\\MetadataValidationRetryPolicyInterface",
+            "name": "MetadataValidationRetryPolicyInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Policy-MetadataValidation-MetadataValidationRetryPolicyInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Policy\\MetadataValidation\\MetadataValidationRetryPolicyInterface\u003A\u003Asupports\u0028\u0029",
+            "name": "supports",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Policy-MetadataValidation-MetadataValidationRetryPolicyInterface.html#method_supports"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Policy\\MetadataValidation\\MetadataValidationRetryPolicyInterface\u003A\u003AdecideHandling\u0028\u0029",
+            "name": "decideHandling",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Policy-MetadataValidation-MetadataValidationRetryPolicyInterface.html#method_decideHandling"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Policy\\MetadataValidation\\MetadataValidationRetryPolicyInterface\u003A\u003ASERVICE_TAG",
+            "name": "SERVICE_TAG",
+            "summary": "Auto\u002Dconfigured\u0020by\u0020the\u0020bundle\u0020on\u0020every\u0020implementation.\u0020Order\u0020with\u0020\u0023\u005BAsTaggedItem\u0028priority\u003A\u0020\u2026\u0029\u005D.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Policy-MetadataValidation-MetadataValidationRetryPolicyInterface.html#constant_SERVICE_TAG"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\AiTranslationProviderInterface",
+            "name": "AiTranslationProviderInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-AiTranslationProviderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\ConfigurableProviderInterface",
+            "name": "ConfigurableProviderInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-ConfigurableProviderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\ConfigurableProviderInterface\u003A\u003AgetConfiguration\u0028\u0029",
+            "name": "getConfiguration",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-ConfigurableProviderInterface.html#method_getConfiguration"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\ConfigurableProviderInterface\u003A\u003AisConfigured\u0028\u0029",
+            "name": "isConfigured",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-ConfigurableProviderInterface.html#method_isConfigured"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\LanguageNormalizer\\LanguageNormalizerInterface",
+            "name": "LanguageNormalizerInterface",
+            "summary": "Interface\u0020for\u0020normalizing\u0020language\u0020codes\u0020to\u0020provider\u002Dspecific\u0020format.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-LanguageNormalizer-LanguageNormalizerInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\LanguageNormalizer\\LanguageNormalizerInterface\u003A\u003Asupports\u0028\u0029",
+            "name": "supports",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-LanguageNormalizer-LanguageNormalizerInterface.html#method_supports"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\LanguageNormalizer\\LanguageNormalizerInterface\u003A\u003Anormalize\u0028\u0029",
+            "name": "normalize",
+            "summary": "Normalizes\u0020a\u0020language\u0020code\u0020to\u0020the\u0020provider\u0027s\u0020expected\u0020format.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-LanguageNormalizer-LanguageNormalizerInterface.html#method_normalize"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\LanguageNormalizer\\LanguageNormalizerInterface\u003A\u003ASERVICE_TAG",
+            "name": "SERVICE_TAG",
+            "summary": "Auto\u002Dconfigured\u0020by\u0020the\u0020bundle\u0020on\u0020every\u0020implementation.\u0020Order\u0020with\u0020\u0023\u005BAsTaggedItem\u0028priority\u003A\u0020\u2026\u0029\u005D.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-LanguageNormalizer-LanguageNormalizerInterface.html#constant_SERVICE_TAG"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\ProviderListInterface",
+            "name": "ProviderListInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-ProviderListInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\ProviderListInterface\u003A\u003AgetProviders\u0028\u0029",
+            "name": "getProviders",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-ProviderListInterface.html#method_getProviders"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\ProviderListInterface\u003A\u003AgetTotalCount\u0028\u0029",
+            "name": "getTotalCount",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-ProviderListInterface.html#method_getTotalCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\ProviderListInterface\u003A\u003AgetFirst\u0028\u0029",
+            "name": "getFirst",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-ProviderListInterface.html#method_getFirst"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\TranslationProviderInterface",
+            "name": "TranslationProviderInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-TranslationProviderInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\TranslationProviderInterface\u003A\u003Atranslate\u0028\u0029",
+            "name": "translate",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-TranslationProviderInterface.html#method_translate"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\TranslationProviderInterface\u003A\u003AgetSupportedLanguageCodes\u0028\u0029",
+            "name": "getSupportedLanguageCodes",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-TranslationProviderInterface.html#method_getSupportedLanguageCodes"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\TranslationProviderInterface\u003A\u003AgetIdentifier\u0028\u0029",
+            "name": "getIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-TranslationProviderInterface.html#method_getIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\TranslationProviderInterface\u003A\u003AgetName\u0028\u0029",
+            "name": "getName",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-TranslationProviderInterface.html#method_getName"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\TranslationProviderInterface\u003A\u003AgetVendorName\u0028\u0029",
+            "name": "getVendorName",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Provider-TranslationProviderInterface.html#method_getVendorName"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\EncodedFieldValue",
+            "name": "EncodedFieldValue",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-EncodedFieldValue.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\EncodedFieldValue\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-EncodedFieldValue.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\EncodedFieldValue\u003A\u003A\u0024value",
+            "name": "value",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-EncodedFieldValue.html#property_value"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\EncodedFieldValue\u003A\u003A\u0024metadata",
+            "name": "metadata",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-EncodedFieldValue.html#property_metadata"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\FieldValueTransformerInterface",
+            "name": "FieldValueTransformerInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-FieldValueTransformerInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\FieldValueTransformerInterface\u003A\u003AgetFieldTypeIdentifier\u0028\u0029",
+            "name": "getFieldTypeIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-FieldValueTransformerInterface.html#method_getFieldTypeIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\FieldValueTransformerInterface\u003A\u003Aencode\u0028\u0029",
+            "name": "encode",
+            "summary": "An\u0020empty\u0020encoded\u0020value\u0020means\u0020the\u0020field\u0020has\u0020nothing\u0020to\u0020translate\u003A\u0020it\u0020is\u0020not\u0020sent\u0020to\u0020the\u0020provider\nand\u0020the\u0020translation\u0020keeps\u0020the\u0020source\u0020value.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-FieldValueTransformerInterface.html#method_encode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\FieldValueTransformerInterface\u003A\u003Adecode\u0028\u0029",
+            "name": "decode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-FieldValueTransformerInterface.html#method_decode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\MetadataAwareFieldValueTransformerInterface",
+            "name": "MetadataAwareFieldValueTransformerInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-MetadataAwareFieldValueTransformerInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\MetadataAwareFieldValueTransformerInterface\u003A\u003AhandleMetadataEncodingFailure\u0028\u0029",
+            "name": "handleMetadataEncodingFailure",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-MetadataAwareFieldValueTransformerInterface.html#method_handleMetadataEncodingFailure"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\MetadataAwareFieldValueTransformerInterface\u003A\u003AisMetadataRequired\u0028\u0029",
+            "name": "isMetadataRequired",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-MetadataAwareFieldValueTransformerInterface.html#method_isMetadataRequired"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\MetadataEncodingFailureHandling",
+            "name": "MetadataEncodingFailureHandling",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-MetadataEncodingFailureHandling.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\MetadataEncodingFailureHandling\u003A\u003AFAIL",
+            "name": "FAIL",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-MetadataEncodingFailureHandling.html#enumcase_FAIL"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\MetadataEncodingFailureHandling\u003A\u003ASKIP_FIELD",
+            "name": "SKIP_FIELD",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-MetadataEncodingFailureHandling.html#enumcase_SKIP_FIELD"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\MetadataValidationFailureHandling",
+            "name": "MetadataValidationFailureHandling",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-MetadataValidationFailureHandling.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\MetadataValidationFailureHandling\u003A\u003AFAIL",
+            "name": "FAIL",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-MetadataValidationFailureHandling.html#enumcase_FAIL"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\MetadataValidationFailureHandling\u003A\u003ASKIP_FIELD",
+            "name": "SKIP_FIELD",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-MetadataValidationFailureHandling.html#enumcase_SKIP_FIELD"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\MetadataValidationFailureHandling\u003A\u003ARETRY_WITHOUT_METADATA",
+            "name": "RETRY_WITHOUT_METADATA",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-MetadataValidationFailureHandling.html#enumcase_RETRY_WITHOUT_METADATA"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\LandingPage\\BlockAttribute\\BlockAttributeValueTransformerInterface",
+            "name": "BlockAttributeValueTransformerInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-LandingPage-BlockAttribute-BlockAttributeValueTransformerInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\LandingPage\\BlockAttribute\\BlockAttributeValueTransformerInterface\u003A\u003AgetAttributeTypeIdentifier\u0028\u0029",
+            "name": "getAttributeTypeIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-LandingPage-BlockAttribute-BlockAttributeValueTransformerInterface.html#method_getAttributeTypeIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\LandingPage\\BlockAttribute\\BlockAttributeValueTransformerInterface\u003A\u003Aencode\u0028\u0029",
+            "name": "encode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-LandingPage-BlockAttribute-BlockAttributeValueTransformerInterface.html#method_encode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\LandingPage\\BlockAttribute\\BlockAttributeValueTransformerInterface\u003A\u003Adecode\u0028\u0029",
+            "name": "decode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-LandingPage-BlockAttribute-BlockAttributeValueTransformerInterface.html#method_decode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\LandingPage\\BlockAttribute\\EncodedBlockAttributeValue",
+            "name": "EncodedBlockAttributeValue",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-LandingPage-BlockAttribute-EncodedBlockAttributeValue.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\LandingPage\\BlockAttribute\\EncodedBlockAttributeValue\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-LandingPage-BlockAttribute-EncodedBlockAttributeValue.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\LandingPage\\BlockAttribute\\EncodedBlockAttributeValue\u003A\u003A\u0024value",
+            "name": "value",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-LandingPage-BlockAttribute-EncodedBlockAttributeValue.html#property_value"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\LandingPage\\BlockAttribute\\EncodedBlockAttributeValue\u003A\u003A\u0024metadata",
+            "name": "metadata",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-LandingPage-BlockAttribute-EncodedBlockAttributeValue.html#property_metadata"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\LandingPage\\BlockAttribute\\EncodedBlockAttributeValue\u003A\u003A\u0024isFragment",
+            "name": "isFragment",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-LandingPage-BlockAttribute-EncodedBlockAttributeValue.html#property_isFragment"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\PayloadTransformerInterface",
+            "name": "PayloadTransformerInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-PayloadTransformerInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\PayloadTransformerInterface\u003A\u003Aencode\u0028\u0029",
+            "name": "encode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-PayloadTransformerInterface.html#method_encode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\PayloadTransformerInterface\u003A\u003Adecode\u0028\u0029",
+            "name": "decode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-PayloadTransformerInterface.html#method_decode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationDataInterface",
+            "name": "TranslationDataInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationDataInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationDataInterface\u003A\u003AgetText\u0028\u0029",
+            "name": "getText",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationDataInterface.html#method_getText"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationDataInterface\u003A\u003AgetSourceLanguage\u0028\u0029",
+            "name": "getSourceLanguage",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationDataInterface.html#method_getSourceLanguage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationDataInterface\u003A\u003AgetTargetLanguage\u0028\u0029",
+            "name": "getTargetLanguage",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationDataInterface.html#method_getTargetLanguage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason",
+            "name": "TranslationFailureReason",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003AgetProviderFailures\u0028\u0029",
+            "name": "getProviderFailures",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#method_getProviderFailures"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003AgetPostTranslationFailures\u0028\u0029",
+            "name": "getPostTranslationFailures",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#method_getPostTranslationFailures"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003AisProviderFailure\u0028\u0029",
+            "name": "isProviderFailure",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#method_isProviderFailure"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003AisPostTranslationFailure\u0028\u0029",
+            "name": "isPostTranslationFailure",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#method_isPostTranslationFailure"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003AREVIEW_ALREADY_EXISTS",
+            "name": "REVIEW_ALREADY_EXISTS",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_REVIEW_ALREADY_EXISTS"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003ASOURCE_TRANSLATION_MISSING",
+            "name": "SOURCE_TRANSLATION_MISSING",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_SOURCE_TRANSLATION_MISSING"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003ANOTHING_TO_TRANSLATE",
+            "name": "NOTHING_TO_TRANSLATE",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_NOTHING_TO_TRANSLATE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003ALANGUAGE_NOT_SUPPORTED",
+            "name": "LANGUAGE_NOT_SUPPORTED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_LANGUAGE_NOT_SUPPORTED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003ACONTENT_TOO_LARGE",
+            "name": "CONTENT_TOO_LARGE",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_CONTENT_TOO_LARGE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003ACONTENT_REMOVED",
+            "name": "CONTENT_REMOVED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_CONTENT_REMOVED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003ACONTENT_RESTORED",
+            "name": "CONTENT_RESTORED",
+            "summary": "Marks\u0020a\u0020failed\u0020item\u0020whose\u0020content\u0020came\u0020back\u0020from\u0020the\u0020trash\u003B\u0020not\u0020the\u0020reason\u0020it\u0020failed.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_CONTENT_RESTORED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003AEMPTY_TRANSLATION",
+            "name": "EMPTY_TRANSLATION",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_EMPTY_TRANSLATION"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003AINVALID_TRANSLATION_RESULT",
+            "name": "INVALID_TRANSLATION_RESULT",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_INVALID_TRANSLATION_RESULT"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003ASERVICE_UNAVAILABLE",
+            "name": "SERVICE_UNAVAILABLE",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_SERVICE_UNAVAILABLE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003APROVIDER_AUTHENTICATION_FAILED",
+            "name": "PROVIDER_AUTHENTICATION_FAILED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_PROVIDER_AUTHENTICATION_FAILED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003APROVIDER_QUOTA_EXCEEDED",
+            "name": "PROVIDER_QUOTA_EXCEEDED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_PROVIDER_QUOTA_EXCEEDED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003ANO_PROGRESS",
+            "name": "NO_PROGRESS",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_NO_PROGRESS"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003APROVIDER_NOT_CONFIGURED",
+            "name": "PROVIDER_NOT_CONFIGURED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_PROVIDER_NOT_CONFIGURED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003ADRAFT_CREATION_FAILED",
+            "name": "DRAFT_CREATION_FAILED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_DRAFT_CREATION_FAILED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003ADRAFT_REMOVAL_FAILED",
+            "name": "DRAFT_REMOVAL_FAILED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_DRAFT_REMOVAL_FAILED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003AUSER_DELETED",
+            "name": "USER_DELETED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_USER_DELETED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationFailureReason\u003A\u003AUNEXPECTED",
+            "name": "UNEXPECTED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationFailureReason.html#enumcase_UNEXPECTED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationRequestInterface",
+            "name": "TranslationRequestInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationRequestInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationRequestInterface\u003A\u003AgetTranslationData\u0028\u0029",
+            "name": "getTranslationData",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationRequestInterface.html#method_getTranslationData"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationRequestInterface\u003A\u003AgetFormat\u0028\u0029",
+            "name": "getFormat",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationRequestInterface.html#method_getFormat"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationRequestInterface\u003A\u003AgetPayload\u0028\u0029",
+            "name": "getPayload",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationRequestInterface.html#method_getPayload"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationResponseInterface",
+            "name": "TranslationResponseInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationResponseInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationResponseInterface\u003A\u003AgetTranslatedText\u0028\u0029",
+            "name": "getTranslatedText",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationResponseInterface.html#method_getTranslatedText"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationResponseInterface\u003A\u003AgetSourceLanguage\u0028\u0029",
+            "name": "getSourceLanguage",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationResponseInterface.html#method_getSourceLanguage"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationServiceInterface",
+            "name": "TranslationServiceInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationServiceInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslationServiceInterface\u003A\u003Atranslate\u0028\u0029",
+            "name": "translate",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslationServiceInterface.html#method_translate"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslatorInterface",
+            "name": "TranslatorInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslatorInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslatorInterface\u003A\u003Asupports\u0028\u0029",
+            "name": "supports",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslatorInterface.html#method_supports"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\TranslatorInterface\u003A\u003Atranslate\u0028\u0029",
+            "name": "translate",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-TranslatorInterface.html#method_translate"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\DefaultProviderValidator",
+            "name": "DefaultProviderValidator",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-DefaultProviderValidator.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\DefaultProviderValidator\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-DefaultProviderValidator.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\DefaultProviderValidator\u003A\u003AvalidateText\u0028\u0029",
+            "name": "validateText",
+            "summary": "Validates\u0020that\u0020text\u0020is\u0020not\u0020empty\u0020and\u0020does\u0020not\u0020exceed\u0020maximum\u0020length.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-DefaultProviderValidator.html#method_validateText"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\DefaultProviderValidator\u003A\u003AvalidatePostNormalizationLanguageCode\u0028\u0029",
+            "name": "validatePostNormalizationLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-DefaultProviderValidator.html#method_validatePostNormalizationLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\DefaultProviderValidator\u003A\u003AvalidatePreNormalizationLanguageCodeFormat\u0028\u0029",
+            "name": "validatePreNormalizationLanguageCodeFormat",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-DefaultProviderValidator.html#method_validatePreNormalizationLanguageCodeFormat"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\LanguageRole",
+            "name": "LanguageRole",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-LanguageRole.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\LanguageRole\u003A\u003ASOURCE",
+            "name": "SOURCE",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-LanguageRole.html#enumcase_SOURCE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\LanguageRole\u003A\u003ATARGET",
+            "name": "TARGET",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-LanguageRole.html#enumcase_TARGET"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\ProviderValidatorInterface",
+            "name": "ProviderValidatorInterface",
+            "summary": "Provider\u002Dspecific\u0020validator\u0020for\u0020translation\u0020input.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-ProviderValidatorInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\ProviderValidatorInterface\u003A\u003AvalidatePreNormalizationLanguageCodeFormat\u0028\u0029",
+            "name": "validatePreNormalizationLanguageCodeFormat",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-ProviderValidatorInterface.html#method_validatePreNormalizationLanguageCodeFormat"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\ProviderValidatorInterface\u003A\u003AvalidateText\u0028\u0029",
+            "name": "validateText",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-ProviderValidatorInterface.html#method_validateText"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\ProviderValidatorInterface\u003A\u003AvalidatePostNormalizationLanguageCode\u0028\u0029",
+            "name": "validatePostNormalizationLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-ProviderValidatorInterface.html#method_validatePostNormalizationLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\ProviderValidatorRegistryInterface",
+            "name": "ProviderValidatorRegistryInterface",
+            "summary": "Registry\u0020that\u0020provides\u0020access\u0020to\u0020provider\u002Dspecific\u0020validators.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-ProviderValidatorRegistryInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\ProviderValidatorRegistryInterface\u003A\u003AgetValidator\u0028\u0029",
+            "name": "getValidator",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-ProviderValidatorRegistryInterface.html#method_getValidator"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\ValidationPolicyResolverInterface",
+            "name": "ValidationPolicyResolverInterface",
+            "summary": "Resolves\u0020which\u0020validation\u0020profile\u0020should\u0020be\u0020used\u0020for\u0020a\u0020translation\u0020provider.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-ValidationPolicyResolverInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\ValidationPolicyResolverInterface\u003A\u003Aresolve\u0028\u0029",
+            "name": "resolve",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-ValidationPolicyResolverInterface.html#method_resolve"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\ValidationProfile",
+            "name": "ValidationProfile",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-ValidationProfile.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator\\ValidationProfile\u003A\u003AAI_GENERIC",
+            "name": "AI_GENERIC",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Validator-ValidationProfile.html#constant_AI_GENERIC"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\ContentDiscoveryQuery",
+            "name": "ContentDiscoveryQuery",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryQuery.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\ContentDiscoveryQuery\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryQuery.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\ContentDiscoveryQuery\u003A\u003A\u0024sortDirection",
+            "name": "sortDirection",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryQuery.html#property_sortDirection"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\ContentDiscoveryQuery\u003A\u003A\u0024targetLanguageCode",
+            "name": "targetLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryQuery.html#property_targetLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\ContentDiscoveryQuery\u003A\u003A\u0024scope",
+            "name": "scope",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryQuery.html#property_scope"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\ContentDiscoveryQuery\u003A\u003A\u0024offset",
+            "name": "offset",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryQuery.html#property_offset"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\ContentDiscoveryQuery\u003A\u003A\u0024limit",
+            "name": "limit",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryQuery.html#property_limit"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\ContentDiscoveryQuery\u003A\u003A\u0024contentTypeIdentifier",
+            "name": "contentTypeIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryQuery.html#property_contentTypeIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\ContentDiscoveryQuery\u003A\u003A\u0024searchQuery",
+            "name": "searchQuery",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryQuery.html#property_searchQuery"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\ContentDiscoveryQuery\u003A\u003A\u0024sortBy",
+            "name": "sortBy",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryQuery.html#property_sortBy"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\ContentDiscoveryServiceInterface",
+            "name": "ContentDiscoveryServiceInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryServiceInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\ContentDiscoveryServiceInterface\u003A\u003AfindMissingTranslations\u0028\u0029",
+            "name": "findMissingTranslations",
+            "summary": "Returns\u0020content\u0020items\u0020that\u0020are\u0020missing\u0020\u0024targetLanguageCode\u0020and\u0020that\u0020the\u0020current\u0020user\u0020may\u0020edit\ninto\u0020it,\u0020limited\u0020to\u0020the\u0020content\u0020structure\u0020root\u0020whatever\u0020the\u0020user\u0027s\u0020access\u0020to\u0020the\u0020root\u0020itself.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryServiceInterface.html#method_findMissingTranslations"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event\\BulkTranslationJobFinishedEvent",
+            "name": "BulkTranslationJobFinishedEvent",
+            "summary": "Emitted\u0020once\u0020a\u0020bulk\u0020translation\u0020job\u0020has\u0020run\u0020to\u0020a\u0020terminal\u0020state\u0020\u0028\u007B\u0040see\u0020JobStatus\u003A\u003ASTATUS_COMPLETED\u007D,\n\u007B\u0040see\u0020JobStatus\u003A\u003ASTATUS_FOR_REVIEW\u007D\u0020or\u0020\u007B\u0040see\u0020JobStatus\u003A\u003ASTATUS_FAILED\u007D\u0029,\u0020regardless\u0020of\u0020whether\u0020the\u0020user\u0020it\u0020ran\u0020as\ncan\u0020still\u0020be\u0020notified.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobFinishedEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event\\BulkTranslationJobFinishedEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobFinishedEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event\\BulkTranslationJobFinishedEvent\u003A\u003A\u0024job",
+            "name": "job",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobFinishedEvent.html#property_job"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event\\BulkTranslationJobFinishedEvent\u003A\u003A\u0024status",
+            "name": "status",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobFinishedEvent.html#property_status"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event\\BulkTranslationJobFinishedEvent\u003A\u003A\u0024failedItems",
+            "name": "failedItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobFinishedEvent.html#property_failedItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event\\BulkTranslationJobRemovedEvent",
+            "name": "BulkTranslationJobRemovedEvent",
+            "summary": "Emitted\u0020once\u0020the\u0020removal\u0020of\u0020a\u0020bulk\u0020translation\u0020job\u0020requested\u0020by\u0020a\u0020user\u0020has\u0020finished.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobRemovedEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event\\BulkTranslationJobRemovedEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobRemovedEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event\\BulkTranslationJobRemovedEvent\u003A\u003A\u0024job",
+            "name": "job",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobRemovedEvent.html#property_job"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event\\BulkTranslationJobRemovedEvent\u003A\u003A\u0024userId",
+            "name": "userId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobRemovedEvent.html#property_userId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event\\BulkTranslationJobRemovedEvent\u003A\u003A\u0024remainingItems",
+            "name": "remainingItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobRemovedEvent.html#property_remainingItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event\\BulkTranslationJobStartedEvent",
+            "name": "BulkTranslationJobStartedEvent",
+            "summary": "Emitted\u0020once\u0020a\u0020pending\u0020bulk\u0020translation\u0020job\u0020has\u0020been\u0020moved\u0020to\u0020\u007B\u0040see\u0020JobStatus\u003A\u003ASTATUS_IN_PROGRESS\u007D\nand\u0020its\u0020worker\u0020starts\u0020processing\u0020the\u0020items.\u0020A\u0020job\u0020that\u0020is\u0020already\u0020in\u0020progress\u0020when\u0020the\u0020worker\u0020picks\u0020it\u0020up\n\u0028a\u0020retry,\u0020or\u0020a\u0020message\u0020delivered\u0020again\u0029\u0020does\u0020not\u0020emit\u0020it\u0020again.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobStartedEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event\\BulkTranslationJobStartedEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobStartedEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event\\BulkTranslationJobStartedEvent\u003A\u003A\u0024jobId",
+            "name": "jobId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobStartedEvent.html#property_jobId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event\\BulkTranslationJobStartedEvent\u003A\u003A\u0024creatorId",
+            "name": "creatorId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobStartedEvent.html#property_creatorId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event\\BulkTranslationJobStartedEvent\u003A\u003A\u0024jobTitle",
+            "name": "jobTitle",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobStartedEvent.html#property_jobTitle"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\ActiveJobForTargetLanguageException",
+            "name": "ActiveJobForTargetLanguageException",
+            "summary": "Thrown\u0020when\u0020a\u0020job\u0020would\u0020become\u0020active\u0020for\u0020a\u0020target\u0020language\u0020that\u0020already\u0020has\u0020a\u0020pending\u0020or\u0020in\u002Dprogress\u0020job.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-ActiveJobForTargetLanguageException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\ActiveJobForTargetLanguageException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-ActiveJobForTargetLanguageException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\ActiveJobForTargetLanguageException\u003A\u003A\u0024targetLanguageCode",
+            "name": "targetLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-ActiveJobForTargetLanguageException.html#property_targetLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\InvalidJobIdException",
+            "name": "InvalidJobIdException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-InvalidJobIdException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\InvalidJobIdException\u003A\u003AforInvalidId\u0028\u0029",
+            "name": "forInvalidId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-InvalidJobIdException.html#method_forInvalidId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\InvalidJobRemovalException",
+            "name": "InvalidJobRemovalException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-InvalidJobRemovalException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\InvalidJobRemovalException\u003A\u003AdraftsCannotBeKept\u0028\u0029",
+            "name": "draftsCannotBeKept",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-InvalidJobRemovalException.html#method_draftsCannotBeKept"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemContentRemovedException",
+            "name": "JobItemContentRemovedException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemContentRemovedException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemContentRemovedException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemContentRemovedException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemContentRemovedException\u003A\u003A\u0024jobItemIds",
+            "name": "jobItemIds",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemContentRemovedException.html#property_jobItemIds"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemNotFoundException",
+            "name": "JobItemNotFoundException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemNotFoundException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemNotFoundException\u003A\u003AforMissingIds\u0028\u0029",
+            "name": "forMissingIds",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemNotFoundException.html#method_forMissingIds"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemNotFoundException\u003A\u003AforMissingAutoTranslation\u0028\u0029",
+            "name": "forMissingAutoTranslation",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemNotFoundException.html#method_forMissingAutoTranslation"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemNotRetranslatableException",
+            "name": "JobItemNotRetranslatableException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemNotRetranslatableException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemNotRetranslatableException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemNotRetranslatableException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemNotReviewableException",
+            "name": "JobItemNotReviewableException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemNotReviewableException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemNotReviewableException\u003A\u003AforJobItem\u0028\u0029",
+            "name": "forJobItem",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemNotReviewableException.html#method_forJobItem"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemPublishedVersionDeletedException",
+            "name": "JobItemPublishedVersionDeletedException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemPublishedVersionDeletedException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemPublishedVersionDeletedException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemPublishedVersionDeletedException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemVersionRemovedException",
+            "name": "JobItemVersionRemovedException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemVersionRemovedException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemVersionRemovedException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemVersionRemovedException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemWithoutProviderException",
+            "name": "JobItemWithoutProviderException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemWithoutProviderException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobItemWithoutProviderException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobItemWithoutProviderException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobNotFoundException",
+            "name": "JobNotFoundException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobNotFoundException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobNotFoundException\u003A\u003AforMissingId\u0028\u0029",
+            "name": "forMissingId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobNotFoundException.html#method_forMissingId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobNotIdleException",
+            "name": "JobNotIdleException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobNotIdleException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobNotIdleException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobNotIdleException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobNotRetryableException",
+            "name": "JobNotRetryableException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobNotRetryableException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception\\JobNotRetryableException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Exception-JobNotRetryableException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\JobServiceInterface",
+            "name": "JobServiceInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\JobServiceInterface\u003A\u003AcreateBulkTranslationJob\u0028\u0029",
+            "name": "createBulkTranslationJob",
+            "summary": "The\u0020active\u0020job\u0020check\u0020sees\u0020only\u0020the\u0020jobs\u0020committed\u0020before\u0020the\u0020call\u0020and\u0020takes\u0020no\u0020lock,\u0020so\u0020a\u0020parallel\u0020call\u0020can\nstill\u0020create\u0020a\u0020second\u0020job\u0020for\u0020the\u0020same\u0020target\u0020language.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_createBulkTranslationJob"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\JobServiceInterface\u003A\u003AgetBulkTranslationJob\u0028\u0029",
+            "name": "getBulkTranslationJob",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_getBulkTranslationJob"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\JobServiceInterface\u003A\u003AfindBulkTranslationJobs\u0028\u0029",
+            "name": "findBulkTranslationJobs",
+            "summary": "Returns\u0020a\u0020page\u0020of\u0020jobs\u0020ordered\u0020newest\u0020first,\u0020together\u0020with\u0020the\u0020total\u0020number\u0020of\u0020matching\u0020jobs\nso\u0020a\u0020caller\u0020can\u0020paginate.\u0020Jobs\u0020pending\u0020removal\u0020are\u0020left\u0020out.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findBulkTranslationJobs"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\JobServiceInterface\u003A\u003AcountBulkTranslationJobs\u0028\u0029",
+            "name": "countBulkTranslationJobs",
+            "summary": "Jobs\u0020pending\u0020removal\u0020are\u0020not\u0020counted.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_countBulkTranslationJobs"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\JobServiceInterface\u003A\u003AfindBulkTranslationJobCreatorIds\u0028\u0029",
+            "name": "findBulkTranslationJobCreatorIds",
+            "summary": "Leaves\u0020out\u0020creators\u0020whose\u0020only\u0020jobs\u0020are\u0020pending\u0020removal.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findBulkTranslationJobCreatorIds"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\JobServiceInterface\u003A\u003AfindBulkTranslationJobTargetLanguageCodes\u0028\u0029",
+            "name": "findBulkTranslationJobTargetLanguageCodes",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findBulkTranslationJobTargetLanguageCodes"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\JobServiceInterface\u003A\u003AfindJobItems\u0028\u0029",
+            "name": "findJobItems",
+            "summary": "Does\u0020not\u0020check\u0020whether\u0020the\u0020job\u0020is\u0020pending\u0020removal\u003A\u0020load\u0020it\u0020with\u0020getBulkTranslationJob\u0028\u0029\u0020first.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findJobItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\JobServiceInterface\u003A\u003AreviewBulkTranslationJobItems\u0028\u0029",
+            "name": "reviewBulkTranslationJobItems",
+            "summary": "Applies\u0020an\u0020approve\u0020or\u0020reject\u0020review\u0020decision\u0020to\u0020the\u0020given\u0020bulk\u0020translation\u0020job\u0020items.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_reviewBulkTranslationJobItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\JobServiceInterface\u003A\u003AretryBulkTranslationJob\u0028\u0029",
+            "name": "retryBulkTranslationJob",
+            "summary": "Re\u002Dqueues\u0020the\u0020failed\u0020items\u0020of\u0020the\u0020given\u0020bulk\u0020translation\u0020job\u0020for\u0020another\u0020translation\u0020attempt\u003B\nalready\u002Dcompleted\u0020items\u0020and\u0020failed\u0020items\u0020whose\u0020content\u0020is\u0020deleted\u0020or\u0020in\u0020the\u0020trash\u0020are\u0020left\u0020untouched.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_retryBulkTranslationJob"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\JobServiceInterface\u003A\u003AremoveBulkTranslationJob\u0028\u0029",
+            "name": "removeBulkTranslationJob",
+            "summary": "Schedules\u0020the\u0020removal\u0020of\u0020a\u0020job\u0020of\u0020any\u0020status,\u0020optionally\u0020keeping\u0020the\u0020drafts\u0020of\u0020a\u0020partially\u0020created\u0020job.\u0020A\u0020pending\nor\u0020in\u002Dprogress\u0020job\u0020is\u0020cancelled\u0020first\u003B\u0020a\u0020finished\u0020job\u0020that\u0020is\u0020retranslating\u0020an\u0020item\u0020is\u0020removed\u0020as\u0020a\u0020whole\u0020and\ncounts\u0020as\u0020partially\u0020created\u0020until\u0020that\u0020item\u0020finishes.\u0020Items\u0020whose\u0020content\u0020no\u0020longer\u0020exists\u0020are\u0020not\u0020checked.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_removeBulkTranslationJob"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\JobServiceInterface\u003A\u003AretranslateJobItem\u0028\u0029",
+            "name": "retranslateJobItem",
+            "summary": "Reruns\u0020the\u0020translation\u0020of\u0020a\u0020completed\u0020or\u0020failed\u0020job\u0020item.\u0020The\u0020job\u0020itself\u0020must\u0020be\u0020finished\u0020and\u0020idle\n\u0028completed,\u0020for\u0020review\u0020or\u0020failed\u0029.\u0020The\u0020item\u0027s\u0020previous\u0020draft\u0020is\u0020removed\u0020once\u0020the\u0020new\u0020one\u0020is\u0020created.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_retranslateJobItem"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\ContentDiscoveryScope",
+            "name": "ContentDiscoveryScope",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-ContentDiscoveryScope.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\ContentDiscoveryScope\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-ContentDiscoveryScope.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\ContentDiscoveryScope\u003A\u003AgetSourceContentId\u0028\u0029",
+            "name": "getSourceContentId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-ContentDiscoveryScope.html#method_getSourceContentId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\ContentDiscoveryScope\u003A\u003AgetSourceLocationId\u0028\u0029",
+            "name": "getSourceLocationId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-ContentDiscoveryScope.html#method_getSourceLocationId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\ContentDiscoveryScope\u003A\u003AgetSourceLanguageCode\u0028\u0029",
+            "name": "getSourceLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-ContentDiscoveryScope.html#method_getSourceLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\ContentDiscoveryScope\u003A\u003AgetContentIds\u0028\u0029",
+            "name": "getContentIds",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-ContentDiscoveryScope.html#method_getContentIds"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\ContentDiscoveryScope\u003A\u003AgetLocationIds\u0028\u0029",
+            "name": "getLocationIds",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-ContentDiscoveryScope.html#method_getLocationIds"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\ContentDiscoveryScope\u003A\u003AisIncludeSubtree\u0028\u0029",
+            "name": "isIncludeSubtree",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-ContentDiscoveryScope.html#method_isIncludeSubtree"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\ContentDiscoverySortField",
+            "name": "ContentDiscoverySortField",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-ContentDiscoverySortField.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\ContentDiscoverySortField\u003A\u003AgetValues\u0028\u0029",
+            "name": "getValues",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-ContentDiscoverySortField.html#method_getValues"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\ContentDiscoverySortField\u003A\u003ANAME",
+            "name": "NAME",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-ContentDiscoverySortField.html#enumcase_NAME"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\ContentDiscoverySortField\u003A\u003ACONTENT_TYPE",
+            "name": "CONTENT_TYPE",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-ContentDiscoverySortField.html#enumcase_CONTENT_TYPE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job",
+            "name": "Job",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003AisRetryable\u0028\u0029",
+            "name": "isRetryable",
+            "summary": "Only\u0020a\u0020finished\u0020job\u0020with\u0020failed\u0020items\u0020can\u0020be\u0020retried.\u0020The\u0020retry\u0020claim\u0020repeats\u0020this\u0020condition\u0020in\u0020SQL.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#method_isRetryable"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024id",
+            "name": "id",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_id"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024title",
+            "name": "title",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_title"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024status",
+            "name": "status",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_status"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024scope",
+            "name": "scope",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_scope"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024targetLanguageCodes",
+            "name": "targetLanguageCodes",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_targetLanguageCodes"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024creatorId",
+            "name": "creatorId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_creatorId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024runUserId",
+            "name": "runUserId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_runUserId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024createdAt",
+            "name": "createdAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_createdAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024updatedAt",
+            "name": "updatedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_updatedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024queuedAt",
+            "name": "queuedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_queuedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024startedAt",
+            "name": "startedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_startedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024finishedAt",
+            "name": "finishedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_finishedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024cancelledAt",
+            "name": "cancelledAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_cancelledAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024totalItems",
+            "name": "totalItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_totalItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024processedItems",
+            "name": "processedItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_processedItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024successfulItems",
+            "name": "successfulItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_successfulItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024failedItems",
+            "name": "failedItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_failedItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024reviewItems",
+            "name": "reviewItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_reviewItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024payload",
+            "name": "payload",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_payload"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Job\u003A\u003A\u0024partiallyRemoved",
+            "name": "partiallyRemoved",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Job.html#property_partiallyRemoved"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobCreateStruct",
+            "name": "JobCreateStruct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobCreateStruct.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobCreateStruct\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobCreateStruct.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobCreateStruct\u003A\u003AwithCreatorId\u0028\u0029",
+            "name": "withCreatorId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobCreateStruct.html#method_withCreatorId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobCreateStruct\u003A\u003AMAX_TITLE_LENGTH",
+            "name": "MAX_TITLE_LENGTH",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobCreateStruct.html#constant_MAX_TITLE_LENGTH"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobCreateStruct\u003A\u003A\u0024scope",
+            "name": "scope",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobCreateStruct.html#property_scope"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobCreateStruct\u003A\u003A\u0024targetLanguageCodes",
+            "name": "targetLanguageCodes",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobCreateStruct.html#property_targetLanguageCodes"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobCreateStruct\u003A\u003A\u0024creatorId",
+            "name": "creatorId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobCreateStruct.html#property_creatorId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobCreateStruct\u003A\u003A\u0024title",
+            "name": "title",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobCreateStruct.html#property_title"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobCreateStruct\u003A\u003A\u0024providerIdentifiers",
+            "name": "providerIdentifiers",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobCreateStruct.html#property_providerIdentifiers"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobCreateStruct\u003A\u003A\u0024payload",
+            "name": "payload",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobCreateStruct.html#property_payload"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobCreateStruct\u003A\u003A\u0024totalItems",
+            "name": "totalItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobCreateStruct.html#property_totalItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem",
+            "name": "JobItem",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003AisUnpublishedVersionDeleted\u0028\u0029",
+            "name": "isUnpublishedVersionDeleted",
+            "summary": "A\u0020completed\u0020item\u0020whose\u0020translated\u0020draft\u0020was\u0020deleted\u0020before\u0020it\u0020was\u0020published\u003A\u0020it\u0020can\u0020no\u0020longer\u0020be\u0020reviewed,\nretranslated\u0020or\u0020compared\u0020side\u0020by\u0020side.\u0020Deleting\u0020the\u0020archived\u0020version\u0020of\u0020a\u0020published\u0020translation\u0020does\u0020not\u0020count.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#method_isUnpublishedVersionDeleted"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003AisPublishedVersionDeleted\u0028\u0029",
+            "name": "isPublishedVersionDeleted",
+            "summary": "A\u0020completed\u0020item\u0020whose\u0020translation\u0020was\u0020published\u0020and\u0020whose\u0020archived\u0020version\u0020was\u0020deleted\u0020afterwards\u003A\u0020the\u0020content\nkeeps\u0020the\u0020translation,\u0020but\u0020the\u0020item\u0020can\u0020no\u0020longer\u0020be\u0020reviewed,\u0020retranslated\u0020or\u0020compared\u0020side\u0020by\u0020side.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#method_isPublishedVersionDeleted"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003AisVersionDeleted\u0028\u0029",
+            "name": "isVersionDeleted",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#method_isVersionDeleted"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024id",
+            "name": "id",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_id"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024jobId",
+            "name": "jobId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_jobId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024contentId",
+            "name": "contentId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_contentId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024contentTypeIdentifier",
+            "name": "contentTypeIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_contentTypeIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024contentName",
+            "name": "contentName",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_contentName"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024locationId",
+            "name": "locationId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_locationId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024status",
+            "name": "status",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_status"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024targetLanguageCode",
+            "name": "targetLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_targetLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024providerIdentifier",
+            "name": "providerIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_providerIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024createdAt",
+            "name": "createdAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_createdAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024updatedAt",
+            "name": "updatedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_updatedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024startedAt",
+            "name": "startedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_startedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024finishedAt",
+            "name": "finishedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_finishedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024reviewStatus",
+            "name": "reviewStatus",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_reviewStatus"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024autoTranslationId",
+            "name": "autoTranslationId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_autoTranslationId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024versionNo",
+            "name": "versionNo",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_versionNo"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItem\u003A\u003A\u0024translationPublished",
+            "name": "translationPublished",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItem.html#property_translationPublished"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemList",
+            "name": "JobItemList",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemList.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemList\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemList.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemList\u003A\u003AgetIterator\u0028\u0029",
+            "name": "getIterator",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemList.html#method_getIterator"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemList\u003A\u003Acount\u0028\u0029",
+            "name": "count",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemList.html#method_count"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemList\u003A\u003A\u0024items",
+            "name": "items",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemList.html#property_items"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemList\u003A\u003A\u0024totalCount",
+            "name": "totalCount",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemList.html#property_totalCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemQuery",
+            "name": "JobItemQuery",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemQuery\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemQuery\u003A\u003ADEFAULT_LIMIT",
+            "name": "DEFAULT_LIMIT",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html#constant_DEFAULT_LIMIT"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemQuery\u003A\u003A\u0024jobId",
+            "name": "jobId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html#property_jobId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemQuery\u003A\u003A\u0024offset",
+            "name": "offset",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html#property_offset"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemQuery\u003A\u003A\u0024limit",
+            "name": "limit",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html#property_limit"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemQuery\u003A\u003A\u0024status",
+            "name": "status",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html#property_status"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemQuery\u003A\u003A\u0024reviewStatus",
+            "name": "reviewStatus",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html#property_reviewStatus"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemQuery\u003A\u003A\u0024targetLanguageCode",
+            "name": "targetLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html#property_targetLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemQuery\u003A\u003A\u0024contentTypeIdentifier",
+            "name": "contentTypeIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html#property_contentTypeIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemStatus",
+            "name": "JobItemStatus",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemStatus.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemStatus\u003A\u003AisProcessable\u0028\u0029",
+            "name": "isProcessable",
+            "summary": "True\u0020while\u0020the\u0020async\u0020job\u0020worker\u0020may\u0020still\u0020write\u0020to\u0020the\u0020item,\u0020i.e.\u0020it\u0020has\u0020not\nreached\u0020a\u0020terminal\u0020state\u0020yet.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemStatus.html#method_isProcessable"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemStatus\u003A\u003ASTATUS_PENDING",
+            "name": "STATUS_PENDING",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemStatus.html#enumcase_STATUS_PENDING"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemStatus\u003A\u003ASTATUS_IN_PROGRESS",
+            "name": "STATUS_IN_PROGRESS",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemStatus.html#enumcase_STATUS_IN_PROGRESS"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemStatus\u003A\u003ASTATUS_COMPLETED",
+            "name": "STATUS_COMPLETED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemStatus.html#enumcase_STATUS_COMPLETED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemStatus\u003A\u003ASTATUS_FAILED",
+            "name": "STATUS_FAILED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemStatus.html#enumcase_STATUS_FAILED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemStatus\u003A\u003ASTATUS_CANCELLED",
+            "name": "STATUS_CANCELLED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemStatus.html#enumcase_STATUS_CANCELLED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobItemStatus\u003A\u003ASTATUS_NOT_CREATED",
+            "name": "STATUS_NOT_CREATED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemStatus.html#enumcase_STATUS_NOT_CREATED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobList",
+            "name": "JobList",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobList.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobList\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobList.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobList\u003A\u003AgetIterator\u0028\u0029",
+            "name": "getIterator",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobList.html#method_getIterator"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobList\u003A\u003Acount\u0028\u0029",
+            "name": "count",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobList.html#method_count"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobList\u003A\u003A\u0024items",
+            "name": "items",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobList.html#property_items"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobList\u003A\u003A\u0024totalCount",
+            "name": "totalCount",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobList.html#property_totalCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobQuery",
+            "name": "JobQuery",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobQuery\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobQuery\u003A\u003ADEFAULT_LIMIT",
+            "name": "DEFAULT_LIMIT",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html#constant_DEFAULT_LIMIT"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobQuery\u003A\u003A\u0024sortDirection",
+            "name": "sortDirection",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html#property_sortDirection"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobQuery\u003A\u003A\u0024offset",
+            "name": "offset",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html#property_offset"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobQuery\u003A\u003A\u0024limit",
+            "name": "limit",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html#property_limit"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobQuery\u003A\u003A\u0024statuses",
+            "name": "statuses",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html#property_statuses"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobQuery\u003A\u003A\u0024targetLanguageCodes",
+            "name": "targetLanguageCodes",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html#property_targetLanguageCodes"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobQuery\u003A\u003A\u0024creatorId",
+            "name": "creatorId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html#property_creatorId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobQuery\u003A\u003A\u0024search",
+            "name": "search",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html#property_search"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobQuery\u003A\u003A\u0024sortField",
+            "name": "sortField",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html#property_sortField"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobQuery\u003A\u003A\u0024performCount",
+            "name": "performCount",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html#property_performCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobQuery\u003A\u003A\u0024subtreePathStrings",
+            "name": "subtreePathStrings",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html#property_subtreePathStrings"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobSortField",
+            "name": "JobSortField",
+            "summary": "Columns\u0020a\u0020list\u0020of\u0020bulk\u0020translation\u0020jobs\u0020can\u0020be\u0020ordered\u0020by.\u0020Text\u0020columns\u0020order\u0020case\u002Dinsensitively\u003B\naccent\u0020and\u0020locale\u0020ordering\u0020follow\u0020the\u0020database\u0020collation.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobSortField.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobSortField\u003A\u003ATITLE",
+            "name": "TITLE",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobSortField.html#enumcase_TITLE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobSortField\u003A\u003ACREATED_AT",
+            "name": "CREATED_AT",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobSortField.html#enumcase_CREATED_AT"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobSortField\u003A\u003ASTATUS",
+            "name": "STATUS",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobSortField.html#enumcase_STATUS"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobSortField\u003A\u003ACREATOR",
+            "name": "CREATOR",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobSortField.html#enumcase_CREATOR"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobSortField\u003A\u003ATARGET_LANGUAGE",
+            "name": "TARGET_LANGUAGE",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobSortField.html#enumcase_TARGET_LANGUAGE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobStatus",
+            "name": "JobStatus",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobStatus.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobStatus\u003A\u003AgetValues\u0028\u0029",
+            "name": "getValues",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobStatus.html#method_getValues"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobStatus\u003A\u003ASTATUS_PENDING",
+            "name": "STATUS_PENDING",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobStatus.html#enumcase_STATUS_PENDING"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobStatus\u003A\u003ASTATUS_IN_PROGRESS",
+            "name": "STATUS_IN_PROGRESS",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobStatus.html#enumcase_STATUS_IN_PROGRESS"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobStatus\u003A\u003ASTATUS_FOR_REVIEW",
+            "name": "STATUS_FOR_REVIEW",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobStatus.html#enumcase_STATUS_FOR_REVIEW"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobStatus\u003A\u003ASTATUS_COMPLETED",
+            "name": "STATUS_COMPLETED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobStatus.html#enumcase_STATUS_COMPLETED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobStatus\u003A\u003ASTATUS_FAILED",
+            "name": "STATUS_FAILED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobStatus.html#enumcase_STATUS_FAILED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\JobStatus\u003A\u003ASTATUS_CANCELLED",
+            "name": "STATUS_CANCELLED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobStatus.html#enumcase_STATUS_CANCELLED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Scope",
+            "name": "Scope",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Scope.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Scope\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Scope.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Scope\u003A\u003A\u0024sourceLanguageCode",
+            "name": "sourceLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Scope.html#property_sourceLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Scope\u003A\u003A\u0024contentIds",
+            "name": "contentIds",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Scope.html#property_contentIds"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Scope\u003A\u003A\u0024locationIds",
+            "name": "locationIds",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Scope.html#property_locationIds"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values\\Scope\u003A\u003A\u0024includeSubtree",
+            "name": "includeSubtree",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-Scope.html#property_includeSubtree"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Exception\\AlreadyExistsExceptionInterface",
+            "name": "AlreadyExistsExceptionInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Exception-AlreadyExistsExceptionInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Exception\\InvalidLocationPathStringException",
+            "name": "InvalidLocationPathStringException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Exception-InvalidLocationPathStringException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Exception\\InvalidLocationPathStringException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Exception-InvalidLocationPathStringException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Exception\\InvalidRequestExceptionInterface",
+            "name": "InvalidRequestExceptionInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Exception-InvalidRequestExceptionInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Exception\\InvalidSortDirectionException",
+            "name": "InvalidSortDirectionException",
+            "summary": "Thrown\u0020when\u0020a\u0020sort\u0020direction\u0020is\u0020not\u0020SortDirection\u003A\u003AASC\u0020or\u0020SortDirection\u003A\u003ADESC.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Exception-InvalidSortDirectionException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Exception\\InvalidSortDirectionException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Exception-InvalidSortDirectionException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Exception\\NotFoundExceptionInterface",
+            "name": "NotFoundExceptionInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Exception-NotFoundExceptionInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Exception\\ReviewItemLanguageNotFoundException",
+            "name": "ReviewItemLanguageNotFoundException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Exception-ReviewItemLanguageNotFoundException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Exception\\ReviewItemLanguageNotFoundException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Exception-ReviewItemLanguageNotFoundException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\ReviewItemServiceInterface",
+            "name": "ReviewItemServiceInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\ReviewItemServiceInterface\u003A\u003AfindReviewItems\u0028\u0029",
+            "name": "findReviewItems",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findReviewItems"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\ReviewItemServiceInterface\u003A\u003AfindDistinctContentTypeIdentifiers\u0028\u0029",
+            "name": "findDistinctContentTypeIdentifiers",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findDistinctContentTypeIdentifiers"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\ReviewItemServiceInterface\u003A\u003AfindDistinctTargetLanguageIds\u0028\u0029",
+            "name": "findDistinctTargetLanguageIds",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findDistinctTargetLanguageIds"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\ReviewItemServiceInterface\u003A\u003AfindDistinctCreatorIds\u0028\u0029",
+            "name": "findDistinctCreatorIds",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findDistinctCreatorIds"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\ReviewItemServiceInterface\u003A\u003AfindNewestJobTitles\u0028\u0029",
+            "name": "findNewestJobTitles",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findNewestJobTitles"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\BulkTranslationContext",
+            "name": "BulkTranslationContext",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-BulkTranslationContext.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\BulkTranslationContext\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-BulkTranslationContext.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\BulkTranslationContext\u003A\u003A\u0024jobItemId",
+            "name": "jobItemId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-BulkTranslationContext.html#property_jobItemId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\BulkTranslationContext\u003A\u003A\u0024jobId",
+            "name": "jobId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-BulkTranslationContext.html#property_jobId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\BulkTranslationContext\u003A\u003A\u0024jobItemStatus",
+            "name": "jobItemStatus",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-BulkTranslationContext.html#property_jobItemStatus"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\BulkTranslationContext\u003A\u003A\u0024jobTitle",
+            "name": "jobTitle",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-BulkTranslationContext.html#property_jobTitle"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\BulkTranslationContext\u003A\u003A\u0024jobCreatorId",
+            "name": "jobCreatorId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-BulkTranslationContext.html#property_jobCreatorId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\AbstractCompositeCriterion",
+            "name": "AbstractCompositeCriterion",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-AbstractCompositeCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\AbstractCompositeCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-AbstractCompositeCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\AbstractCompositeCriterion\u003A\u003AgetCriteria\u0028\u0029",
+            "name": "getCriteria",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-AbstractCompositeCriterion.html#method_getCriteria"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\ContentNameCriterion",
+            "name": "ContentNameCriterion",
+            "summary": "Matches\u0020translations\u0020whose\u0020content\u0020name\u0020contains\u0020the\u0020given\u0020phrase,\u0020case\u002Dinsensitively.\u0020The\u0020name\nis\u0020the\u0020one\u0020a\u0020review\u0020item\u0020displays,\u0020that\u0020is\u0020the\u0020source\u002Dlanguage\u0020name\u0020of\u0020the\u0020published\u0020version\nwith\u0020a\u0020fallback\u0020to\u0020the\u0020main\u002Dlanguage\u0020name\u003B\u0020deleted\u0020content\u0020has\u0020no\u0020name\u0020and\u0020never\u0020matches.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ContentNameCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\ContentNameCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ContentNameCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\ContentNameCriterion\u003A\u003AgetPhrase\u0028\u0029",
+            "name": "getPhrase",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ContentNameCriterion.html#method_getPhrase"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\ContentTypeCriterion",
+            "name": "ContentTypeCriterion",
+            "summary": "Matches\u0020translations\u0020of\u0020content\u0020of\u0020the\u0020given\u0020content\u0020types,\u0020identified\u0020by\u0020content\u0020type\nidentifier.\u0020Covers\u0020bulk\u0020and\u0020individual\u0020translations\u0020alike\u003B\u0020translations\u0020of\u0020deleted\u0020content\nnever\u0020match.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ContentTypeCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\ContentTypeCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ContentTypeCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\ContentTypeCriterion\u003A\u003AgetIdentifiers\u0028\u0029",
+            "name": "getIdentifiers",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ContentTypeCriterion.html#method_getIdentifiers"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\CriterionInterface",
+            "name": "CriterionInterface",
+            "summary": "Sealed\u003A\u0020only\u0020the\u0020criteria\u0020shipped\u0020in\u0020this\u0020namespace\u0020are\u0020supported.\u0020The\u0020review\u0020queue\u0020rejects\u0020any\nother\u0020implementation\u0020with\u0020a\u0020LogicException.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-CriterionInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\JobCreatorCriterion",
+            "name": "JobCreatorCriterion",
+            "summary": "Matches\u0020translations\u0020belonging\u0020to\u0020bulk\u0020jobs\u0020created\u0020by\u0020any\u0020of\u0020the\u0020given\u0020users,\u0020so\u0020individual\ntranslations\u0020are\u0020excluded.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobCreatorCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\JobCreatorCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobCreatorCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\JobCreatorCriterion\u003A\u003AgetCreatorIds\u0028\u0029",
+            "name": "getCreatorIds",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobCreatorCriterion.html#method_getCreatorIds"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\JobIdCriterion",
+            "name": "JobIdCriterion",
+            "summary": "Matches\u0020translations\u0020belonging\u0020to\u0020any\u0020of\u0020the\u0020given\u0020bulk\u0020translation\u0020jobs,\u0020so\u0020individual\u0020translations\nare\u0020excluded.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobIdCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\JobIdCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobIdCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\JobIdCriterion\u003A\u003AgetJobIds\u0028\u0029",
+            "name": "getJobIds",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobIdCriterion.html#method_getJobIds"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\JobItemStatusCriterion",
+            "name": "JobItemStatusCriterion",
+            "summary": "Matches\u0020translations\u0020linked\u0020to\u0020bulk\u0020job\u0020items\u0020with\u0020any\u0020of\u0020the\u0020given\u0020execution\u0020statuses.\u0020Job\u0020item\nstatus\u0020is\u0020only\u0020known\u0020for\u0020bulk\u0020translations,\u0020so\u0020individual\u0020ones\u0020are\u0020excluded.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobItemStatusCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\JobItemStatusCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobItemStatusCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\JobItemStatusCriterion\u003A\u003AgetStatuses\u0028\u0029",
+            "name": "getStatuses",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-JobItemStatusCriterion.html#method_getStatuses"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\LogicalAnd",
+            "name": "LogicalAnd",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-LogicalAnd.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\LogicalOr",
+            "name": "LogicalOr",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-LogicalOr.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\NeverReviewedCriterion",
+            "name": "NeverReviewedCriterion",
+            "summary": "Matches\u0020translations\u0020still\u0020waiting\u0020for\u0020acceptance\u0020that\u0020no\u0020reviewer\u0020has\u0020ever\u0020touched,\u0020meaning\u0020no\napprove\u0020or\u0020reject\u0020operation\u0020exists\u0020in\u0020their\u0020review\u0020history.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-NeverReviewedCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\NoReviewActivitySinceCriterion",
+            "name": "NoReviewActivitySinceCriterion",
+            "summary": "Matches\u0020translations\u0020still\u0020waiting\u0020for\u0020acceptance\u0020with\u0020no\u0020review\u0020activity\u0020after\u0020the\u0020given\nmoment.\u0020The\u0020translation\u0027s\u0020own\u0020creation\u0020counts\u0020as\u0020the\u0020first\u0020activity,\u0020so\u0020an\u0020item\u0020created\u0020after\nthe\u0020moment\u0020never\u0020matches.\u0020Later\u0020activity\u0020means\u0020review\u0020log\u0020operations\u0020only,\u0020including\u0020a\nrejection,\u0020which\u0020restarts\u0020the\u0020waiting\u003B\u0020content\u0020edits\u0020and\u0020new\u0020versions\u0020do\u0020not\u0020count.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-NoReviewActivitySinceCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\NoReviewActivitySinceCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-NoReviewActivitySinceCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\NoReviewActivitySinceCriterion\u003A\u003AgetThreshold\u0028\u0029",
+            "name": "getThreshold",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-NoReviewActivitySinceCriterion.html#method_getThreshold"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\NotApprovedLongerThanCriterion",
+            "name": "NotApprovedLongerThanCriterion",
+            "summary": "Matches\u0020translations\u0020that\u0020entered\u0020the\u0020queue\u0020at\u0020or\u0020before\u0020the\u0020given\u0020moment\u0020and\u0020are\u0020still\u0020waiting\nfor\u0020acceptance.\u0020Rejections\u0020along\u0020the\u0020way\u0020do\u0020not\u0020matter\u003A\u0020a\u0020rejected\u0020translation\u0020stays\u0020in\u0020the\nqueue,\u0020so\u0020it\u0020keeps\u0020waiting\u0020since\u0020its\u0020creation.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-NotApprovedLongerThanCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\NotApprovedLongerThanCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-NotApprovedLongerThanCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\NotApprovedLongerThanCriterion\u003A\u003AgetThreshold\u0028\u0029",
+            "name": "getThreshold",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-NotApprovedLongerThanCriterion.html#method_getThreshold"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\ProviderCriterion",
+            "name": "ProviderCriterion",
+            "summary": "Matches\u0020translations\u0020produced\u0020by\u0020any\u0020of\u0020the\u0020given\u0020providers.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ProviderCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\ProviderCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ProviderCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\ProviderCriterion\u003A\u003AgetIdentifiers\u0028\u0029",
+            "name": "getIdentifiers",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ProviderCriterion.html#method_getIdentifiers"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\ReviewStatusCriterion",
+            "name": "ReviewStatusCriterion",
+            "summary": "Matches\u0020translations\u0020holding\u0020any\u0020of\u0020the\u0020given\u0020review\u0020statuses.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ReviewStatusCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\ReviewStatusCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ReviewStatusCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\ReviewStatusCriterion\u003A\u003AgetStatuses\u0028\u0029",
+            "name": "getStatuses",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-ReviewStatusCriterion.html#method_getStatuses"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\SubtreeCriterion",
+            "name": "SubtreeCriterion",
+            "summary": "Matches\u0020translations\u0020of\u0020content\u0020with\u0020a\u0020location\u0020in\u0020any\u0020of\u0020the\u0020given\u0020subtrees,\u0020identified\u0020by\nlocation\u0020path\u0020string.\u0020Location\u0020visibility\u0020is\u0020not\u0020taken\u0020into\u0020account.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-SubtreeCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\SubtreeCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-SubtreeCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\SubtreeCriterion\u003A\u003A\u0024pathStrings",
+            "name": "pathStrings",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-SubtreeCriterion.html#property_pathStrings"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\TargetLanguageCriterion",
+            "name": "TargetLanguageCriterion",
+            "summary": "Matches\u0020translations\u0020into\u0020any\u0020of\u0020the\u0020given\u0020target\u0020languages,\u0020identified\u0020by\u0020language\u0020code.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-TargetLanguageCriterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\TargetLanguageCriterion\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-TargetLanguageCriterion.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion\\TargetLanguageCriterion\u003A\u003AgetLanguageCodes\u0028\u0029",
+            "name": "getLanguageCodes",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-TargetLanguageCriterion.html#method_getLanguageCodes"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Origin",
+            "name": "Origin",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Origin.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Origin\u003A\u003ABULK",
+            "name": "BULK",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Origin.html#enumcase_BULK"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Origin\u003A\u003AINDIVIDUAL",
+            "name": "INDIVIDUAL",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Origin.html#enumcase_INDIVIDUAL"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItem",
+            "name": "ReviewItem",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItem.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItem\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItem.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItem\u003A\u003AgetOrigin\u0028\u0029",
+            "name": "getOrigin",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItem.html#method_getOrigin"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItem\u003A\u003A\u0024autoTranslationId",
+            "name": "autoTranslationId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItem.html#property_autoTranslationId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItem\u003A\u003A\u0024contentId",
+            "name": "contentId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItem.html#property_contentId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItem\u003A\u003A\u0024versionNo",
+            "name": "versionNo",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItem.html#property_versionNo"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItem\u003A\u003A\u0024sourceLanguageCode",
+            "name": "sourceLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItem.html#property_sourceLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItem\u003A\u003A\u0024targetLanguageCode",
+            "name": "targetLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItem.html#property_targetLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItem\u003A\u003A\u0024providerIdentifier",
+            "name": "providerIdentifier",
+            "summary": "Null\u0020when\u0020the\u0020translation\u0020was\u0020created\u0020without\u0020a\u0020translation\u0020provider.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItem.html#property_providerIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItem\u003A\u003A\u0024reviewStatus",
+            "name": "reviewStatus",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItem.html#property_reviewStatus"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItem\u003A\u003A\u0024bulkContext",
+            "name": "bulkContext",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItem.html#property_bulkContext"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItemList",
+            "name": "ReviewItemList",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemList.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItemList\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemList.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItemList\u003A\u003AgetIterator\u0028\u0029",
+            "name": "getIterator",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemList.html#method_getIterator"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItemList\u003A\u003Acount\u0028\u0029",
+            "name": "count",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemList.html#method_count"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItemList\u003A\u003A\u0024items",
+            "name": "items",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemList.html#property_items"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItemList\u003A\u003A\u0024totalCount",
+            "name": "totalCount",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemList.html#property_totalCount"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItemQuery",
+            "name": "ReviewItemQuery",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemQuery.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItemQuery\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemQuery.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItemQuery\u003A\u003AgetQuery\u0028\u0029",
+            "name": "getQuery",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemQuery.html#method_getQuery"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItemQuery\u003A\u003AgetSortClauses\u0028\u0029",
+            "name": "getSortClauses",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemQuery.html#method_getSortClauses"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItemQuery\u003A\u003AgetLimit\u0028\u0029",
+            "name": "getLimit",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemQuery.html#method_getLimit"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItemQuery\u003A\u003AgetOffset\u0028\u0029",
+            "name": "getOffset",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemQuery.html#method_getOffset"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\ReviewItemQuery\u003A\u003ADEFAULT_LIMIT",
+            "name": "DEFAULT_LIMIT",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemQuery.html#constant_DEFAULT_LIMIT"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\SortClause",
+            "name": "SortClause",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-SortClause.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\SortClause\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-SortClause.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\SortClause\u003A\u003A\u0024direction",
+            "name": "direction",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-SortClause.html#property_direction"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\SortClause\u003A\u003A\u0024field",
+            "name": "field",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-SortClause.html#property_field"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\SortField",
+            "name": "SortField",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-SortField.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\SortField\u003A\u003AREVIEW_STATUS",
+            "name": "REVIEW_STATUS",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-SortField.html#enumcase_REVIEW_STATUS"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\SortField\u003A\u003APROVIDER",
+            "name": "PROVIDER",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-SortField.html#enumcase_PROVIDER"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\SortField\u003A\u003ANAME",
+            "name": "NAME",
+            "summary": "Orders\u0020by\u0020the\u0020content\u0020name\u0020a\u0020review\u0020item\u0020displays\u003A\u0020the\u0020source\u002Dlanguage\u0020name\u0020of\u0020the\u0020published\nversion,\u0020falling\u0020back\u0020to\u0020the\u0020main\u002Dlanguage\u0020name.\u0020Case\u002Dinsensitive\u0020on\u0020every\u0020database\u003B\u0020accent\nand\u0020locale\u0020ordering\u0020follow\u0020the\u0020database\u0020collation.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-SortField.html#enumcase_NAME"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\SortField\u003A\u003ATARGET_LANGUAGE",
+            "name": "TARGET_LANGUAGE",
+            "summary": "Orders\u0020by\u0020the\u0020name\u0020of\u0020the\u0020target\u0020language,\u0020case\u002Dinsensitively.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-SortField.html#enumcase_TARGET_LANGUAGE"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\SortField\u003A\u003AJOB_CREATOR",
+            "name": "JOB_CREATOR",
+            "summary": "Orders\u0020by\u0020the\u0020name\u0020of\u0020the\u0020user\u0020who\u0020created\u0020the\u0020bulk\u0020job\u0020the\u0020translation\u0020belongs\u0020to,\u0020as\u0020the\u0020search\nengine\u0020orders\u0020content\u0020names\u003A\u0020in\u0020the\u0020current\u0020siteaccess\u0020languages\u0020and\u0020case\u002Dinsensitively\u0020on\u0020Solr\u0020and\nElasticsearch,\u0020in\u0020the\u0020user\u0027s\u0020main\u0020language\u0020on\u0020the\u0020legacy\u0020engine,\u0020where\u0020letter\u0020case\u0020follows\u0020the\ndatabase\u0020collation.\u0020Translations\u0020without\u0020a\u0020job,\u0020or\u0020whose\u0020job\u0020creator\u0020no\u0020longer\u0020exists\u0020or\u0020cannot\u0020be\nread\u0020by\u0020the\u0020current\u0020user,\u0020come\u0020last\u0020in\u0020both\u0020directions.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-SortField.html#enumcase_JOB_CREATOR"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event\\OnContentSideBySideTranslationCreateEvent",
+            "name": "OnContentSideBySideTranslationCreateEvent",
+            "summary": "Event\u0020is\u0020the\u0020base\u0020class\u0020for\u0020classes\u0020containing\u0020event\u0020data.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnContentSideBySideTranslationCreateEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event\\OnContentSideBySideTranslationCreateEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnContentSideBySideTranslationCreateEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event\\OnContentSideBySideTranslationCreateEvent\u003A\u003A\u0024targetDraft",
+            "name": "targetDraft",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnContentSideBySideTranslationCreateEvent.html#property_targetDraft"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event\\OnContentSideBySideTranslationCreateEvent\u003A\u003A\u0024request",
+            "name": "request",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnContentSideBySideTranslationCreateEvent.html#property_request"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event\\OnContentSideBySideTranslationCreateEvent\u003A\u003A\u0024sourceContent",
+            "name": "sourceContent",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnContentSideBySideTranslationCreateEvent.html#property_sourceContent"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event\\OnContentSideBySideTranslationCreateEvent\u003A\u003A\u0024sourceLanguageCode",
+            "name": "sourceLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnContentSideBySideTranslationCreateEvent.html#property_sourceLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event\\OnContentSideBySideTranslationCreateEvent\u003A\u003A\u0024targetLanguageCode",
+            "name": "targetLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnContentSideBySideTranslationCreateEvent.html#property_targetLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event\\OnProductSideBySideTranslationCreateEvent",
+            "name": "OnProductSideBySideTranslationCreateEvent",
+            "summary": "Event\u0020is\u0020the\u0020base\u0020class\u0020for\u0020classes\u0020containing\u0020event\u0020data.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnProductSideBySideTranslationCreateEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event\\OnProductSideBySideTranslationCreateEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnProductSideBySideTranslationCreateEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event\\OnProductSideBySideTranslationCreateEvent\u003A\u003A\u0024productUpdateData",
+            "name": "productUpdateData",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnProductSideBySideTranslationCreateEvent.html#property_productUpdateData"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event\\OnProductSideBySideTranslationCreateEvent\u003A\u003A\u0024request",
+            "name": "request",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnProductSideBySideTranslationCreateEvent.html#property_request"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event\\OnProductSideBySideTranslationCreateEvent\u003A\u003A\u0024sourceProduct",
+            "name": "sourceProduct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnProductSideBySideTranslationCreateEvent.html#property_sourceProduct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event\\OnProductSideBySideTranslationCreateEvent\u003A\u003A\u0024targetProduct",
+            "name": "targetProduct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnProductSideBySideTranslationCreateEvent.html#property_targetProduct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event\\OnProductSideBySideTranslationCreateEvent\u003A\u003A\u0024sourceLanguageCode",
+            "name": "sourceLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnProductSideBySideTranslationCreateEvent.html#property_sourceLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event\\OnProductSideBySideTranslationCreateEvent\u003A\u003A\u0024targetLanguageCode",
+            "name": "targetLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Event-OnProductSideBySideTranslationCreateEvent.html#property_targetLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Exception\\SideBySideNotSupportedException",
+            "name": "SideBySideNotSupportedException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Exception-SideBySideNotSupportedException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Exception\\SideBySideNotSupportedException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Exception-SideBySideNotSupportedException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Exception\\SideBySideNotSupportedException\u003A\u003AisTrashed\u0028\u0029",
+            "name": "isTrashed",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Exception-SideBySideNotSupportedException.html#method_isTrashed"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Exception\\SideBySideNotSupportedException\u003A\u003A\u0024reason",
+            "name": "reason",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Exception-SideBySideNotSupportedException.html#property_reason"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Exception\\SideBySideTranslationNotFoundException",
+            "name": "SideBySideTranslationNotFoundException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Exception-SideBySideTranslationNotFoundException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Exception\\SideBySideTranslationNotFoundException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Exception-SideBySideTranslationNotFoundException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Service\\SideBySideExclusionRuleInterface",
+            "name": "SideBySideExclusionRuleInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Service-SideBySideExclusionRuleInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Service\\SideBySideExclusionRuleInterface\u003A\u003AisExcluded\u0028\u0029",
+            "name": "isExcluded",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Service-SideBySideExclusionRuleInterface.html#method_isExcluded"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Service\\SideBySideExclusionRuleInterface\u003A\u003ASERVICE_TAG",
+            "name": "SERVICE_TAG",
+            "summary": "Auto\u002Dconfigured\u0020by\u0020the\u0020bundle\u0020on\u0020every\u0020implementation.\u0020Order\u0020with\u0020\u0023\u005BAsTaggedItem\u0028priority\u003A\u0020\u2026\u0029\u005D.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Service-SideBySideExclusionRuleInterface.html#constant_SERVICE_TAG"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Service\\SideBySideSupportCheckerInterface",
+            "name": "SideBySideSupportCheckerInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Service-SideBySideSupportCheckerInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Service\\SideBySideSupportCheckerInterface\u003A\u003AsupportsContentInfo\u0028\u0029",
+            "name": "supportsContentInfo",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Service-SideBySideSupportCheckerInterface.html#method_supportsContentInfo"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Service\\SideBySideSupportCheckerInterface\u003A\u003AsupportsContentId\u0028\u0029",
+            "name": "supportsContentId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Service-SideBySideSupportCheckerInterface.html#method_supportsContentId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Service\\SideBySideSupportGuardInterface",
+            "name": "SideBySideSupportGuardInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Service-SideBySideSupportGuardInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Service\\SideBySideSupportGuardInterface\u003A\u003AassertSupported\u0028\u0029",
+            "name": "assertSupported",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Service-SideBySideSupportGuardInterface.html#method_assertSupported"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\SideBySideTranslationServiceInterface",
+            "name": "SideBySideTranslationServiceInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-SideBySideTranslationServiceInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\SideBySideTranslationServiceInterface\u003A\u003AloadSideBySideTranslation\u0028\u0029",
+            "name": "loadSideBySideTranslation",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-SideBySideTranslationServiceInterface.html#method_loadSideBySideTranslation"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\SideBySideTranslationServiceInterface\u003A\u003AloadFallbackTranslation\u0028\u0029",
+            "name": "loadFallbackTranslation",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-SideBySideTranslationServiceInterface.html#method_loadFallbackTranslation"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\SideBySideTranslationServiceInterface\u003A\u003AgetAccessResult\u0028\u0029",
+            "name": "getAccessResult",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-SideBySideTranslationServiceInterface.html#method_getAccessResult"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslation",
+            "name": "SideBySideTranslation",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslation.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslation\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslation.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslation\u003A\u003A\u0024sourceContent",
+            "name": "sourceContent",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslation.html#property_sourceContent"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslation\u003A\u003A\u0024targetContent",
+            "name": "targetContent",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslation.html#property_targetContent"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslation\u003A\u003A\u0024sourceLanguageCode",
+            "name": "sourceLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslation.html#property_sourceLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslation\u003A\u003A\u0024targetLanguageCode",
+            "name": "targetLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslation.html#property_targetLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslation\u003A\u003A\u0024fieldMetadata",
+            "name": "fieldMetadata",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslation.html#property_fieldMetadata"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslation\u003A\u003A\u0024fallbackLanguageCode",
+            "name": "fallbackLanguageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslation.html#property_fallbackLanguageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationAccessResult",
+            "name": "SideBySideTranslationAccessResult",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationAccessResult.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationAccessResult\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationAccessResult.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationAccessResult\u003A\u003AcanViewSource\u0028\u0029",
+            "name": "canViewSource",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationAccessResult.html#method_canViewSource"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationAccessResult\u003A\u003AcanViewTarget\u0028\u0029",
+            "name": "canViewTarget",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationAccessResult.html#method_canViewTarget"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationAccessResult\u003A\u003AcanEditTarget\u0028\u0029",
+            "name": "canEditTarget",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationAccessResult.html#method_canEditTarget"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationAccessResult\u003A\u003A\u0024viewSourceLimitationResult",
+            "name": "viewSourceLimitationResult",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationAccessResult.html#property_viewSourceLimitationResult"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationAccessResult\u003A\u003A\u0024viewTargetLimitationResult",
+            "name": "viewTargetLimitationResult",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationAccessResult.html#property_viewTargetLimitationResult"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationAccessResult\u003A\u003A\u0024editTargetLimitationResult",
+            "name": "editTargetLimitationResult",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationAccessResult.html#property_editTargetLimitationResult"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationFallback",
+            "name": "SideBySideTranslationFallback",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationFallback.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationFallback\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationFallback.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationFallback\u003A\u003A\u0024languageCode",
+            "name": "languageCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationFallback.html#property_languageCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationFallback\u003A\u003A\u0024content",
+            "name": "content",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationFallback.html#property_content"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationFieldMetadata",
+            "name": "SideBySideTranslationFieldMetadata",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationFieldMetadata.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationFieldMetadata\u003A\u003AfromFieldDefinition\u0028\u0029",
+            "name": "fromFieldDefinition",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationFieldMetadata.html#method_fromFieldDefinition"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationFieldMetadata\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationFieldMetadata.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationFieldMetadata\u003A\u003A\u0024identifier",
+            "name": "identifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationFieldMetadata.html#property_identifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationFieldMetadata\u003A\u003A\u0024fieldTypeIdentifier",
+            "name": "fieldTypeIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationFieldMetadata.html#property_fieldTypeIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationFieldMetadata\u003A\u003A\u0024isTranslatable",
+            "name": "isTranslatable",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationFieldMetadata.html#property_isTranslatable"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content\\SideBySideTranslationFieldMetadata\u003A\u003A\u0024isEditable",
+            "name": "isEditable",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-Content-SideBySideTranslationFieldMetadata.html#property_isEditable"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\SideBySideExclusionReason",
+            "name": "SideBySideExclusionReason",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-SideBySideExclusionReason.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\SideBySideExclusionReason\u003A\u003ATRASHED",
+            "name": "TRASHED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-SideBySideExclusionReason.html#enumcase_TRASHED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\SideBySideExclusionReason\u003A\u003ANOT_SUPPORTED",
+            "name": "NOT_SUPPORTED",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-SideBySide-Values-SideBySideExclusionReason.html#enumcase_NOT_SUPPORTED"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Values\\LocationPathString",
+            "name": "LocationPathString",
+            "summary": "Location\u0020path\u0020string\u003A\u0020a\u0020leading\u0020slash,\u0020then\u0020numeric\u0020location\u0020IDs,\u0020each\u0020followed\u0020by\u0020a\u0020slash,\u0020e.g.\u0020\u0022\/1\/2\/42\/\u0022.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Values-LocationPathString.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Values\\LocationPathString\u003A\u003AisValid\u0028\u0029",
+            "name": "isValid",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-Values-LocationPathString.html#method_isValid"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\TwigComponents\\Attribute\\AsTwigComponent",
             "name": "AsTwigComponent",
@@ -65621,16 +72676,6 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-adminui.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Component",
-            "name": "Component",
-            "summary": "",
-            "url": "namespaces/ibexa-contracts-adminui-component.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Component\\Renderer",
-            "name": "Renderer",
-            "summary": "",
-            "url": "namespaces/ibexa-contracts-adminui-component-renderer.html"
-        },                {
             "fqsen": "\\Ibexa\\Contracts\\AdminUi\\ContentType",
             "name": "ContentType",
             "summary": "",
@@ -65711,6 +72756,11 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-adminui-rest.html"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Siteaccess",
+            "name": "Siteaccess",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-adminui-siteaccess.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\AdminUi\\Tab",
             "name": "Tab",
             "summary": "",
@@ -65736,35 +72786,40 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-adminui-universaldiscovery.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Client",
-            "name": "Client",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Endpoint",
+            "name": "Endpoint",
             "summary": "",
-            "url": "namespaces/ibexa-contracts-automatedtranslation-client.html"
+            "url": "namespaces/ibexa-contracts-apiplatform-endpoint.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation",
-            "name": "AutomatedTranslation",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform",
+            "name": "ApiPlatform",
             "summary": "",
-            "url": "namespaces/ibexa-contracts-automatedtranslation.html"
+            "url": "namespaces/ibexa-contracts-apiplatform.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Encoder\\BlockAttribute",
-            "name": "BlockAttribute",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Error",
+            "name": "Error",
             "summary": "",
-            "url": "namespaces/ibexa-contracts-automatedtranslation-encoder-blockattribute.html"
+            "url": "namespaces/ibexa-contracts-apiplatform-error.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Encoder",
-            "name": "Encoder",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Security",
+            "name": "Security",
             "summary": "",
-            "url": "namespaces/ibexa-contracts-automatedtranslation-encoder.html"
+            "url": "namespaces/ibexa-contracts-apiplatform-security.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Encoder\\Field",
-            "name": "Field",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\State\\Pagination",
+            "name": "Pagination",
             "summary": "",
-            "url": "namespaces/ibexa-contracts-automatedtranslation-encoder-field.html"
+            "url": "namespaces/ibexa-contracts-apiplatform-state-pagination.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\AutomatedTranslation\\Exception",
-            "name": "Exception",
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\State",
+            "name": "State",
             "summary": "",
-            "url": "namespaces/ibexa-contracts-automatedtranslation-exception.html"
+            "url": "namespaces/ibexa-contracts-apiplatform-state.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ApiPlatform\\Version",
+            "name": "Version",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-apiplatform-version.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Calendar",
             "name": "Calendar",
@@ -65836,15 +72891,20 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-cart-value-query.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\Cdp\\Exception",
-            "name": "Exception",
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\AudienceMetadata",
+            "name": "AudienceMetadata",
             "summary": "",
-            "url": "namespaces/ibexa-contracts-cdp-exception.html"
+            "url": "namespaces/ibexa-contracts-cdp-audiencemetadata.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Cdp",
             "name": "Cdp",
             "summary": "",
             "url": "namespaces/ibexa-contracts-cdp.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\Exception",
+            "name": "Exception",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-cdp-exception.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Cdp\\Export",
             "name": "Export",
@@ -65880,6 +72940,11 @@ Search.appendIndex(
             "name": "Membership",
             "summary": "",
             "url": "namespaces/ibexa-contracts-cdp-membership.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Cdp\\Segmentation",
+            "name": "Segmentation",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-cdp-segmentation.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Cdp\\Value\\Webhook\\Action",
             "name": "Action",
@@ -66035,11 +73100,6 @@ Search.appendIndex(
             "name": "Event",
             "summary": "",
             "url": "namespaces/ibexa-contracts-collaboration-participant-event.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Collaboration\\RealTimeEditing",
-            "name": "RealTimeEditing",
-            "summary": "",
-            "url": "namespaces/ibexa-contracts-collaboration-realtimeediting.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Collaboration\\REST\\Input\\Parser",
             "name": "Parser",
@@ -66211,6 +73271,11 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-connectorai-action-event.html"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Action\\Exception",
+            "name": "Exception",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-connectorai-action-exception.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Action\\ImageToText",
             "name": "ImageToText",
             "summary": "",
@@ -66270,6 +73335,36 @@ Search.appendIndex(
             "name": "ActionType",
             "summary": "",
             "url": "namespaces/ibexa-contracts-connectorai-actiontype.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel",
+            "name": "AiModel",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-connectorai-aimodel.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Exception",
+            "name": "Exception",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-connectorai-aimodel-exception.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options",
+            "name": "Options",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-connectorai-aimodel-options.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Exception",
+            "name": "Exception",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-connectorai-aimodel-options-exception.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Form\\Exception",
+            "name": "Exception",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-connectorai-aimodel-options-form-exception.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\AiModel\\Options\\Form",
+            "name": "Form",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-connectorai-aimodel-options-form.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ConnectorAi\\Events",
             "name": "Events",
@@ -66345,6 +73440,41 @@ Search.appendIndex(
             "name": "Storage",
             "summary": "",
             "url": "namespaces/ibexa-contracts-connectorpayum-storage.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Channel",
+            "name": "Channel",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-connectorquable-channel.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable",
+            "name": "ConnectorQuable",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-connectorquable.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Config",
+            "name": "Config",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-connectorquable-config.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Connection",
+            "name": "Connection",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-connectorquable-connection.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Exception",
+            "name": "Exception",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-connectorquable-exception.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Language",
+            "name": "Language",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-connectorquable-language.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ConnectorQuable\\Synchronizer",
+            "name": "Synchronizer",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-connectorquable-synchronizer.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ConnectorQualifio\\Exception",
             "name": "Exception",
@@ -66926,6 +74056,11 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-core-repository-values-content-query-sortclause.html"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Content\\Query\\SortClause\\Location\\Bookmark",
+            "name": "Bookmark",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-core-repository-values-content-query-sortclause-location-bookmark.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Core\\Repository\\Values\\Content\\Query\\SortClause\\Location",
             "name": "Location",
             "summary": "",
@@ -67326,6 +74461,61 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-dashboard-values.html"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Cleanup",
+            "name": "Cleanup",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-dataintelligencelayer-cleanup.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric",
+            "name": "Metric",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-dataintelligencelayer-metric.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\FieldCompleteness",
+            "name": "FieldCompleteness",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-dataintelligencelayer-metric-fieldcompleteness.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Input",
+            "name": "Input",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-dataintelligencelayer-metric-input.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Metric\\Translation",
+            "name": "Translation",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-dataintelligencelayer-metric-translation.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer",
+            "name": "DataIntelligenceLayer",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-dataintelligencelayer.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Permission",
+            "name": "Permission",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-dataintelligencelayer-permission.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\FieldCompleteness",
+            "name": "FieldCompleteness",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-dataintelligencelayer-reporting-fieldcompleteness.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting",
+            "name": "Reporting",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-dataintelligencelayer-reporting.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Reporting\\Translation",
+            "name": "Translation",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-dataintelligencelayer-reporting-translation.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DataIntelligenceLayer\\Value",
+            "name": "Value",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-dataintelligencelayer-value.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\DesignEngine",
             "name": "DesignEngine",
             "summary": "",
@@ -67441,10 +74631,25 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-discountscodes-value-struct.html"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations\\Migrations",
+            "name": "Migrations",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-doctrinemigrations-migrations.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineMigrations",
+            "name": "DoctrineMigrations",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-doctrinemigrations.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Builder",
             "name": "Builder",
             "summary": "",
             "url": "namespaces/ibexa-contracts-doctrineschema-builder.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema\\Database",
+            "name": "Database",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-doctrineschema-database.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\DoctrineSchema",
             "name": "DoctrineSchema",
@@ -67526,6 +74731,21 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-elasticsearch-repository-values.html"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product\\Exception",
+            "name": "Exception",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-featured-product-exception.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured\\Product",
+            "name": "Product",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-featured-product.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Featured",
+            "name": "Featured",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-featured.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\FieldTypeAddress\\Event",
             "name": "Event",
             "summary": "",
@@ -67591,6 +74811,26 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-fieldtypepage-fieldtype-page-service.html"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\PageStructure\\Event",
+            "name": "Event",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-fieldtypepage-pagestructure-event.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\PageStructure",
+            "name": "PageStructure",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-fieldtypepage-pagestructure.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting\\BlockUsage",
+            "name": "BlockUsage",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-fieldtypepage-reporting-blockusage.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\Reporting",
+            "name": "Reporting",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-fieldtypepage-reporting.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\FieldTypePage\\ScheduleBlock\\Timeline\\Event",
             "name": "Event",
             "summary": "",
@@ -67630,21 +74870,6 @@ Search.appendIndex(
             "name": "RichText",
             "summary": "",
             "url": "namespaces/ibexa-contracts-fieldtyperichtext-richtext.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE",
-            "name": "FieldTypeRichTextRTE",
-            "summary": "",
-            "url": "namespaces/ibexa-contracts-fieldtyperichtextrte.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\Config",
-            "name": "Config",
-            "summary": "",
-            "url": "namespaces/ibexa-contracts-fieldtyperichtextrte-config.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\FieldTypeRichTextRTE\\ToS",
-            "name": "ToS",
-            "summary": "",
-            "url": "namespaces/ibexa-contracts-fieldtyperichtextrte-tos.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\FormBuilder\\FieldType\\Field",
             "name": "Field",
@@ -67801,6 +75026,11 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-mcp.html"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Pagination",
+            "name": "Pagination",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-mcp-pagination.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Measurement\\Converter",
             "name": "Converter",
             "summary": "",
@@ -67850,6 +75080,11 @@ Search.appendIndex(
             "name": "Transport",
             "summary": "",
             "url": "namespaces/ibexa-contracts-messenger-transport.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Migration\\Bootstrapper",
+            "name": "Bootstrapper",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-migration-bootstrapper.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Migration\\Event",
             "name": "Event",
@@ -68191,36 +75426,6 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-permissions.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization",
-            "name": "Personalization",
-            "summary": "",
-            "url": "namespaces/ibexa-contracts-personalization.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Criteria",
-            "name": "Criteria",
-            "summary": "",
-            "url": "namespaces/ibexa-contracts-personalization-criteria.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Serializer\\Normalizer",
-            "name": "Normalizer",
-            "summary": "",
-            "url": "namespaces/ibexa-contracts-personalization-serializer-normalizer.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Serializer",
-            "name": "Serializer",
-            "summary": "",
-            "url": "namespaces/ibexa-contracts-personalization-serializer.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Storage",
-            "name": "Storage",
-            "summary": "",
-            "url": "namespaces/ibexa-contracts-personalization-storage.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\Personalization\\Value",
-            "name": "Value",
-            "summary": "",
-            "url": "namespaces/ibexa-contracts-personalization-value.html"
-        },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog",
             "name": "ProductCatalog",
             "summary": "",
@@ -68440,16 +75645,6 @@ Search.appendIndex(
             "name": "Common",
             "summary": "",
             "url": "namespaces/ibexa-contracts-productcatalog-values-common.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Common\\Query",
-            "name": "Query",
-            "summary": "",
-            "url": "namespaces/ibexa-contracts-productcatalog-values-common-query.html"
-        },                {
-            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Common\\Query\\SortClause",
-            "name": "SortClause",
-            "summary": "",
-            "url": "namespaces/ibexa-contracts-productcatalog-values-common-query-sortclause.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Content\\Query\\Criterion",
             "name": "Criterion",
@@ -68796,10 +75991,35 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-segmentation-exception.html"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Link",
+            "name": "Link",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-segmentation-link.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Metadata",
+            "name": "Metadata",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-segmentation-metadata.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query\\Criterion",
+            "name": "Criterion",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-segmentation-query-criterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Query",
+            "name": "Query",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-segmentation-query.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Segmentation",
             "name": "Segmentation",
             "summary": "",
             "url": "namespaces/ibexa-contracts-segmentation.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Segmentation\\Value",
+            "name": "Value",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-segmentation-value.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Seo",
             "name": "Seo",
@@ -69061,6 +76281,21 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-sitecontext-attribute.html"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Attribute\\OptionsFormMapper",
+            "name": "OptionsFormMapper",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-sitecontext-attribute-optionsformmapper.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Attribute\\OptionsValidator",
+            "name": "OptionsValidator",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-sitecontext-attribute-optionsvalidator.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Attribute\\TextConverter",
+            "name": "TextConverter",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-sitecontext-attribute-textconverter.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteContext",
             "name": "SiteContext",
             "summary": "",
@@ -69116,25 +76351,30 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-sitecontext-values-attributegroup-query.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Assignment",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Assignment",
             "name": "Assignment",
             "summary": "",
-            "url": "namespaces/ibexa-contracts-sitecontext-values-sitecontext-assignment.html"
+            "url": "namespaces/ibexa-contracts-sitecontext-values-brandcontext-assignment.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Query\\Criterion",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext",
+            "name": "BrandContext",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-sitecontext-values-brandcontext.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Query\\Criterion",
             "name": "Criterion",
             "summary": "",
-            "url": "namespaces/ibexa-contracts-sitecontext-values-sitecontext-query-criterion.html"
+            "url": "namespaces/ibexa-contracts-sitecontext-values-brandcontext-query-criterion.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext\\Query",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContext\\Query",
             "name": "Query",
             "summary": "",
-            "url": "namespaces/ibexa-contracts-sitecontext-values-sitecontext-query.html"
+            "url": "namespaces/ibexa-contracts-sitecontext-values-brandcontext-query.html"
         },                {
-            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\SiteContext",
-            "name": "SiteContext",
+            "fqsen": "\\Ibexa\\Contracts\\SiteContext\\Values\\BrandContextAi",
+            "name": "BrandContextAi",
             "summary": "",
-            "url": "namespaces/ibexa-contracts-sitecontext-values-sitecontext.html"
+            "url": "namespaces/ibexa-contracts-sitecontext-values-brandcontextai.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\SiteFactory\\Events",
             "name": "Events",
@@ -69305,6 +76545,196 @@ Search.appendIndex(
             "name": "Value",
             "summary": "",
             "url": "namespaces/ibexa-contracts-taxonomy-value.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Exception",
+            "name": "Exception",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-analytics-exception.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query\\Criterion",
+            "name": "Criterion",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-analytics-query-criterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Query",
+            "name": "Query",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-analytics-query.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics",
+            "name": "Analytics",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-analytics.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement",
+            "name": "TranslationsManagement",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Analytics\\Values",
+            "name": "Values",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-analytics-values.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Action",
+            "name": "Action",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate-action.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate",
+            "name": "AutoTranslate",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Config",
+            "name": "Config",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate-config.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\DependencyInjection",
+            "name": "DependencyInjection",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate-dependencyinjection.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Event",
+            "name": "Event",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate-event.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception",
+            "name": "Exception",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate-exception.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Http",
+            "name": "Http",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate-http.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Policy\\MetadataValidation",
+            "name": "MetadataValidation",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate-policy-metadatavalidation.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Policy",
+            "name": "Policy",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate-policy.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider",
+            "name": "Provider",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate-provider.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Provider\\LanguageNormalizer",
+            "name": "LanguageNormalizer",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate-provider-languagenormalizer.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field",
+            "name": "Field",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate-transformer-field.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\LandingPage\\BlockAttribute",
+            "name": "BlockAttribute",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate-transformer-landingpage-blockattribute.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\LandingPage",
+            "name": "LandingPage",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate-transformer-landingpage.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer",
+            "name": "Transformer",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate-transformer.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Validator",
+            "name": "Validator",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-autotranslate-validator.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations",
+            "name": "BulkTranslations",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-bulktranslations.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Event",
+            "name": "Event",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-bulktranslations-event.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Exception",
+            "name": "Exception",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-bulktranslations-exception.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\BulkTranslations\\Values",
+            "name": "Values",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-bulktranslations-values.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Exception",
+            "name": "Exception",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-exception.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Exception",
+            "name": "Exception",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-reviewqueue-exception.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue",
+            "name": "ReviewQueue",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-reviewqueue.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values",
+            "name": "Values",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-reviewqueue-values.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\ReviewQueue\\Values\\Criterion",
+            "name": "Criterion",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-reviewqueue-values-criterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Event",
+            "name": "Event",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-sidebyside-event.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Exception",
+            "name": "Exception",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-sidebyside-exception.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Service",
+            "name": "Service",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-sidebyside-service.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide",
+            "name": "SideBySide",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-sidebyside.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values\\Content",
+            "name": "Content",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-sidebyside-values-content.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\SideBySide\\Values",
+            "name": "Values",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-sidebyside-values.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\Values",
+            "name": "Values",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-translationsmanagement-values.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\TwigComponents\\Attribute",
             "name": "Attribute",

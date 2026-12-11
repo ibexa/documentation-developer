@@ -11,13 +11,13 @@ month_change: false
 It also establishes the framework for the potential growth and improves project delivery.
 As a diverse Platform as a Service (PaaS), it's designed to allow you to focus on the crucial things.
 
-[[= product_name_cloud =]] is a part of [[= product_name =]] - a software that is designed to provide your business with all the features, functionality, and support your need to transform your business for the digital age.
+[[= product_name_cloud =]] complements the capabilities of [[= product_name =]] - a software that is designed to provide your business with all the features, functionality, and support your need to transform your business for the digital age.
 
-![Ibexa Cloud - part of Ibexa DXP](ibexa_cloud_dxp.png)
+![Ibexa Cloud - part of [[= product_name =]]](../getting_started/img/cloud_cohesivo_commercesdk_stack.png)
 
 ## Availability
 
-[[= product_name_cloud =]] is available in all [[= product_name =]] editions.
+[[= product_name_cloud =]] is available for [[= product_name =]], including situations when it is combined with [[= product_name_commerce_sdk =]].
 
 ## How does [[= product_name_cloud =]] work
 
@@ -32,7 +32,7 @@ It shifts the focus away from fundamental operations and toward improving your d
 If you want to use [[= product_name_cloud =]], you need to check the [requirements](requirements.md#ibexa-cloud-requirements-and-setup) and follow [installation process](install_on_ibexa_cloud.md).
 
 To use [[= product_name_cloud =]], you must make arrangements with [[= product_name_base =]] to get and set up a user account.
-To do so, contact your Partner Manager, or Sales representatives team, or fill out the form available at this link: https://www.ibexa.co/about-ibexa/contact-us.
+To do so, contact your Partner Manager, or Sales representatives team, or fill out the form available at this link: https://cohesivo.com/en/about-us/contact-us.
 
 When you have an account, you can log in to https://console.ibexa.cloud.
 

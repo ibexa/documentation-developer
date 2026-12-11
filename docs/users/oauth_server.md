@@ -1,5 +1,5 @@
 ---
-description: Other applications can authenticate Ibexa DXP users through OAuth2 protocol then access to their resources on the platform.
+description: Other applications can authenticate Cohesivo users through OAuth2 protocol then access to their resources on the platform.
 ---
 
 # OAuth Server
@@ -18,25 +18,19 @@ You can install it with the following command:
 composer require ibexa/oauth2-server --with-all-dependencies
 ```
 
-Add the tables needed by the bundle:
+Then, in `config/bundles.php`, at the end of an array with a list of bundles, add the following two lines:
 
-```bash
-php bin/console doctrine:query:sql "$(php bin/console ibexa:doctrine:schema:dump-sql vendor/ibexa/oauth2-server/src/bundle/Resources/config/schema.yaml)"
-```
-
-Then, in `config/bundles.php`, at the end of an array with a list of bundles, add the following two lines :
-
-``` php
+``` php {skip-validation}
 <?php
 
 return [
     // A lot of bundles…
-    Ibexa\Bundle\OAuth2Server\IbexaOAuth2ServerBundle::class => ['all' => true],
-    League\Bundle\OAuth2ServerBundle\LeagueOAuth2ServerBundle::class => ['all' => true],
+    IbexaOAuth2ServerBundle::class => ['all' => true],
+    LeagueOAuth2ServerBundle::class => ['all' => true],
 ];
 ```
 
-## Authorization Server configuration
+## Configure Authorization Server
 
 ### Keys
 
@@ -95,7 +89,25 @@ security:
             security: false
 ```
 
-## Resource Server configuration
+### Database tables
+
+Preview the changes to the database before you apply them:
+
+```bash
+php bin/console ibexa:doctrine:migrations:migrate --dry-run --write-sql=var/migration-preview.sql
+```
+
+[[% include 'snippets/update/db/doctrine_migration_preview_caution.md' %]]
+
+Add the tables required by the package by running [[= product_name_base =]] Doctrine migrations:
+
+```bash
+php bin/console ibexa:doctrine:migrations:migrate
+```
+
+This command does more than create the OAuth2 server tables - it applies all pending migrations for the project.
+
+## Configure Resource Server
 
 To allow resource routes to be accessible through OAuth authorization, enable OAuth2 integration for the `ibexa_rest` firewall by setting the `oauth2` property to true.
 
@@ -140,7 +152,7 @@ Other commands let you list all the configured clients (`league:oauth2-server:li
 
 Your OAuth2 client needs the following information to be able to use your OAuth server:
 
-- The URL of the [[= product_name =]] used as an OAuth server
+- The URL of [[= product_name =]] used as an OAuth server
 - The client identifier
 - The client secret
 - The scope (`default`)

@@ -1,20 +1,11 @@
 ---
 description: Configure an MCP server that exposes built-in and custom tools, prompts, and resources.
-edition: lts-update
 month_change: true
 ---
 
-# Install and configure MCP Servers
+# Configure MCP Servers
 
-With [[= product_name =]]'s MCP Servers LTS Update package, you can expose [MCP servers](mcp_guide.md) to external AI agents.
-
-## Installation
-
-Run the following command to install the package:
-
-```bash
-composer require ibexa/mcp
-```
+With [[= product_name =]]'s MCP Servers feature, you can expose [MCP servers](mcp_guide.md) to external AI agents.
 
 MCP Servers feature comes with [built-in tools](#built-in-tools) but doesn't come with a default configuration.
 You have to create your own MCP servers by providing [their configuration](#mcp-server-configuration) and [enable JWT authentication for them](#jwt-mcp-firewall).
@@ -60,8 +51,8 @@ You define MCP servers within a repository configuration and then assign those s
 
 ``` yaml
 [[= include_code('code_samples/mcp/mcp.matrix.yaml', 1, 8) =]]
-[[= include_code('code_samples/mcp/mcp.matrix.yaml', 12, 17) =]]
-[[= include_code('code_samples/mcp/mcp.matrix.yaml', 31, 35) =]]
+[[= include_code('code_samples/mcp/mcp.matrix.yaml', 13, 18) =]]
+[[= include_code('code_samples/mcp/mcp.matrix.yaml', 32, 36) =]]
 ```
 
 Servers are automatically registered as services with an ID following the pattern `ibexa.mcp.server.<repository_identifier>.<server_identifier>`.
@@ -97,7 +88,7 @@ Some MCP servers are already defined on default installation.
 | [`instructions`](https://modelcontextprotocol.io/specification/2025-11-25/schema#initializeresult-instructions) | string  | No       | `null`                                                                   | Prompt-like instructions provided to the AI agent                |
 | [`tools`](#tool-configuration)                                                                                  | array   | No       | `[]`                                                                     | List of tool classes                                             |
 | <nobr>[`discovery_cache`](#discovery-cache)</nobr>                                                              | string  | Yes      |                                                                          | PSR-6 or PSR-16 cache pool service identifier                    |
-| [`session`](#session-storage)                                                                                   | object  | Yes      |                                                                          | Session storage configuration                                    |
+| [`session`](#session-storage)                                                                                   | object  | No       | `{ type: psr16,`<br><nobr>`service: ibexa.cache_pool }`</nobr>           | Session storage configuration                                    |
 | [`allowed_hosts`](#allowed-hosts)                                                                               | array   | No       | `[`<br><nobr>`'localhost',`</nobr><br>`'127.0.0.1',`<br>`'[::1]'`<br>`]` | Accepted `Host` headers                                          |
 
 !!! note "New servers are disabled by default"
@@ -123,27 +114,51 @@ There are two ways to associate tools with a server:
 
 #### Built-in tools
 
-MCP Servers LTS Update comes with the following **experimental** built-in tools:
+MCP Servers feature comes with the following **experimental** built-in tools:
 
-- `Ibexa\Mcp\Tool\ContentType\ContentTypeTools`
-    - `get_content_type` - gets a content type by its ID.
-    - `get_content_type_by_identifier` - gets a content type by its identifier.
-    - `get_content_type_list` - gets content types by their IDs.
-    - `create_content_type` - creates a content type draft.
-    - `get_content_type_draft` - gets a content type draft by content type ID.
-    - `publish_content_type_draft` - publishes a content type draft by content type ID.
-- `Ibexa\Mcp\Tool\ContentType\FieldDefinitionTools`
-    - `add_field_definition` - adds a field definition to a content type draft.
-    - `update_field_definition` - updates a field definition in a content type draft.
-    - `remove_field_definition` - removes a field definition from a content type draft.
+- `Ibexa\Mcp\Tool\Content\ContentTools`
+    - `get_content_info` - gets version-independent metadata of a content item
+    - `get_content_version_info` - gets metadata of a specific version of a content item (current by default)
+    - `get_content` - gets a content item with its metadata, a version and the field values of that version
+    - `create_content` - creates an unpublished draft
+    - `create_content_draft` - creates a new draft from the published or archived version
+    - `update_content` - sets field values on a draft, in the draft's initial language (unless `initialLanguageCode` is given)
+    - `publish_version` - publishes a draft
 - `Ibexa\Mcp\Tool\ContentType\ContentTypeGroupTools`
-    - `get_content_type_groups` - gets all content type groups.
-- `Ibexa\Mcp\Tool\TranslationTools`
-    - `list_languages` - lists all languages in the current SiteAccess.
-    - `list_content_languages` - lists languages which have translations for a given content item.
-    - `list_non_translated_content_ids` - lists IDs of content which have missing translations for a given language code.
+    - `get_content_type_groups` - gets all content type groups
+- `Ibexa\Mcp\Tool\ContentType\ContentTypeTools`
+    - `get_content_type` - gets a content type by its ID or identifier
+    - `get_content_type_list` - gets content types by their IDs
+    - `create_content_type` - creates a draft for a new content type
+    - `create_content_type_draft` - creates a draft for an existing content type
+    - `get_content_type_draft` - gets a content type draft by content type ID
+    - `publish_content_type_draft` - publishes a content type draft by content type ID
+- `Ibexa\Mcp\Tool\ContentType\FieldDefinitionTools`
+    - `add_field_definition` - adds a field definition to a content type draft
+    - `update_field_definition` - updates a field definition in a content type draft
+    - `remove_field_definition` - removes a field definition from a content type draft
+    - `get_field_type_list` - lists all available field types with identifiers, empty value structure, settings, and validator configuration
+- `Ibexa\Mcp\Tool\Language\LanguageTools`
+    - `get_language` - gets a language by its language code, together with information whether it is enabled
+    - `get_default_language_code` - gets the first configured language of the current SiteAccess
+- `Ibexa\Mcp\Tool\Location\LocationTools`
+    - `list_locations` - lists direct children of a parent location, and/or locations that match a pattern, paginated
+    - `get_root_location` - gets the root location of the content tree of a SiteAccess (current if no SiteAccess name is given)
+- `Ibexa\Mcp\Tool\RichText\RichTextTools`
+    - `convert_to_richtext_xml` - converts plain text, HTML fragments or complete DocBook / XHTML5 edit documents into the DocBook XML stored in RichText fields
 - `Ibexa\Mcp\Tool\SeoTools`
-    - `get_non_seo_content_ids` - returns IDs of content items that are missing SEO optimization (no meta title tag). Useful for identifying content that needs SEO attention.
+    - `get_non_seo_content_ids` - returns IDs of content items that are missing SEO optimization (no meta title tag). You can use it to identify content that needs SEO attention
+- `Ibexa\Mcp\Tool\TranslationTools`
+    - `list_languages` - lists all languages in the current SiteAccess
+    - `list_content_languages` - lists languages which have translations for a given content item
+    - `list_non_translated_content_ids` - lists IDs of content which have missing translations for a given language code
+- `Ibexa\Mcp\Tool\User\UserTools`
+    - `list_user_groups` - lists user groups, paginated
+    - `list_users` - lists user accounts, paginated
+    - `get_user` - gets one user account by `id` or `login`
+
+The following tools are included with their respective packages, [Data Intelligence Layer](data_intelligence_layer.md), [Taxonomy](taxonomy.md) and [Workflow](workflow.md):
+
 - `Ibexa\Bundle\DataIntelligenceLayer\Mcp\MetricDiscoveryTools`
     - `dil_discover_metrics` - TODO
 - `Ibexa\Bundle\DataIntelligenceLayer\Mcp\MetricReaderTools`
@@ -153,10 +168,20 @@ MCP Servers LTS Update comes with the following **experimental** built-in tools:
     - `dil_count_metrics` - TODO
     - `dil_get_translation_backlog` - TODO
     - `dil_get_translation_subtree_coverage` - TODO
+- `Ibexa\Taxonomy\Mcp\Tool\TaxonomyTools`
+    - `list_taxonomies` - lists the taxonomies
+    - `list_taxonomy_entries` - lists entries of a taxonomy, paginated and ordered by entry ID
+    - `assign_to_taxonomy_entry` - assigns up to 100 content items to a taxonomy entry
+    - `list_taxonomy_entry_content` - lists the content items assigned to a taxonomy entry
+    - `unassign_from_taxonomy_entry` - removes the assignment of content items to a taxonomy entry
+- `Ibexa\Workflow\Mcp\Tool\WorkflowTools`
+    - `list_workflows` - lists the editorial workflows
+    - `get_content_workflow_status` - gets the workflow status of a content version
+    - `apply_workflow_transition` - applies a workflow transition to a content version
 
-``` yaml hl_lines="5-7"
+``` yaml hl_lines="5-8"
 [[= include_code('code_samples/mcp/mcp.matrix.yaml', 4, 7) =]]
-[[= include_code('code_samples/mcp/mcp.matrix.yaml', 9, 11) =]]
+[[= include_code('code_samples/mcp/mcp.matrix.yaml', 9, 12) =]]
                     # …
 ```
 
@@ -177,7 +202,7 @@ You must provide a PSR-6 or PSR-16 cache pool for this caching.
 For example, you could set up a dedicated Redis/Valkey:
 
 ``` yaml
-[[= include_code('code_samples/mcp/mcp.matrix.yaml', 19, 19) =]]
+[[= include_code('code_samples/mcp/mcp.matrix.yaml', 20, 20) =]]
 ```
 
 For a production cluster, it's recommended to use a Redis/Valkey cache pool so the cache can be shared by all nodes.
@@ -202,26 +227,26 @@ MCP servers store session data in their own way.
 
 #### Options
 
-| Option      | Type    | Default    | Description                                               |
-|-------------|---------|------------|-----------------------------------------------------------|
-| `type`      | enum    | (required) | Session store type: [`psr16`](#psr-16) or [`file`](#file) |
-| `service`   | string  | `null`     | PSR-16 cache service ID for the `psr16` session store     |
-| `prefix`    | string  | `mcp_`     | Key prefix for the `psr16` session store                  |
-| `directory` | string  | `null`     | Directory path for the `file` session store               |
-| `ttl`       | integer | `3600`     | Session TTL in seconds                                    |
+| Option      | Type    | Default            | Description                                                    |
+|-------------|---------|--------------------|----------------------------------------------------------------|
+| `type`      | enum    | `psr16`            | Session store type: [`psr16`](#psr-16) or [`file`](#file)      |
+| `service`   | string  | `ibexa.cache_pool` | PSR-16 or PSR-6 cache service ID for the `psr16` session store |
+| `prefix`    | string  | `mcp_`             | Key prefix for the `psr16` session store                       |
+| `directory` | string  | `null`             | Directory path for the `file` session store                    |
+| `ttl`       | integer | `3600`             | Session TTL in seconds                                         |
 
 In production, it’s recommended to use [`psr16`](#psr-16) with Redis/Valkey, like with [regular sessions](clustering.md#shared-sessions).
 
 #### PSR-16
 
-Sessions are stored with a PSR-16 compatible cache implementation.
+Sessions are stored with a PSR-16 or PSR-6 compatible cache implementation.
 It requires that a `service` option points to a valid cache service ID.
 Optionally, you could use a more specific `prefix` option than the default `mcp_` to avoid key collisions with other cache usages.
 Such setup is suitable for production environments.
 
 ``` yaml
-[[= include_code('code_samples/mcp/mcp.matrix.yaml', 20, 23) =]]
-[[= include_code('code_samples/mcp/mcp.matrix.yaml', 36, 45) =]]
+[[= include_code('code_samples/mcp/mcp.matrix.yaml', 21, 24) =]]
+[[= include_code('code_samples/mcp/mcp.matrix.yaml', 37, 46) =]]
 ```
 
 #### File
@@ -233,7 +258,7 @@ Such setup is suitable for development environments.
 In this example, sessions are stored in the `var/cache/<environment>/mcp/sessions/` directory (for example, `var/cache/dev/mcp/session/` for the `dev` environment, and `var/cache/prod/mcp/sessions/` for the `prod` environment):
 
 ``` yaml
-[[= include_code('code_samples/mcp/mcp.matrix.yaml', 25, 27) =]]
+[[= include_code('code_samples/mcp/mcp.matrix.yaml', 26, 28) =]]
 ```
 
 ### Allowed hosts
@@ -247,7 +272,7 @@ IPv6 addresses must be bracketed, for example `[::1]`.
 In this example, only requests from `admin.example.com` domain, `my-ddev-project.ddev.site` domain, or from 127.0.0.1 IP are accepted:
 
 ``` yaml
-[[= include_code('code_samples/mcp/mcp.matrix.yaml', 16, 16) =]]
+[[= include_code('code_samples/mcp/mcp.matrix.yaml', 17, 17) =]]
                         - 'www.example.com'
                         - 'my-ddev-project.ddev.site'
                         - '127.0.0.1'
