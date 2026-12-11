@@ -34,6 +34,11 @@ nav:
             - Testing REST API: api/rest_api/rest_api_usage/testing_rest_api.md
         - REST API reference: api/rest_api/rest_api_reference/rest_api_reference.html
         - REST API authentication: api/rest_api/rest_api_authentication.md
+        - Webhooks:
+            - Webhooks: api/webhooks/webhooks.md
+            - Webhooks guide: api/webhooks/webhooks_guide.md
+            - Webhook payload reference: api/webhooks/webhook_payload_reference.md
+            - Webhooks API: api/webhooks/webhooks_api.md
     - Administration:
         - Administration: administration/administration.md
         - Admin panel:
