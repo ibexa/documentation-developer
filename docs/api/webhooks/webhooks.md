@@ -1,6 +1,7 @@
 ---
 description: Webhooks push repository events to external systems as signed HTTP requests.
 page_type: landing_page
+edition: lts-update
 month_change: true
 ---
 

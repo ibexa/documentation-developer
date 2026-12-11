@@ -1,5 +1,6 @@
 ---
 description: The Webhooks product guide provides a full description of the features and benefits that this module brings to the clients.
+edition: lts-update
 month_change: true
 ---
 

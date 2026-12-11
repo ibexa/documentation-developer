@@ -1,5 +1,6 @@
 ---
 description: Structure of webhook requests, available event types, and how to verify webhook signatures in the receiving application.
+edition: lts-update
 month_change: true
 ---
 

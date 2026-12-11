@@ -1,5 +1,6 @@
 ---
 description: Manage webhooks and their delivery log with the PHP API and the REST API.
+edition: lts-update
 month_change: true
 ---
 

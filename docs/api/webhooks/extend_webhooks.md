@@ -1,5 +1,6 @@
 ---
 description: Add custom webhook event types and control the data included in webhook payloads.
+edition: lts-update
 month_change: true
 ---
 
