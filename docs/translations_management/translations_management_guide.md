@@ -33,7 +33,7 @@ Translations management, including Translations hub, is part of [[= product_name
 Machine translation requires at least one [configured translation provider](configure_translations_management.md#configure-translation-providers).
 However, editors can still start a bulk translation without a provider.
 The job then creates empty drafts in the target language, which editors translate themselves in the side-by-side view.
-Bulk translation jobs run in the background, so a [worker process must be running](configure_translations_hub.md#process-bulk-translation-jobs-in-the-background).
+Bulk translation jobs run in the background, so a [worker process must be running](configure_translations_management.md#process-bulk-translation-jobs-in-background).
 
 ## How it works
 
@@ -73,12 +73,16 @@ Published translations aren't affected.
 
 ![Bulk translation flow](bulk_translation_flow.png "Bulk translation flow")
 
+For more information, see [Bulk translations]([[= user_doc =]]/translations/bulk_translations/) in user documentation.
+
 ### Translation data and analytics
 
 While editors work, [[= product_name =]] collects data about translations: which content items exist in which languages, whether the main language version was published again after it was translated, the review status of machine translations, the state of bulk translation jobs, and the result of every request sent to a translation provider.
 
 The **Analytics** screen of Translations hub turns this data into coverage, backlog, and quality figures.
 When you select a website in the **Context** drop-down list in the top bar, the screen shows only the content and languages of that website.
+
+For more information, see [Translation analytics]([[= user_doc =]]/translations/translation_analytics/) in user documentation.
 
 ## Capabilities
 
@@ -185,7 +189,7 @@ The overview, coverage, jobs, and provider statistics are also available as bloc
 
 ### Command-line translation
 
-The Translations management package exposes a [console command](translate_with_cli.md) for translating content items from the command line.
+The Translations management package exposes a [console command](translations_management_api.md#translate-content-items) for translating content items from the command line.
 You can use it for batch processing or automated workflows.
 
 ### Extensibility

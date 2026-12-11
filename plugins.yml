@@ -628,7 +628,7 @@ plugins:
             'multisite/translations_management/translations_management.md': 'translations_management/translations_management.md'
             'multisite/translations_management/translations_management_guide.md': 'translations_management/translations_management_guide.md'
             'multisite/translations_management/configure_translations_management.md': 'translations_management/configure_translations_management.md'
-            'multisite/translations_management/translate_with_cli.md': 'translations_management/translate_with_cli.md'
+            'multisite/translations_management/translate_with_cli.md': 'translations_management/translations_management_api.md'
             'multisite/translations_management/extend_translations_management.md': 'translations_management/extend_translations_management.md'
 
 

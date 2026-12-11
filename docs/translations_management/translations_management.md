@@ -12,9 +12,7 @@ Translations management helps [[= product_name =]] developers and editors delive
 [[= cards([
     "translations_management/translations_management_guide",
     "translations_management/configure_translations_management",
-    "translations_management/configure_translations_hub",
-    "translations_management/translations_hub_api",
-    "translations_management/translate_with_cli",
+    "translations_management/translations_management_api",
     "translations_management/extend_translations_management",
     "api/event_reference/translations_management_events",
     ("api/php_api/php_api_reference/namespaces/ibexa-contracts-translationsmanagement.html", "PHP API Reference", "<code>Ibexa\\Contracts\\TranslationsManagement</code>"),
