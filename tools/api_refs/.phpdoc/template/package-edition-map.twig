@@ -87,6 +87,7 @@
 'ibexa/connector-quable': 'optional',
 'ibexa/mcp': 'optional',
 'ibexa/translations-management': 'optional',
+'ibexa/webhooks': 'optional',
 } %}
 {% set namespace_package_map = {
 
@@ -352,5 +353,9 @@
 'Ibexa\\Bundle\\TranslationsManagement': 'ibexa/translations-management',
 'Ibexa\\Contracts\\TranslationsManagement': 'ibexa/translations-management',
 'Ibexa\\TranslationsManagement': 'ibexa/translations-management',
+'Ibexa\\Contracts\\Webhooks': 'ibexa/webhooks',
+'Ibexa\\Webhooks': 'ibexa/webhooks',
+'Ibexa\\Bundle\\Webhooks': 'ibexa/webhooks',
+'Ibexa\\InternalContracts\\Webhooks': 'ibexa/webhooks',
 } %}
 {% block content %}{% endblock %}
