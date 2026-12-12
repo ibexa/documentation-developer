@@ -139,13 +139,6 @@ security:
                 success_handler: lexik_jwt_authentication.handler.authentication_success
                 failure_handler: lexik_jwt_authentication.handler.authentication_failure
 
-        ibexa_jwt_rest.api:
-            request_matcher: Ibexa\Rest\Security\AuthorizationHeaderRESTRequestMatcher
-            user_checker: Ibexa\Core\MVC\Symfony\Security\UserChecker
-            provider: ibexa
-            stateless: true
-            jwt: ~
-
         ibexa_jwt_graphql:
             request_matcher: Ibexa\GraphQL\Security\NonAdminGraphQLRequestMatcher
             provider: ibexa
@@ -153,14 +146,8 @@ security:
             jwt: ~
 ```
 
-- `ibexa_jwt_rest` is the firewall that allows to generate a JWT token through REST or GraphQL
-- `ibexa_jwt_rest.api` is the firewall to [use JWT authentication for REST API](rest_api_authentication.md#jwt-authentication) instead of session-based
+- `ibexa_jwt_rest` is the firewall that allows to generate a JWT token through REST or GraphQL, and to [use JWT authentication for REST API](rest_api_authentication.md#jwt-authentication) instead of session-based
 - `ibexa_jwt_graphql` is the firewall to [use JWT authentication for GraphQL API](graphql.md#jwt-authentication)
-
-For example, to use JWT authentication only for GraphQL API and keep session-based authentication for REST API:
-
-- uncomment `ibexa_jwt_rest` and `ibexa_jwt_graphql` to activate them
-- keep `ibexa_jwt_rest.api` commented and disabled
 
 ### Use PEM keys
 
