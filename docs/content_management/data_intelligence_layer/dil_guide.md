@@ -1,5 +1,5 @@
 ---
-description: The Data Intelligence Layer metricize content to help editors and AI agents to identify possible content improvements.
+description: The Data Intelligence Layer metricizes content to help editors and AI agents to identify possible content improvements.
 month_change: true
 ---
 
