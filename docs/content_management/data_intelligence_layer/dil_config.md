@@ -1,20 +1,9 @@
 ---
-description: TODO.
+description: Configure your Data Intelligence Layer to customize metric computation or enable the MCP server.
 month_change: true
 ---
 
 # Data Intelligence Layer configuration
-
-## Install
-
-TODO: How is it packaged? Is it installed within regular edition?
-
-```bash
-composer require ibexa/data-intelligence-layer
-php bin/console doctrine:query:sql "$(php bin/console ibexa:doctrine:schema:dump-sql vendor/ibexa/data-intelligence-layer/src/bundle/Resources/config/schema.yaml)"
-php bin/console doctrine:query:sql "$(php bin/console ibexa:doctrine:schema:dump-sql vendor/ibexa/data-intelligence-layer/src/bundle/Resources/config/schema.translation.yaml)"
-php bin/console ibexa:dil:translation:backfill-baseline
-```
 
 ## Background tasks
 
@@ -62,11 +51,12 @@ ibexa_data_intelligence_layer:
     field_completeness:
         excluded_field_types: # Field types not counted in field completeness
             - ibexa_boolean # Default
-            - app_my_custom_fieldtype # Also ignore a custom field type
+            - app_my_irrelevant_custom_fieldtype # Also ignore a custom field type
         draftable_field_types: # Missing fields of these types are flagged as draftable
             - ibexa_string # Default
             - ibexa_text # Default
             - ibexa_richtext # Default
+            - app_my_draftable_custom_fieldtype # Also consider a custom field type as draftable
 ```
 
 ## MCP server configuration
