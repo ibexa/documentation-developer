@@ -1,5 +1,5 @@
 ---
-description: TODO.
+description: The Data Intelligence Layer metricize content to help editors and AI agents to identify possible content improvements.
 month_change: true
 ---
 
@@ -16,7 +16,7 @@ Editors and AI agents can use those metrics to identify possible content improve
 
 ## Availability
 
-Cohesivo 6.0 and Cohesivo SaaS
+The DIL is included in Cohesivo 6.0 and Cohesivo SaaS.
 
 ## How DIL works
 
@@ -49,7 +49,7 @@ Reports list content across the repository based on its metrics:
 
 ## Benefits
 
-Content that need attention fron a given point of view can be easily fetched.
+Content that need attention from a given point of view can be easily fetched.
 
 ## Use cases
 
