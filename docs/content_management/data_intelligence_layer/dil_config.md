@@ -59,6 +59,12 @@ ibexa_data_intelligence_layer:
             - app_my_draftable_custom_fieldtype # Also consider a custom field type as draftable
 ```
 
+After changing the `field_completeness` configuration, you can recompute all metrics with the following command:
+
+```
+php bin/console ibexa:dil:recompute-metrics
+```
+
 ## MCP server configuration
 
 The MCP server `data_intelligence_layer` is already configured for the path `/mcp/data-intelligence` and is enabled by default.
