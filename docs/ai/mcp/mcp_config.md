@@ -70,6 +70,13 @@ You can list them by running the following command:
 php bin/console debug:router --siteaccess=<siteaccess> ibexa.mcp`
 ```
 
+### Built-in MCP servers
+
+Some MCP servers are already defined on default installation.
+
+- `data_intelligence_layer` (`/mcp/data-intelligence`) - The [Data Intelligence Layer](data_intelligence_layer.md) MCP server is bundled with tool sets from `Ibexa\Bundle\DataIntelligenceLayer\Mcp\` namespace and expose metrics about content to AI agent TODO: like the Orchestration chat one.
+  It's enabled by default but not assigned to any SiteAccess and not allowing other hosts than local. For more information, see [DIL MCP server configuration](dil_config.md#mcp-server-configuration).
+
 ### MCP server options
 
 | Option                                                                                                          | Type    | Required | Default                                                                  | Description                                                      |
@@ -150,8 +157,15 @@ MCP Servers feature comes with the following **experimental** built-in tools:
     - `list_users` - lists user accounts, paginated
     - `get_user` - gets one user account by `id` or `login`
 
-The following tools are included with their respective packages, [Taxonomy](taxonomy.md) and [Workflow](workflow.md):
+The following tools are included with their respective packages, [Data Intelligence Layer](data_intelligence_layer.md), [Taxonomy](taxonomy.md) and [Workflow](workflow.md):
 
+- `Ibexa\Bundle\DataIntelligenceLayer\Mcp\MetricDiscoveryTools`
+    - `dil_discover_metrics` - lists the available content metrics, with what each one measures and the identifiers of its reports, and all the available reports with their parameter schemas
+- `Ibexa\Bundle\DataIntelligenceLayer\Mcp\MetricReaderTools`
+    - `dil_get_metric` - gets the pre-computed value of one metric for a content item (`null` if not computed yet)
+    - `dil_list_entity_metrics` - lists all the pre-computed metric values of a content item
+- `Ibexa\Bundle\DataIntelligenceLayer\Mcp\ReportTools`
+    - `dil_run_report` - runs a report by its identifier (as listed by `dil_discover_metrics`), for example to filter or compare metrics across content items
 - `Ibexa\Taxonomy\Mcp\Tool\TaxonomyTools`
     - `list_taxonomies` - lists the taxonomies
     - `list_taxonomy_entries` - lists entries of a taxonomy, paginated and ordered by entry ID

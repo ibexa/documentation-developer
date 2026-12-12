@@ -110,6 +110,7 @@
         "ibexa/connector-qualifio": "~6.0.x-dev",
         "ibexa/design-system-twig": "~6.0.x-dev",
         "ibexa/doctrine-migrations": "~6.0.x-dev",
+        "ibexa/data-intelligence-layer": "~6.0.x-dev",
         "ibexa/webhooks": "~6.0.x-dev"
     },
     "scripts": {
