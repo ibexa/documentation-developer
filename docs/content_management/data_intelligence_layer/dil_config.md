@@ -61,7 +61,7 @@ ibexa_data_intelligence_layer:
 
 After changing the `field_completeness` configuration, you can recompute all metrics with the following command:
 
-```
+```bash
 php bin/console ibexa:dil:recompute-metrics
 ```
 
