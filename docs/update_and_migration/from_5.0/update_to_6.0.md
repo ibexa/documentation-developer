@@ -9,6 +9,8 @@ month_change: false
 
 Before you update to v6.0, you need to [update to the latest maintenance release of v5.0 (v[[= latest_tag_5_0 =]])](update_from_5.0.md).
 
+Also ensure that your custom code, custom config, database, and binary content have been backed up before starting to update.
+
 ### Doctrine migrations
 
 Ensure your Database schema is maintained by [Doctrine migrations that was introduced in v5.0.11](update_from_5.0.md#database-update_5).
@@ -59,7 +61,7 @@ Update packages:
 composer update
 ```
 
-To update your configs, make sure their versionned, start with resetting the recipes before merging back yur custom settings:
+To update your configs, make sure their versioned, start with resetting the recipes before merging back your custom settings:
 
 ```bash
 composer sync-recipes --reset --force --yes --no-interaction
@@ -107,6 +109,25 @@ rm src/Migrations/Ibexa/migrations/* # TODO: command can fail on some already ex
 php bin/console ibexa:install:provision
 ```
 
+### Update search engine schema
+
+While the Legacy search engine is updated with the database schema, an external search engine need to be updated with the new schema.
+
+#### Elasticsearch
+
+Replace old index templates with the new ones.
+If you have customized the previous templates, back up them, then compare with the new ones to add back your customizations.
+
+```bash
+php bin/console ibexa:elasticsearch:put-index-template --overwrite
+```
+
+If you need more options, or if you have several connexions, see [Configure the search engine](configure_elasticsearch.md) for more details.
+
+#### Solr
+
+See [Install Solr](install_solr.md) for schema deployment instructions.
+
 ### Final custom code update
 
 Continue with upgrading your own code.
@@ -134,8 +155,8 @@ Reindex the content:
 php bin/console ibexa:reindex
 ```
 
-Reindex the discounts if you use the Commerce SDK:
+If you use the Commerce SDK, reindex the discounts:
 
 ```bash
-ibexa:discounts:reindex
+php bin/console ibexa:discounts:reindex
 ```
