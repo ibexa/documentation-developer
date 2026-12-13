@@ -140,7 +140,6 @@ Continue with upgrading your own code.
 
 ### Finalize
 
-TODO: Check if all those commands are really needed.
 TODO: Check for missing command.
 
 Initialize or recompute DIL metrics:
@@ -166,3 +165,11 @@ If you use the Commerce SDK, reindex the discounts:
 ```bash
 php bin/console ibexa:discounts:reindex
 ```
+
+You can clear the HTTP Cache if you don't want to wait for it to expire:
+
+```bash
+php bin/console fos:httpcache:invalidate:tag ez-all
+```
+
+See [Purging from command line](content_aware_cache.md#purging-from-command-line) for more options and details.
