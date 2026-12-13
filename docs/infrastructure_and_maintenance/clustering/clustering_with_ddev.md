@@ -36,36 +36,25 @@ A reverse proxy can be added to the cluster to enable [HTTP caching](http_cache.
 
 The following sequence of commands:
 
-1. Sets a variable with the desired Varnish version, here Varnish 9.0
-2. Copies and customizes `parameters.vcl` file in `.ddev/varnish/` (which is mounted as `/etc/varnish/` into the container):
+1. Copies and customizes `parameters.vcl` file in `.ddev/varnish/` (which is mounted as `/etc/varnish/` into the container):
     - sets `web` container as the backend host and an invalidator (so back office can purge cache)
     - adds "all IPs" CIDR notation to `debuggers` list to allow debugging from any IP
-    - on Varnish 9, enable logging of access control list matching for both `invalidators` and `debuggers` lists
-      (new Varnish 7+ syntax, it was enabled by default on previous versions)
-3. Sets main `varnish*.vcl` file to use and "path to VCL directory" argument name depending on Varnish version
-4. Copies the main VCL file to `.ddev/varnish/`
-5. Sets the Varnish version to use and its demon starting parameters to use the files
-6. Adds the Varnish container
-7. Sets Varnish as the HTTP cache server
-8. Restarts the DDEV cluster and clear the [[= product_name =]] cache
+    - enables logging of access control list matching for both `invalidators` and `debuggers` lists
+1. Copies the main VCL file to `.ddev/varnish/`
+1. Sets the Varnish image to use and its daemon starting parameters to use the files
+1. Adds the Varnish container
+1. Sets Varnish as the HTTP cache server
+1. Restarts the DDEV cluster and clears the [[= product_name =]] cache
 
 ```bash
-VARNISH_VERSION=9.0
 mkdir -p .ddev/varnish
 sed 's/.host = "127.0.0.1";/.host = "web";/' vendor/ibexa/http-cache/docs/varnish/vcl/parameters.vcl > .ddev/varnish/parameters.vcl
 sed -i '/^acl invalidators {$/a \\    "web";' .ddev/varnish/parameters.vcl
 sed -i '/^acl debuggers {$/a \\    "0.0.0.0"/0; \/\/ debug from any IP' .ddev/varnish/parameters.vcl
-if [[ $VARNISH_VERSION == 9.* ]]; then
-  sed -i 's/acl invalidators {/acl invalidators +log {/' .ddev/varnish/parameters.vcl
-  sed -i 's/acl debuggers {/acl debuggers +log {/' .ddev/varnish/parameters.vcl
-  vcl_path=vcl_path
-  vcl_file=varnish9.vcl
-elif [[ $VARNISH_VERSION == 6.* ]]; then
-  vcl_path=vcl_dir
-  vcl_file=varnish6.vcl
-fi
-cp vendor/ibexa/http-cache/docs/varnish/vcl/$vcl_file .ddev/varnish/
-ddev dotenv set .ddev/.env.varnish --varnish-docker-image=varnish:$VARNISH_VERSION --varnish-varnishd-params " -p $vcl_path=/etc/varnish -f /etc/varnish/$vcl_file"
+sed -i 's/acl invalidators {/acl invalidators +log {/' .ddev/varnish/parameters.vcl
+sed -i 's/acl debuggers {/acl debuggers +log {/' .ddev/varnish/parameters.vcl
+cp vendor/ibexa/http-cache/docs/varnish/vcl/varnish9.vcl .ddev/varnish/
+ddev dotenv set .ddev/.env.varnish --varnish-docker-image=varnish:9.0 --varnish-varnishd-params " -p vcl_path=/etc/varnish -f /etc/varnish/varnish9.vcl"
 
 ddev add-on get ddev/ddev-varnish
 
@@ -77,14 +66,8 @@ ddev restart
 ddev php bin/console cache:clear
 ```
 
-To use Varnish 6.0LTS, set the following variable instead:
-
-```bash
-VARNISH_VERSION=6.0
-```
-
 If you're using [Apache as web server](install_with_ddev.md#switch-to-apache-and-its-virtual-host),
-you must set `varnish` as a trusted proxy in `.ddev/apache/apache-site.conf` before restarting DDEV:
+Symfony must trust Varnish forwarded headers, set `varnish` as a trusted proxy in `.ddev/apache/apache-site.conf` before restarting DDEV:
 
 ```bash
 sed -i 's/#SetEnv TRUSTED_PROXIES ""/SetEnv TRUSTED_PROXIES "varnish"/' .ddev/apache/apache-site.conf
