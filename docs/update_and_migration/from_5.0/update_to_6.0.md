@@ -142,34 +142,32 @@ Continue with upgrading your own code.
 
 TODO: Check for missing command.
 
-Initialize or recompute DIL metrics:
+Initialize or recompute Data Intelligence Layer metrics: TODO: link to data_intelligence_layer.md
 
 ```bash
 php bin/console ibexa:dil:recompute-metrics
 ```
 
-If you use GraphQL, regenerate the schema:
+If you use [GraphQL](graphql.md), regenerate the schema:
 
 ```bash
 php bin/console ibexa:graphql:generate-schema
 ```
 
-Reindex the content after the [schema update](#update-search-engine-schema):
+[Reindex](reindex_search.md) the content after the [schema update](#update-search-engine-schema):
 
 ```bash
 php bin/console ibexa:reindex
 ```
 
-If you use the Commerce SDK, reindex the discounts:
+If you use the [Commerce SDK](commerce_sdk.md), reindex the discounts:
 
 ```bash
 php bin/console ibexa:discounts:reindex
 ```
 
-You can clear the HTTP Cache if you don't want to wait for it to expire:
+You can [purge the HTTP Cache from command line](content_aware_cache.md#purging-from-command-line) if you don't want to wait for it to expire:
 
 ```bash
 php bin/console fos:httpcache:invalidate:tag ez-all
 ```
-
-See [Purging from command line](content_aware_cache.md#purging-from-command-line) for more options and details.
