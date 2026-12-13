@@ -242,7 +242,7 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
     - Linux NFS or S3/EFS (for IO, aka binary files stored in content repository, not supported with legacy)
     - Redis 8.4+, or Valkey 9.0+ (separate instances for session and cache, both using a `volatile-*` [eviction policy](https://redis.io/docs/latest/develop/reference/eviction/), session instance configured for persistence)
-    - [Varnish](https://www.varnish.org/) 8.0 with [varnish-modules](https://github.com/varnish/varnish-modules/blob/main/README.md), [Vinyl Cache](https://vinyl-cache.org/) 9 with the same [VMODs](https://vinyl-cache.org/vmods/), or [Fastly](https://www.fastly.com/) using [the provided bundle](http_cache.md) (for HTTP Cache)
+    - [Varnish](https://www.varnish.org/) 8.0 with its `varnish-modules` 8.0 package, [Vinyl Cache](https://vinyl-cache.org/) 9 with [varnish-modules](https://github.com/varnish/varnish-modules/blob/main/README.md) 0.28+, or [Fastly](https://www.fastly.com/) using [the provided bundle](http_cache.md) (for HTTP Cache)
 
     If you see a "+" next to the product version, it indicates a recommended version or higher within the same major release.
     For example, "1.18+" means any 1.x version equal to or higher than 1.18, but not 2.x.
