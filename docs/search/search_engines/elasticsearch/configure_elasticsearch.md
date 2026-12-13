@@ -185,7 +185,7 @@ In the basic authentication, you must pass the following parameters:
     # ...
     authentication:
         type: basic
-        credentials: ['<user_name', '<password>']
+        credentials: ['<user_name>', '<password>']
 ```
 
 For example:
