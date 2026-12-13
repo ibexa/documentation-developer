@@ -117,6 +117,7 @@ While the Legacy search engine is updated with the database schema, an external 
 
 Replace old index templates with the new ones.
 If you have customized the previous templates, back up them, then compare with the new ones to add back your customizations.
+Notice that the `ez_` prefix has been removed from previous templates.
 
 ```bash
 php bin/console ibexa:elasticsearch:put-index-template --overwrite
@@ -127,6 +128,11 @@ If you need more options, or if you have several connexions, see [Configure the 
 #### Solr
 
 See [Install Solr](install_solr.md) for schema deployment instructions.
+
+Notable changes in the Solr schema:
+
+- Addition of `FlattenGraphFilterFactory` in the English index analyzer
+- Synonym filter moved from `SynonymFilterFactory` to `SynonymGraphFilterFactory`
 
 ### Final custom code update
 
@@ -149,7 +155,7 @@ If you use GraphQL, regenerate the schema:
 php bin/console ibexa:graphql:generate-schema
 ```
 
-Reindex the content:
+Reindex the content after the [schema update](#update-search-engine-schema):
 
 ```bash
 php bin/console ibexa:reindex
