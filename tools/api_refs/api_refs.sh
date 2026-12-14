@@ -122,12 +122,13 @@ fi
 if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
   packages=$(find vendor/ibexa -type d -a -mindepth 1 -a -maxdepth 1 | sed -E 's/vendor\/(.*)/\1/' | sort);
   cohesivoPackages=$(( \
-      $COMPOSER_BINARY show ibexa/cohesivo  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
-      $COMPOSER_BINARY show ibexa/core  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
-      $COMPOSER_BINARY show ibexa/installer  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
-      $COMPOSER_BINARY show ibexa/migrations  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
+      $COMPOSER_BINARY show ibexa/cohesivo --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
+      $COMPOSER_BINARY show ibexa/core --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
+      $COMPOSER_BINARY show ibexa/installer --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
+      $COMPOSER_BINARY show ibexa/admin-ui --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
+      $COMPOSER_BINARY show ibexa/migrations --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
     ) | sort -u);
-  commerceSdkPackages=$($COMPOSER_BINARY show ibexa/cohesivo-commerce-sdk  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/');
+  commerceSdkPackages=$($COMPOSER_BINARY show ibexa/cohesivo-commerce-sdk --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/');
 
   echo -n 'Building package→edition map… ';
   PACKAGE_MAP='';
