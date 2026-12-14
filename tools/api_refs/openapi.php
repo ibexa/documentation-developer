@@ -1,25 +1,25 @@
-<?php
+<?php declare(strict_types=1);
 
-function sortOpenApiContent(array &$openApi): void
+function prependV2(array &$openApi): void
 {
-    foreach ($openApi['paths'] as $path => &$pathMethods) {
-        foreach ($pathMethods as $method => &$methodDefinition) {
-            if (array_key_exists('requestBody', $methodDefinition) && array_key_exists('content', $methodDefinition['requestBody'])) {
-                ksort($methodDefinition['requestBody']['content']);
-            }
-            foreach ($methodDefinition['responses'] as $responseCode => &$responseDefinition) {
-                if (array_key_exists('content', $responseDefinition)) {
-                    ksort($responseDefinition['content']);
-                }
+    $updatedOpenApiPaths = [];
+    foreach ($openApi['paths'] as $path => $pathMethods) {
+        foreach ($pathMethods as $method => $methodDefinition) {
+            if (array_key_exists('x-apiplatform-tag', $methodDefinition) && in_array('v3', $methodDefinition['x-apiplatform-tag'])) {
+                $updatedOpenApiPaths[$path] = $pathMethods;
+                continue 2;
             }
         }
+        $updatedOpenApiPaths['/api/ibexa/v2' . $path] = $pathMethods;
     }
+    unset($openApi['servers']);
+    $openApi['paths'] = $updatedOpenApiPaths;
 }
 
 $openApi = yaml_parse_file('openapi.yaml');
-sortOpenApiContent($openApi);
+prependV2($openApi);
 yaml_emit_file('openapi.yaml', $openApi);
 
 $openApiJson = json_decode(file_get_contents('openapi.json'), true);
-sortOpenApiContent($openApiJson);
+prependV2($openApiJson);
 file_put_contents('openapi.json', json_encode($openApiJson, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES));

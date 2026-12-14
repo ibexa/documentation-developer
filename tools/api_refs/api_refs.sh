@@ -233,10 +233,10 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
 fi;
 
 echo 'Dump REST OpenAPI schema… ';
-$PHP_BINARY bin/console ibexa:openapi --yaml \
+$PHP_BINARY bin/console ibexa:api-platform:openapi --merged --yaml \
   | sed "s@info:@info:\n  x-logo:\n    url: 'https://doc.ibexa.co/en/latest/images/cohesivo-logo-alt.svg'@" \
 > openapi.yaml;
-$PHP_BINARY bin/console ibexa:openapi \
+$PHP_BINARY bin/console ibexa:api-platform:openapi --merged \
   | sed 's@"info": {@"info": {\n    "x-logo": {\n      "url": "https://doc.ibexa.co/en/latest/images/cohesivo-logo-alt.svg"\n    },@' \
 > openapi.json;
 echo 'Fix REST OpenAPI schema… ';
