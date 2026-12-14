@@ -57,6 +57,15 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
 ## Web server
 
+=== "[[= product_name =]] v6.0"
+
+    - Nginx 1.30+
+    - Apache 2.4 (with required modules `mod_rewrite`, `mod_env` and recommended: `mod_setenvif`, `mod_expires`;
+    event MPM is recommended, if you need to use prefork you also need the `mod_php` module)
+
+    If you see a "+" next to the product version, it indicates a recommended version or higher within the same major release.
+    For example, "1.18+" means any 1.x version equal to or higher than 1.18, but not 2.x.
+
 === "Ibexa DXP v5.0"
 
     - Nginx 1.27+
@@ -286,6 +295,10 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
     For example, "1.18+" means any 1.x version equal to or higher than 1.18, but not 2.x.
 
 ## Filesystem
+
+=== "[[= product_name =]] v6.0"
+
+    - Linux ext4 / XFS
 
 === "Ibexa DXP v5.0"
 
