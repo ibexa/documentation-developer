@@ -1,13 +1,9 @@
----
-edition: experience
----
-
 # Page field type
 
 Page field type represents a page with a layout consisting of multiple zones.
 Each zone can in turn contain blocks.
 
-Page field type is only used in the page content type that is included in [[= product_name_exp =]].
+Page field type is only used in the page content type.
 
 | Name          | Internal name        | Expected input  |
 |---------------|----------------------|-----------------|
@@ -72,3 +68,9 @@ As a whole a sample layout could look as follows:
 ``` html+twig
 [[= include_file('code_samples/page/pagefield_layout.html.twig') =]]
 ```
+
+### Headless rendering
+
+When used headless, the front-end have to fetch the page data and render the zones and blocks by itself.
+It's also possible for the front-end to provide a URL that can communicate with the Page Builder and display a preview in it.
+See [Headless front-end preview in Page Builder](headless_page_builder.md) for more information.

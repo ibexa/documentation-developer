@@ -1,7 +1,5 @@
 ---
 description: Step-by-step configuration procedure of Raptor CDP.
-edition: experience
-month_change: true
 ---
 
 # Configure [[= product_name_cdp =]]

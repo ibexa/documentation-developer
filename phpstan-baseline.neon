@@ -19,6 +19,66 @@ parameters:
 			path: code_samples/_inline_php/api/rest_api/extending_rest_api/creating_new_rest_resource/6886002ea53abecb63d61d585bc055fc9df36a19db675e286408a52f40aa794c.php
 
 		-
+			message: '#^Class App\\Event\\ProductPublishedEvent not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: code_samples/_inline_php/api/webhooks/extend_webhooks/002faa2fe4a3bdba7acb6f3ace3a43570ebb6abf955f4c1019cc2fccf8fb8bec.php
+
+		-
+			message: '#^Call to method getProduct\(\) on an unknown class App\\Event\\ProductPublishedEvent\.$#'
+			identifier: class.notFound
+			count: 1
+			path: code_samples/_inline_php/api/webhooks/extend_webhooks/c186fc6d3734b773b0543ecf140b4067befd728041e6482c1f0e77beccdceda5.php
+
+		-
+			message: '#^Class App\\Event\\ProductPublishedEvent not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: code_samples/_inline_php/api/webhooks/extend_webhooks/c186fc6d3734b773b0543ecf140b4067befd728041e6482c1f0e77beccdceda5.php
+
+		-
+			message: '#^Variable \$request might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: code_samples/_inline_php/api/webhooks/webhook_payload_reference/103f47a095598317324e4634f9675eb1ef22e49784e857c76e1446b66fecc1b1.php
+
+		-
+			message: '#^Variable \$webhookSecret might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: code_samples/_inline_php/api/webhooks/webhook_payload_reference/103f47a095598317324e4634f9675eb1ef22e49784e857c76e1446b66fecc1b1.php
+
+		-
+			message: '#^Variable \$this might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: code_samples/_inline_php/api/webhooks/webhooks_api/148d9895de3d36cdd41d0ad07b6cdd3ff5a4bbc18ac6b47f835b1cc16fda6afa.php
+
+		-
+			message: '#^Variable \$this might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: code_samples/_inline_php/api/webhooks/webhooks_api/1ea563955f67fec5ab163e4d637796ae6a3cf45c821efd777e53a733213215f8.php
+
+		-
+			message: '#^Variable \$webhook might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: code_samples/_inline_php/api/webhooks/webhooks_api/1ea563955f67fec5ab163e4d637796ae6a3cf45c821efd777e53a733213215f8.php
+
+		-
+			message: '#^Variable \$this might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: code_samples/_inline_php/api/webhooks/webhooks_api/78a335c85470797fd6cacae43e46bcea8a9b5517fffeeeb9210302d83d256aad.php
+
+		-
+			message: '#^Variable \$webhook might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: code_samples/_inline_php/api/webhooks/webhooks_api/78a335c85470797fd6cacae43e46bcea8a9b5517fffeeeb9210302d83d256aad.php
+
+		-
 			message: '#^Call to an undefined method Symfony\\Component\\Notifier\\Recipient\\RecipientInterface\:\:getUser\(\)\.$#'
 			identifier: method.notFound
 			count: 1
@@ -767,4 +827,3 @@ parameters:
 			identifier: argument.type
 			count: 1
 			path: code_samples/workflow/custom_workflow/src/EventListener/LegalTransitionListener.php
-

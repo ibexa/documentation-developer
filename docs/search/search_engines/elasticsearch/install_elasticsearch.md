@@ -7,16 +7,27 @@ description: Install Elasticsearch to use it with Cohesivo.
 
 ## Download and install Elasticsearch
 
-[Install Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/8.19/install-elasticsearch.html) on your server.
+[Install Elasticsearch](https://www.elastic.co/docs/deploy-manage/deploy/self-managed/installing-elasticsearch) on your server.
 As an example, use the following [Docker](https://docs.docker.com/learn/content/what-is-a-container/) command:
 
-```yml
-docker run -d --name ibexa-dxp-elasticsearch -p 9200:9200 -p 9300:9300 -e "discovery.type=single-node" docker.elastic.co/elasticsearch/elasticsearch:8.19.0
+```bash
+docker run -d --name ibexa-dxp-elasticsearch -p 9200:9200 -p 9300:9300 -e "discovery.type=single-node" -e "xpack.security.enabled=false" docker.elastic.co/elasticsearch/elasticsearch:9.5.7
 ```
+
+!!! caution "Passwordless container"
+
+    The above command disables security features and allows you to connect to Elasticsearch without credentials for local development purposes.
+    See [Start a single-node Elasticsearch cluster in Docker](https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-elasticsearch-docker-basic) if you need to set up a protected container.
 
 !!! note
 
-    [[= product_name =]] supports Elasticsearch in versions 7.16 and 8.19.
+    [[= product_name =]] supports Elasticsearch in versions 8.19+ and 9.x.
+
+    If you use Elasticsearch 8, you must use the corresponding client:
+
+    ```bash
+    composer require elasticsearch/elasticsearch:^8.19
+    ```
 
 ## Verify the instance
 
@@ -27,19 +38,19 @@ It should be similar to the following example:
 
 ``` json
 {
-  "name" : "f45b86ab3726",
+  "name" : "5f1fe2d25f63",
   "cluster_name" : "docker-cluster",
-  "cluster_uuid" : "5OAEghGPTLSd4jUJColoNQ",
+  "cluster_uuid" : "RX7VHiuoThSkm7rqUcPb1g",
   "version" : {
-    "number" : "8.19.0",
+    "number" : "9.5.7",
     "build_flavor" : "default",
     "build_type" : "docker",
-    "build_hash" : "93788a8c2882eb5b606510680fac214cff1c7a22",
-    "build_date" : "2025-07-23T22:10:18.138212839Z",
+    "build_hash" : "d16690c781d994379d7d7be885c266543c2f6991",
+    "build_date" : "2026-11-19T00:34:54.990835033Z",
     "build_snapshot" : false,
-    "lucene_version" : "9.12.2",
-    "minimum_wire_compatibility_version" : "7.17.0",
-    "minimum_index_compatibility_version" : "7.0.0"
+    "lucene_version" : "10.5.2",
+    "minimum_wire_compatibility_version" : "8.19.0",
+    "minimum_index_compatibility_version" : "8.0.0"
   },
   "tagline" : "You Know, for Search"
 }
