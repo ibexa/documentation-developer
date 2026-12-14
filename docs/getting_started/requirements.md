@@ -130,10 +130,6 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
     - 8.5
 
-=== "[[= product_name =]] v6.0"
-
-    - 8.5
-
 === "Ibexa DXP v5.0"
 
     - 8.4
