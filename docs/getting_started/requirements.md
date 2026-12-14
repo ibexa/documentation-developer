@@ -218,7 +218,6 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
     If you see a "+" next to the product version, it indicates a recommended version or higher within the same major release.
     For example, "1.18+" means any 1.x version equal to or higher than 1.18, but not 2.x.
 
-
 === "Ibexa DXP v5.0"
 
     |Name|Version|
@@ -296,7 +295,6 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
     If you see a "+" next to the product version, it indicates a recommended version or higher within the same major release.
     For example, "1.18+" means any 1.x version equal to or higher than 1.18, but not 2.x.
-
 
 === "Ibexa DXP v5.0"
 
