@@ -12,7 +12,6 @@ REST_API_OPENAPI_FILE_JSON=${5:-./docs/api/rest_api/rest_api_reference/openapi.j
 DXP_EDITION='cohesivo'; # Edition from and for which the Reference is built
 DXP_VERSION="${DXP_VERSION:-6.0.*}"; # Version from and for which the Reference is built; can be overridden by the DXP_VERSION env var (e.g. v5.0.x-dev for a dev build)
 DXP_ADD_ONS=(cohesivo-commerce-sdk rector connector-anthropic connector-gemini cdp connector-raptor connector-quable); # Packages not included in $DXP_EDITION but added to the Reference, listed without their vendor "ibexa"
-DXP_EDITIONS=(cohesivo); # Available editions ordered by ascending capabilities
 SF_VERSION='8.1'; # Symfony version used by Cohesivo
 PHPDOC_VERSION='3.10.0'; # Version of phpDocumentor used to build the Reference
 PHPDOC_CONF="$(pwd)/tools/api_refs/phpdoc.dist.xml"; # Absolute path to phpDocumentor configuration file
@@ -116,24 +115,22 @@ else
 fi
 
 if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
+  packages=$(find vendor/ibexa -type d -a -mindepth 1 -a -maxdepth 1 | sed -E 's/vendor\/(.*)/\1/')
+  cohesivoPackages=$($COMPOSER_BINARY show ibexa/cohesivo  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/')
+  commerceSdkPackages=$($COMPOSER_BINARY show ibexa/cohesivo-commerce-sdk  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/')
+
   echo -n 'Building package→edition map… ';
   PACKAGE_MAP=''
   NAMESPACE_MAP=''
-  for edition in ${DXP_EDITIONS[@]}; do
-    echo -n "${edition}… ";
-    while IFS= read -r line; do
-      package=$(echo $line | cut -d '"' -f 2);
-      if [[ ! "${DXP_EDITIONS[*]}" =~ "${package/ibexa\//}" ]]; then
-        PACKAGE_MAP="$PACKAGE_MAP\n'$package': '$edition',"
-        NAMESPACES=$($COMPOSER_BINARY show "$package" --available --format=json | \
-          jq -r --arg PACKAGE "$package" '"'\''\(.autoload | ."psr-4" | try to_entries[] catch empty | .key[:-1] | sub("\\\\";"\\\\\\";"g"))'\'': '\''\($PACKAGE)'\'',"')
-        NAMESPACE_MAP="$NAMESPACE_MAP\n$NAMESPACES"
-      fi;
-    done <<< "$(curl --no-progress-meter "https://raw.githubusercontent.com/ibexa/$edition/$GIT_REF/composer.json" | jq .require | grep -E "(ibexa|ezsystems|silversolutions)")";
-    if [ "$edition" == "$DXP_EDITION" ]; then
-      break;
+  while IFS= read -r package; do
+    if grep -Fxq -- "$package" <<< "$cohesivoPackages"; then
+      PACKAGE_MAP="$PACKAGE_MAP\n'$package': 'cohesivo',"
+    elif grep -Fxq -- "$package" <<< "$commerceSdkPackages"; then
+      PACKAGE_MAP="$PACKAGE_MAP\n'$package': 'commerce',"
+    else
+      PACKAGE_MAP="$PACKAGE_MAP\n'$package': 'optional',"
     fi;
-  done;
+  done <<< "$packages";
   echo 'OK';
 
   echo -n 'Building namespace→edition map… ';
@@ -141,11 +138,7 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
     NAMESPACES=$($COMPOSER_BINARY show "ibexa/$package" --available --format=json | \
       jq -r --arg PACKAGE "ibexa/$package" '"'\''\(.autoload | ."psr-4" | try to_entries[] catch empty | .key[:-1] | sub("\\\\";"\\\\\\";"g"))'\'': '\''\($PACKAGE)'\'',"')
     NAMESPACE_MAP="$NAMESPACE_MAP\n$NAMESPACES"
-    if [[ 'cohesivo-commerce-sdk' == "$package" ]]; then
-      PACKAGE_MAP="$PACKAGE_MAP\n'ibexa/$package': 'commerce',"
-    else
-      PACKAGE_MAP="$PACKAGE_MAP\n'ibexa/$package': 'optional',"
-    fi;
+    PACKAGE_MAP="$PACKAGE_MAP\n'ibexa/$package': 'optional',"
   done;
   echo 'OK';
 
