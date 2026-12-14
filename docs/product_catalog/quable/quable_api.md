@@ -17,8 +17,8 @@ To learn how to work with [[= product_name =]] REST API, see [REST API reference
 
 You can use the following endpoints to retrieve product and category information:
 
-- [Product REST API](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Product)
-- [Taxonomy REST API](/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Taxonomy)
+- [Product REST API](/api/rest_api/rest_api_reference/rest_api_reference.html#/product)
+- [Taxonomy REST API](/api/rest_api/rest_api_reference/rest_api_reference.html#/taxonomy)
 
 ## PHP API Usage
 
