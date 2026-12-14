@@ -120,32 +120,37 @@ else
 fi
 
 if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
-  packages=$(find vendor/ibexa -type d -a -mindepth 1 -a -maxdepth 1 | sed -E 's/vendor\/(.*)/\1/' | sort)
-  cohesivoPackages=$(($COMPOSER_BINARY show ibexa/cohesivo  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; $COMPOSER_BINARY show ibexa/core  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/';) | sort -u)
-  commerceSdkPackages=$($COMPOSER_BINARY show ibexa/cohesivo-commerce-sdk  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/')
+  packages=$(find vendor/ibexa -type d -a -mindepth 1 -a -maxdepth 1 | sed -E 's/vendor\/(.*)/\1/' | sort);
+  cohesivoPackages=$(( \
+      $COMPOSER_BINARY show ibexa/cohesivo  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
+      $COMPOSER_BINARY show ibexa/core  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
+      $COMPOSER_BINARY show ibexa/installer  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
+      $COMPOSER_BINARY show ibexa/migrations  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
+    ) | sort -u);
+  commerceSdkPackages=$($COMPOSER_BINARY show ibexa/cohesivo-commerce-sdk  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/');
 
   echo -n 'Building package→edition map… ';
-  PACKAGE_MAP=''
-  NAMESPACE_MAP=''
+  PACKAGE_MAP='';
+  NAMESPACE_MAP='';
   while IFS= read -r package; do
     if grep -Fxq -- "$package" <<< "$cohesivoPackages"; then
-      PACKAGE_MAP="$PACKAGE_MAP\n'$package': 'cohesivo',"
+      PACKAGE_MAP="$PACKAGE_MAP\n'$package': 'cohesivo',";
     elif grep -Fxq -- "$package" <<< "$commerceSdkPackages"; then
-      PACKAGE_MAP="$PACKAGE_MAP\n'$package': 'commerce',"
+      PACKAGE_MAP="$PACKAGE_MAP\n'$package': 'commerce',";
     else
-      PACKAGE_MAP="$PACKAGE_MAP\n'$package': 'optional',"
+      PACKAGE_MAP="$PACKAGE_MAP\n'$package': 'optional',";
     fi;
     NAMESPACES=$($COMPOSER_BINARY show "$package" --available --format=json | \
-      jq -r --arg PACKAGE "$package" '"'\''\(.autoload | ."psr-4" | try to_entries[] catch empty | .key[:-1] | sub("\\\\";"\\\\\\";"g"))'\'': '\''\($PACKAGE)'\'',"')
-    NAMESPACE_MAP="$NAMESPACE_MAP\n$NAMESPACES"
+      jq -r --arg PACKAGE "$package" '"'\''\(.autoload | ."psr-4" | try to_entries[] catch empty | .key[:-1] | sub("\\\\";"\\\\\\";"g"))'\'': '\''\($PACKAGE)'\'',"');
+    NAMESPACE_MAP="$NAMESPACE_MAP\n$NAMESPACES";
   done <<< "$packages";
   echo 'OK';
 
   echo -n 'Building namespace→edition map… ';
   for package in "${DXP_ADD_ONS[@]}"; do
     NAMESPACES=$($COMPOSER_BINARY show "ibexa/$package" --available --format=json | \
-      jq -r --arg PACKAGE "ibexa/$package" '"'\''\(.autoload | ."psr-4" | try to_entries[] catch empty | .key[:-1] | sub("\\\\";"\\\\\\";"g"))'\'': '\''\($PACKAGE)'\'',"')
-    NAMESPACE_MAP="$NAMESPACE_MAP\n$NAMESPACES"
+      jq -r --arg PACKAGE "ibexa/$package" '"'\''\(.autoload | ."psr-4" | try to_entries[] catch empty | .key[:-1] | sub("\\\\";"\\\\\\";"g"))'\'': '\''\($PACKAGE)'\'',"');
+    NAMESPACE_MAP="$NAMESPACE_MAP\n$NAMESPACES";
   done;
   echo 'OK';
 
