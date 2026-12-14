@@ -120,7 +120,7 @@ else
 fi
 
 if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
-  packages=$(find vendor/ibexa -type d -a -mindepth 1 -a -maxdepth 1 | sed -E 's/vendor\/(.*)/\1/')
+  packages=$(find vendor/ibexa -type d -a -mindepth 1 -a -maxdepth 1 | sed -E 's/vendor\/(.*)/\1/' | sort)
   cohesivoPackages=$($COMPOSER_BINARY show ibexa/cohesivo  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/')
   commerceSdkPackages=$($COMPOSER_BINARY show ibexa/cohesivo-commerce-sdk  --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/')
 
@@ -135,6 +135,9 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
     else
       PACKAGE_MAP="$PACKAGE_MAP\n'$package': 'optional',"
     fi;
+    NAMESPACES=$($COMPOSER_BINARY show "$package" --available --format=json | \
+      jq -r --arg PACKAGE "$package" '"'\''\(.autoload | ."psr-4" | try to_entries[] catch empty | .key[:-1] | sub("\\\\";"\\\\\\";"g"))'\'': '\''\($PACKAGE)'\'',"')
+    NAMESPACE_MAP="$NAMESPACE_MAP\n$NAMESPACES"
   done <<< "$packages";
   echo 'OK';
 
