@@ -307,6 +307,14 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
 ## Asset manager
 
+=== "[[= product_name =]] v6.0"
+
+    - `Node.js` 24+
+    - `yarn` 1.22+
+
+    If you see a "+" next to the product version, it indicates a recommended version or higher within the same major release.
+    For example, "1.18+" means any 1.x version equal to or higher than 1.18, but not 2.x.
+
 === "Ibexa DXP v5.0"
 
     - `Node.js` 24+
