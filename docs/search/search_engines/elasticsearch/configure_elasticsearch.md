@@ -185,7 +185,7 @@ In the basic authentication, you must pass the following parameters:
     # ...
     authentication:
         type: basic
-        credentials: ['<user_name', '<password>']
+        credentials: ['<user_name>', '<password>']
 ```
 
 For example:
@@ -431,11 +431,11 @@ ibexa_elasticsearch:
             mappings:
                 # ...
                 dynamic_templates:
-                    - ez_string:
-                        match: "*_s"
-                        mapping:
-                        type: keyword
-                        normalizer: lowercase_normalizer
+                    -   string:
+                            match: "*_s"
+                            mapping:
+                                type: keyword
+                                normalizer: lowercase_normalizer
                     # ...
 ```
 
@@ -509,7 +509,7 @@ For information about configuring an analyzer for each specific language, see [E
 An adoption of the [`english` analyzer](https://www.elastic.co/guide/en/elasticsearch/reference/8.19/analysis-lang-analyzer.html#english-analyzer) in [[= product_name =]] configuration looks like this:
 
 ```yaml hl_lines="3-5 15-23 35 41-52 94 99"
-[[= include_file('code_samples/search/custom/config/packages/elasticsearch-en.yaml') =]]
+[[= include_code('code_samples/search/custom/config/packages/elasticsearch-en.yaml') =]]
 ```
 
 Then, you must bind this language template to your Elasticsearch connection.

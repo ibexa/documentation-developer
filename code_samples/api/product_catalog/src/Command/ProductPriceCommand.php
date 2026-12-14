@@ -48,6 +48,7 @@ final class ProductPriceCommand extends Command
             ]);
     }
 
+    #[\Override]
     protected function execute(
         InputInterface $input,
         OutputInterface $output

@@ -14,7 +14,7 @@ The following server requirements cover both running the software on-premise and
 
 !!! note "[[= product_name_cloud =]]"
 
-    For running on [[[= product_name_cloud =]]](https://www.ibexa.co/products/ibexa-cloud), where recommended configuration and support is provided out of the box, see separate [[[= product_name_cloud =]] section](#ibexa-cloud-requirements-and-setup) for further reading on its requirements.
+    For running on [[[= product_name_cloud =]]](../ibexa_cloud/ibexa_cloud_guide.md), where recommended configuration and support is provided out of the box, see separate [[[= product_name_cloud =]] section](#ibexa-cloud-requirements-and-setup) for further reading on its requirements.
 
 The minimal setup requires PHP, MySQL/MariaDB, Apache/Nginx, Node.js and `yarn`.
 For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey, NFS/EFS/S3 and Solr/Elasticsearch in a [clustered setup](clustering.md).
@@ -96,6 +96,10 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
     For example, "1.18+" means any 1.x version equal to or higher than 1.18, but not 2.x.
 
 ## PHP
+
+=== "[[= product_name =]] v6.0"
+
+    - 8.5
 
 === "[[= product_name =]] v5.0"
 

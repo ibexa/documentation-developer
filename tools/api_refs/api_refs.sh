@@ -11,7 +11,7 @@ REST_API_OPENAPI_FILE_JSON=${5:-./docs/api/rest_api/rest_api_reference/openapi.j
 
 DXP_EDITION='cohesivo'; # Edition from and for which the Reference is built
 DXP_VERSION="${DXP_VERSION:-6.0.*}"; # Version from and for which the Reference is built; can be overridden by the DXP_VERSION env var (e.g. v5.0.x-dev for a dev build)
-DXP_ADD_ONS=(cohesivo-commerce-sdk rector integrated-help connector-anthropic connector-gemini shopping-list cdp connector-raptor connector-quable mcp translations-management); # Packages not included in $DXP_EDITION but added to the Reference, listed without their vendor "ibexa"
+DXP_ADD_ONS=(cohesivo-commerce-sdk rector integrated-help connector-anthropic connector-gemini shopping-list cdp connector-raptor connector-quable mcp translations-management webhooks); # Packages not included in $DXP_EDITION but added to the Reference, listed without their vendor "ibexa"
 DXP_EDITIONS=(cohesivo); # Available editions ordered by ascending capabilities
 SF_VERSION='8.1'; # Symfony version used by Cohesivo
 PHPDOC_VERSION='3.10.0'; # Version of phpDocumentor used to build the Reference
@@ -248,6 +248,7 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
 fi;
 
 echo 'Dump REST OpenAPI schema… ';
+grep -q 'ApiPlatformBundle' config/bundles.php || perl -pi -e 's/^return \[$/return [\n    ApiPlatform\\Symfony\\Bundle\\ApiPlatformBundle::class => [\x27all\x27 => true],/' config/bundles.php
 $PHP_BINARY bin/console ibexa:api-platform:openapi --merged --yaml \
   | sed "s@info:@info:\n  x-logo:\n    url: 'https://doc.ibexa.co/en/latest/images/cohesivo-logo-alt.svg'@" \
 > openapi.yaml;

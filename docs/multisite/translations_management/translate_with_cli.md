@@ -1,6 +1,5 @@
 ---
 description: Use CLI command to translate content items.
-edition: lts-update
 month_change: true
 ---
 
@@ -21,7 +20,7 @@ php bin/console ibexa:translations:auto-translate-content \
     You can use `ibexa:translations:translate-content` as an alias.
 
 The command uses the same provider configuration and field value transformers as the UI.
-Therefore, depending on the specific command options used, the result can be the same as if an editor [triggered the automated translation manually]([[= user_doc =]]/content_management/translate_content/#add-new-translation).
+Therefore, depending on the specific command options used, the result can be the same as if an editor [triggered the automated translation manually]([[= user_doc =]]/content_management/translate_content/#add-translations).
 
 Without the `--draft-only` option, the translation generated with a CLI command is instantly published, while a manual one requires that a human publishes it.
 

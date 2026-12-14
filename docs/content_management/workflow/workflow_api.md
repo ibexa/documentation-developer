@@ -25,7 +25,7 @@ but the implementation in workflow service extends them, for example by providin
 To get information about a specific workflow for a content item, use [`WorkflowServiceInterface::loadWorkflowMetadataForContent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Workflow-Service-WorkflowServiceInterface.html#method_loadWorkflowMetadataForContent):
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/WorkflowCommand.php', 52, 56, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/WorkflowCommand.php', 53, 57, remove_indent=True) =]]
 ```
 
 !!! tip
@@ -37,13 +37,13 @@ If you already have a [`VersionInfo`](/api/php_api/php_api_reference/classes/Ibe
 This method is more efficient when iterating over draft versions:
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/WorkflowCommand.php', 64, 65, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/WorkflowCommand.php', 65, 66, remove_indent=True) =]]
 ```
 
 To get a list of all workflows that can be used for a given content item, use [`WorkflowRegistryInterface::getSupportedWorkflows`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Workflow-Registry-WorkflowRegistryInterface.html#method_getSupportedWorkflows):
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/WorkflowCommand.php', 46, 46, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/WorkflowCommand.php', 47, 47, remove_indent=True) =]]
 ```
 
 ## Applying workflow transitions
@@ -51,14 +51,14 @@ To get a list of all workflows that can be used for a given content item, use [`
 To place a content item in a workflow, use [`WorkflowServiceInterface::start`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Workflow-Service-WorkflowServiceInterface.html#method_start):
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/WorkflowCommand.php', 51, 51, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/WorkflowCommand.php', 52, 52, remove_indent=True) =]]
 ```
 
 To apply a transition to a content item, use `Workflow::apply`.
 Additionally, you can check if the transition is possible for the given object by using [`WorkflowServiceInterface::can`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Workflow-Service-WorkflowServiceInterface.html#method_can):
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/WorkflowCommand.php', 58, 62, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/WorkflowCommand.php', 59, 63, remove_indent=True) =]]
 ```
 
 !!! tip

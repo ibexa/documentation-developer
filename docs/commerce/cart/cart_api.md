@@ -23,7 +23,7 @@ From the developer's perspective, carts and entries are referenced with a UUID i
 To access a single cart, use the `CartServiceInterface::getCart` method:
 
 ``` php
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 66, 68, remove_indent=True) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 67, 69, remove_indent=True) =]]
 ```
 
 ## Get multiple carts
@@ -36,7 +36,7 @@ It follows the same search Query pattern as other APIs:
 
 // ...
 
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 52, 59) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 53, 60) =]]
 ```
 
 ## Create cart
@@ -48,7 +48,7 @@ To create a cart, use the `CartServiceInterface::createCart` method and provide 
 
 // ...
 
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 73, 80) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 74, 81) =]]
 ```
 
 ## Update cart metadata
@@ -62,7 +62,7 @@ To update cart metadata, use the `CartServiceInterface::updateCartMetadata` meth
 
 // ...
 
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 85, 91) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 86, 92) =]]
 ```
 
 You can also use this method to change cart ownership:
@@ -91,9 +91,9 @@ $cart = $cartService->updateCartMetadata($cart, $updateMetadataStruct);
 To delete a cart permanently, use the `CartServiceInterface::deleteCart` method and pass the `CartInterface` object:
 
 ``` php
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 66, 66) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 67, 67) =]]
 
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 127, 127) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 128, 128) =]]
 ```
 
 ## Empty cart
@@ -101,9 +101,9 @@ To delete a cart permanently, use the `CartServiceInterface::deleteCart` method 
 To remove all products from the cart in a single operation, use the `CartServiceInterface::emptyCart` method:
 
 ``` php
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 66, 66) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 67, 67) =]]
 
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 94, 94) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 95, 95) =]]
 ```
 
 ## Check cart validity
@@ -114,9 +114,9 @@ To validate the cart, use the `CartServiceInterface::validateCart` method.
 Validation is done with help from the `symfony/validator` component, and the method returns a `Symfony\Component\Validator\ConstraintViolationListInterface` object.
 
 ``` php
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 66, 66) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 67, 67) =]]
 
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 97, 97) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 98, 98) =]]
 ```
 
 ## Add entry to cart
@@ -129,9 +129,9 @@ Then pass it to the `CartServiceInterface::addEntry` method:
 
 // ...
 
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 66, 66) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 67, 67) =]]
 
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 102, 108) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 103, 109) =]]
 ```
 
 ## Remove entry from cart
@@ -139,9 +139,9 @@ Then pass it to the `CartServiceInterface::addEntry` method:
 To remove an entry from the cart, use the `CartServiceInterface::removeEntry` method.
 
 ``` php
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 66, 66) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 67, 67) =]]
 
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 112, 114) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 113, 115) =]]
 ```
 
 ## Update entry metadata
@@ -154,11 +154,11 @@ To change entry metadata, use the `CartServiceInterface::updateEntry` method and
 
 // ...
 
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 66, 66) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 67, 67) =]]
 
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 112, 112) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 113, 113) =]]
 
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 117, 124) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 118, 125) =]]
 ```
 
 ## Adding context data
@@ -225,5 +225,5 @@ To combine the contents of multiple shopping carts into a target cart, use the `
 This operation is helpful when you want to consolidate items from a reorder cart and a current cart into a single order.
 
 ``` php
-[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 129, 141, remove_indent=True) =]]
+[[= include_code('code_samples/api/commerce/src/Command/CartCommand.php', 130, 142, remove_indent=True) =]]
 ```
