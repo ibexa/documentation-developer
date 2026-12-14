@@ -137,10 +137,14 @@ Agentic oriented, Cohesivo introduces several built-in MCP tools.
 Extend with your own MCP resources.
 Set up your own MCP servers with built-in or custom resources.
 
-#### Unlimited languages
+#### No limit on the number of languages
 
-The languages limit as been increased from 62 to infinity.
-You can now really go world-wide, adapt your content to any locale, or even cover fictional languages.
+Cohesivo doesn't limit the number of [languages](https://doc.ibexa.co/en/6.0/multisite/languages/languages/) in the system to 62.
+In previous versions, the repository used to encode the languages of content items, versions, and URL aliases in a bitmask.
+Now it stores them in dedicated tables, so you can add as many languages as your markets need.
+
+When you update from Ibexa DXP v5.0, Doctrine migrations move the existing data to the new tables and, if you have more than one language, renumber the language IDs.
+Follow the [update guide](https://doc.ibexa.co/en/6.0/update_and_migration/from_5.0/update_to_6.0/#language-storage) to prepare your database and integrations.
 
 #### Webhooks
 
