@@ -146,7 +146,6 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
     NAMESPACES=$($COMPOSER_BINARY show "ibexa/$package" --available --format=json | \
       jq -r --arg PACKAGE "ibexa/$package" '"'\''\(.autoload | ."psr-4" | try to_entries[] catch empty | .key[:-1] | sub("\\\\";"\\\\\\";"g"))'\'': '\''\($PACKAGE)'\'',"')
     NAMESPACE_MAP="$NAMESPACE_MAP\n$NAMESPACES"
-    PACKAGE_MAP="$PACKAGE_MAP\n'ibexa/$package': 'optional',"
   done;
   echo 'OK';
 
