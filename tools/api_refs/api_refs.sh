@@ -126,10 +126,11 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
       $COMPOSER_BINARY show ibexa/core --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
       $COMPOSER_BINARY show ibexa/installer --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
       $COMPOSER_BINARY show ibexa/admin-ui --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
-      $COMPOSER_BINARY show ibexa/migrations --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
     ) | sort -u);
-  commerceSdkPackages=$($COMPOSER_BINARY show ibexa/cohesivo-commerce-sdk --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/');
-
+  commerceSdkPackages=$(( \
+      $COMPOSER_BINARY show ibexa/cohesivo-commerce-sdk --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'); \
+      $COMPOSER_BINARY show ibexa/discounts --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'); \
+  ) | sort -u);
   echo -n 'Building package→edition map… ';
   PACKAGE_MAP='';
   NAMESPACE_MAP='';
