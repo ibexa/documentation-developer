@@ -2,6 +2,7 @@
 
 function prependV2(array &$openApi): void
 {
+    $v2Prefix = '/api/ibexa/v2';
     $updatedOpenApiPaths = [];
     foreach ($openApi['paths'] as $path => $pathMethods) {
         foreach ($pathMethods as $method => $methodDefinition) {
@@ -10,7 +11,11 @@ function prependV2(array &$openApi): void
                 continue 2;
             }
         }
-        $updatedOpenApiPaths['/api/ibexa/v2' . $path] = $pathMethods;
+        if (str_starts_with($path, $v2Prefix . '/')) {
+            $updatedOpenApiPaths[$path] = $pathMethods;
+        } else {
+            $updatedOpenApiPaths[$v2Prefix . $path] = $pathMethods;
+        }
     }
     unset($openApi['servers']);
     $openApi['paths'] = $updatedOpenApiPaths;
