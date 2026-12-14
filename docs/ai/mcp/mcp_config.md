@@ -139,8 +139,10 @@ MCP Servers feature comes with the following **experimental** built-in tools:
     - `list_languages` - lists all languages in the repository, with the current SiteAccess languages first, together with information whether each is enabled, paginated
     - `list_non_translated_content_ids` - lists IDs of content which have missing translations for a given language code
 - `Ibexa\Mcp\Tool\Location\LocationTools`
-    - `list_locations` - lists direct children of a parent location, and/or locations that match a pattern, paginated
     - `get_root_location` - gets the root location of the content tree of a SiteAccess (current if no SiteAccess name is given)
+    - `list_locations` - lists direct children of a parent location, and/or locations that match a pattern, paginated
+    - `add_location` - adds a new location to a content item, under a given parent location
+    - `swap_locations` - swaps content items between two locations
 - `Ibexa\Mcp\Tool\RichText\RichTextTools`
     - `convert_to_richtext_xml` - converts plain text, HTML fragments or complete DocBook / XHTML5 edit documents into the DocBook XML stored in RichText fields
 - `Ibexa\Mcp\Tool\SeoTools`
