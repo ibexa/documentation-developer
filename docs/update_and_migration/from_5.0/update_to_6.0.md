@@ -93,6 +93,25 @@ Update your database schema thanks to Ibexa Doctrine Migrations:
 php bin/console ibexa:doctrine:migrations:migrate --no-interaction
 ```
 
+#### Language storage
+
+In [[= product_name =]] v6.0, the repository no longer stores the languages of content items, versions, and URL aliases in a bitmask, which removes the limit of 62 languages.
+The migrations move existing data to dedicated tables, add foreign keys from every column that holds a language ID to the `ibexa_content_language` table, and renumber the language IDs.
+
+Run these migrations while the site doesn't serve any traffic, for example, during a maintenance window.
+Until they finish, v6.0 code can't read the languages of existing content.
+
+If your system has more than one language, the language IDs change: the languages get the IDs that a fresh installation would give them, 2, 3, 4, and so on, in the order of their old IDs.
+
+- Before you run the migrations, add a foreign key with `ON UPDATE CASCADE` to `ibexa_content_language.id` from every column in your own tables that holds a language ID.
+  `RenumberLanguageIdsMigration` stops, listing the columns, when it finds a column named `language_id` or ending with `_language_id` without such a key.
+  It doesn't detect columns with other names, and these would keep the old IDs, which then belong to other languages.
+- If any code or integration outside the database stores language IDs, for example a REST client, make it look the IDs up again, or use language codes instead.
+- The persistence cache keeps the old IDs until you clear it as described in [Finalize](#finalize).
+
+If a column refers to a language that no longer exists, the migration that adds the foreign key to that column stops, and names the column and the missing language IDs.
+Delete these rows, or point them to an existing language, and run the migrations again.
+
 ### Empty the background task queue
 
 The message format used for [background task deduplication](cohesivo_v6.0_deprecations.md#ibexamessenger) changed between v5.0 and v6.0.
