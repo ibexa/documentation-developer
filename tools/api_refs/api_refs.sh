@@ -74,6 +74,21 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
     if [ -n "$AUTH_JSON" ]; then
       cp $AUTH_JSON ./;
     fi;
+    $COMPOSER_BINARY config policy.advisories.ignore-id \
+      "PKSA-6qnp-f1m6-z5rd" \
+      "PKSA-4tv9-q4tx-dtbw" \
+      "PKSA-73fb-bh12-j3mr" \
+      "PKSA-xfg8-539h-2dnq" \
+      "PKSA-tmwv-kd81-1s1f" \
+      "PKSA-8zrx-kb98-ks5r" \
+      "PKSA-7hp8-6jmc-8rnm" \
+      "PKSA-yw1m-4rb2-k62j" \
+      "PKSA-8kfs-m8zw-ggzs" \
+      "PKSA-3ncz-km6v-5vjr" \
+      "PKSA-nc2w-7z6g-9cgp" \
+      "PKSA-ssz8-rhq3-4yrf" \
+      "PKSA-428g-81ff-z5hs" \
+    ;
     $COMPOSER_BINARY config repositories.ibexa composer https://updates.ibexa.co;
     $COMPOSER_BINARY config extra.symfony.endpoint "https://api.github.com/repos/ibexa/recipes-dev/contents/index.json?ref=flex/main";
     $COMPOSER_BINARY require ibexa/$DXP_EDITION:$DXP_VERSION --no-interaction --update-with-all-dependencies --no-install --ignore-platform-reqs --no-scripts;
