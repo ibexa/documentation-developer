@@ -248,7 +248,6 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
 fi;
 
 echo 'Dump REST OpenAPI schema… ';
-grep -q 'ApiPlatformBundle' config/bundles.php || perl -pi -e 's/^return \[$/return [\n    ApiPlatform\\Symfony\\Bundle\\ApiPlatformBundle::class => [\x27all\x27 => true],/' config/bundles.php
 $PHP_BINARY bin/console ibexa:api-platform:openapi --merged --yaml \
   | sed "s@info:@info:\n  x-logo:\n    url: 'https://doc.ibexa.co/en/latest/images/cohesivo-logo-alt.svg'@" \
 > openapi.yaml;
