@@ -166,6 +166,13 @@ If you use the [Commerce SDK](commerce_sdk.md), reindex the discounts:
 php bin/console ibexa:discounts:reindex
 ```
 
+Clear application cache and persistence cache:
+
+```bash
+php bin/console cache:clear
+php bin/console cache:pool:clear --all
+```
+
 You can [purge the HTTP Cache from command line](content_aware_cache.md#purging-from-command-line) if you don't want to wait for it to expire:
 
 ```bash
