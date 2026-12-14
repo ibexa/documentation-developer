@@ -245,6 +245,21 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
 ## Graphic Handler
 
+=== "[[= product_name =]] v6.0"
+
+    - GraphicsMagick
+    - ImageMagick
+    - GD
+
+    Optionally, if you intend to edit [PNG, SVG, GIF or WEBP files in the Image Editor](images.md#image-optimization), or use it with image variations:
+
+    - JpegOptim
+    - Optipng
+    - Pngquant 2
+    - SVGO 1
+    - Gifsicle
+    - cwebp
+
 === "Ibexa DXP v5.0"
 
     - GraphicsMagick
@@ -266,7 +281,7 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
     - ImageMagick
     - GD
 
-    Optionally if you intend to edit [PNG, SVG, GIF or WEBP files in the Image Editor](images.md#image-optimization), or use it with image variations:
+    Optionally, if you intend to edit [PNG, SVG, GIF or WEBP files in the Image Editor](images.md#image-optimization), or use it with image variations:
 
     - JpegOptim
     - Optipng
