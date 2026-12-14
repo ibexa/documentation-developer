@@ -15,8 +15,11 @@ Content managers, editors, translators, and proofreaders who work with multiling
 - switching between tools or tabs to cross-reference languages disrupts focus and slows down publishing
 - translating many content items one by one doesn't scale when a website adds a language or a large amount of content changes
 - without an overview, it's hard to tell which content is missing translations, which translations are outdated, and how well translation providers perform
+- machine translation saves time, but without a clear indication that shows which content a person has checked, teams hesitate to rely on it
 
 The Translations management package addresses these pain points through a side-by-side view, machine translation, and a review step in which editors approve or reject machine translations of content items and products.
+The motto behind the feature is "speed with control". 
+AI providers do the heavy work, and people always see which content was machine-translated and decide whether it's good enough.
 
 The package supports machine translation services such as Google Translate and DeepL, and AI-powered translation services like OpenAI, Anthropic, and Google Gemini, which it accesses through the [AI Actions framework](ai_actions_guide.md).
 
@@ -133,8 +136,9 @@ Rejections are counted in the [provider statistics](#translation-analytics) in T
 Drafts created by [bulk translation](#bulk-translations) get the same review status.
 A draft translation in the "Translated" state can't be rejected anymore.
 
-The `ibexa_auto_translation_review` workflow is separate from the [editorial workflow](workflow.md).
+The automatic translation review workflow is separate from the [editorial workflow](workflow.md).
 Accepting or rejecting draft translations does not trigger editorial workflow transitions or notifications.
+The "For review" status gives visibility, but doesn't block processing, so a draft translation that has not been approved can still be published.
 
 !!! note "No review for human translations"
 
@@ -144,6 +148,7 @@ Accepting or rejecting draft translations does not trigger editorial workflow tr
 
 Translations hub is an area of the back office where editors and localization managers work with translations across the whole repository, instead of one content item at a time.
 It has two screens: **Translations**, for bulk translation, and **Analytics**.
+The first one always lists content from the whole content structure, while the second adjusts based on the website selected in the top bar's **Context** list.
 
 Users see and act only on content items that their [permissions]([[= user_doc =]]/translations/translations_hub/#permissions) allow them to edit.
 
@@ -182,6 +187,7 @@ The **Analytics** screen shows:
 - the status of translation jobs and a list of the latest jobs
 
 Each section has its own filters, for example, coverage by language and by how recently the content was published, and provider statistics by provider.
+Figures in analytics link to the lists where you can act on them, for example, the missing content items in a language or the translations that wait for review.
 The overview, coverage, jobs, and provider statistics are also available as blocks that you can add to the [dashboard](customize_dashboard.md).
 
 ![Analytics screen of Translations hub](translations_hub_analytics.png "Analytics screen of Translations hub")
@@ -228,6 +234,7 @@ Machine translations still go through review, so working faster doesn't mean pub
 ### Work scope visibility
 
 Analytics shows which languages lag behind, which translations are outdated, and where review work accumulates, so that teams can decide what to translate or review next.
+This way they can find and update outdated translations early, and visitors in every market see the same current information, for example, prices and legal terms.
 Provider statistics show how often each provider fails and how much reviewers change its output, which helps administrators choose providers for language pairs based on data.
 
 ### Readiness for automated processing
@@ -248,6 +255,19 @@ Editors update and publish source content, and the translations fall behind.
 The **Outdated** tab and the outdated figure in analytics show which translations no longer match the source.
 Editors update them in the side-by-side view, where they can see the source and the translation next to each other.
 
+### Translate in one screen
+
+A translator used to compare languages by opening the same content item in two browser tabs, switching between them, and copying text field by field.
+Now the translator requests a machine translation of a content item, and the result opens in the side-by-side view, with the source and the translation next to each other.
+The translator checks and corrects the translation field by field, localizes images and their alternative text, and then saves the draft and shares it with another reviewer, or publishes it.
+
+### Use machine translation under human control
+
+A company with legal or regulatory content wants to save time with machine translation, but can't publish machine-translated text that nobody has checked.
+Every machine translation is marked "For review" until a reviewer accepts it in the side-by-side view.
+The team agrees which content must be reviewed before publication, for example, policy pages, and which can be published first and reviewed later, for example, news.
+Because the review status doesn't block publishing, each team decides how strict the policy should be.
+
 ### Clear the review backlog
 
 Machine translation is fast, but review can become the bottleneck.
@@ -259,6 +279,12 @@ Reviewers open them from there and approve or reject many drafts at once.
 An organization uses several translation providers, for example, one AI-powered service for some languages and a machine translation service for others.
 Provider statistics compare how often requests to each provider and model fail, how often reviewers reject their translations, and how much of their output reviewers change.
 Administrators use these figures when they assign providers to language pairs.
+
+### Report translation status
+
+A localization manager needs to regularly report to the management about the progress with translations.
+Instead of collecting figures from individual editors and various pages, the manager adds the translation blocks to the dashboard, and sees coverage per language, translations that wait for review, outdated translations, and the status of bulk translation jobs in one place.
+When a figure needs explanation, a link from the dashboard opens the details in the analytics screen.
 
 ### Monitor translations per website
 
