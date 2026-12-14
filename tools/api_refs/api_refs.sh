@@ -11,7 +11,7 @@ REST_API_OPENAPI_FILE_JSON=${5:-./docs/api/rest_api/rest_api_reference/openapi.j
 
 DXP_EDITION='cohesivo'; # Edition from and for which the Reference is built
 DXP_VERSION="${DXP_VERSION:-6.0.*}"; # Version from and for which the Reference is built; can be overridden by the DXP_VERSION env var (e.g. v5.0.x-dev for a dev build)
-DXP_ADD_ONS=(cohesivo-commerce-sdk rector integrated-help connector-anthropic connector-gemini shopping-list cdp connector-raptor connector-quable mcp translations-management webhooks); # Packages not included in $DXP_EDITION but added to the Reference, listed without their vendor "ibexa"
+DXP_ADD_ONS=(cohesivo-commerce-sdk rector connector-anthropic connector-gemini cdp connector-raptor connector-quable); # Packages not included in $DXP_EDITION but added to the Reference, listed without their vendor "ibexa"
 DXP_EDITIONS=(cohesivo); # Available editions ordered by ascending capabilities
 SF_VERSION='8.1'; # Symfony version used by Cohesivo
 PHPDOC_VERSION='3.10.0'; # Version of phpDocumentor used to build the Reference
