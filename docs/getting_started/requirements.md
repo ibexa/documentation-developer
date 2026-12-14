@@ -297,6 +297,10 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
 ## Package manager
 
+=== "[[= product_name =]] v6.0"
+
+    - Composer: recent 2.11 version
+
 === "Ibexa DXP v5.0"
 
     - Composer: recent 2.8 version
