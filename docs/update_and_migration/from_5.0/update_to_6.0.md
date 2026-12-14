@@ -75,6 +75,35 @@ The recipes can update the `config/bundles.php` file, but bundle declaration cou
 - Ensure `IbexaCoreBundle` is before `IbexaContentFormsBundle` in the list. If not, move that last one down.
 - Ensure `IbexaAppSwitcherBundle` is removed from the list.
 
+### Remove Personalization
+
+The `ibexa/personalization` package is discontinued and isn't available for [[= product_name =]] 6.0.
+It is replaced by the [Raptor connector](raptor_connector_guide.md) (`ibexa/connector-raptor`), and by the [Raptor CDP](raptor_cdp_guide.md) for customer data.
+
+Raptor blocks use different identifiers (`raptor_*`) and a different configuration (feeds, product and content embeds) than Personalization blocks, which are based on scenarios.
+Existing Personalization blocks aren't migrated automatically: you need to recreate your recommendations with Raptor blocks manually.
+
+To make `php bin/console` work again, remove everything that relies on the Personalization package from your project:
+
+- custom code and templates
+- configuration, including the `ibexa_personalization` configuration keys
+- routes, for example `config/routes/ibexa_personalization.yaml`
+- tracking scripts
+
+#### Content and roles left in the database
+
+A database from v5.0 can still contain data related to Personalization.
+In v6.0, it's handled as follows:
+
+- The `dashboard` field of the `dashboard_landing_page` content type can still list the `top_clicked_items` dashboard block in its available blocks.
+  When a migration adds blocks to the available blocks of the dashboard, as [provisioning](#provision) does, the block identifiers that no longer have a definition are removed from the list, so provisioning doesn't fail because of them.
+- Dashboards and pages can still contain Personalization blocks: `top_clicked_items` on dashboards, and `personalized`, `dynamic_targeting`, `last_viewed`, `last_purchased`, `bestsellers`, and `recently_added` on landing pages.
+  Blocks that have no definition are skipped when the content is loaded, and a warning is logged once per block type, so the pages are rendered without them.
+  When such content is published again, the new version doesn't contain these blocks, while the previous versions keep them.
+- Roles can still contain `personalization/*` policies, possibly with the `PersonalizationAccess` limitation.
+  This limitation never grants access in v6.0, and the roles load normally.
+  You can remove these policies in the back office.
+
 ### Minimal custom code update
 
 See [Cohesivo v6.0 renames, deprecations and removals](cohesivo_v6.0_deprecations.md) for the full list of changes.
@@ -108,6 +137,50 @@ Especially if you went from Ibexa DXP 5.0 Headless edition to Cohesivo 6.0, you 
 rm src/Migrations/Ibexa/migrations/* # TODO: command can fail on some already existing migration files while it skips already executed migrations.
 php bin/console ibexa:install:provision
 ```
+
+### Clean up Personalization blocks
+
+This step is optional.
+The `ibexa:page:remove-undefined-blocks` command removes the blocks that have no definition, such as the [Personalization blocks that were left in the content](#content-and-roles-left-in-the-database).
+It handles all block types without a definition, not only the Personalization ones.
+If you plan to reimplement some of the Personalization blocks under the same identifiers, register their definitions before you run the command, or don't run it.
+A block that has a definition is never removed.
+
+```bash
+php bin/console ibexa:page:remove-undefined-blocks [--force] [--user=admin] [--batch-size=100]
+```
+
+By default, the command is a dry run and changes nothing.
+It lists:
+
+- the block types without a definition, with the number of blocks and of content items that contain them
+- the published content items that would be published again
+- the content types whose available blocks list these block types
+- the never-published drafts, which aren't changed
+- the number of draft and archived versions that keep their blocks
+
+Content types whose list of available blocks would become empty are flagged and skipped.
+
+With the `--force` option, the command publishes a new version of each affected published content item through the public API.
+Every block without a definition is removed from the page.
+The initial language of the published version is preserved.
+Drafts, archived versions, and never-published drafts aren't changed.
+
+```bash
+php bin/console ibexa:page:remove-undefined-blocks --force
+```
+
+The command also removes the undefined identifiers from the available blocks of the landing page field definitions.
+A content type is skipped when it has a draft: publish or discard the draft, and run the command again.
+A content type is also skipped when its list would become empty, because an empty list means that no block is allowed: set the allowed blocks first.
+
+Use the `--user` option to set the login of the user that makes the changes (`admin` by default).
+An unknown login stops the command.
+Use the `--batch-size` option to set the number of rows read per query while looking for content (100 by default).
+
+The command exits with code 0 for a dry run or a fully successful run.
+It exits with code 1 when the options are invalid, or when any item failed or was skipped.
+The other items are still processed, and the failures are listed.
 
 ### Update search engine schema
 
