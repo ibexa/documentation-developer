@@ -130,6 +130,21 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
 ### PHP extensions
 
+=== "[[= product_name =]] v6.0"
+
+    - `php-cli`
+    - `php-fpm`
+    - `php-process` (on RHEL/CentOS)
+    - `php-pear` (optional, provides pecl)
+    - `php-mysql` (`php-mysqlnd`) or `php-pgsql`
+    - `php-xml`
+    - `php-mbstring`
+    - `php-intl`
+    - `php-curl`
+    - `php-gd` or `php-imagick`
+    - `php-sodium`
+    - `php-bcmath`
+
 === "Ibexa DXP v5.0"
 
     - `php-cli`
@@ -162,6 +177,10 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
     - `php-bcmath`
 
 ### Cluster PHP extensions
+
+=== "[[= product_name =]] v6.0"
+
+    - `php-redis`
 
 === "Ibexa DXP v5.0"
 
