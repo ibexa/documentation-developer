@@ -147,7 +147,7 @@ If you plan to reimplement some of the Personalization blocks under the same ide
 A block that has a definition is never removed.
 
 ```bash
-php bin/console ibexa:page:remove-undefined-blocks [--force] [--user=admin] [--batch-size=100]
+php bin/console ibexa:page:remove-undefined-blocks [--force] [--user=admin]
 ```
 
 By default, the command is a dry run and changes nothing.
@@ -176,7 +176,6 @@ A content type is also skipped when its list would become empty, because an empt
 
 Use the `--user` option to set the login of the user that makes the changes (`admin` by default).
 An unknown login stops the command.
-Use the `--batch-size` option to set the number of rows read per query while looking for content (100 by default).
 
 The command exits with code 0 for a dry run or a fully successful run.
 It exits with code 1 when the options are invalid, or when any item failed or was skipped.
