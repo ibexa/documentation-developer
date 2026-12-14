@@ -157,7 +157,7 @@ It lists:
 - the published content items that would be published again
 - the content types whose available blocks list these block types
 - the never-published drafts, which aren't changed
-- the number of draft and archived versions that keep their blocks
+- the number of draft and archived versions of these content items, which aren't changed
 
 Content types whose list of available blocks would become empty are flagged and skipped.
 
@@ -165,6 +165,7 @@ With the `--force` option, the command publishes a new version of each affected 
 Every block without a definition is removed from the page.
 The initial language of the published version is preserved.
 Drafts, archived versions, and never-published drafts aren't changed.
+Publishing a new version can remove the oldest archived version of a content item that already has the maximum number of archived versions (see `remove_archived_versions_on_publish`).
 
 ```bash
 php bin/console ibexa:page:remove-undefined-blocks --force
