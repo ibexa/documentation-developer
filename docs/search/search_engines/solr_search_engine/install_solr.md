@@ -13,7 +13,7 @@ For configuring Solr in other ways, including examples, see [Solr configuration 
 
 !!! note "Solr versions"
 
-    Supported Solr version is Solr 10.
+    Supported Solr version is Solr 10 and 9.8.
     Using the most recent version of Solr is recommended.
 
 Download Solr at https://archive.apache.org/dist/solr/solr/.

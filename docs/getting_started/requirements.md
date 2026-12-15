@@ -212,8 +212,8 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
     |Name|Version|
     |---|---|
-    |Solr|10.0.0+|
-    |Elasticsearch| 8.19+ or 9.x |
+    |Solr|9.8.1+ or 10.0.0+|
+    |Elasticsearch|8.19+ or 9.x|
 
     If you see a "+" next to the product version, it indicates a recommended version or higher within the same major release.
     For example, "1.18+" means any 1.x version equal to or higher than 1.18, but not 2.x.
