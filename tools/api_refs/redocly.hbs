@@ -12,6 +12,15 @@
       padding: 0;
       margin: 0;
     }
+    .menu-item-type-group .tag-default {
+      display: none !important;
+    }
+    .tooltip-default .tag-default {
+      max-width: none;
+    }
+    .tag-default span {
+      color: white !important;
+    }
 
     @font-face {
       font-family: 'Noto Sans';
@@ -69,27 +78,12 @@
   <script>
     window.addEventListener('load', () => {
       window.setTimeout(() => {
-        // Remove badges from TOC
-        document.querySelectorAll('.menu-content [role="menuitem"] [type="badge"]').forEach(el => el.remove());
-
-        // Apply badge styling
-        document.querySelectorAll('.api-content [data-section-id] h2 [type="primary"]').forEach(el => {
-          const color = el.getAttribute('color');
-          el.style.backgroundColor = "#FFF";
-          el.style.border = "1px solid " + color;
-          el.style.padding = "1px 8px";
-          el.style.marginRight = "8px";
-          el.style.color = color;
-          el.style.fontWeight = "initial";
-          el.style.borderRadius = "0px";
-        });
-
         let logo = document.querySelector('img[src$="cohesivo-logo-alt.svg"]');
         logo.onclick = () => {
           let pathParts = document.location.pathname.split('/').slice(0, 3);
           document.location = pathParts.join('/') + '/api/rest_api/rest_api_usage/rest_api_usage/';
         };
-        logo.setAttribute('style', 'cursor: pointer; margin: 13px;');
+        logo.setAttribute('style', 'cursor: pointer; margin: auto; background: white;');
       }, 500);
     });
   </script>

@@ -12,7 +12,7 @@ DDEV is an open-source tool that simplifies the process of setting up local PHP 
 
 Before you start the installation, ensure that you have the following software installed:
 
-- [Docker](https://docs.docker.com/get-started/get-docker/)
+- [Docker](https://docs.docker.com/get-docker/)
 - [DDEV](https://docs.ddev.com/en/stable/users/install/ddev-installation/)
 
 ## Installation
@@ -189,7 +189,7 @@ If you want to reuse an existing `auth.json` file, see [Using `auth.json`](#usin
 ### 5. Create project
 
 Once DDEV is running, use Composer to create a new [[= product_name =]] project.
-Remember to replace `<version>` with your desired version.
+Remember to replace `<version>` with your desired version (for example `6.0` or `6.0.x-dev`).
 
 ```bash
 ddev composer create-project ibexa/cohesivo-skeleton:<version>
@@ -199,6 +199,14 @@ ddev composer create-project ibexa/cohesivo-skeleton:<version>
 
     Consider adding the Symfony Debug bundle which fixes memory outage when dumping objects with circular references.
     `ddev composer require --dev symfony/debug-bundle`
+
+#### Commerce SDK
+
+If you want commerce functionality, it's easier to add the Commerce SDK package now, before the installation.
+
+```bash
+ddev composer require ibexa/cohesivo-commerce-sdk:<version> --update-with-all-dependencies
+```
 
 ### 6. Install the platform and its database
 
@@ -224,6 +232,7 @@ Once the above steps are completed, open the [[= product_name =]]'s webpage by r
 !!! tip
 
     You can also see the project URL in the `ddev start` output.
+    You can directly open the back office with `ddev launch /admin`.
 
 ### 8. Start using [[= product_name =]]
 
@@ -431,7 +440,7 @@ The following examples run an already [version-controlled project](install_cohes
 # Clone the version-controlled project and enter its local directory
 git clone <repository> my-ddev-project && cd my-ddev-project
 # Exclude the whole `.ddev/` directory from version control (some DDEV config could have been committed and shared, see notice below)
-.ddev/ >> .gitignore
+echo .ddev/ >> .gitignore
 # Configure the DDEV project then start it
 ddev config --project-type=php --php-version 8.5 \
   --docroot=public \
@@ -451,9 +460,16 @@ ddev launch
 ```
 
 Notice that the example adds the whole `.ddev/` directory to `.gitignore`, but you can also version parts of it.
-Some DDEV configs can be shared among developers. For example, a common `.ddev/config.yaml` can be committed for everyone and [locally extended or overridden](https://docs.ddev.com/en/stable/users/extend/customization-extendibility/#extending-configyaml-with-custom-configyaml-files).
+Some DDEV configs can be shared among developers.
+For example, a common `.ddev/config.yaml` can be committed for everyone and [locally extended or overridden](https://docs.ddev.com/en/stable/users/extend/customization-extendibility/#extending-configyaml-with-custom-configyaml-files).
+But be carful with sensitive information like credentials, authentication tokens, or API keys, that could be stored in `.ddev` directory.
+For example, be sure to not commit an `.auth.json`:
 
-Compared to running a clean install like described in [Installation steps](#installation), you can proceed as follows:
+```bash
+echo auth.json >> .gitignore
+```
+
+Compared to running a clean installation like described in [Installation steps](#installation), you can proceed as follows:
 
 - In [1. Create a DDEV project directory](#1-create-a-ddev-project-directory), you can use an existing directory that contains a [[= product_name =]] project instead of creating an empty directory.
 - In [5. Create [[= product_name =]] project](#5-create-project), use only `ddev composer install` instead of `ddev composer create-project`.

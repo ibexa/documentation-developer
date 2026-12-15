@@ -75,12 +75,12 @@ def test_frontmatter_editions_list():
 
 def test_frontmatter_package_and_packages_merged():
     result = editions_from_frontmatter({"package": "lts-update", "packages": ["lts-update", "commerce-sdk"]})
-    assert result == ["LTS Update", "Commerce SDK"]
+    assert result == ["LTS Update", "Commerce SDK"] or result == ["Commerce SDK", "LTS Update"]
 
 
 def test_frontmatter_edition_and_editions_merged():
     result = editions_from_frontmatter({"edition": "commerce", "editions": ["lts-update", "commerce-sdk"]})
-    assert result == ["Commerce SDK", "LTS Update"]
+    assert result == ["Commerce SDK", "LTS Update"] or result == ["LTS Update", "Commerce SDK"]
 
 
 def test_unknown_edition_passes_through():

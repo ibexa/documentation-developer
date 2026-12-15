@@ -61,9 +61,9 @@ Some [[= product_name_commerce_sdk =]] features require additional configuration
 - [Configure discounts](configure_discounts.md)
 - [Configure shopping list](configure_shopping_list.md)
 
-## Get default contents
+## Add base content
 
-The following command add the default content for Commerce feature:
+The following command add the default content for Commerce SDK features:
 
 ```bash
 php bin/console ibexa:install:provision ibexa-cohesivo-commerce-sdk
