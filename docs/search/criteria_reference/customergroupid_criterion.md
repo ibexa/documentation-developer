@@ -4,7 +4,7 @@ description: CustomerGroupId Search Criterion
 
 # CustomerGroupId Criterion
 
-The `CustomerGroupId` Search Criterion searches for content based on the ID of its customer group.
+The [`CustomerGroupId` Search Criterion](/api/php_api/php_api_reference/classes/Ibexa-Contracts-ProductCatalog-Values-Content-Query-Criterion-CustomerGroupId.html) searches for content based on the ID of its customer group.
 
 ## Arguments
 

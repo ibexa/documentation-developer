@@ -625,7 +625,9 @@ nav:
             - ObjectStateIdentifier: search/criteria_reference/objectstateidentifier_criterion.md
             - ParentLocationId: search/criteria_reference/parentlocationid_criterion.md
             - ParentLocationRemoteId: search/criteria_reference/parentlocationremoteId_criterion.md
+            - Pinned: search/criteria_reference/pinned_criterion.md
             - Priority: search/criteria_reference/priority_criterion.md
+            - ProductCriterionAdapter: search/criteria_reference/productcriterionadapter_criterion.md
             - RemoteId: search/criteria_reference/remoteid_criterion.md
             - SectionId: search/criteria_reference/sectionid_criterion.md
             - SectionIdentifier: search/criteria_reference/sectionidentifier_criterion.md
