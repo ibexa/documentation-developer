@@ -31,7 +31,8 @@ To start bulk translation jobs, use the [REST API](#rest-api).
 Like the **Missing** tab, it searches the content structure and leaves out products.
 
 Pass a [`ContentDiscoveryQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryQuery.html) with the target language code.
-You can also filter the results by content type identifier and by a search phrase, and set sorting and pagination.
+You can also filter the results by content type identifier, by a search phrase, and by a scope, such as a subtree or a source language, and set sorting and pagination.
+For the list of search criteria and sort fields, see [Missing translation search criteria reference](missing_translation_criteria.md) and [Missing translation sort clauses reference](missing_translation_sort_clauses.md).
 The method returns a `SearchResult` with `Content` objects.
 
 ### Read translation analytics
