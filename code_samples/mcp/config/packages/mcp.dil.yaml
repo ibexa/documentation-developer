@@ -1,0 +1,24 @@
+when@dev:
+    ibexa:
+        repositories:
+            default:
+                mcp:
+                    data_intelligence_layer:
+                        discovery_cache: ~
+                        allowed_hosts:
+                            - 'my-ddev-project.ddev.site'
+                            - '127.0.0.1'
+when@prod:
+    ibexa:
+        repositories:
+            default:
+                mcp:
+                    data_intelligence_layer:
+                        allowed_hosts:
+                            - 'admin.example.com'
+ibexa:
+    system:
+        admin_group:
+            mcp:
+                servers:
+                    - data_intelligence_layer
