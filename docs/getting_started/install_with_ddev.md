@@ -195,15 +195,18 @@ Remember to replace `<version>` with your desired version (for example `6.0` or 
 ddev composer create-project ibexa/cohesivo-skeleton:<version>
 ```
 
+!!! tip
+
+    Consider adding the Symfony Debug bundle which fixes memory outage when dumping objects with circular references.
+    `ddev composer require --dev symfony/debug-bundle`
+
 #### Commerce SDK
 
 If you want commerce functionality, it's easier to add the Commerce SDK package now, before the installation.
 
 ```bash
-ddev composer require ibexa/cohesivo-commerce-sdk:~6.0.x-dev -W
-
-    Consider adding the Symfony Debug bundle which fixes memory outage when dumping objects with circular references.
-    `ddev composer require --dev symfony/debug-bundle`
+ddev composer require ibexa/cohesivo-commerce-sdk:<version> --update-with-all-dependencies
+```
 
 ### 6. Install the platform and its database
 
