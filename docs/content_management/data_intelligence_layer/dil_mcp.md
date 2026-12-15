@@ -24,6 +24,12 @@ php bin/console debug:router ibexa.mcp.data_intelligence_layer
 This MCP server needs to be associated to some SiteAccesses and allowed to be accessed from some hosts.
 For details, see [Data Intelligence Layer configuration](dil_config.md#mcp-server-configuration).
 
+You can list its tools and SiteAccesses with the following command:
+
+```bash
+php bin/console ibexa:debug:mcp-tools --server=data_intelligence_layer
+```
+
 ## MCP server test
 
 You can use the MCP server from an agent CLI command.
