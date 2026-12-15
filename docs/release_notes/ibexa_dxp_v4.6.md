@@ -405,8 +405,6 @@ It helps editors, store managers, and developers to quickly access relevant cont
 
 The default help menu can be modified to include links to internal editorial guidelines, custom tutorials, or support pages.
 
-![Integrated help menu](../administration/back_office/img/5_0_integrated_help_menu.png)
-
 For more information, see [Integrated help](https://doc.ibexa.co/en/4.6/administration/back_office/integrated_help/).
 
 [[= release_note_entry_end() =]]
