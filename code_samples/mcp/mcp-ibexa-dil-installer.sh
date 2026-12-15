@@ -4,7 +4,7 @@ set -e
 # Adapt to your test case
 baseUrl='http://localhost'
 serverUrl="$baseUrl/admin/mcp/data-intelligence"
-serverName='ibexa-example'
+serverName='data-intelligence'
 username='ibexa-example'
 password='Ibexa-3xample'
 agentCli='copilot'

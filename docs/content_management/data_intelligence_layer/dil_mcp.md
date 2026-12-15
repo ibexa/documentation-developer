@@ -33,9 +33,9 @@ php bin/console ibexa:debug:mcp-tools --server=data_intelligence_layer
 ## MCP server test
 
 You can use the MCP server from an agent CLI command.
-Like in the [Work with MCP servers example](mcp_usage.md#add-mcp-server-to-agent-cli), you can use an installer script to ease JWT token acquisition.
+Like in the [Work with MCP servers example](mcp_usage.md#add-mcp-server-to-agent-cli), you can use an installer script to ease JWT token acquisition:
 
-```bash hl_lines="7 11 25"
+```bash hl_lines="6"
 [[= include_code('code_samples/mcp/mcp-ibexa-dil-installer.sh') =]]
 ```
 
