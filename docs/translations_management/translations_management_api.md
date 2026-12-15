@@ -59,7 +59,7 @@ The following example prints the translation coverage of a language and the firs
 
 [`JobServiceInterface`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html) gives access to the jobs listed in the **History** tab of Translations hub:
 
-- `findBulkTranslationJobs()` and `countBulkTranslationJobs()` find jobs by status, target language, creator, or title, by using a [`JobQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html)
+- `findBulkTranslationJobs()` and `countBulkTranslationJobs()` find jobs by status, target language, creator, title, or subtree, by using a [`JobQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html)
 - `getBulkTranslationJob()` loads a job by its ID
 - `findJobItems()` lists the items of a job, optionally filtered by item status, review status, target language, or content type, by using a [`JobItemQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html)
 - `reviewBulkTranslationJobItems()` approves or rejects the translations of many job items at once
@@ -69,6 +69,8 @@ The following example prints the translation coverage of a language and the firs
 - `removeBulkTranslationJob()` removes a job, or cancels it first if it's pending or in progress.
   Its `keepDrafts` argument decides whether the drafts that the job created are removed (`false`) or kept (`true`).
   You can keep the drafts only for a job that didn't create all its translations, for example, a cancelled job
+
+For the list of search criteria and sort fields, see [Bulk translation job search criteria reference](bulk_translation_job_criteria.md) and [Bulk translation job sort clauses reference](bulk_translation_job_sort_clauses.md).
 
 Retrying, translating again, and removing happen in the [background](configure_translations_management.md#process-bulk-translation-jobs-in-background).
 
