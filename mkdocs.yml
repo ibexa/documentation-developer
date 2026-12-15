@@ -650,6 +650,7 @@ nav:
             - AttributeName: search/criteria_reference/attributename_criterion.md
             - AttributeGroupIdentifier: search/criteria_reference/attributegroupidentifier_criterion.md
             - BasePrice: search/criteria_reference/baseprice_criterion.md
+            - BasePriceRange: search/criteria_reference/basepricerange_criterion.md
             - CatalogIdentifier: search/criteria_reference/catalogidentifier_criterion.md
             - CatalogName: search/criteria_reference/catalogname_criterion.md
             - CatalogStatus: search/criteria_reference/catalogstatus_criterion.md
@@ -682,12 +683,15 @@ nav:
             - UpdatedAtRange: search/criteria_reference/updated_at_range_criterion.md
         - Order Search Criteria:
             - Order Search Criteria: search/criteria_reference/order_search_criteria.md
+            - CompanyId: search/criteria_reference/order_company_id_criterion.md
             - CompanyName: search/criteria_reference/order_company_name_criterion.md
             - CreatedAt: search/criteria_reference/order_created_criterion.md
             - CurrencyCode: search/criteria_reference/order_currency_code_criterion.md
             - CustomerName: search/criteria_reference/order_customer_name_criterion.md
             - Identifier: search/criteria_reference/order_identifier_criterion.md
             - IsCompanyAssociated: search/criteria_reference/order_company_associated_criterion.md
+            - LogicalAnd: search/criteria_reference/order_logicaland_criterion.md
+            - LogicalOr: search/criteria_reference/order_logicalor_criterion.md
             - Owner: search/criteria_reference/order_owner_criterion.md
             - Price: search/criteria_reference/order_price_criterion.md
             - Source: search/criteria_reference/order_source_criterion.md
@@ -701,6 +705,7 @@ nav:
             - LogicalAnd: search/criteria_reference/payment_logicaland_criterion.md
             - LogicalOr: search/criteria_reference/payment_logicalor_criterion.md
             - Order: search/criteria_reference/payment_order_criterion.md
+            - Owner: search/criteria_reference/payment_owner_criterion.md
             - PaymentMethod: search/criteria_reference/payment_payment_method_criterion.md
             - Status: search/criteria_reference/payment_status_criterion.md
             - UpdatedAt: search/criteria_reference/payment_updatedat_criterion.md
@@ -732,6 +737,7 @@ nav:
             - Identifier: search/criteria_reference/shipment_identifier_criterion.md
             - LogicalAnd: search/criteria_reference/shipment_logicaland_criterion.md
             - LogicalOr: search/criteria_reference/shipment_logicalor_criterion.md
+            - Order: search/criteria_reference/shipment_order_criterion.md
             - Owner: search/criteria_reference/shipment_owner_criterion.md
             - ShippingMethod: search/criteria_reference/shipment_shipping_method_criterion.md
             - StatusCriterion: search/criteria_reference/shipment_status_criterion.md

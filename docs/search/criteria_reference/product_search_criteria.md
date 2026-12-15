@@ -23,6 +23,7 @@ To query for products coming from [[= pim_product_name =]], see [[[= pim_product
 |[AttributeGroupIdentifier](attributegroupidentifier_criterion.md)|Value of product's attribute group identifier| &#10004;| |
 |[AttributeName](attributename_criterion.md)|Value of product's attribute name| &#10004;| |
 |[BasePrice](baseprice_criterion.md)|Product's base price| &#10004;| |
+|[BasePriceRange](basepricerange_criterion.md)|Product's base price within a range| &#10004;| |
 |[CatalogIdentifier](catalogidentifier_criterion.md)|Catalog's identifier| &#10004;| |
 |[CatalogName](catalogname_criterion.md)|Catalog's name| &#10004;| |
 |[CatalogStatus](catalogstatus_criterion.md)|Catalog's status| &#10004;| |
@@ -39,8 +40,10 @@ To query for products coming from [[= pim_product_name =]], see [[[= pim_product
 |[IntegerAttributeRange](integerattributerange_criterion.md)|Value of product's integer attribute| &#10004;| |
 |[IsVirtual](isvirtual_criterion.md)|Product type (virtual or physical)| &#10004;| |
 |[LogicalAnd](logicaland_criterion.md)|Composite criterion to group multiple criteria using the AND condition| &#10004;| &#10004;|
+|[LogicalNot](logicalnot_criterion.md)|Composite criterion to negate a criterion| &#10004;| |
 |[LogicalOr](logicalor_criterion.md)|Composite criterion to group multiple criteria using the OR condition| &#10004;| |
 |[MatchAll](matchall_criterion.md)|All products| &#10004;| &#10004;|
+|[MatchNone](matchnone_criterion.md)|No products| &#10004;| |
 |[ProductAvailability](productavailability_criterion.md)|Product's availability| &#10004;| |
 |[ProductCategory](productcategory_criterion.md)|Product category assigned to product| &#10004;| &#10004;|
 |[ProductCategorySubtree](productcategorysubtree_criterion.md)|Product category subtree assigned to product| &#10004;| &#10004;|
