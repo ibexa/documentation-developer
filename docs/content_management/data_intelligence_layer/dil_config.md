@@ -68,10 +68,11 @@ php bin/console ibexa:dil:recompute-metrics
 ## MCP server configuration
 
 The MCP server `data_intelligence_layer` is already configured for the path `/mcp/data-intelligence` and is enabled by default.
-It needs
+Its default configuration, in `config/packages/ibexa_data_intelligence_layer.yaml`, already uses the `ibexa.cache_pool` cache pool for discovery cache and sessions.
+To use the server, you need to:
 
-- to be associated to some SiteAccesses
-- to be allowed to be accessed from other hosts than `localhost`, `127.0.0.1`, and `[::1]`
+- associate it with some SiteAccesses
+- allow access from hosts other than `localhost`, `127.0.0.1`, and `[::1]`
 - to have discovery cache enabled in production (by default, it's disabled for development)
 - to have another session storage than the default `public/var/` directory
 

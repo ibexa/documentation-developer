@@ -8,7 +8,9 @@ month_change: true
 ## What is Data Intelligence Layer
 
 The Data Intelligence Layer (DIL) systematically collects, aggregates, and exposes editorial and content-centric metrics.
-Editors and AI agents can use those metrics to identify possible content improvements.
+You can use those metrics in AI agents, integrations, and back office feature to identify possible content improvements.
+For example, the [translation analytics](translations_management_guide.md#translation-data-and-analytics) of the Translations hub are built on DIL reports.
+Editors can also ask an AI agent connected to the [DIL MCP server](dil_mcp.md)  about the state of their content.
 
 - Content freshness: How long ago the content was last updated, compared to the expected update interval of its content type
 - Field completeness: What share of the fields is filled in each translation of a content item
@@ -49,7 +51,9 @@ Reports list content across the repository based on its metrics:
 
 ## Benefits
 
-Content that need attention from a given point of view can be easily fetched.
+- Editorial insight: metrics show the state of the whole content repository, so teams can see which content needs attention instead of reviewing it item by item.
+- Data-driven content lifecycle: freshness, completeness, and translation data help decide what to update, complete, or translate first.
+- Context for AI: AI agents get structured, permission-aware data about the content, which they can use to suggest or prepare improvements.
 
 ## Use cases
 
@@ -59,8 +63,8 @@ Completeness can be used, for example, to ensure that product pages are highly d
 
 ### Return to old content
 
-While focusing on writing new content for current and future events, metrics offers to step back and have a concise overview of the whole existing content.
-From freshness metrics, content needing update can be easily fetched.
+Teams often focus on new content while existing content gets out of date.
+Freshness metrics show which content items haven't been updated within the set time, so editors can review them before they mislead visitors.
 
 ### Monitor translation coverage
 
