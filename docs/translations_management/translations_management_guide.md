@@ -18,7 +18,7 @@ Content managers, editors, translators, and proofreaders who work with multiling
 - machine translation saves time, but without a clear indication that shows which content a person has checked, teams hesitate to rely on it
 
 The Translations management package addresses these pain points through a side-by-side view, machine translation, and a review step in which editors approve or reject machine translations of content items and products.
-The motto behind the feature is "speed with control". 
+The motto behind the feature is "speed with control".
 AI providers do the heavy work, and people always see which content was machine-translated and decide whether it's good enough.
 
 The package supports machine translation services such as Google Translate and DeepL, and AI-powered translation services like OpenAI, Anthropic, and Google Gemini, which it accesses through the [AI Actions framework](ai_actions_guide.md).
