@@ -82,7 +82,7 @@ Freshness metrics show which content items haven't been updated within the set t
 
 ### Monitor translation coverage
 
-Translators and translation managers can monitor how their target languages are covered, and identify content that needs to be translated or updated, on the **Analytics** screen of [Translations hub](translations_management_guide.md#translations_hub).
+Translators and translation managers can monitor how their target languages are covered, and identify content that needs to be translated or updated, on the **Analytics** screen of [Translations hub](translations_management_guide.md#translations-hub).
 
 ### Check impact of block change
 
