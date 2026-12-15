@@ -45,6 +45,14 @@ Reports list content across the repository based on its metrics:
 - Translation subtree coverage: translation coverage per language for a subtree
 - Field completeness backlog: content below a completeness threshold, worst first
 
+[Page Builder](page_builder_guide.md) adds reports about the use of page blocks, available through the MCP server only:
+
+- Block usage: number of blocks per block type, view, layout, content type, language, and publication state, most used first
+- Block usage per content item: content items whose pages use the given block types, with the number of matching blocks
+- Unused block types: configured block types that aren't used on any published page or never-published draft
+
+These reports don't check permissions, so they count blocks on all pages.
+
 ### APIs
 
 - REST API under `/api/ibexa/data-intelligence/` (metrics, metric values, and report endpoints)
@@ -74,4 +82,8 @@ Freshness metrics show which content items haven't been updated within the set t
 
 ### Monitor translation coverage
 
-Translators can monitor how their target language is covered and identify content needing translation.
+Translators and translation managers can monitor how their target languages are covered, and identify content that needs to be translated or updated, on the **Analytics** screen of [Translations hub](translations_management_guide.md#translations_hub).
+
+### Check impact of block change
+
+Before changing or removing a page block type, developers and site managers can ask an AI agent connected to the [DIL MCP server](dil_mcp.md) to list the pages that use it, or to find block types that no page uses.
