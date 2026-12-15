@@ -197,9 +197,15 @@ The following packages have been introduced in [[= product_name =]] v6.0.0:
 
 #### REST APIs
 
-Ibexa DXP v6.0.0 adds REST API coverage for the following features:
+Cohesivo v6.0.0 introduces a REST API v3 only for new features.
+The path of those REST endpoints is shorter as it doesn't have a version number in it.
 
+Cohesivo v6.0.0 adds REST API coverage for the following features:
+
+- [Data Intelligence Layer](https://doc.ibexa.co/en/6.0/content_management/data_intelligence_layer/dil_guide/#apis)
+- [Page Builder](https://doc.ibexa.co/en/6.0/api/rest_api/rest_api_reference/rest_api_reference.html#/page-builder)
 - [Translations management](https://doc.ibexa.co/en/6.0/translations_management/translations_management_api/#rest-api)
+- [Webhooks](https://doc.ibexa.co/en/6.0/api/webhooks/webhooks_api/#rest-api)
 
 #### PHP API
 
@@ -221,6 +227,56 @@ The PHP API has been expanded with the following classes and interfaces:
     - [`Ibexa\Contracts\SiteContext\AttributeGroupServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-AttributeGroupServiceInterface.html)
     - [`Ibexa\Contracts\SiteContext\AttributeDefinitionServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-AttributeDefinitionServiceInterface.html)
     - [`Ibexa\Contracts\SiteContext\BrandContextAiContextResolverInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-BrandContextAiContextResolverInterface.html)
+
+??? note "Webhooks"
+
+    - [`Ibexa\Contracts\Webhooks\Service\WebhookServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Webhooks-Service-WebhookServiceInterface.html)
+    - [`Ibexa\Contracts\Webhooks\Service\SecretEncrypterInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Webhooks-Service-SecretEncrypterInterface.html)
+    - [`Ibexa\Contracts\Webhooks\Event\WebhookEventTypeRegistryInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html)
+
+??? note "Data Intelligence Layer"
+
+    - [`Ibexa\Contracts\DataIntelligenceLayer\Reporting\ReportServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportServiceInterface.html)
+    - [`Ibexa\Contracts\DataIntelligenceLayer\MetricEngineInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-DataIntelligenceLayer-MetricEngineInterface.html)
+    - [`Ibexa\Contracts\DataIntelligenceLayer\MetricReaderInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-DataIntelligenceLayer-MetricReaderInterface.html)
+    - [`Ibexa\Contracts\DataIntelligenceLayer\Metric\MetricInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-DataIntelligenceLayer-Metric-MetricInterface.html)
+    - [`Ibexa\Contracts\DataIntelligenceLayer\Reporting\ReportInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-DataIntelligenceLayer-Reporting-ReportInterface.html)
+    - [`Ibexa\Contracts\DataIntelligenceLayer\Cleanup\MetricCleanupAdapterInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-DataIntelligenceLayer-Cleanup-MetricCleanupAdapterInterface.html)
+
+??? note "Audiences"
+
+    - [`Ibexa\Contracts\Segmentation\Metadata\SegmentMetadataServiceInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Segmentation-Metadata-SegmentMetadataServiceInterface.html)
+    - [`Ibexa\Contracts\Segmentation\Metadata\FilterableMetadataProviderInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Segmentation-Metadata-FilterableMetadataProviderInterface.html)
+    - [`Ibexa\Contracts\Segmentation\Link\SegmentLinkProviderInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Segmentation-Link-SegmentLinkProviderInterface.html)
+    - [`Ibexa\Contracts\Cdp\AudienceMetadata\AudienceMetadataClientInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Cdp-AudienceMetadata-AudienceMetadataClientInterface.html)
+
+??? note "Page Builder block usage"
+
+    - [`Ibexa\Contracts\FieldTypePage\Reporting\BlockUsage\BlockUsage`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsage.html)
+    - [`Ibexa\Contracts\FieldTypePage\Reporting\BlockUsage\BlockUsageContent`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-BlockUsageContent.html)
+    - [`Ibexa\Contracts\FieldTypePage\Reporting\BlockUsage\UnusedBlockType`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-UnusedBlockType.html)
+    - [`Ibexa\Contracts\FieldTypePage\Reporting\BlockUsage\DefinitionState`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-DefinitionState.html)
+    - [`Ibexa\Contracts\FieldTypePage\Reporting\BlockUsage\PublicationState`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-FieldTypePage-Reporting-BlockUsage-PublicationState.html)
+
+??? note "Quable connector"
+
+    - [`Ibexa\Contracts\ConnectorQuable\Config\ConnectionConfigProviderInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-ConnectorQuable-Config-ConnectionConfigProviderInterface.html)
+    - [`Ibexa\Contracts\ConnectorQuable\Channel\ChannelLoaderInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-ConnectorQuable-Channel-ChannelLoaderInterface.html)
+    - [`Ibexa\Contracts\ConnectorQuable\Connection\ConnectionCheckerInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-ConnectorQuable-Connection-ConnectionCheckerInterface.html)
+    - [`Ibexa\Contracts\ConnectorQuable\Language\LanguageMapValidatorInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-ConnectorQuable-Language-LanguageMapValidatorInterface.html)
+    - [`Ibexa\Contracts\ConnectorQuable\Synchronizer\ClassificationSynchronizationSchedulerInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-ConnectorQuable-Synchronizer-ClassificationSynchronizationSchedulerInterface.html)
+
+??? note "API Platform"
+
+    - [`Ibexa\Contracts\ApiPlatform\Error\ExceptionMapperInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-ApiPlatform-Error-ExceptionMapperInterface.html)
+    - [`Ibexa\Contracts\ApiPlatform\State\Pagination\PaginatorFactoryInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-ApiPlatform-State-Pagination-PaginatorFactoryInterface.html)
+    - [`Ibexa\Contracts\ApiPlatform\Version\ApiVersion`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-ApiPlatform-Version-ApiVersion.html)
+    - [`Ibexa\Contracts\ApiPlatform\Exception\RateLimitExceededException`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-ApiPlatform-Exception-RateLimitExceededException.html)
+
+??? note "Featured"
+
+    - [`Ibexa\Contracts\Featured\Product\ProductProviderInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Featured-Product-ProductProviderInterface.html)
+    - [`Ibexa\Contracts\Featured\Product\ProductConnectorInterface`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Featured-Product-ProductConnectorInterface.html)
 
 #### Search Criteria
 
