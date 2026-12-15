@@ -16,7 +16,7 @@ month_change: true
 
     As the work on Cohesivo 6.0 is in progress, this page **isn't exhaustive and will evolve with time**.
 
-As announced during Ibexa Summit 2026, [Ibexa DXP will be renamed to Cohesivo](https://www.ibexa.co/blog/redefining-the-dxp-from-execution-to-orchestration) to support the new [orchestration platform approach](https://www.ibexa.co/blog/the-orchestration-era).
+As announced during Ibexa Summit 2026, [Ibexa DXP will be renamed to Cohesivo](https://ibexa.ai/en/blog/redefining-the-dxp-from-execution-to-orchestration) to support the new [orchestration platform approach](https://ibexa.ai/en/blog/the-orchestration-era).
 
 To learn more about the new brand, visit the [Cohesivo official site](https://cohesivo.com).
 
@@ -28,6 +28,7 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 
 - The `ibexa/app-switcher` package, and its `IbexaAppSwitcherBundle`, is no longer part of the 6.0.
 - The `ibexa/automated-translation` package is no longer available as an opt-in. Use [Translations management](configure_translations_management.md) instead.
+- The `ibexa/fieldtype-richtext-rte` and `ibexa/ckeditor-premium` packages are removed, because real-time collaborative editing is discontinued. Content can only be shared for preview with [Content sharing](content_sharing.md). Remove the `rte/edit` policy from your roles.
 
 ## PHP API changes
 
@@ -55,12 +56,20 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 | --- |---------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | N/A | `\Ibexa\HttpCache\ResponseTagger\Delegator\DispatcherTagger`  | With `kernel.debug` enabled, [`DispatcherTagger`](content_aware_cache.md#dispatchertagger) will throw an exception when you pass an unsupported value instead of silently ignoring it. |
 | v5.0.7 | [`ResponseTagger::supports`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-HttpCache-ResponseTagger-ResponseTagger.html#) | Method added to the interface. All implementations must specify [the value they support for tagging](content_aware_cache.md#delegator-and-value-taggers). |
+| v1.12 | `X-Location-Id` response header | No longer translated into cache tags, and no longer removed from the response. `XLocationIdResponseSubscriber` is removed. Tag responses in custom controllers with [`ResponseTagger` or `ContentTagInterface`](content_aware_cache.md#response-tagging-in-controllers) instead. |
+
+### ibexa/collaboration
+
+| Deprecated since | Entity | Change |
+| --- | --- | --- |
+| v5.0.12 | `\Ibexa\Contracts\Collaboration\RealTimeEditing\HandlerInterface` | Removed, because real-time collaborative editing is discontinued. |
 
 ### ibexa/core
 
 | Deprecated since | Entity                                                                                                                                                      | Change                                                                                                                                                          |
 | --- |-------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | N/A | <nobr>[`ValidationError::getTranslatableMessage`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-FieldType-ValidationError.html#method_getTranslatableMessage)</nobr> | Return type narrowed from [`Translation`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-Values-Translation.html) to [`Message`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-Values-Translation-Message.html) \| [`Plural`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-Values-Translation-Plural.html). Custom `ValidationError` implementations must update their return type. |
+| eZ Platform v2.5 | <nobr>[`\Ibexa\Contracts\Core\FieldType\FieldType`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-FieldType-FieldType.html)</nobr> | Implements [`Comparable`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-FieldType-Comparable.html). Custom field types extending this class directly must implement `valuesEqual(Value $value1, Value $value2): bool`. `ContentService` no longer falls back to comparing `toHash()` results for field types that don't implement it. Field types extending `\Ibexa\Core\FieldType\FieldType` or `\Ibexa\Contracts\Core\FieldType\Generic\Type` already inherit an implementation. |
 
 ### ibexa/messenger
 
@@ -76,6 +85,12 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 | --- | --- | --- |
 | v4.6 | `\Ibexa\Contracts\ProductCatalog\Values\Availability\AvailabilityInterface::isAvailable()` | Removed. Use `getComputedAvailability()` instead. |
 | v5.0 | `\Ibexa\Bundle\ProductCatalog\UI\ProductSelector\BaseProduct::getBasePrice()`, `setBasePrice()` | Removed. Use `getPrice()` and `setPrice()` instead. |
+
+### ibexa/share
+
+| Deprecated since | Entity | Change |
+| --- | --- | --- |
+| v5.0.12 | `\Ibexa\Contracts\Share\Collaboration\ContentSessionScope::EDIT` | Removed. Content can only be shared for preview, so use `ContentSessionScope::VIEW`. Existing participants and `share_scope` policy limitations with the `edit` scope are changed to `view` by a database migration. |
 
 ### ibexa/shipping
 

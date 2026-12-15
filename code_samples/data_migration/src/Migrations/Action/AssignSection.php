@@ -10,14 +10,9 @@ final readonly class AssignSection implements Action
 {
     public const string TYPE = 'assign_section';
 
-    public function __construct(private string $sectionIdentifier)
-    {
-    }
+    public function __construct(private string $sectionIdentifier) {}
 
-    /**
-     * @return string
-     */
-    public function getValue(): string
+    public function getSectionIdentifier(): string
     {
         return $this->sectionIdentifier;
     }

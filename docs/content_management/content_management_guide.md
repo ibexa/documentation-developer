@@ -13,7 +13,7 @@ A system that relies on roles and permissions controls access to content items a
 
 ## Availability
 
-Content management capabilities are available in all [[= product_name =]] editions.
+Content management capabilities are part of [[= product_name =]].
 
 ## How does it work
 
@@ -100,7 +100,7 @@ For example, articles might have for example, a title, an author, a body, and an
 Forms could be seen as a special kind of content items, because their role is to gather information from website users and not present it.
 You create them from basic form fields available in [[= product_name =]].
 By adding forms to the website, you can increase the website’s functionality and improve user experience.
-Certain editions of [[= product_name =]] come with a visual [Form Builder]([[= user_doc =]]/content_management/work_with_forms/).
+[[= product_name =]] comes with a visual [Form Builder]([[= user_doc =]]/content_management/work_with_forms/).
 
 ## Content management capabilities
 
@@ -135,7 +135,7 @@ Editors can [compare different content item versions]([[= user_doc =]]/content_m
 
 #### Translations
 
-Content items can have more than one [translation]([[= user_doc =]]/content_management/translate_content/).
+Content items can have more than one [translation]([[= user_doc =]]/translations/translate_content/).
 If a website has different fronts, for different locales, and different language versions of content exist, [[= product_name =]] serves the one that matches the locale.
 
 ![Translations](img/translations.png)
@@ -202,13 +202,13 @@ This setting isn't inherited.
 
 ![Object states in content item’s Details](img/object_states.png)
 
-### User segments
+### User audiences
 
-Although segments aren't meant to classify content, they could fall into this category, because their role is about targeting users, and not controlling their access to content.
-With segments, you can reach specific groups, or categories, of visitors with specific information about content or products that could be of their interest.
+Although audiences aren't meant to classify content, they could fall into this category, because their role is about targeting users, and not controlling their access to content.
+With audiences, you can reach specific groups, or categories, of visitors with specific information about content or products that could be of their interest.
 For example, you can build Pages that contain different recommendations, depending on who is visiting them.
 
-![A segment group with two user segments](img/user_segments.png)
+For more information, check [Audiences](audiences.md).
 
 ## How to get started
 

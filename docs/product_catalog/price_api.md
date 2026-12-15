@@ -12,13 +12,13 @@ To access a currency object by its code, use `CurrencyServiceInterface::getCurre
 To access a whole list of currencies, use `CurrencyServiceInterface::findCurrencies`.
 
 ``` php
-[[= include_code('code_samples/api/product_catalog/src/Command/CurrencyCommand.php', 46, 53, remove_indent=True) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/CurrencyCommand.php', 47, 54, remove_indent=True) =]]
 ```
 
 To create a new currency, use `CurrencyServiceInterface::createCurrency()` and provide it with a `CurrencyCreateStruct` with code, number of fractional digits and a flag indicating if the currency is enabled:
 
 ``` php
-[[= include_code('code_samples/api/product_catalog/src/Command/CurrencyCommand.php', 61, 63, remove_indent=True) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/CurrencyCommand.php', 62, 64, remove_indent=True) =]]
 ```
 
 ## Prices
@@ -28,19 +28,19 @@ To manage prices, use [`ProductPriceServiceInterface`](/api/php_api/php_api_refe
 To retrieve the price of a product in the currency for the current context, use `Product::getPrice()`:
 
 ``` php
-[[= include_code('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 61, 63, remove_indent=True) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 62, 64, remove_indent=True) =]]
 ```
 
 To retrieve the price of a product in a specific currency, use `ProductPriceService::getPriceByProductAndCurrency`:
 
 ``` php
-[[= include_code('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 65, 67, remove_indent=True) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 66, 68, remove_indent=True) =]]
 ```
 
 To get all prices (in different currencies) for a given product, use `ProductPriceServiceInterface::findPricesByProductCode`:
 
 ``` php
-[[= include_code('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 79, 84, remove_indent=True) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 80, 85, remove_indent=True) =]]
 ```
 
 To load price definitions that match given criteria, use `ProductPriceServiceInterface::findPrices`:
@@ -48,14 +48,14 @@ To load price definitions that match given criteria, use `ProductPriceServiceInt
 ``` php
 [[= include_file('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 12, 16) =]]
 // ...
-[[= include_file('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 85, 95) =]]
+[[= include_file('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 86, 96) =]]
 ```
 
 You can also use `ProductPriceServiceInterface` to create or modify existing prices.
 For example, to create a new price for a given currency, use `ProductPriceService::createProductPrice` and provide it with a `ProductPriceCreateStruct` object:
 
 ``` php
-[[= include_code('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 70, 75, remove_indent=True) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 71, 76, remove_indent=True) =]]
 ```
 
 !!! note
@@ -81,7 +81,7 @@ To resolve a price of a product in the currency for the current context, use eit
 ``` php
 [[= include_file('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 7, 8) =]][[= include_file('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 11, 12) =]]
 // ...
-[[= include_file('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 96, 100) =]]
+[[= include_file('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 97, 101) =]]
 ```
 
 ## VAT
@@ -90,17 +90,17 @@ To get information about the VAT categories and rates configured in the system, 
 VAT is configured per region, so you also need to use [`RegionServiceInterface`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-ProductCatalog-RegionServiceInterface.html) to get the relevant region object.
 
 ``` php
-[[= include_code('code_samples/api/product_catalog/src/Command/VatCommand.php', 42, 42, remove_indent=True) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/VatCommand.php', 43, 43, remove_indent=True) =]]
 ```
 
 To get information about all VAT categories configured for the selected region, use `VatServiceInterface::getVatCategories()`:
 
 ``` php
-[[= include_code('code_samples/api/product_catalog/src/Command/VatCommand.php', 44, 48, remove_indent=True) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/VatCommand.php', 45, 49, remove_indent=True) =]]
 ```
 
 To get a single VAT category, use `VatServiceInterface::getVatCategoryByIdentifier()` and provide it with the region object and the identifier of the VAT category:
 
 ``` php
-[[= include_code('code_samples/api/product_catalog/src/Command/VatCommand.php', 50, 50, remove_indent=True) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/VatCommand.php', 51, 51, remove_indent=True) =]]
 ```

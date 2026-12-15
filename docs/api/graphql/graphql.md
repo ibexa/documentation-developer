@@ -99,7 +99,7 @@ Response:
 To obtain a JWT token, you can use the GraphiQL interface on your development installation.
 GraphiQL is only accessible when `kernel.debug` is set to `true`, similarly to a development environment.
 
-- open GraphiQL UI (for example, at `http://localhost/graphiql`)
+- open GraphiQL UI (for example, at `http://localhost/api/graphql/graphiql`)
 - paste in the following adapted query with the user credentials
 - click the execute button **▶** to get a token
 
@@ -121,7 +121,7 @@ You can access GraphQL with `<yourdomain>/graphql`.
 ### GraphiQL client
 
 The [GraphiQL interactive client](https://github.com/graphql/graphiql) is included in the installation.
-Access it through `<yourdomain>/graphiql`.
+Access it through `<yourdomain>/api/graphql/graphiql`.
 
 Here you can run your queries and preview the results in a readable format.
 

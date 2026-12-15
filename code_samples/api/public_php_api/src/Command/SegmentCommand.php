@@ -5,8 +5,8 @@ namespace App\Command;
 use Ibexa\Contracts\Core\Repository\PermissionResolver;
 use Ibexa\Contracts\Core\Repository\UserService;
 use Ibexa\Contracts\Segmentation\SegmentationServiceInterface;
-use Ibexa\Segmentation\Value\SegmentCreateStruct;
-use Ibexa\Segmentation\Value\SegmentGroupCreateStruct;
+use Ibexa\Contracts\Segmentation\Value\SegmentCreateStruct;
+use Ibexa\Contracts\Segmentation\Value\SegmentGroupCreateStruct;
 use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;
@@ -25,8 +25,11 @@ class SegmentCommand extends Command
         parent::__construct();
     }
 
-    protected function execute(InputInterface $input, OutputInterface $output): int
-    {
+    #[\Override]
+    protected function execute(
+        InputInterface $input,
+        OutputInterface $output
+    ): int {
         $user = $this->userService->loadUserByLogin('admin');
         $this->permissionResolver->setCurrentUserReference($user);
 

@@ -25,7 +25,7 @@ You can use the provided example DAM connector for [Unsplash](https://unsplash.c
 
 To add the Unsplash connector to your system, add the `ibexa/connector-unsplash` bundle to your installation.
 
-## Add Image Asset in Page Builder [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+## Add Image Asset in Page Builder
 
 To add Image Assets directly in the Page Builder, you can do it by using the Embed block.
 The example below shows how to add images from [Unsplash](https://unsplash.com/).
@@ -78,7 +78,7 @@ You can customize the parameters according to your needs.
 
 For more information about supported parameters, see the [Unsplash documentation](https://unsplash.com/documentation#dynamically-resizable-images).
 
-In the back office, go to **Admin** > **Content types**.
+In the back office, go to **Content** > **Content types**.
 In the **Content** group, create a content type for DAM images, which includes the ImageAsset field.
 
 Now, when you use the Embed block in the Page Builder, you should see a DAM Image.
