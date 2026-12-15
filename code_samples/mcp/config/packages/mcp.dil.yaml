@@ -4,6 +4,7 @@ when@dev:
             default:
                 mcp:
                     data_intelligence_layer:
+                        discovery_cache: ~
                         allowed_hosts:
                             - 'my-ddev-project.ddev.site'
                             - '127.0.0.1'
@@ -16,15 +17,6 @@ when@prod:
                         allowed_hosts:
                             - 'admin.example.com'
 ibexa:
-    repositories:
-        default:
-            mcp:
-                data_intelligence_layer:
-                    discovery_cache: ibexa.cache_pool
-                    session:
-                        type: psr16
-                        service: ibexa.cache_pool
-                        prefix: dil_mcp_session_
     system:
         admin_group:
             mcp:
