@@ -25,6 +25,7 @@ function fixColors(array &$openApi): void
 {
     $colorMap = [
         'Commerce SDK' => '#4E24A5',
+        'LTS Update' => '#19628F',
     ];
     foreach ($openApi['paths'] as $path => $pathMethods) {
         foreach ($pathMethods as $method => $methodDefinition) {
