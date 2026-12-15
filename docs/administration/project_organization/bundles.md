@@ -127,7 +127,7 @@ The following [add-ons](cohesivo_products.md#add-ons) are optional and can be in
 |Bundle|Description|
 |---------|-----------|
 |ibexa/async-content-publishing|Asynchronous content publishing|
-|ibexa/cdp|Integration with [[[= product_name_cdp =]]](../../raptor_cdp/raptor_cdp.md)|
+|ibexa/cdp|Integration with [[[= product_name_cdp =]]](/personalization/raptor_cdp/raptor_cdp.md)|
 |[ibexa/cloud](https://github.com/ibexa/cloud)|Integration with [[[= product_name_cloud =]]](/ibexa_cloud/ibexa_cloud.md)|
 |ibexa/connector-actito|[Transactional emails](transactional_emails.md) through Actito|
 |ibexa/connector-quable|Integration with [[[= pim_product_name =]]](../../product_catalog/quable/quable.md)|

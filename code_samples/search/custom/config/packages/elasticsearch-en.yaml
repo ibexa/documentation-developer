@@ -53,75 +53,75 @@ ibexa_elasticsearch:
                 refresh_interval: "-1"
             mappings:
                 dynamic_templates:
-                    -   ez_int:
+                    -   int:
                             match: "*_i"
                             mapping:
                                 type: integer
-                    -   ez_mint:
+                    -   mint:
                             match: "*_mi"
                             mapping:
                                 type: integer
-                    -   ez_id:
+                    -   id:
                             match: "*_id"
                             mapping:
                                 type: keyword
-                    -   ez_mid:
+                    -   mid:
                             match: "*_mid"
                             mapping:
                                 type: keyword
-                    -   ez_string:
+                    -   string:
                             match: "*_s"
                             mapping:
                                 type: keyword
                                 normalizer: lowercase_normalizer
-                    -   ez_mstring:
+                    -   mstring:
                             match: "*_ms"
                             mapping:
                                 type: keyword
                                 normalizer: lowercase_normalizer
-                    -   ez_long:
+                    -   long:
                             match: "*_l"
                             mapping:
                                 type: long
-                    -   ez_mlong:
+                    -   mlong:
                             match: "*_ml"
                             mapping:
                                 type: long
-                    -   ez_text:
+                    -   text:
                             match: "*_t"
                             mapping:
                                 type: text
                                 analyzer: english_analyzer
-                    -   ez_text_fulltext:
+                    -   text_fulltext:
                             match: "*_fulltext"
                             mapping:
                                 type: text
                                 analyzer: english_analyzer
-                    -   ez_boolean:
+                    -   boolean:
                             match: "*_b"
                             mapping:
                                 type: boolean
-                    -   ez_mboolean:
+                    -   mboolean:
                             match: "*_mb"
                             mapping:
                                 type: boolean
-                    -   ez_float:
+                    -   float:
                             match: "*_f"
                             mapping:
                                 type: float
-                    -   ez_double:
+                    -   double:
                             match: "*_d"
                             mapping:
                                 type: double
-                    -   ez_date:
+                    -   date:
                             match: "*_dt"
                             mapping:
                                 type: date
-                    -   ez_geolocation:
+                    -   geolocation:
                             match: "*_gl"
                             mapping:
                                 type: geo_point
-                    -   ez_spellcheck:
+                    -   spellcheck:
                             match: "*_spellcheck"
                             mapping:
                                 type: text
