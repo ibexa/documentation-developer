@@ -4,6 +4,8 @@ namespace App\Command;
 
 use Ibexa\Contracts\Core\Repository\PermissionResolver;
 use Ibexa\Contracts\Core\Repository\UserService;
+use Ibexa\Contracts\Segmentation\Query\Criterion\SegmentGroupCriterion;
+use Ibexa\Contracts\Segmentation\Query\SegmentQuery;
 use Ibexa\Contracts\Segmentation\SegmentationServiceInterface;
 use Ibexa\Contracts\Segmentation\Value\SegmentCreateStruct;
 use Ibexa\Contracts\Segmentation\Value\SegmentGroupCreateStruct;
@@ -66,6 +68,17 @@ class SegmentCommand extends Command
             ? 'The user is assigned to the segment.'
             : 'The user is not assigned to the segment.'
         ));
+
+        $result = $this->segmentationService->findSegments(
+            new SegmentQuery(
+                query: new SegmentGroupCriterion([$segmentGroup->getId()]),
+                searchPhrase: 'segment'
+            )
+        );
+
+        foreach ($result->segments as $segment) {
+            $output->writeln('Found segment: ' . $segment->getName());
+        }
 
         $this->segmentationService->removeSegmentGroup($segmentGroup);
 
