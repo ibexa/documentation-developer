@@ -17,15 +17,12 @@ For configuring Solr in other ways, including examples, see [Solr configuration 
     Using the most recent version of Solr is recommended.
 
 Download Solr at https://archive.apache.org/dist/solr/solr/.
-Pick a `solr-10.x.y.tgz` tarball, for example: 
-
+Pick a `solr-10.x.y.tgz` tarball, for example:
 
 - [solr-10.1.0.tgz](https://archive.apache.org/dist/solr/solr/10.1.0/solr-10.1.0.tgz)
 
 Copy the necessary configuration files.
 The examples below copy from the root of your [[= product_name =]] project to the place you've extracted Solr:
-
-TODO: Update the following instructions:
 
 [[= product_name =]] provides the following required configuration files:
 
@@ -33,7 +30,6 @@ TODO: Update the following instructions:
 - `vendor/ibexa/solr/src/lib/Resources/config/solr/managed-schema.xml`
 - `vendor/ibexa/solr/src/lib/Resources/config/solr/custom-fields-types-solr9.xml`
 - `vendor/ibexa/solr/src/lib/Resources/config/solr/language-fieldtypes.xml`
-
 
 ``` bash
 # Make sure to replace the /opt/solr/ path with where you have placed Solr
