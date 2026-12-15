@@ -55,7 +55,7 @@ These reports don't check permissions, so they count blocks on all pages.
 
 ### APIs
 
-- [REST API under `/api/ibexa/data-intelligence/](/api/rest_api/rest_api_reference/rest_api_reference.html#/data-intelligence-layer)` (metrics, metric values, and report endpoints)
+- [REST API under `/api/ibexa/data-intelligence/`](/api/rest_api/rest_api_reference/rest_api_reference.html#/data-intelligence-layer) (metrics, metric values, and report endpoints)
 - GraphQL API at `/api/graphql`
 - [MCP server](dil_mcp.md) with [`dil_*` tools](mcp_config.md#built-in-tools) for AI agents
 
