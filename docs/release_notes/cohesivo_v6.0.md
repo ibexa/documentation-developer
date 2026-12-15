@@ -280,15 +280,7 @@ The PHP API has been expanded with the following classes and interfaces:
 
 #### Search Criteria
 
-The following search criteria have been added in the v5.0 release:
-
-
-
-#### Sort Clauses
-
-The following sort clauses have been added in the v6.0 release:
-
-
+Segment search criteria have been added in the v6.0 release. [See the Segment Search Criteria reference](https://doc.ibexa.co/en/6.0/search/segmentation_search_reference/segment_criteria/).
 
 #### Events
 
