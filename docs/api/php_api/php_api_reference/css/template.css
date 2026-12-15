@@ -846,7 +846,7 @@ div.pills {
 }
 
 .commerce-pill::after {
-    content: "Commerce";
+    content: "Commerce SDK";
 }
 
 .commerce-pill {

@@ -168,9 +168,9 @@ You can preview the sections that you use more often and omit the less significa
 #### Content scheduling
 
 You can take complete control of where and when your content blocks are visible to your predefined audiences and [schedule content publication]([[= user_doc =]]/content_management/schedule_publishing/).
-The Publish Later feature allows you to schedule personalized content and reach different user groups at optimal dates and times to boost performance.
+The **Publish later** feature allows you to schedule personalized content and reach different user groups at optimal dates and times to boost performance.
 What's more, you can turn specific content pages and blocks on and off to meet the needs of your marketing campaigns and promotions.
-Publish Later feature combined with Page Builder allows you to see all changes that you plan for the future. To do it, use the slider to see all the upcoming changes.
+**Publish later** feature combined with Page Builder allows you to see all changes that you plan for the future. To do it, use the slider to see all the upcoming changes.
 
 Visitors can discover new content at midnight, during weekends or vacations, even when the editorial team is absent or reduced.
 A calendar summarises those scheduled content events.
@@ -182,13 +182,18 @@ Use the [Customer Portal](customer_portal.md) and customer management capabiliti
 With the help of this feature, you can create customized areas that give users a smooth, integrated experience and provide them with access to a variety of resources, apps, and services from a single point of entry.
 Using this tool, your customers can change their organization details, invite and see members, self-register, and more.
 
-#### Segments
+#### Audiences
 
-[Segmentation](segments_admin_panel.md) allows you to split up the user base.
-By assigning users to segments, you can display specific content to selected visitors and tailor the content that they can see.
-One of the tools that you can use right out of the box is the Targeting block that is available in the Page Builder.
+[Audiences](../personalization/audiences/audiences.md) allows you to split up the user base.
+By assigning users to audiences, you can display specific content to selected visitors and tailor the content that they can see.
+One of the tools that you can use right out of the box is the [Audience targeting block](../personalization/audiences/audience_targeting_block.md) that is available in the Page Builder.
 
-![Segments](segments.png)
+Personalization is powered by Raptor.
+The **Personalization** section of the back office contains **Overview** and **Audiences**.
+The Overview page shows the Raptor subscription status as **Activated** or **Non active** and links to [Recommendations](raptor_connector_guide.md) and the [Audience targeting block](../personalization/audiences/audience_targeting_block.md).
+Use **Visit Raptor** to open the [Raptor website](https://raptorservices.com/en) or **Manage personalisation** to open the [Raptor Control Panel](https://controlpanel.raptorsmartadvisor.com/).
+
+![Audiences](audiences_view_cohesivo.png)
 
 ### Advanced features
 
@@ -251,12 +256,16 @@ You can extend [[= product_name =]] with [add-ons](cohesivo_products.md#add-ons)
 - [Raptor connector](raptor_connector_guide.md) allows you to recommend content to end users according to their behavior,
   or, when authenticated, by matching with their segment/group.
   You can assign users to different recommendation groups and create advanced logic with operators to provide your audience with the best recommendations.
-- [[[= product_name_cdp =]]](../raptor_cdp/raptor_cdp_guide.md) (Customer Data Platform) allows you to create complete customer profiles, including their interactions, behavior, and preferences.
+- [[[= product_name_cdp =]]](../personalization/raptor_cdp/raptor_cdp_guide.md) (Customer Data Platform) allows you to create complete customer profiles, including their interactions, behavior, and preferences.
   It helps you improve user engagement, conversion rates, and return on investment by segmenting your audience and delivering tailored campaigns and experiences.
   To use it, you must make arrangements with [[= product_name_base =]] to define the initial configuration.
 - [[[= product_name_engage =]]](../qualifio/qualifio.md) is a data collection tool.
   It gives you the ability to use the [Qualifio](https://qualifio.com/en) tools to engage your audiences with quizzes, polls, and forms.
-  To promote your campaign, you can add a Campaign block to a page in Page Builder or embed a campaign within the Rich Text field by using a Campaign custom tag.
+  The **Engagement** area of the back office shows whether you have an active Qualifio subscription (**Activated** or **Non active**).
+  Without a subscription, the page presents the feature and a request form to get access.
+  With an active subscription, the page offers the same layout with actions to manage your campaigns.
+  Use **Manage campaigns** to open Qualifio Manager or **Visit Qualifio** to open the [Qualifio website](https://qualifio.com/en).
+  To promote your campaign, use the [Campaign block](../qualifio/create_campaign.md#use-campaign-block-in-page-builder) in Page Builder or embed it in Rich Text with a [Campaign custom tag](../qualifio/create_campaign.md#embed-campaign-in-the-rich-text-field).
   To use it, you must make arrangements with [[= product_name_base =]] to define the initial configuration, and then get and set up a user account.
 - [OAuth server](oauth_server.md) offers the possibility to use the platform as the authentication service for other applications.
 

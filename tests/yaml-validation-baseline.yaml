@@ -13,6 +13,11 @@ ignoreErrors:
         hash: 9d00873c2b34dc269f7846d4f4462a2a9d0308566818ca845c802d0778d91469
         message: '~Unable to parse at line 1 \(near "    App\\FormBuilder\\FieldType\\Field\\Mapper\\CheckboxWithRichtextDescriptionFieldMapper\:"\)\.~'
     -
+        path: code_samples/mcp/config/packages/mcp.dil.yaml
+        line: 0
+        hash: 823fecfa7070819a9a5147b8adb07795b2513b322244fe7f73a0a7517430eb82
+        message: '~The child config "path" under "ibexa\.repositories\.default\.mcp\.data_intelligence_layer" must be configured\: MCP server path~'
+    -
         path: code_samples/mcp/mcp.matrix.yaml
         line: 0
         hash: a175941a4e4cbbe79f633b159475487bc5afa6f345afe7f9aaac81ff4d9eae95
@@ -38,12 +43,22 @@ ignoreErrors:
         hash: 4cfc5ac559eb8db38edb6c8a29872883a95886b61cdae2b343a5ebaf4a9bca8e
         message: '~The value "\<general\|targetable\>" is not allowed for path "ibexa\.system\.\<scope\>\>\.product_tour\.\<scenario_identifier\>\.type"\. Permissible values\: "general", "targetable"\.~'
     -
-        path: docs/content_management/collaborative_editing/configure_collaborative_editing.md
+        path: docs/api/webhooks/configure_webhooks.md
+        line: 53
+        hash: b332cf6a427847edca58a7f2061af275f6d0fe0f381e4835d85d58348af72600
+        message: '~The child config "secret_key" under "ibexa_webhooks" must be configured\: Raw 32\-byte key used to encrypt webhook secrets at rest\. Keep the base64\-encoded key outside the config tree and reference it with ''%env\(base64\:WEBHOOK_SECRET_KEY\)%''\. Generate one with base64_encode\(sodium_crypto_secretbox_keygen\(\)\)\.~'
+    -
+        path: docs/api/webhooks/configure_webhooks.md
+        line: 61
+        hash: cd1cde6282b5bbb7d2fe03f25018ef873189c269c86be41924f6755e3c421932
+        message: '~The child config "secret_key" under "ibexa_webhooks" must be configured\: Raw 32\-byte key used to encrypt webhook secrets at rest\. Keep the base64\-encoded key outside the config tree and reference it with ''%env\(base64\:WEBHOOK_SECRET_KEY\)%''\. Generate one with base64_encode\(sodium_crypto_secretbox_keygen\(\)\)\.~'
+    -
+        path: docs/content_management/content_sharing/configure_content_sharing.md
         line: 50
         hash: 629d37dcc688c9b11daec8de8c601522830f3b2175ac6ac692db3f17b89a01d7
         message: '~The child config "firewalls" under "security" must be configured\.~'
     -
-        path: docs/content_management/collaborative_editing/configure_collaborative_editing.md
+        path: docs/content_management/content_sharing/configure_content_sharing.md
         line: 80
         hash: c6488fad354e039350fd0c18bdd0b6dc2a1ff7300dbae9151155490278b840a0
         message: '~Invalid type for path "ibexa\.repositories\.\<repository_name\>\.collaboration\.participants\.auto_invite"\. Expected "bool", but got "string"\.~'
