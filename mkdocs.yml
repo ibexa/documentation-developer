@@ -592,7 +592,6 @@ nav:
             - ContentTypeGroupId: search/criteria_reference/contenttypegroupid_criterion.md
             - ContentTypeId: search/criteria_reference/contenttypeid_criterion.md
             - ContentTypeIdentifier: search/criteria_reference/contenttypeidentifier_criterion.md
-            - CurrencyCode: search/criteria_reference/currencycode_criterion.md
             - CustomField: search/criteria_reference/customfield_criterion.md
             - CustomerGroupId: search/criteria_reference/customergroupid_criterion.md
             - DateMetadata: search/criteria_reference/datemetadata_criterion.md
@@ -609,7 +608,6 @@ nav:
             - ImageWidth: search/criteria_reference/imagewidth_criterion.md
             - IsBookmarked: search/criteria_reference/isbookmarked_criterion.md
             - IsContainer: search/criteria_reference/iscontainer_criterion.md
-            - IsCurrencyEnabled: search/criteria_reference/iscurrencyenabled_criterion.md
             - IsFieldEmpty: search/criteria_reference/isfieldempty_criterion.md
             - IsMainLocation: search/criteria_reference/ismainlocation_criterion.md
             - IsProductBased: search/criteria_reference/isproductbased_criterion.md
@@ -681,6 +679,10 @@ nav:
             - SymbolAttribute: search/criteria_reference/symbolattribute_criterion.md
             - UpdatedAt: search/criteria_reference/updated_at_criterion.md
             - UpdatedAtRange: search/criteria_reference/updated_at_range_criterion.md
+        - Currency Search Criteria:
+            - Currency Search Criteria: search/criteria_reference/currency_search_criteria.md
+            - CurrencyCodeCriterion: search/criteria_reference/currencycode_criterion.md
+            - IsCurrencyEnabledCriterion: search/criteria_reference/iscurrencyenabled_criterion.md
         - Customer Group Search Criteria:
             - Customer Group Search Criteria: search/criteria_reference/customer_group_search_criteria.md
             - CustomerGroupIdentifier: search/criteria_reference/customer_group_identifier_criterion.md
@@ -819,6 +821,9 @@ nav:
                 - ProductName: search/sort_clause_reference/productname_sort_clause.md
                 - ProductStock: search/sort_clause_reference/productstock_sort_clause.md
                 - UpdatedAt: search/sort_clause_reference/updatedat_sort_clause.md
+            - Currency Sort Clauses:
+                - Currency Sort Clauses: search/sort_clause_reference/currency_sort_clauses.md
+                - CurrencyCode: search/sort_clause_reference/currency_code_sort_clause.md
             - Order Sort Clauses:
                 - Order Sort Clauses: search/sort_clause_reference/order_sort_clauses.md
                 - Id: search/sort_clause_reference/order_id_sort_clause.md
