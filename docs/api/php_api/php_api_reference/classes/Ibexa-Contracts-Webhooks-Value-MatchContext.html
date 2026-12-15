@@ -2,10 +2,11 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>QualifioTokenPayloadValue | PHP API Reference (Cohesivo Documentation)</title>
+            <title>MatchContext | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="" />
+        <meta name="description" content="Value object carrying the attributes of a single event subject (content item) that
+webhook filters match against." />
         
     <base href="../">
     <link rel="icon" href="images/favicon.png"/>
@@ -17,7 +18,7 @@
     
 
     <script>
-        window.symfonyVersion = '7.4';
+        window.symfonyVersion = '8.1';
         window.addEventListener('keyup', (event) => {
             if (event.key === '/') {
                 event.stopImmediatePropagation();
@@ -216,16 +217,16 @@
             &gt;
         </li>
             <li class="breadcrumb-item">
-            <a href="namespaces/ibexa-contracts-connectorqualifio.html">ConnectorQualifio</a>
+            <a href="namespaces/ibexa-contracts-webhooks.html">Webhooks</a>
             &gt;
         </li>
             <li class="breadcrumb-item">
-            <a href="namespaces/ibexa-contracts-connectorqualifio-value.html">Value</a>
+            <a href="namespaces/ibexa-contracts-webhooks-value.html">Value</a>
             &gt;
         </li>
         <li class="breadcrumb-item breadcrumb-item-current">
         <span>
-            QualifioTokenPayloadValue
+            MatchContext
         </span>
     </li>
 </ul>
@@ -234,14 +235,14 @@
             <div class="pills">
                     
                     
-            </div>
-        <h1 id="QualifioTokenPayloadValue">
-        QualifioTokenPayloadValue            </h1>
-            <button class="content-header__copy-fqcn copy-to-clipboard" title="Ibexa\Contracts\ConnectorQualifio\Value\QualifioTokenPayloadValue" data-copy-value="Ibexa\Contracts\ConnectorQualifio\Value\QualifioTokenPayloadValue">Copy FQCN</button>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/Value/QualifioTokenPayloadValue.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/Value/QualifioTokenPayloadValue.php">QualifioTokenPayloadValue.php</abbr>
+                        </div>
+        <h1 id="MatchContext">
+        MatchContext            </h1>
+            <button class="content-header__copy-fqcn copy-to-clipboard" title="Ibexa\Contracts\Webhooks\Value\MatchContext" data-copy-value="Ibexa\Contracts\Webhooks\Value\MatchContext">Copy FQCN</button>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/webhooks/src/contracts/Value/MatchContext.php">
+        <abbr title="vendor/ibexa/webhooks/src/contracts/Value/MatchContext.php">MatchContext.php</abbr>
                 :
-        <span title="at line 11">11</span>
+        <span title="at line 21">21</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
                                 <div class="content-header__subheader">Final</div>
@@ -249,8 +250,17 @@
         
         
                 </div>
-    
+        <p>Value object carrying the attributes of a single event subject (content item) that
+webhook filters match against.</p>
 
+
+    <section class="phpdocumentor-description">
+        <p>An event carries one per affected subject (see <a href="classes/Ibexa-Contracts-Webhooks-Value-DomainEvent.html#property_matchContexts"><abbr title="\Ibexa\Contracts\Webhooks\Value\DomainEvent::$matchContexts">DomainEvent::$matchContexts</abbr></a>),
+so attributes of different subjects (e.g. both content items of a location swap) are
+never mixed: a webhook filter matches when a single subject satisfies all its dimensions.</p>
+<p>Extractors populate it in place before attaching it to a <a href="classes/Ibexa-Contracts-Webhooks-Value-DomainEvent.html"><abbr title="\Ibexa\Contracts\Webhooks\Value\DomainEvent">DomainEvent</abbr></a>.</p>
+
+    </section>
 
                     
 
@@ -262,20 +272,21 @@
 
     
     
-    
-    <h2 id="methods">
-        Methods<a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-Value-QualifioTokenPayloadValue.html#methods" title="Permanent link">¶</a>
+        <h2 id="properties">
+            Properties<a class="headerlink" href="classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#properties" title="Permanent link">¶</a>
 </h2>
 
-            <div class="content-header">
-        <h3 id="method___construct">
-                <img src="./images/public.svg" alt="public" title="public" />__construct()
-            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-Value-QualifioTokenPayloadValue.html#method___construct" title="Permanent link">¶</a>
+                    <div class="content-header">
+        <h3 id="property_contentTypeIdentifier">
+                <img src="./images/public.svg" alt="public" title="public" />
+        $contentTypeIdentifier<span class="property-tags">
+                                </span>
+            <a class="headerlink" href="classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#property_contentTypeIdentifier" title="Permanent link">¶</a>
     </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/Value/QualifioTokenPayloadValue.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/Value/QualifioTokenPayloadValue.php">QualifioTokenPayloadValue.php</abbr>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/webhooks/src/contracts/Value/MatchContext.php">
+        <abbr title="vendor/ibexa/webhooks/src/contracts/Value/MatchContext.php">MatchContext.php</abbr>
                 :
-        <span title="at line 23">23</span>
+        <span title="at line 27">27</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -291,7 +302,116 @@
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$context</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$identifier</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__return-type">mixed&nbsp;</span><span class="phpdocumentor-signature__argument__name">$value</span></span><span>)</span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">string|null&nbsp;</span><span class="phpdocumentor-signature__name">$contentTypeIdentifier</span> = <span class="phpdocumentor-signature__default-value">null</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+                    
+    
+                        <div class="content-header">
+        <h3 id="property_locationPathStrings">
+                <img src="./images/public.svg" alt="public" title="public" />
+        $locationPathStrings<span class="property-tags">
+                                </span>
+            <a class="headerlink" href="classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#property_locationPathStrings" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/webhooks/src/contracts/Value/MatchContext.php">
+        <abbr title="vendor/ibexa/webhooks/src/contracts/Value/MatchContext.php">MatchContext.php</abbr>
+                :
+        <span title="at line 29">29</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__name">$locationPathStrings</span> = <span class="phpdocumentor-signature__default-value">[]</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+                    
+    
+                        <div class="content-header">
+        <h3 id="property_sectionId">
+                <img src="./images/public.svg" alt="public" title="public" />
+        $sectionId<span class="property-tags">
+                                </span>
+            <a class="headerlink" href="classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#property_sectionId" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/webhooks/src/contracts/Value/MatchContext.php">
+        <abbr title="vendor/ibexa/webhooks/src/contracts/Value/MatchContext.php">MatchContext.php</abbr>
+                :
+        <span title="at line 28">28</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__type">int|null&nbsp;</span><span class="phpdocumentor-signature__name">$sectionId</span> = <span class="phpdocumentor-signature__default-value">null</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+                    
+    
+                </section>
+    
+    <h2 id="methods">
+        Methods<a class="headerlink" href="classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#methods" title="Permanent link">¶</a>
+</h2>
+
+            <div class="content-header">
+        <h3 id="method___construct">
+                <img src="./images/public.svg" alt="public" title="public" />__construct()
+            <a class="headerlink" href="classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#method___construct" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/webhooks/src/contracts/Value/MatchContext.php">
+        <abbr title="vendor/ibexa/webhooks/src/contracts/Value/MatchContext.php">MatchContext.php</abbr>
+                :
+        <span title="at line 26">26</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$contentTypeIdentifier</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">int|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$sectionId</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">array&lt;int, string&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$locationPathStrings</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">[]</span><span> ]</span></span><span>)</span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -313,157 +433,48 @@
         <tbody>
                             <tr>
                     <td>
-                        $context
+                        $contentTypeIdentifier
                     </td>
                     <td>
-                        string
-                    </td>
-                    <td class="empty">
-                                                    -
-                                            </td>
-                    <td class="empty">
-                                                    -
-                                            </td>
-                </tr>
-                            <tr>
-                    <td>
-                        $identifier
+                        string|null
                     </td>
                     <td>
-                        string
-                    </td>
-                    <td class="empty">
-                                                    -
-                                            </td>
+                                                                                    null
+                                                                        </td>
                     <td class="empty">
                                                     -
                                             </td>
                 </tr>
                             <tr>
                     <td>
-                        $value
+                        $sectionId
                     </td>
                     <td>
-                        mixed
+                        int|null
                     </td>
+                    <td>
+                                                                                    null
+                                                                        </td>
                     <td class="empty">
                                                     -
                                             </td>
+                </tr>
+                            <tr>
+                    <td>
+                        $locationPathStrings
+                    </td>
+                    <td>
+                        array&lt;int, string&gt;
+                    </td>
+                    <td>
+                                                                                    []
+                                                                        </td>
                     <td class="empty">
                                                     -
                                             </td>
                 </tr>
                     </tbody>
     </table>
-                    
-    
-                <div class="content-header">
-        <h3 id="method_getContext">
-                <img src="./images/public.svg" alt="public" title="public" />getContext()
-            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-Value-QualifioTokenPayloadValue.html#method_getContext" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/Value/QualifioTokenPayloadValue.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/Value/QualifioTokenPayloadValue.php">QualifioTokenPayloadValue.php</abbr>
-                :
-        <span title="at line 33">33</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getContext</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-<div class="phpdocumentor-label-line">
-    </div>
-    <h4>Return values</h4>
-    <p class="phpdocumentor-signature__response_type">string</p>
-                        
-    
-                <div class="content-header">
-        <h3 id="method_getIdentifier">
-                <img src="./images/public.svg" alt="public" title="public" />getIdentifier()
-            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-Value-QualifioTokenPayloadValue.html#method_getIdentifier" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/Value/QualifioTokenPayloadValue.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/Value/QualifioTokenPayloadValue.php">QualifioTokenPayloadValue.php</abbr>
-                :
-        <span title="at line 38">38</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getIdentifier</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-<div class="phpdocumentor-label-line">
-    </div>
-    <h4>Return values</h4>
-    <p class="phpdocumentor-signature__response_type">string</p>
-                        
-    
-                <div class="content-header">
-        <h3 id="method_getValue">
-                <img src="./images/public.svg" alt="public" title="public" />getValue()
-            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-Value-QualifioTokenPayloadValue.html#method_getValue" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/Value/QualifioTokenPayloadValue.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/Value/QualifioTokenPayloadValue.php">QualifioTokenPayloadValue.php</abbr>
-                :
-        <span title="at line 46">46</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getValue</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-<div class="phpdocumentor-label-line">
-    </div>
                     
     
                                 </div>
@@ -475,35 +486,44 @@
                             <div class="md-sidebar__inner">
                                 <nav class="md-nav md-nav--secondary" aria-label="">
                                                 
-            <label class="md-nav__title" for="__toc" title="QualifioTokenPayloadValue">
-            QualifioTokenPayloadValue
+            <label class="md-nav__title" for="__toc" title="MatchContext">
+            MatchContext
         </label>
     
     <ul class="md-nav__list">
-                                    <li class="md-nav__item level-1 with-children">
-                <a href="classes/Ibexa-Contracts-ConnectorQualifio-Value-QualifioTokenPayloadValue.html#methods" title="Methods" class="md-nav__link">
+                            <li class="md-nav__item level-1 with-children">
+                <a href="classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#properties" title="Properties" class="md-nav__link">
+                    Properties
+                </a>
+                <nav class="md-nav">
+                    <ul class="md-nav__list">
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#property_contentTypeIdentifier" title="contentTypeIdentifier" class="md-nav__link">
+                                    contentTypeIdentifier
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#property_locationPathStrings" title="locationPathStrings" class="md-nav__link">
+                                    locationPathStrings
+                                </a>
+                            </li>
+                                                    <li class="md-nav__item level-2">
+                                <a href="classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#property_sectionId" title="sectionId" class="md-nav__link">
+                                    sectionId
+                                </a>
+                            </li>
+                                            </ul>
+                </nav>
+            </li>
+                            <li class="md-nav__item level-1 with-children">
+                <a href="classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#methods" title="Methods" class="md-nav__link">
                     Methods
                 </a>
                 <nav class="md-nav">
                     <ul class="md-nav__list">
                                                     <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-ConnectorQualifio-Value-QualifioTokenPayloadValue.html#method___construct" title="__construct" class="md-nav__link">
+                                <a href="classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#method___construct" title="__construct" class="md-nav__link">
                                     __construct()
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-ConnectorQualifio-Value-QualifioTokenPayloadValue.html#method_getContext" title="getContext" class="md-nav__link">
-                                    getContext()
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-ConnectorQualifio-Value-QualifioTokenPayloadValue.html#method_getIdentifier" title="getIdentifier" class="md-nav__link">
-                                    getIdentifier()
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-ConnectorQualifio-Value-QualifioTokenPayloadValue.html#method_getValue" title="getValue" class="md-nav__link">
-                                    getValue()
                                 </a>
                             </li>
                                             </ul>
