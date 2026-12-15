@@ -759,10 +759,10 @@ nav:
         - Collaboration Search Criteria: search/collaboration_search_reference/collaboration_criteria.md
         - Segment Search Criteria: search/segmentation_search_reference/segment_criteria.md
         - Translations Management Search Criteria:
-            - Translation Analytics Criteria: search/translations_management_search_reference/translation_analytics_criteria.md
-            - Translation Review Queue Criteria: search/translations_management_search_reference/review_queue_criteria.md
-            - Bulk Translation Job Criteria: search/bulk_translation_job_search_reference/bulk_translation_job_criteria.md
-            - Missing Translation Criteria: search/missing_translation_search_reference/missing_translation_criteria.md
+            - Translation Analytics Criteria: search/translation_search_reference/translation_analytics_criteria.md
+            - Translation Review Queue Criteria: search/translation_search_reference/review_queue_criteria.md
+            - Bulk Translation Job Criteria: search/translation_search_reference/bulk_translation_job_criteria.md
+            - Missing Translation Criteria: search/translation_search_reference/missing_translation_criteria.md
         - Notification Search Criteria:
             - Notification Search Criteria: search/criteria_reference/notification_search_criteria.md
             - DateCreated: search/criteria_reference/notification_datecreated_criterion.md
@@ -837,9 +837,10 @@ nav:
                 - Url Sort Clause: search/url_search_reference/url_url_sort_clause.md
             - Activity Log Sort Clauses: search/activity_log_search_reference/activity_log_sort_clauses.md
             - Collaboration Sort Clauses: search/collaboration_search_reference/collaboration_sort_clauses.md
-            - Translation Review Queue Sort Clauses: search/translations_management_search_reference/review_queue_sort_clauses.md
-            - Bulk Translation Job Sort Clauses: search/bulk_translation_job_search_reference/bulk_translation_job_sort_clauses.md
-            - Missing Translation Sort Clauses: search/missing_translation_search_reference/missing_translation_sort_clauses.md
+            - Translations Management Sort Clauses:
+                - Translation Review Queue Sort Clauses: search/translation_search_reference/review_queue_sort_clauses.md
+                - Bulk Translation Job Sort Clauses: search/translation_search_reference/bulk_translation_job_sort_clauses.md
+                - Missing Translation Sort Clauses: search/translation_search_reference/missing_translation_sort_clauses.md
             - Action Configuration Sort Clauses: search/ai_actions_search_reference/action_configuration_sort_clauses.md
             - Discounts Sort Clauses: search/discounts_search_reference/discounts_sort_clauses.md
         - Aggregation reference:
