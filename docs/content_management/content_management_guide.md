@@ -135,7 +135,7 @@ Editors can [compare different content item versions]([[= user_doc =]]/content_m
 
 #### Translations
 
-Content items can have more than one [translation]([[= user_doc =]]/content_management/translate_content/).
+Content items can have more than one [translation]([[= user_doc =]]/translations/translate_content/).
 If a website has different fronts, for different locales, and different language versions of content exist, [[= product_name =]] serves the one that matches the locale.
 
 ![Translations](img/translations.png)
