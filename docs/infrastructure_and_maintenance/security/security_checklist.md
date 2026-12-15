@@ -106,7 +106,7 @@ You can choose to respect it or ignore it in your code.
 It isn't permission-based, and doesn't restrict read access to content.
 Hidden content can be read through other means, like the REST API or GraphQL.
 
-If you need to restrict read access to a given content item, you could create a role that grants read access for a given [**Section**](sections.md) or [**Object State**](object_states.md), and set a different section or object State for the given content.
+If you need to restrict read access to a given content item, you could create a role that grants read access for a given [**Section**](sections.md) or [**Object state**](object_states.md), and set a different section or object State for the given content.
 Or use other permission-based [**Limitations**](limitations.md).
 
 ### Minimize exposure
