@@ -123,8 +123,8 @@ nav:
             - Configure default dashboard: administration/dashboard/configure_default_dashboard.md
             - Customize dashboard: administration/dashboard/customize_dashboard.md
             - PHP API Dashboard service: administration/dashboard/php_api_dashboard_service.md
-        - Admin panel:
-            - Admin panel: administration/admin_panel/admin_panel.md
+        - Administration panel:
+            - Administration panel: administration/admin_panel/admin_panel.md
             - Users: administration/admin_panel/users_admin_panel.md
             - Roles: administration/admin_panel/roles_admin_panel.md
             - URL Management: administration/admin_panel/url_management_admin_panel.md

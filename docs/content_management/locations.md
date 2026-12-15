@@ -60,7 +60,7 @@ It contains a Folder content item.
 
 **Users** is the top level location that contains the built-in system for managing user accounts.
 
-![Users in Admin panel](administration_users.png "Users in Admin panel")
+![Users in Administration panel](administration_users.png "Users in Administration panel")
 
 A user is simply a content item of the user account content type.
 The users are organized within user group content items below this location.

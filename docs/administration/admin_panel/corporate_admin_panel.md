@@ -1,5 +1,5 @@
 ---
-description: You can manage companies profiles in the Admin Panel.
+description: You can manage companies profiles in the Administration panel.
 edition: experience
 ---
 
