@@ -69,32 +69,25 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
 
   echo "Creating ibexa/$DXP_EDITION-skeleton:$DXP_VERSION project in ${TMP_DXP_DIR}…";
   if [[ "$DXP_VERSION" == *".x-dev" ]]; then
-    COMPOSER_AUTH="$(tr -d '\n' < $AUTH_JSON)" $COMPOSER_BINARY create-project ibexa/website-skeleton:$DXP_VERSION . --no-interaction --ignore-platform-reqs --no-scripts --stability=dev;
-    if [ -n "$AUTH_JSON" ]; then
-      cp $AUTH_JSON ./;
-    fi;
-    $COMPOSER_BINARY config policy.advisories.ignore-id \
-      "PKSA-wx46-xs88-8np6" \
-      "PKSA-nc2w-7z6g-9cgp" \
-      "PKSA-ssz8-rhq3-4yrf" \
-      "PKSA-428g-81ff-z5hs" \
-    ;
-    $COMPOSER_BINARY config repositories.ibexa composer https://updates.ibexa.co;
-    $COMPOSER_BINARY config extra.symfony.endpoint "https://api.github.com/repos/ibexa/recipes-dev/contents/index.json?ref=flex/main";
-    $COMPOSER_BINARY require ibexa/$DXP_EDITION:$DXP_VERSION --no-interaction --update-with-all-dependencies --no-install --ignore-platform-reqs --no-scripts;
+    stability="--stability=dev"
   elif [[ "$DXP_VERSION" == *"-rc"* ]]; then
-    COMPOSER_AUTH="$(tr -d '\n' < $AUTH_JSON)" $COMPOSER_BINARY create-project ibexa/website-skeleton:$DXP_VERSION . --no-interaction --ignore-platform-reqs --no-scripts --stability=rc;
-    if [ -n "$AUTH_JSON" ]; then
-      cp $AUTH_JSON ./;
-    fi;
-    $COMPOSER_BINARY config repositories.ibexa composer https://updates.ibexa.co;
-    $COMPOSER_BINARY require ibexa/$DXP_EDITION:$DXP_VERSION --no-interaction --update-with-all-dependencies --no-install --ignore-platform-reqs --no-scripts;
+    stability="--stability=rc"
   else
-    COMPOSER_AUTH="$(tr -d '\n' < $AUTH_JSON)" $COMPOSER_BINARY create-project ibexa/$DXP_EDITION-skeleton:$DXP_VERSION . --no-interaction --no-install --ignore-platform-reqs --no-scripts;
-    if [ -n "$AUTH_JSON" ]; then
-      cp $AUTH_JSON ./;
-    fi;
+    stability=""
   fi;
+  COMPOSER_AUTH="$(tr -d '\n' < $AUTH_JSON)" $COMPOSER_BINARY create-project ibexa/website-skeleton:$DXP_VERSION . --no-interaction --ignore-platform-reqs --no-scripts $stability;
+  cp $AUTH_JSON ./;
+  $COMPOSER_BINARY config policy.advisories.ignore-id \
+    "PKSA-wx46-xs88-8np6" \
+    "PKSA-nc2w-7z6g-9cgp" \
+    "PKSA-ssz8-rhq3-4yrf" \
+    "PKSA-428g-81ff-z5hs" \
+  ;
+  $COMPOSER_BINARY config repositories.ibexa composer https://updates.ibexa.co;
+  if [[ "$DXP_VERSION" == *".x-dev" ]]; then
+    $COMPOSER_BINARY config extra.symfony.endpoint "https://api.github.com/repos/ibexa/recipes-dev/contents/index.json?ref=flex/main";
+  fi
+  $COMPOSER_BINARY require ibexa/$DXP_EDITION:$DXP_VERSION --no-interaction --update-with-all-dependencies --no-install --ignore-platform-reqs --no-scripts;
   $COMPOSER_BINARY install --no-interaction --ignore-platform-reqs --no-scripts;
 fi;
 
