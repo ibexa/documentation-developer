@@ -20,11 +20,9 @@ not_in_nav: |
     /snippets/*
 nav:
     - Ibexa Developer Documentation: index.md
-    - Cohesivo editions:
-        - Editions: ibexa_products/editions.md
-        - Cohesivo Headless: ibexa_products/ibexa_headless.md
-        - Cohesivo Experience: ibexa_products/ibexa_experience.md
-        - Cohesivo Commerce: ibexa_products/ibexa_commerce.md
+    - Cohesivo products:
+        - Cohesivo products: ibexa_products/cohesivo_products.md
+        - Cohesivo: ibexa_products/cohesivo.md
     - Getting started:
         - Getting started: getting_started/getting_started.md
         - Requirements: getting_started/requirements.md
@@ -112,6 +110,13 @@ nav:
             - Integrated help events: api/event_reference/integrated_help_events.md
             - Translations management events: api/event_reference/translations_management_events.md
             - Other events: api/event_reference/other_events.md
+        - Webhooks:
+            - Webhooks: api/webhooks/webhooks.md
+            - Webhooks guide: api/webhooks/webhooks_guide.md
+            - Configure webhooks: api/webhooks/configure_webhooks.md
+            - Webhook payload reference: api/webhooks/webhook_payload_reference.md
+            - Webhooks API: api/webhooks/webhooks_api.md
+            - Extend webhooks: api/webhooks/extend_webhooks.md
         - Notification channels: api/notification_channels.md
     - Administration:
         - Administration: administration/administration.md
@@ -129,7 +134,6 @@ nav:
             - Roles: administration/admin_panel/roles_admin_panel.md
             - URL Management: administration/admin_panel/url_management_admin_panel.md
             - Languages: administration/admin_panel/languages_admin_panel.md
-            - Segments: administration/admin_panel/segments_admin_panel.md
             - Corporate: administration/admin_panel/corporate_admin_panel.md
             - Workflow: administration/admin_panel/workflow_admin_panel.md
             - System Information: administration/admin_panel/system_information_admin_panel.md
@@ -296,6 +300,11 @@ nav:
                 - Time field type: content_management/field_types/field_type_reference/timefield.md
                 - URL field type: content_management/field_types/field_type_reference/urlfield.md
                 - User field type: content_management/field_types/field_type_reference/userfield.md
+        - Data Intelligence Layer:
+            - Data Intelligence Layer: content_management/data_intelligence_layer/data_intelligence_layer.md
+            - DIL product guide: content_management/data_intelligence_layer/dil_guide.md
+            - DIL configuration: content_management/data_intelligence_layer/dil_config.md
+            - DIL MCP server: content_management/data_intelligence_layer/dil_mcp.md
         - Collaborative editing:
             - Collaborative editing: content_management/collaborative_editing/collaborative_editing.md
             - Collaborative editing product guide: content_management/collaborative_editing/collaborative_editing_guide.md
@@ -370,7 +379,7 @@ nav:
         - MCP Servers:
             - MCP Servers: ai/mcp/mcp.md
             - MCP Servers guide: ai/mcp/mcp_guide.md
-            - Install MCP Servers: ai/mcp/mcp_config.md
+            - Configure MCP Servers: ai/mcp/mcp_config.md
             - Work with MCP servers: ai/mcp/mcp_usage.md
     - Product catalog:
         - Product catalog: product_catalog/product_catalog.md
@@ -402,30 +411,36 @@ nav:
             - Customize product attribute templates: product_catalog/customize_product_attribute_templates.md
             - Customize product embed templates: product_catalog/customize_product_embed_templates.md
         - Add remote PIM support: product_catalog/add_remote_pim_support.md
-    - Commerce:
-        - Commerce: commerce/commerce.md
+    - Commerce SDK:
+        - Commerce SDK: commerce/commerce.md
+        - Commerce SDK guide: ibexa_products/commerce_sdk.md
+        - Install Commerce SDK: commerce/install_commerce_sdk.md
         - Cart:
             - Cart: commerce/cart/cart.md
+            - Cart overview: commerce/cart/cart_overview.md
             - Cart API: commerce/cart/cart_api.md
             - Quick order: commerce/cart/quick_order.md
         - Shopping list:
             - Shopping list: commerce/shopping_list/shopping_list.md
             - Shopping list guide: commerce/shopping_list/shopping_list_guide.md
-            - Install shopping list: commerce/shopping_list/install_shopping_list.md
+            - Configure shopping list: commerce/shopping_list/configure_shopping_list.md
             - Shopping list design: commerce/shopping_list/shopping_list_design.md
             - Shopping list API: commerce/shopping_list/shopping_list_api.md
         - Checkout:
             - Checkout: commerce/checkout/checkout.md
+            - Checkout overview: commerce/checkout/checkout_overview.md
             - Configure checkout: commerce/checkout/configure_checkout.md
             - Customize checkout: commerce/checkout/customize_checkout.md
             - Reorder: commerce/checkout/reorder.md
             - Checkout API: commerce/checkout/checkout_api.md
         - Order management:
             - Order management: commerce/order_management/order_management.md
+            - Order management overview: commerce/order_management/order_management_overview.md
             - Configure order processing: commerce/order_management/configure_order_management.md
             - Order management API: commerce/order_management/order_management_api.md
         - Payment management:
-            - Payment: commerce/payment/payment.md 
+            - Payment: commerce/payment/payment.md
+            - Payment overview: commerce/payment/payment_overview.md
             - Configure Payment: commerce/payment/configure_payment.md 
             - Extend Payment: commerce/payment/extend_payment.md 
             - Payment method API: commerce/payment/payment_method_api.md 
@@ -436,26 +451,29 @@ nav:
                 - Enable PayPal payments: commerce/payment/enable_paypal_payments.md
                 - Enable Stripe payments: commerce/payment/enable_stripe_payments.md
         - Shipping management:
-            - Shipping management: commerce/shipping_management/shipping_management.md
+            - Shipping: commerce/shipping_management/shipping_management.md
+            - Shipping overview: commerce/shipping_management/shipping_overview.md
             - Configure shipping: commerce/shipping_management/configure_shipment.md
             - Extend shipping: commerce/shipping_management/extend_shipping.md
             - Shipping method API: commerce/shipping_management/shipping_method_api.md
             - Shipment API: commerce/shipping_management/shipment_api.md
         - Storefront:
             - Storefront: commerce/storefront/storefront.md
+            - Storefront overview: commerce/storefront/storefront_overview.md
             - Configure Storefront: commerce/storefront/configure_storefront.md
             - Extend Storefront: commerce/storefront/extend_storefront.md
         - Transactional emails:
             - Transactional emails: commerce/transactional_emails/transactional_emails.md
+            - Transactional emails overview: commerce/transactional_emails/transactional_emails_overview.md
             - Transactional email variables reference: commerce/transactional_emails/transactional_emails_parameters.md
             - Customize transactional emails: commerce/transactional_emails/extend_transactional_emails.md
-    - Discounts:
-        - Discounts: discounts/discounts.md
-        - Discounts guide: discounts/discounts_guide.md
-        - Customize Discounts: discounts/configure_discounts.md
-        - Discounts API: discounts/discounts_api.md
-        - Extend Discounts: discounts/extend_discounts.md
-        - Extend Discounts wizard: discounts/extend_discounts_wizard.md
+        - Discounts:
+            - Discounts: discounts/discounts.md
+            - Discounts guide: discounts/discounts_guide.md
+            - Customize Discounts: discounts/configure_discounts.md
+            - Discounts API: discounts/discounts_api.md
+            - Extend Discounts: discounts/extend_discounts.md
+            - Extend Discounts wizard: discounts/extend_discounts_wizard.md
     - Customer management:
         - Customer Portal: customer_management/customer_portal.md
         - Customer Portal guide: customer_management/customer_portal_guide.md
@@ -485,12 +503,12 @@ nav:
             - Languages: multisite/languages/languages.md
             - Language API: multisite/languages/language_api.md
             - Back office translations: multisite/languages/back_office_translations.md
-            - Translations management:
-                - Translations management: multisite/translations_management/translations_management.md
-                - Translations management guide: multisite/translations_management/translations_management_guide.md
-                - Configure translations management: multisite/translations_management/configure_translations_management.md
-                - Translate content items with CLI: multisite/translations_management/translate_with_cli.md
-                - Extend translations management: multisite/translations_management/extend_translations_management.md
+    - Translations management:
+        - Translations management: translations_management/translations_management.md
+        - Translations management guide: translations_management/translations_management_guide.md
+        - Configure translations management: translations_management/configure_translations_management.md
+        - Translations management API: translations_management/translations_management_api.md
+        - Extend translations management: translations_management/extend_translations_management.md
     - Permissions:
         - Permissions: permissions/permissions.md
         - Permission overview: permissions/permission_overview.md
@@ -515,27 +533,35 @@ nav:
         - User grouping:
           - Customer groups: users/customer_groups.md
           - Segment API: users/segment_api.md
-    - Recommendations:
-        - Raptor integration: recommendations/raptor_integration/raptor_connector.md
-        - Raptor integration guide: recommendations/raptor_integration/raptor_connector_guide.md
-        - Install and configure Raptor: recommendations/raptor_integration/connector_installation_configuration.md
-        - Track with Raptor:
-            - Tracking functions: recommendations/raptor_integration/tracking_functions.md
-            - Hybrid tracking: recommendations/raptor_integration/hybrid_tracking.md
-            - Tracking with PHP API: recommendations/raptor_integration/tracking_php_api.md
-        - Recommendation blocks: recommendations/raptor_integration/recommendation_blocks.md
-        - Render recommendations: recommendations/raptor_integration/custom_recommendation_rendering.md
-    - Customer Data Platform:
-        - Raptor CDP integration: raptor_cdp/raptor_cdp.md
-        - Raptor CDP guide: raptor_cdp/raptor_cdp_guide.md
-        - Install Raptor CDP: raptor_cdp/raptor_cdp_installation.md
-        - Activate Raptor CDP:
-            - Activate Raptor CDP: raptor_cdp/raptor_cdp_activation/raptor_cdp_activation.md
-            - Configure Raptor CDP: raptor_cdp/raptor_cdp_activation/raptor_cdp_configuration.md
-            - Export Raptor CDP data: raptor_cdp/raptor_cdp_activation/raptor_cdp_data_export.md
-            - Track with Raptor CDP: raptor_cdp/raptor_cdp_activation/raptor_cdp_add_tracking.md
-        - Schedule Raptor CDP data export: raptor_cdp/raptor_cdp_data_export_schedule.md
-        - Customize Raptor CDP data: raptor_cdp/raptor_cdp_data_customization.md
+    - Personalization:
+        - Personalization: personalization/personalization.md
+        - Audiences:
+            - Audiences: personalization/audiences/audiences.md
+            - Audience targeting block: personalization/audiences/audience_targeting_block.md
+        - Recommendations:
+            - Recommendations: personalization/recommendations/recommendations.md
+            - Recommendation blocks: personalization/recommendations/recommendation_blocks.md
+            - Custom recommendation rendering: personalization/recommendations/custom_recommendation_rendering.md
+        - Raptor CDP:
+            - Raptor CDP: personalization/raptor_cdp/raptor_cdp.md
+            - Raptor CDP guide: personalization/raptor_cdp/raptor_cdp_guide.md
+            - Install Raptor CDP: personalization/raptor_cdp/raptor_cdp_installation.md
+            - Activate Raptor CDP: 
+                - Activate Raptor CDP: personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_activation.md
+                - Configure Raptor CDP: personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_configuration.md
+                - Export Raptor CDP data: personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_data_export.md
+                - Synchronize Raptor CDP segment metadata: personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_synchronization_schedule.md
+                - Track with Raptor CDP: personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_add_tracking.md
+            - Schedule Raptor CDP data export: personalization/raptor_cdp/raptor_cdp_data_export_schedule.md
+            - Customize Raptor CDP data: personalization/raptor_cdp/raptor_cdp_data_customization.md
+        - Raptor integration:
+            - Raptor connector: personalization/raptor_integration/raptor_connector.md
+            - Raptor integration guide: personalization/raptor_integration/raptor_connector_guide.md
+            - Install and configure Raptor: personalization/raptor_integration/connector_installation_configuration.md
+            - Tracking with Raptor:
+                - Tracking functions: personalization/raptor_integration/tracking_functions.md
+                - Hybrid tracking: personalization/raptor_integration/hybrid_tracking.md
+                - Tracking with PHP API: personalization/raptor_integration/tracking_php_api.md
     - Search:
         - Search: search/search.md
         - Search engines: 
@@ -1020,6 +1046,7 @@ extra:
   product_name_headless: 'Ibexa Headless'
   product_name_exp: 'Ibexa Experience'
   product_name_com: 'Ibexa Commerce'
+  product_name_commerce_sdk: 'Commerce SDK'
   product_name_cdp: 'Raptor CDP'
   product_name_cdp_base: 'Raptor'
   product_name_connect: 'Ibexa Connect'

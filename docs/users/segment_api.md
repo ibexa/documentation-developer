@@ -1,6 +1,5 @@
 ---
 description: You can use PHP API to get segment information, create and manage segments, and assign users to them.
-edition: experience
 ---
 
 # Segment API
@@ -8,6 +7,10 @@ edition: experience
 Segments enable you to profile the content displayed to specific users.
 
 To manage segments, use the `SegmentationService`.
+
+!!! note
+
+    Segments in the API are represented as **Audiences** in the back office.
 
 ## Getting segment information
 

@@ -1,6 +1,5 @@
 ---
 description: Start the tutorial by getting a clean installation of Ibexa Experience and preparing initial content.
-edition: experience
 ---
 
 # Step 1 — Get a starter website
@@ -9,7 +8,7 @@ To set up the starter website, you need to follow these steps:
 
 ## Get a clean [[= product_name =]] installation
 
-To begin the tutorial, you need a clean installation of [[= product_name_exp =]].
+To begin the tutorial, you need a clean installation of [[= product_name =]].
 
 Get it by following the [Install [[= product_name =]]](../../getting_started/install_cohesivo.md) guide.
 
@@ -112,12 +111,12 @@ Now return to the back office and create some content for your website.
 
 First, you can hide unneeded content items from the project root.
 
-Go to **Content structure** and select "[[= product_name_base =]] Digital Experience Platform".
+Go to **Content structure** and select "[[= product_name_base =]]".
 In the **Sub-items** tab, select all the current sub-items and click the **Hide Location** icon:
 
 ![Hiding content items you don't need](enterprise_tut_hide_content.png)
 
-Next, under "[[= product_name_base =]] Digital Experience Platform", create three Folders.
+Next, under "[[= product_name_base =]]", create three Folders.
 Call them *All Articles*, *Dog Breed Catalog* and *All Tips*.
 Remember that you can **Save and close** them, but you should use the **Publish** button.
 
