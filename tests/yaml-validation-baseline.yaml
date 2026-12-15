@@ -38,6 +38,16 @@ ignoreErrors:
         hash: 4cfc5ac559eb8db38edb6c8a29872883a95886b61cdae2b343a5ebaf4a9bca8e
         message: '~The value "\<general\|targetable\>" is not allowed for path "ibexa\.system\.\<scope\>\>\.product_tour\.\<scenario_identifier\>\.type"\. Permissible values\: "general", "targetable"\.~'
     -
+        path: docs/api/webhooks/configure_webhooks.md
+        line: 53
+        hash: b332cf6a427847edca58a7f2061af275f6d0fe0f381e4835d85d58348af72600
+        message: '~The child config "secret_key" under "ibexa_webhooks" must be configured\: Raw 32\-byte key used to encrypt webhook secrets at rest\. Keep the base64\-encoded key outside the config tree and reference it with ''%env\(base64\:WEBHOOK_SECRET_KEY\)%''\. Generate one with base64_encode\(sodium_crypto_secretbox_keygen\(\)\)\.~'
+    -
+        path: docs/api/webhooks/configure_webhooks.md
+        line: 61
+        hash: cd1cde6282b5bbb7d2fe03f25018ef873189c269c86be41924f6755e3c421932
+        message: '~The child config "secret_key" under "ibexa_webhooks" must be configured\: Raw 32\-byte key used to encrypt webhook secrets at rest\. Keep the base64\-encoded key outside the config tree and reference it with ''%env\(base64\:WEBHOOK_SECRET_KEY\)%''\. Generate one with base64_encode\(sodium_crypto_secretbox_keygen\(\)\)\.~'
+    -
         path: docs/content_management/collaborative_editing/configure_collaborative_editing.md
         line: 50
         hash: 629d37dcc688c9b11daec8de8c601522830f3b2175ac6ac692db3f17b89a01d7
