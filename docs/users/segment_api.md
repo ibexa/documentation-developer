@@ -70,3 +70,26 @@ To delete a segment or a segment group, use `SegmentationService::removeSegment(
 ``` php
 [[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 68, 68, remove_indent=True) =]]
 ```
+
+## Finding segments
+
+To search for segments, use `SegmentationService::findSegments()` and provide it with a `SegmentQuery`.
+You can combine Search Criteria, such as segment groups or sources, with a search phrase and metadata filters:
+
+``` php
+use Ibexa\Contracts\Segmentation\Query\Criterion\SegmentGroupCriterion;
+use Ibexa\Contracts\Segmentation\Query\SegmentQuery;
+
+$result = $segmentationService->findSegments(
+    new SegmentQuery(
+        query: new SegmentGroupCriterion([1, 2]),
+        searchPhrase: 'vip'
+    )
+);
+
+foreach ($result->segments as $segment) {
+    echo $segment->getName() . PHP_EOL;
+}
+```
+
+For the list of available Search Criteria and query options, see [Segment Search Criteria reference](segment_criteria.md).
