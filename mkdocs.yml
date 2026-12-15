@@ -499,12 +499,12 @@ nav:
             - Languages: multisite/languages/languages.md
             - Language API: multisite/languages/language_api.md
             - Back office translations: multisite/languages/back_office_translations.md
-            - Translations management:
-                - Translations management: multisite/translations_management/translations_management.md
-                - Translations management guide: multisite/translations_management/translations_management_guide.md
-                - Configure translations management: multisite/translations_management/configure_translations_management.md
-                - Translate content items with CLI: multisite/translations_management/translate_with_cli.md
-                - Extend translations management: multisite/translations_management/extend_translations_management.md
+    - Translations management:
+        - Translations management: translations_management/translations_management.md
+        - Translations management guide: translations_management/translations_management_guide.md
+        - Configure translations management: translations_management/configure_translations_management.md
+        - Translations management API: translations_management/translations_management_api.md
+        - Extend translations management: translations_management/extend_translations_management.md
     - Permissions:
         - Permissions: permissions/permissions.md
         - Permission overview: permissions/permission_overview.md
