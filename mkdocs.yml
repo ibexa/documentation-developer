@@ -128,13 +128,12 @@ nav:
             - Configure default dashboard: administration/dashboard/configure_default_dashboard.md
             - Customize dashboard: administration/dashboard/customize_dashboard.md
             - PHP API Dashboard service: administration/dashboard/php_api_dashboard_service.md
-        - Admin panel:
-            - Admin panel: administration/admin_panel/admin_panel.md
+        - Administration panel:
+            - Administration panel: administration/admin_panel/admin_panel.md
             - Users: administration/admin_panel/users_admin_panel.md
             - Roles: administration/admin_panel/roles_admin_panel.md
             - URL Management: administration/admin_panel/url_management_admin_panel.md
             - Languages: administration/admin_panel/languages_admin_panel.md
-            - Segments: administration/admin_panel/segments_admin_panel.md
             - Corporate: administration/admin_panel/corporate_admin_panel.md
             - Workflow: administration/admin_panel/workflow_admin_panel.md
             - System Information: administration/admin_panel/system_information_admin_panel.md
@@ -301,12 +300,17 @@ nav:
                 - Time field type: content_management/field_types/field_type_reference/timefield.md
                 - URL field type: content_management/field_types/field_type_reference/urlfield.md
                 - User field type: content_management/field_types/field_type_reference/userfield.md
-        - Collaborative editing:
-            - Collaborative editing: content_management/collaborative_editing/collaborative_editing.md
-            - Collaborative editing product guide: content_management/collaborative_editing/collaborative_editing_guide.md
-            - Configure Collaborative editing: content_management/collaborative_editing/configure_collaborative_editing.md
-            - Collaborative editing API: content_management/collaborative_editing/collaborative_editing_api.md
-            - Extend Collaborative editing: content_management/collaborative_editing/extend_collaborative_editing.md
+        - Content sharing:
+            - Content sharing: content_management/content_sharing/content_sharing.md
+            - Content sharing product guide: content_management/content_sharing/content_sharing_guide.md
+            - Configure Content sharing: content_management/content_sharing/configure_content_sharing.md
+            - Content sharing API: content_management/content_sharing/content_sharing_api.md
+            - Extend Content sharing: content_management/content_sharing/extend_content_sharing.md
+        - Data Intelligence Layer:
+            - Data Intelligence Layer: content_management/data_intelligence_layer/data_intelligence_layer.md
+            - DIL product guide: content_management/data_intelligence_layer/dil_guide.md
+            - DIL configuration: content_management/data_intelligence_layer/dil_config.md
+            - DIL MCP server: content_management/data_intelligence_layer/dil_mcp.md
     - Templating:
         - Templating: templating/templating.md
         - Render content:
@@ -499,12 +503,17 @@ nav:
             - Languages: multisite/languages/languages.md
             - Language API: multisite/languages/language_api.md
             - Back office translations: multisite/languages/back_office_translations.md
-            - Translations management:
-                - Translations management: multisite/translations_management/translations_management.md
-                - Translations management guide: multisite/translations_management/translations_management_guide.md
-                - Configure translations management: multisite/translations_management/configure_translations_management.md
-                - Translate content items with CLI: multisite/translations_management/translate_with_cli.md
-                - Extend translations management: multisite/translations_management/extend_translations_management.md
+        - Brand context:
+            - Brand context: multisite/brand_context/brand_context.md
+            - Brand context product guide: multisite/brand_context/brand_context_guide.md
+            - Configure brand context: multisite/brand_context/configure_brand_context.md
+            - Brand context API: multisite/brand_context/brand_context_api.md
+    - Translations management:
+        - Translations management: translations_management/translations_management.md
+        - Translations management guide: translations_management/translations_management_guide.md
+        - Configure translations management: translations_management/configure_translations_management.md
+        - Translations management API: translations_management/translations_management_api.md
+        - Extend translations management: translations_management/extend_translations_management.md
     - Permissions:
         - Permissions: permissions/permissions.md
         - Permission overview: permissions/permission_overview.md
@@ -529,27 +538,35 @@ nav:
         - User grouping:
           - Customer groups: users/customer_groups.md
           - Segment API: users/segment_api.md
-    - Recommendations:
-        - Raptor integration: recommendations/raptor_integration/raptor_connector.md
-        - Raptor integration guide: recommendations/raptor_integration/raptor_connector_guide.md
-        - Install and configure Raptor: recommendations/raptor_integration/connector_installation_configuration.md
-        - Track with Raptor:
-            - Tracking functions: recommendations/raptor_integration/tracking_functions.md
-            - Hybrid tracking: recommendations/raptor_integration/hybrid_tracking.md
-            - Tracking with PHP API: recommendations/raptor_integration/tracking_php_api.md
-        - Recommendation blocks: recommendations/raptor_integration/recommendation_blocks.md
-        - Render recommendations: recommendations/raptor_integration/custom_recommendation_rendering.md
-    - Customer Data Platform:
-        - Raptor CDP integration: raptor_cdp/raptor_cdp.md
-        - Raptor CDP guide: raptor_cdp/raptor_cdp_guide.md
-        - Install Raptor CDP: raptor_cdp/raptor_cdp_installation.md
-        - Activate Raptor CDP:
-            - Activate Raptor CDP: raptor_cdp/raptor_cdp_activation/raptor_cdp_activation.md
-            - Configure Raptor CDP: raptor_cdp/raptor_cdp_activation/raptor_cdp_configuration.md
-            - Export Raptor CDP data: raptor_cdp/raptor_cdp_activation/raptor_cdp_data_export.md
-            - Track with Raptor CDP: raptor_cdp/raptor_cdp_activation/raptor_cdp_add_tracking.md
-        - Schedule Raptor CDP data export: raptor_cdp/raptor_cdp_data_export_schedule.md
-        - Customize Raptor CDP data: raptor_cdp/raptor_cdp_data_customization.md
+    - Personalization:
+        - Personalization: personalization/personalization.md
+        - Audiences:
+            - Audiences: personalization/audiences/audiences.md
+            - Audience targeting block: personalization/audiences/audience_targeting_block.md
+        - Recommendations:
+            - Recommendations: personalization/recommendations/recommendations.md
+            - Recommendation blocks: personalization/recommendations/recommendation_blocks.md
+            - Custom recommendation rendering: personalization/recommendations/custom_recommendation_rendering.md
+        - Raptor CDP:
+            - Raptor CDP: personalization/raptor_cdp/raptor_cdp.md
+            - Raptor CDP guide: personalization/raptor_cdp/raptor_cdp_guide.md
+            - Install Raptor CDP: personalization/raptor_cdp/raptor_cdp_installation.md
+            - Activate Raptor CDP: 
+                - Activate Raptor CDP: personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_activation.md
+                - Configure Raptor CDP: personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_configuration.md
+                - Export Raptor CDP data: personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_data_export.md
+                - Synchronize Raptor CDP segment metadata: personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_synchronization_schedule.md
+                - Track with Raptor CDP: personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_add_tracking.md
+            - Schedule Raptor CDP data export: personalization/raptor_cdp/raptor_cdp_data_export_schedule.md
+            - Customize Raptor CDP data: personalization/raptor_cdp/raptor_cdp_data_customization.md
+        - Raptor integration:
+            - Raptor connector: personalization/raptor_integration/raptor_connector.md
+            - Raptor integration guide: personalization/raptor_integration/raptor_connector_guide.md
+            - Install and configure Raptor: personalization/raptor_integration/connector_installation_configuration.md
+            - Tracking with Raptor:
+                - Tracking functions: personalization/raptor_integration/tracking_functions.md
+                - Hybrid tracking: personalization/raptor_integration/hybrid_tracking.md
+                - Tracking with PHP API: personalization/raptor_integration/tracking_php_api.md
     - Search:
         - Search: search/search.md
         - Search engines: 

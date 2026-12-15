@@ -19,11 +19,11 @@ You can extend it with the [[= product_name_commerce_sdk =]], which you [install
 
 | Area | Features |
 |---|---|
-| Content management | <ul><li>[Content model](content_model.md)</li><li>[Content translation]([[= user_doc =]]/content_management/translate_content/)</li><li>[Translations management](translations_management_guide.md)</li><li>[Editorial workflow]([[= user_doc =]]/content_management/workflow_management/editorial_workflow/)</li><li>[Content scheduling]([[= user_doc =]]/content_management/schedule_publishing/), including the [Scheduler tab]([[= user_doc =]]/content_management/schedule_publishing/#scheduler-tab) and the [Content Scheduler block]([[= user_doc =]]/content_management/schedule_publishing/#content-scheduler-block)</li><li>[Migrations](managing_migrations.md)</li><li>[Recent activity](recent_activity.md)</li></ul> |
+| Content management | <ul><li>[Content model](content_model.md)</li><li>[Content translation]([[= user_doc =]]/translations/translate_content/)</li><li>[Translations management](translations_management_guide.md)</li><li>[Editorial workflow]([[= user_doc =]]/content_management/workflow_management/editorial_workflow/)</li><li>[Content scheduling]([[= user_doc =]]/content_management/schedule_publishing/), including the [Scheduler tab]([[= user_doc =]]/content_management/schedule_publishing/#scheduler-tab) and the [Content Scheduler block]([[= user_doc =]]/content_management/schedule_publishing/#content-scheduler-block)</li><li>[Migrations](managing_migrations.md)</li><li>[Recent activity](recent_activity.md)</li></ul> |
 | Page and form building | <ul><li>[Page Builder](page_builder_guide.md)</li><li>[Form Builder](form_builder_guide.md)</li><li>[Site Factory](site_factory.md)</li></ul> |
 | Editorial experience | <ul><li>[Customizable Dashboard]([[= user_doc =]]/getting_started/dashboard/work_with_dashboard/#customize-dashboard)</li><li>[Focus Mode]([[= user_doc =]]/getting_started/discover_ui/#focus-mode)</li><li>[Image editor]([[= user_doc =]]/image_management/edit_images/)</li><li>[Digital Asset Management]([[= user_doc =]]/dam/ibexa_dam/)</li><li>[Integrated help](integrated_help.md)</li><li>[SEO]([[= user_doc =]]/search_engine_optimization/seo/)</li><li>[Search]([[= user_doc =]]/search/search_for_content/)</li></ul> |
 | AI | <ul><li>[AI Actions](ai_actions_guide.md)</li><li>[MCP servers](mcp_guide.md)</li></ul> |
-| Product catalog and customers | <ul><li>[Product catalog]([[= user_doc =]]/product_catalog/product_catalog/), including the [date and time](date_and_time.md) and [symbol](symbol_attribute_type.md) attribute types</li><li>[Corporate account management]([[= user_doc =]]/customer_management/manage_customers/)</li><li>[Customer Portal](customer_portal_guide.md)</li><li>[Segments](segments_admin_panel.md)</li></ul> |
+| Product catalog and customers | <ul><li>[Product catalog]([[= user_doc =]]/product_catalog/product_catalog/), including the [date and time](date_and_time.md) and [symbol](symbol_attribute_type.md) attribute types</li><li>[Corporate account management]([[= user_doc =]]/customer_management/manage_customers/)</li><li>[Customer Portal](customer_portal_guide.md)</li><li>[Audiences](../personalization/audiences/audiences.md)</li></ul> |
 | Users and integrations | <ul><li>[User management](user_management_guide.md)</li><li>[OAuth client](oauth_client.md)</li><li>[[[= product_name_connect =]]]([[= connect_doc =]]/)</li></ul> |
 
 ## [[= product_name_commerce_sdk =]] feature list
@@ -57,7 +57,7 @@ Add-ons are separate capabilities that integrate with your platform to provide n
 | Add-on | Description |
 |-----------------|-----------------|
 | [Raptor connector](raptor_connector_guide.md) | Track customer behaviors and serve recommendations |
-| [[[= product_name_cdp =]]](../raptor_cdp/raptor_cdp_guide.md) | Monitor and compile data about your customers' activity |
+| [[[= product_name_cdp =]]](../personalization/raptor_cdp/raptor_cdp_guide.md) | Monitor and compile data about your customers' activity |
 | [[[= pim_product_name =]] connector](../product_catalog/quable/quable_guide.md) | Use [[= pim_product_name =]] as the source of product information |
 | [[[= product_name_engage =]] connector](../qualifio/qualifio.md) | Build relationships and collect important information about customers |
 | [Actito connector](transactional_emails.md) | Send transactional emails through the Actito gateway  |

@@ -85,7 +85,7 @@ You do it by creating two new roles for a user group:
 Follow the example below to learn how to do that.
 
 **Cookbook**, **Dinner recipes** and **Dessert recipes** containers aren't accessible in the frontend.
-Edit access to them in the **Admin** panel.
+Edit access to them in the **Administration** panel.
 
 ![Subtree file structure](subtree_usability_notes_1.png)
 
@@ -131,7 +131,7 @@ For example, to enable the user to edit only content in the "Design" stage and t
 - `content/edit` with `WorkflowStageLimitation` set to "Design".
 - `workflow/change_stage` with `WorkflowTransitionLimitation` set to `to_proofreading`
 
-When using the [Collaborative editing feature](collaborative_editing.md), refer to the [Collaborative editing policies](policies.md#content-collaborative-editing) for guidance on editing without a strict workflow.
+To let users share content drafts for preview outside of a workflow, use the [Content sharing policies](policies.md#content-sharing).
 
 ## Multi-file upload
 

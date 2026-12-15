@@ -9,11 +9,10 @@ REST_API_OUTPUT_FILE=${3:-./docs/api/rest_api/rest_api_reference/rest_api_refere
 REST_API_OPENAPI_FILE_YAML=${4:-./docs/api/rest_api/rest_api_reference/openapi.yaml}; # Path to the REST API OpenAPI spec file
 REST_API_OPENAPI_FILE_JSON=${5:-./docs/api/rest_api/rest_api_reference/openapi.json}; # Path to the REST API OpenAPI spec file
 
-DXP_EDITION='commerce'; # Edition from and for which the Reference is built
+DXP_EDITION='cohesivo'; # Edition from and for which the Reference is built
 DXP_VERSION="${DXP_VERSION:-6.0.*}"; # Version from and for which the Reference is built; can be overridden by the DXP_VERSION env var (e.g. v5.0.x-dev for a dev build)
-DXP_ADD_ONS=(rector integrated-help connector-anthropic connector-gemini shopping-list cdp connector-raptor connector-quable mcp translations-management webhooks); # Packages not included in $DXP_EDITION but added to the Reference, listed without their vendor "ibexa"
-DXP_EDITIONS=(oss headless experience commerce); # Available editions ordered by ascending capabilities
-SF_VERSION='7.4'; # Symfony version used by Ibexa DXP
+DXP_ADD_ONS=(cohesivo-commerce-sdk rector connector-anthropic connector-gemini cdp connector-raptor connector-quable); # Packages not included in $DXP_EDITION but added to the Reference, listed without their vendor "ibexa"
+SF_VERSION='8.1'; # Symfony version used by Cohesivo
 PHPDOC_VERSION='3.10.0'; # Version of phpDocumentor used to build the Reference
 PHPDOC_CONF="$(pwd)/tools/api_refs/phpdoc.dist.xml"; # Absolute path to phpDocumentor configuration file
 #PHPDOC_CONF="$(pwd)/tools/api_refs/phpdoc.dev.xml"; # Absolute path to phpDocumentor configuration file
@@ -26,7 +25,7 @@ OPENAPI_FIX="$(pwd)/tools/api_refs/openapi.php"; # A script editing and fixing f
 
 PHP_BINARY="php -d error_reporting=`php -r 'echo E_ALL & ~E_DEPRECATED;'`"; # Avoid depreciation messages from phpDocumentor/Reflection/issues/529 when using PHP 8.2 or higher
 COMPOSER_BINARY='composer';
-TMP_DXP_DIR=/tmp/ibexa-dxp-phpdoc; # Absolute path of the temporary directory in which Ibexa DXP will be installed and the PHP API Reference built
+TMP_DXP_DIR=/tmp/ibexa-dxp-phpdoc; # Absolute path of the temporary directory in which Cohesivo will be installed and the PHP API Reference built
 FORCE_DXP_INSTALL=1; # If 1, empty the temporary directory, install DXP from scratch, build, remove temporary directory; if 0, potentially reuse the DXP already installed in temporary directory, keep temporary directory for future uses.
 BASE_DXP_BRANCH="${BASE_DXP_BRANCH:-}"; # Branch from and for which the Reference is built when using a dev branch as version; can be overridden by the BASE_DXP_BRANCH env var
 VIRTUAL_DXP_VERSION="${VIRTUAL_DXP_VERSION:-}"; # Version for which the reference is supposedly built when using dev branch as version; can be overridden by the VIRTUAL_DXP_VERSION env var
@@ -70,26 +69,25 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
 
   echo "Creating ibexa/$DXP_EDITION-skeleton:$DXP_VERSION project in ${TMP_DXP_DIR}…";
   if [[ "$DXP_VERSION" == *".x-dev" ]]; then
-    COMPOSER_AUTH="$(tr -d '\n' < $AUTH_JSON)" $COMPOSER_BINARY create-project ibexa/website-skeleton:$DXP_VERSION . --no-interaction --ignore-platform-reqs --no-scripts --stability=dev;
-    if [ -n "$AUTH_JSON" ]; then
-      cp $AUTH_JSON ./;
-    fi;
-    $COMPOSER_BINARY config repositories.ibexa composer https://updates.ibexa.co;
-    $COMPOSER_BINARY config extra.symfony.endpoint "https://api.github.com/repos/ibexa/recipes-dev/contents/index.json?ref=flex/main";
-    $COMPOSER_BINARY require ibexa/$DXP_EDITION:$DXP_VERSION --no-interaction --update-with-all-dependencies --no-install --ignore-platform-reqs --no-scripts;
+    stability="--stability=dev"
   elif [[ "$DXP_VERSION" == *"-rc"* ]]; then
-    COMPOSER_AUTH="$(tr -d '\n' < $AUTH_JSON)" $COMPOSER_BINARY create-project ibexa/website-skeleton:$DXP_VERSION . --no-interaction --ignore-platform-reqs --no-scripts --stability=rc;
-    if [ -n "$AUTH_JSON" ]; then
-      cp $AUTH_JSON ./;
-    fi;
-    $COMPOSER_BINARY config repositories.ibexa composer https://updates.ibexa.co;
-    $COMPOSER_BINARY require ibexa/$DXP_EDITION:$DXP_VERSION --no-interaction --update-with-all-dependencies --no-install --ignore-platform-reqs --no-scripts;
+    stability="--stability=rc"
   else
-    COMPOSER_AUTH="$(tr -d '\n' < $AUTH_JSON)" $COMPOSER_BINARY create-project ibexa/$DXP_EDITION-skeleton:$DXP_VERSION . --no-interaction --no-install --ignore-platform-reqs --no-scripts;
-    if [ -n "$AUTH_JSON" ]; then
-      cp $AUTH_JSON ./;
-    fi;
+    stability=""
   fi;
+  COMPOSER_AUTH="$(tr -d '\n' < $AUTH_JSON)" $COMPOSER_BINARY create-project ibexa/website-skeleton:$DXP_VERSION . --no-interaction --ignore-platform-reqs --no-scripts $stability;
+  cp $AUTH_JSON ./;
+  $COMPOSER_BINARY config policy.advisories.ignore-id \
+    "PKSA-wx46-xs88-8np6" \
+    "PKSA-nc2w-7z6g-9cgp" \
+    "PKSA-ssz8-rhq3-4yrf" \
+    "PKSA-428g-81ff-z5hs" \
+  ;
+  $COMPOSER_BINARY config repositories.ibexa composer https://updates.ibexa.co;
+  if [[ "$DXP_VERSION" == *".x-dev" ]]; then
+    $COMPOSER_BINARY config extra.symfony.endpoint "https://api.github.com/repos/ibexa/recipes-dev/contents/index.json?ref=flex/main";
+  fi
+  $COMPOSER_BINARY require ibexa/$DXP_EDITION:$DXP_VERSION --no-interaction --update-with-all-dependencies --no-install --ignore-platform-reqs --no-scripts;
   $COMPOSER_BINARY install --no-interaction --ignore-platform-reqs --no-scripts;
 fi;
 
@@ -116,32 +114,39 @@ else
 fi
 
 if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
+  packages=$(find vendor/ibexa -type d -a -mindepth 1 -a -maxdepth 1 | sed -E 's/vendor\/(.*)/\1/' | sort);
+  cohesivoPackages=$(( \
+      $COMPOSER_BINARY show ibexa/cohesivo --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
+      $COMPOSER_BINARY show ibexa/core --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
+      $COMPOSER_BINARY show ibexa/installer --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
+      $COMPOSER_BINARY show ibexa/admin-ui --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
+    ) | sort -u);
+  commerceSdkPackages=$(( \
+      $COMPOSER_BINARY show ibexa/cohesivo-commerce-sdk --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
+      $COMPOSER_BINARY show ibexa/discounts --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
+  ) | sort -u);
   echo -n 'Building package→edition map… ';
-  PACKAGE_MAP=''
-  NAMESPACE_MAP=''
-  for edition in ${DXP_EDITIONS[@]}; do
-    echo -n "${edition}… ";
-    while IFS= read -r line; do
-      package=$(echo $line | cut -d '"' -f 2);
-      if [[ ! "${DXP_EDITIONS[*]}" =~ "${package/ibexa\//}" ]]; then
-        PACKAGE_MAP="$PACKAGE_MAP\n'$package': '$edition',"
-        NAMESPACES=$($COMPOSER_BINARY show "$package" --available --format=json | \
-          jq -r --arg PACKAGE "$package" '"'\''\(.autoload | ."psr-4" | try to_entries[] catch empty | .key[:-1] | sub("\\\\";"\\\\\\";"g"))'\'': '\''\($PACKAGE)'\'',"')
-        NAMESPACE_MAP="$NAMESPACE_MAP\n$NAMESPACES"
-      fi;
-    done <<< "$(curl --no-progress-meter "https://raw.githubusercontent.com/ibexa/$edition/$GIT_REF/composer.json" | jq .require | grep -E "(ibexa|ezsystems|silversolutions)")";
-    if [ "$edition" == "$DXP_EDITION" ]; then
-      break;
+  PACKAGE_MAP='';
+  NAMESPACE_MAP='';
+  while IFS= read -r package; do
+    if grep -Fxq -- "$package" <<< "$cohesivoPackages"; then
+      PACKAGE_MAP="$PACKAGE_MAP\n'$package': 'cohesivo',";
+    elif grep -Fxq -- "$package" <<< "$commerceSdkPackages"; then
+      PACKAGE_MAP="$PACKAGE_MAP\n'$package': 'commerce',";
+    else
+      PACKAGE_MAP="$PACKAGE_MAP\n'$package': 'optional',";
     fi;
-  done;
+    NAMESPACES=$($COMPOSER_BINARY show "$package" --available --format=json | \
+      jq -r --arg PACKAGE "$package" '"'\''\(.autoload | ."psr-4" | try to_entries[] catch empty | .key[:-1] | sub("\\\\";"\\\\\\";"g"))'\'': '\''\($PACKAGE)'\'',"');
+    NAMESPACE_MAP="$NAMESPACE_MAP\n$NAMESPACES";
+  done <<< "$packages";
   echo 'OK';
 
   echo -n 'Building namespace→edition map… ';
   for package in "${DXP_ADD_ONS[@]}"; do
     NAMESPACES=$($COMPOSER_BINARY show "ibexa/$package" --available --format=json | \
-      jq -r --arg PACKAGE "ibexa/$package" '"'\''\(.autoload | ."psr-4" | try to_entries[] catch empty | .key[:-1] | sub("\\\\";"\\\\\\";"g"))'\'': '\''\($PACKAGE)'\'',"')
-    NAMESPACE_MAP="$NAMESPACE_MAP\n$NAMESPACES"
-    PACKAGE_MAP="$PACKAGE_MAP\n'ibexa/$package': 'optional',"
+      jq -r --arg PACKAGE "ibexa/$package" '"'\''\(.autoload | ."psr-4" | try to_entries[] catch empty | .key[:-1] | sub("\\\\";"\\\\\\";"g"))'\'': '\''\($PACKAGE)'\'',"');
+    NAMESPACE_MAP="$NAMESPACE_MAP\n$NAMESPACES";
   done;
   echo 'OK';
 
@@ -229,11 +234,10 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
 fi;
 
 echo 'Dump REST OpenAPI schema… ';
-grep -q 'ApiPlatformBundle' config/bundles.php || perl -pi -e 's/^return \[$/return [\n    ApiPlatform\\Symfony\\Bundle\\ApiPlatformBundle::class => [\x27all\x27 => true],/' config/bundles.php
-$PHP_BINARY bin/console ibexa:openapi --yaml \
+$PHP_BINARY bin/console ibexa:api-platform:openapi --merged --yaml \
   | sed "s@info:@info:\n  x-logo:\n    url: 'https://doc.ibexa.co/en/latest/images/cohesivo-logo-alt.svg'@" \
 > openapi.yaml;
-$PHP_BINARY bin/console ibexa:openapi \
+$PHP_BINARY bin/console ibexa:api-platform:openapi --merged \
   | sed 's@"info": {@"info": {\n    "x-logo": {\n      "url": "https://doc.ibexa.co/en/latest/images/cohesivo-logo-alt.svg"\n    },@' \
 > openapi.json;
 echo 'Fix REST OpenAPI schema… ';
