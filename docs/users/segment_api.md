@@ -18,13 +18,13 @@ To load a segment group, use `SegmentationService::loadSegmentGroupByIdentifier(
 Get all segments assigned to the group with `SegmentationService::loadSegmentsAssignedToGroup()`:
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 50, 56, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 54, 60, remove_indent=True) =]]
 ```
 
 Similarly, you can load a segment by using `SegmentationService::loadSegmentByIdentifier()`:
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 58, 58, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 62, 62, remove_indent=True) =]]
 ```
 
 ## Checking assignment
@@ -32,7 +32,7 @@ Similarly, you can load a segment by using `SegmentationService::loadSegmentById
 You can check whether a user is assigned to a segment with `SegmentationService::isUserAssignedToSegment()`:
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 62, 66, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 66, 70, remove_indent=True) =]]
 ```
 
 ## Assigning users
@@ -40,7 +40,7 @@ You can check whether a user is assigned to a segment with `SegmentationService:
 To assign a user to a segment, use `SegmentationService::assignUserToSegment()`:
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 60, 60, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 64, 64, remove_indent=True) =]]
 ```
 
 ## Creating segments
@@ -50,13 +50,13 @@ Each segment must be assigned to a segment group.
 To create a segment group, use `SegmentationService::createSegmentGroup()` and provide it with a `SegmentGroupCreateStruct`:
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 34, 40, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 38, 44, remove_indent=True) =]]
 ```
 
 To add a segment, use `SegmentationService::createSegment()` and provide it with a `SegmentCreateStruct`, which takes an existing group as one of the parameters:
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 42, 48, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 46, 52, remove_indent=True) =]]
 ```
 
 ## Updating segments
@@ -68,5 +68,22 @@ To update a segment or a segment group, use `SegmentationService::updateSegment(
 To delete a segment or a segment group, use `SegmentationService::removeSegment()` or `SegmentationService::removeSegmentGroup()`:
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 68, 68, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 83, 83, remove_indent=True) =]]
 ```
+
+## Finding segments
+
+To search for segments, use `SegmentationService::findSegments()` and provide it with a `SegmentQuery`.
+You can combine Search Criteria, such as segment groups or sources, with a search phrase and metadata filters.
+
+The following example finds the segments of a group that contain "segment" in their name, their identifier, or their group name:
+
+``` php
+[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 7, 8) =]]
+
+// ...
+
+[[= include_code('code_samples/api/public_php_api/src/Command/SegmentCommand.php', 72, 81, remove_indent=True) =]]
+```
+
+For the list of available Search Criteria and query options, see [Segment Search Criteria reference](segment_criteria.md).
