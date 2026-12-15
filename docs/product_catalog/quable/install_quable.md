@@ -19,6 +19,10 @@ Run the following command to install the required package:
 composer require ibexa/connector-quable
 ```
 
+!!! caution Advisories
+
+    With `ibexa/connector-quable` v6.0.0, you may encounter [security advisories](security_advisories.md) that will be solved in 6.0.1.
+
 The command adds the [[= pim_product_name =]] connector code, including services that enable communication with [[= pim_product_name =]].
 
 ## Get API credentials
