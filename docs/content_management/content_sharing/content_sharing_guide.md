@@ -82,4 +82,4 @@ Their feedback can be taken into account before the content is published, leadin
 
 ### Enhanced teamwork
 
-All the users invited to the collaboration session work with the same draft, which makes it easier to share ideas and suggestions, and creates a stronger sense of team ownership.
+All users invited to the collaboration session see the same draft, which makes it easier to share ideas and suggestions, and creates a stronger sense of team ownership.
