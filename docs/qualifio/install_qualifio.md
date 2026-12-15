@@ -1,11 +1,11 @@
 ---
 description: Install and configure Qualifio.
-edition: experience
 ---
 
 # Install [[= product_name_engage =]]
 
-[[= product_name_engage =]] is a data collection tool. It enables you to engage your audiences by using the [Qualifio](https://qualifio.com/en) tools.
+[[= product_name_engage =]] is a data collection tool.
+It enables you to engage your audiences by using the [Qualifio](https://qualifio.com/en) tools.
 You can use interactive content to gather valuable data, for example, customer data or recent orders list, and create connections.
 
 For more information, see [Qualifio Developers documentation](https://developers.qualifio.com/docs/engage/).
@@ -16,12 +16,10 @@ To use [[= product_name_engage =]], you must make arrangements with [[= product_
 [[= product_name_base =]] team creates and provides user account.
 An invitation link is sent during the setup process.
 
-For more information, see [[[= product_name_engage =]] in User Documentation]([[= user_doc =]]/qualifio/qualifio/#request-access).
-
 ## Install [[= product_name_engage =]]
 
-[[= product_name_engage =]] comes from v4.6.6 of [[= product_name_exp=]].
-If you have different version, run the following command to install the bundle:
+[[= product_name_engage =]] is an [add-on](cohesivo_products.md#add-ons).
+Run the following command to install the bundle:
 
 ``` bash
 composer require ibexa/engage

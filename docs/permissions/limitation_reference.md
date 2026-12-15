@@ -50,6 +50,16 @@ The Activity log Owner (`activity_log_owner`) limitation specifies if a user can
 |-------|-----------------|--------------------------------------------------------------|
 | `1`   | "Only own logs" | Current user can only access their own activity log entries. |
 
+## Brand Context limitation
+
+The Brand Context (`BrandContext`) limitation specifies whether the user has access to selected [brand contexts](brand_context_guide.md).
+
+### Possible values
+
+|Value|UI value|Description|
+|------|------|------|
+|`<BrandContext_id>`|`<BrandContext_name>`|All valid brand context IDs can be set as values.|
+
 ## Cart Owner limitation
 
 The Cart Owner (`CartOwner`) limitation specifies whether the user can modify a cart.
@@ -71,17 +81,17 @@ The Change Owner (`ChangeOwner`) limitation specifies whether the user can chang
 |------|------|------|
 |`1`|"Forbid"|The user cannot change owner of a content item|
 
-## Collaborative editing limitations
+## Content sharing limitations
 
-The Collaborative editing limitations specify how the user can use the [Collaborative editing](collaborative_editing.md) feature.
+The Content sharing limitations specify how the user can use the [Content sharing](content_sharing.md) feature.
 
-### Collaborative editing Owner limitation
+### Content sharing Owner limitation
 
 The Owner (`share_owner`) limitation specifies whose drafts the user can share.
 If not specified, user can share:
 
 - their drafts
-- drafts they have been invited to collaborate on
+- drafts they have been invited to preview
 
 #### Possible values
 
@@ -89,18 +99,17 @@ If not specified, user can share:
 |------|------|------|
 |"self"|"self"| User can only share drafts that they own |
 
-### Collaborative editing Scope limitation
+### Content sharing Scope limitation
 
-The Scope (`share_scope`) limitation specifies whether the user can share the preview and editing view with other users.
+The Scope (`share_scope`) limitation specifies whether the user can share the preview with other users.
 
 #### Possible values
 
 |Value|UI value|Description|
 |------|------|------|
-|"edit"|"Edit"| User can invite other users to edit|
 |"view"|"View"| User can share the preview with other users|
 
-### Collaborative editing PublicLink limitation
+### Content sharing PublicLink limitation
 
 The Public Link (`share_public_link`) limitation specifies whether the user can manage the settings of the shareable preview link.
 
@@ -111,7 +120,7 @@ The Public Link (`share_public_link`) limitation specifies whether the user can 
 |"off"|"off"| User can't manage the settings|
 |"on"|"on"| User can manage the settings|
 
-## Discount Owner limitation [[% include 'snippets/commerce_badge.md' %]]
+## Discount Owner limitation [[% include 'snippets/commerce_sdk_badge.md' %]]
 
 The Discount Owner (`DiscountOwner`) limitation specifies whether the user can interact with a [discount](discounts.md).
 
@@ -186,7 +195,7 @@ limitations:
         values: [folder, article]
 ```
 
-## Field Group limitation [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+## Field Group limitation
 
 A Field Group (`FieldGroup`) limitation specifies whether the user can work with content fields belonging to a specific group.
 A user with this limitation is allowed to edit fields belonging to the indicated group.
@@ -349,7 +358,7 @@ limitations:
         values: [standard, media]
 ```
 
-## Segment group limitation [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+## Segment group limitation
 
 The segment group (`SegmentGroup`) limitation specifies whether the user has access segments within a specific segment group.
 
@@ -361,7 +370,7 @@ This limitation can be used as a role limitation.
 |------|------|------|
 |`<Segment_group_id>`|`<Segment_group_name>`|All valid segment group IDs can be set as value(s).|
 
-## Shopping list limitation [[% include 'snippets/lts-update_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+## Shopping list limitation [[% include 'snippets/commerce_sdk_badge.md' %]]
 
 The Shopping List Owner (`ShoppingListOwner`) limitation specifies whether the user can modify a [shopping list](shopping_list.md).
 

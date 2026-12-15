@@ -11,11 +11,6 @@ month_change: false
 
     To install [[= product_name =]] for development on macOS or Windows, see the [installation guide for macOS and Windows](install_on_mac_os_and_windows.md).
 
-!!! note "Installing [[= product_name_oss =]]"
-
-    This installation guide shows in detail how to install [[= product_name =]] for users who have a subscription agreement with [[= product_name_base =]].
-    If you want to install [[= product_name_oss =]], you don't need authentication tokens or an account on updates.ibexa.co, but must adapt the steps shown here to the product edition and the `ibexa/oss-skeleton` repository.
-
 ## Prepare work environment
 
 To install [[= product_name =]] you need a stack with your operating system, MySQL or MariaDB, and PHP.
@@ -115,48 +110,12 @@ This operation is performed only once, when you install [[= product_name =]] for
 
 To use Composer to instantly create a project in the current folder with all the dependencies, run the following command:
 
-=== "[[= product_name_headless =]]"
+``` bash
+composer create-project ibexa/cohesivo-skeleton .
+```
 
-    ``` bash
-    composer create-project ibexa/headless-skeleton .
-    ```
-
-=== "[[= product_name_exp =]]"
-
-    ``` bash
-    composer create-project ibexa/experience-skeleton .
-    ```
-
-=== "[[= product_name_com =]]"
-
-    ``` bash
-    composer create-project ibexa/commerce-skeleton .
-    ```
-
-??? note "Using PHP versions other than 8.3"
-
-    If you aren't using PHP 8.3 but are using PHP 8.4, PHP 8.2, or any older version, use a different set of commands:
-
-    === "[[= product_name_headless =]]"
-
-        ``` bash
-        composer create-project ibexa/headless-skeleton --no-install .
-        composer update
-        ```
-
-    === "[[= product_name_exp =]]"
-
-        ``` bash
-        composer create-project ibexa/experience-skeleton --no-install .
-        composer update
-        ```
-
-    === "[[= product_name_com =]]"
-
-        ``` bash
-        composer create-project ibexa/commerce-skeleton --no-install .
-        composer update
-        ```
+You can install [Commerce SDK](commerce_sdk.md) right now by running `composer require ibexa/cohesivo-commerce-sdk`.
+Or you can do it after finishing this installation then follow [Install Commerce SDK instructions](install_commerce_sdk.md).
 
 !!! tip "Authentication token"
 
@@ -168,10 +127,10 @@ To use Composer to instantly create a project in the current folder with all the
 
 !!! tip "Version constraint"
 
-    You can set [different version constraints](https://getcomposer.org/doc/articles/versions.md), for example, specific tag (`[[= latest_tag_5_0 =]]`), version range (`~5.0.1`), or stability (`^5.0@rc`):
+    You can set [different version constraints](https://getcomposer.org/doc/articles/versions.md), for example, specific tag (`[[= latest_tag_6_0 =]]`), version range (`~6.0.0`), or stability (`^6.0@rc`):
 
     ``` bash
-    composer create-project ibexa/experience-skeleton:[[= latest_tag_5_0 =]] .
+    composer create-project ibexa/cohesivo-skeleton:[[= latest_tag_6_0 =]] .
     ```
 
 !!! note "[[= product_name_cloud =]]"
@@ -185,6 +144,10 @@ To use Composer to instantly create a project in the current folder with all the
 
     These commands add the necessary package and provide the required configuration for using Upsun.
     For more information, see [Install on Ibexa Cloud](install_on_ibexa_cloud.md).
+
+!!! tip "[[= product_name_commerce_sdk =]]"
+
+    To add e-commerce capabilities to your project, [install [[= product_name_commerce_sdk =]]](../commerce/install_commerce_sdk.md) after you install [[= product_name =]].
 
 #### Add project to version control
 
@@ -270,38 +233,10 @@ You may choose to replace the [default search engine](legacy_search_overview.md)
 
 ### Create a database
 
-!!! note "Installing with Doctrine migrations"
-
-    By default, `ibexa:install` creates the database schema directly, without tracking individual changes.
-    To have [[= product_name_base =]] [Doctrine migrations](update_from_5.0.md#database-update_5) manage your schema from the moment of product installation, so that you can install future upgrades with a single command, enable it before you run `ibexa:install`.
-    Create `config/packages/ibexa_installer.yaml`:
-
-    ```yaml
-    ibexa:
-        installer:
-            doctrine_migrations: true
-    ```
-
-    Both methods, direct and Doctrine-based, produce the same database.
-    However, with [[= product_name_base =]] Doctrine migrations enabled, each migration is recorded as already applied.
-    This way, every applied migration is tracked, so future updates bring your database to the expected schema with a single command, and you don't have to work out which upgrade scripts to run.
-
-Install [[= product_name =]] and create a database with:
-
-=== "PHP 8.4"
-
-    Deprecation warnings must be suppressed when using PHP 8.4, otherwise the installation fails due to errors such as "headers have already been sent".
-
-    ``` bash
-    php -d error_reporting=`php -r 'echo E_ALL & ~E_DEPRECATED;'` bin/console ibexa:install
-    php bin/console ibexa:graphql:generate-schema
-    ```
-
-=== "PHP 8.3 and older"
-
-    ``` bash
-    php bin/console ibexa:install
-    ```
+``` bash
+php bin/console ibexa:install
+php bin/console ibexa:graphql:generate-schema
+```
 
 Before executing the command, make sure that the database user has sufficient permissions.
 
@@ -332,7 +267,7 @@ composer run post-install-cmd
 
 ## Use PHP's built-in server
 
-For development you can use the built-in PHP server.
+For development, you can use the built-in PHP server.
 
 ```bash
 php -S 127.0.0.1:8000 -t public
@@ -460,7 +395,7 @@ rm ibexa_cron.txt
 For [Scheduled content publications]([[= user_doc =]]/content_management/schedule_publishing/), the `ibexa:scheduled:run` command is tagged with `ibexa.cron.job` and runs every minute (`* * * * *`) by default.
 You can redefine this service to change the frequency.
 
-The [[[= product_name_cdp =]] data export schedule](/raptor_cdp/raptor_cdp_data_export_schedule.md) dynamically creates services tagged with `ibexa.cron.job`.
+The [[[= product_name_cdp =]] data export schedule](/personalization/raptor_cdp/raptor_cdp_data_export_schedule.md) dynamically creates services tagged with `ibexa.cron.job`.
 
 You can add other commands to scheduled tasks in one of two ways:
 
@@ -568,7 +503,7 @@ Make sure that its [worker starts with the server](background_tasks.md#start-wor
 
 A list of processes that use [[= product_name_base =]] Messenger includes at least these two:
 
-- [[[= product_name_cdp =]] data export](/raptor_cdp/raptor_cdp_activation/raptor_cdp_data_export.md#ibexa-messenger-support-for-large-batches-of-data)
+- [[[= product_name_cdp =]] data export](/personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_data_export.md#ibexa-messenger-support-for-large-batches-of-data)
 - [Discount re-indexing](configure_discounts.md#discount-re-indexing)
 
 ## [[= product_name_cloud =]]

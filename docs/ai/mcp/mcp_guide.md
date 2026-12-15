@@ -1,6 +1,5 @@
 ---
 description: MCP servers expose tools, specialized prompts, and resources to AI agents.
-edition: lts-update
 month_change: false
 ---
 
@@ -27,7 +26,8 @@ An MCP server allows the agent to discover available tools, inspect their parame
 
 ## Availability
 
-MCP Servers feature is an [LTS Update package](editions.md#lts-updates) available starting with the v5.0.8 in all [[= product_name =]] editions.
+MCP Servers feature is part of [[= product_name =]].
+To start using it, [configure your MCP servers](mcp_config.md).
 
 ## Capabilities
 
@@ -40,3 +40,9 @@ With the MCP Servers feature, you can:
 
 MCP servers are defined specifically for each [repository](repository_configuration.md) and assigned to individual [SiteAccesses](siteaccess.md) scopes.
 This way you can build flexible configurations that match different contexts.
+
+## Built-in MCP servers
+
+### DIL MCP server
+
+The [Data Intelligence Layer](data_intelligence_layer.md) MCP server is an already set up server that expose tools to access metrics about content so an AI agent can work on content quality or translation coverage.

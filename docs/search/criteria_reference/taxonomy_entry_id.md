@@ -9,7 +9,7 @@ The [`TaxonomyEntryId` Search Criterion](/api/php_api/php_api_reference/classes/
 ## Arguments
 
 - `value` - int(s) representing the IDs of the Tag(s)
-- `taxonomyIdentifier` - string representing the identifier of the taxonomy
+- `taxonomyIdentifier` - string representing the identifier of the taxonomy the entries belong to, for example, `tags` or `product_categories`
 
 ## Example
 

@@ -47,9 +47,13 @@ They are sent by various notifiers like event subscribers, controllers or form p
 | [<small>`Ibexa\Contracts\User\Notification\`</small><br>`UserInvitation`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-User-Notification-UserInvitation.html)                                          | From the front office invitation form (`/user/invite`) (notice that [the `InvitationService` doesn't send this notification](invitations.md#creating-and-sending-invitations))                                                                             | Given email address                                               | `actito`,<br>`email`                                                |
 | [<small>`Ibexa\Contracts\User\Notification\`</small><br>`UserPasswordReset`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-User-Notification-UserPasswordReset.html)                                    | From the front office "Forgot password" feature (`/user/forgot-password`)                                                                                                                                                                                  | Given email address                                               | `actito`,<br>`email`                                                |
 | [<small>`Ibexa\Contracts\User\Notification\`</small><br>`UserRegister`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-User-Notification-UserRegister.html)                                              | From self-registration forms `/register` and `/from-invite/register`                                                                                                                                                                                       | Registered user                                                   | `actito`,<br>`email`                                                |
-| <small>`Ibexa\Share\Notification\`</small><br>`ContentEditInvitationNotification`<br><small>alias `ibexa_content_edit_invitation`</small>                                                                        | On [`createInvitation()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Collaboration-InvitationServiceInterface.html#methods), when participant is internal and has "edit" scope (see [Collaborative editing API](collaborative_editing_api.md)) | Given users                                                       | `actito`,<br>`email`,<br>`ibexa`                                    |
-| <small>`Ibexa\Share\Notification\`</small><br>`ContentViewInvitationNotification`<br><small>alias `ibexa_content_view_invitation`</small>                                                                        | On [`createInvitation()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Collaboration-InvitationServiceInterface.html#methods), when participant is internal and has "view" scope (see [Collaborative editing API](collaborative_editing_api.md)) | Given users                                                       | `actito`,<br>`email`,<br>`ibexa`                                    |
-| <small>`Ibexa\Share\Notification\`</small><br><nobr>`ExternalParticipantContentViewInvitationNotification`</nobr><br><small>alias `ibexa_external_participant_content_view_invitation`</small>                   | On [`createInvitation()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Collaboration-InvitationServiceInterface.html#methods), when participant is external, whatever the scope (see [Collaborative editing API](collaborative_editing_api.md))  | Given email addresses                                             | `actito`,<br>`email`                                                |
+| <small>`Ibexa\Share\Notification\`</small><br>`ContentViewInvitationNotification`<br><small>alias `ibexa_content_view_invitation`</small>                                                                        | On [`createInvitation()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Collaboration-InvitationServiceInterface.html#methods), when participant is internal and has "view" scope (see [Collaborative editing API](content_sharing_api.md))) | Given users                                                       | `actito`,<br>`email`,<br>`ibexa`                                    |
+| <small>`Ibexa\Share\Notification\`</small><br><nobr>`ExternalParticipantContentViewInvitationNotification`</nobr><br><small>alias `ibexa_external_participant_content_view_invitation`</small>                   | On [`createInvitation()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Collaboration-InvitationServiceInterface.html#methods), when participant is external, whatever the scope (see [Collaborative editing API](content_sharing_api.md)))  | Given email addresses                                             | `actito`,<br>`email`                                                |
+| <small>`Ibexa\TranslationsManagement\BulkTranslations\Notification\`</small><br>`BulkTranslationJobCompletedNotification`<br><small>alias `ibexa_translations_management.bulk_translation.job_completed`</small> | When a [bulk translation job](configure_translations_management.md#configure-translations-hub) ends without failed items | User who started the job | `ibexa` |
+| <small>`Ibexa\TranslationsManagement\BulkTranslations\Notification\`</small><br>`BulkTranslationJobFinishedWithErrorsNotification`<br><small>alias `ibexa_translations_management.bulk_translation.job_finished_with_errors`</small> | When a bulk translation job ends with some failed items | User who started the job | `ibexa` |
+| <small>`Ibexa\TranslationsManagement\BulkTranslations\Notification\`</small><br>`BulkTranslationJobFailedNotification`<br><small>alias `ibexa_translations_management.bulk_translation.job_failed`</small> | When a bulk translation job fails | User who started the job | `ibexa` |
+| <small>`Ibexa\TranslationsManagement\BulkTranslations\Notification\`</small><br>`BulkTranslationJobRemovedNotification`<br><small>alias `ibexa_translations_management.bulk_translation.job_removed`</small> | When the removal of a bulk translation job ends | User who deleted the job | `ibexa` |
+| <small>`Ibexa\TranslationsManagement\BulkTranslations\Notification\`</small><br>`TranslatedDraftsRemovedNotification`<br><small>alias `ibexa_translations_management.bulk_translation.translated_drafts_removed`</small> | When the removal of drafts from the **Translated** tab of Translations hub ends | User who deleted the drafts | `ibexa` |
 
 Notice that `Ibexa\AdminUi\Notifier\Notification\UserInvitation` is sent by the back office and doesn't implement `Ibexa\Contracts\User\Notification\UserInvitation` which is made for front-end users.
 Same for the two `UserPasswordReset` in distinct namespaces. The back office `UserPasswordReset` notification is sent by a dedicated implementation of the notifier used by the controller.
@@ -108,12 +112,6 @@ This page contains several examples of subscriptions configuration.
     ```
     ```json
     {
-      "ibexa_content_edit_invitation": {
-        "channels": [
-          "ibexa",
-          "email"
-        ]
-      },
       "ibexa_content_view_invitation": {
         "channels": [
           "ibexa",
@@ -277,7 +275,7 @@ The `ControllerFeedback` notification is sent in a controller action:
 [[= include_code('code_samples/api/notifications/src/Controller/NotificationSenderController.php') =]]
 ```
 
-For the example, the notification is sent in a back office context for all editions and on the front end for Commerce edition.
+For the example, the notification is sent in a back office context, and, if you installed the [[= product_name_commerce_sdk =]], on the storefront.
 An empty template only extending the page layout is used for the demonstration.
 
 `templates/themes/admin/notification-sender-controller.html.twig`:
@@ -314,7 +312,7 @@ This class already has a default style applied.
 Subscribe to this new notification type in `config/packages/notifications.yaml`:
 
 - In the `admin_group` scope with the `browser` channel
-- For Commerce edition, in the `storefront_group` scope with the `browser` channel
+- If you installed the [[= product_name_commerce_sdk =]], in the `storefront_group` scope with the `browser` channel
 
 ``` yaml hl_lines="13-15 43-45"
 [[= include_code('code_samples/api/notifications/config/packages/notifications.yaml', 5, 6) =]]
@@ -326,7 +324,7 @@ Subscribe to this new notification type in `config/packages/notifications.yaml`:
 
 !!! note "Subscriptions for `storefront_group`"
 
-    Note that when introducing subscriptions configuration for the `storefront_group` scope that comes with Commerce edition,
+    Note that when introducing subscriptions configuration for the `storefront_group` scope that comes with the [[= product_name_commerce_sdk =]],
     several subscriptions had to be copy-pasted into this SiteAccess group to have the same subscriptions as before
     when it was configured only by the `default` scope.
     For example, the subscriptions for the `site` SiteAccess belonging to this group
@@ -339,7 +337,7 @@ Visiting this controller's route in the back office (at `/admin/notification-sen
 
 ![Notification in back office](notification-browser-admin.png "Controller message displayed as a flash message in the browser")
 
-Visiting the controller's route in the default SiteAccess on Commerce edition (at `/notification-sender`) also triggers the notification as a flash message in the bottom-right corner:
+Visiting the controller's route in the default SiteAccess with the [[= product_name_commerce_sdk =]] installed (at `/notification-sender`) also triggers the notification as a flash message in the bottom-right corner:
 
 ![Notification in storefront](notification-browser-storefront.png "Controller message displayed as a flash message in the browser")
 

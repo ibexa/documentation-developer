@@ -49,8 +49,7 @@ For reverse proxies to work properly with your installation, you need to add the
 
 - Varnish config can be found in `vendor/ibexa/http-cache/docs/varnish/vcl`:
     - use [parameters.vcl](https://github.com/ibexa/http-cache/blob/6.0/docs/varnish/vcl/parameters.vcl) for installation specific settings
-    - plus one of the `varnish*.vcl` corresponding to your Varnish version
-        - For example, [varnish9.vcl](https://github.com/ibexa/http-cache/blob/6.0/docs/varnish/vcl/varnish9.vcl) when using Varnish 9
+    - plus [varnish9.vcl](https://github.com/ibexa/http-cache/blob/6.0/docs/varnish/vcl/varnish9.vcl), for both Varnish 8.0 and Vinyl Cache 9
 - Fastly config can be found in `vendor/ibexa/fastly/fastly`. You must install the following to use Fastly:
     - `ibexa_main.vcl` as the **main** custom VCL
     - `ibexa_user_hash.vcl` as another custom VCL
@@ -167,11 +166,11 @@ If you want to use Basic Auth with Fastly on [[= product_name_cloud =]], please 
 
 !!! note "Invalidating Varnish cache by using tokens"
 
-    In setups where the Varnish server IP can change (for example, on [[= product_name_cloud =]]), you can use token-based cache invalidation through [`ibexa_purge_acl`](https://github.com/ibexa/http-cache/blob/6.0/docs/varnish/vcl/varnish6.vcl#L180).
+    In setups where the Varnish server IP can change (for example, on [[= product_name_cloud =]]), you can use token-based cache invalidation through [`ibexa_purge_acl`](https://github.com/ibexa/http-cache/blob/6.0/docs/varnish/vcl/varnish9.vcl#L187).
 
     In such situation, use strong, secure hash and make sure to keep the token secret.
 
-### Ensure proper Captcha behavior [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+### Ensure proper Captcha behavior
 
 If your installation uses Varnish and you want users to be able to configure and use Captcha in their forms, you must enable sending Captcha data as a response to an Ajax request.
 Otherwise, Varnish doesn't allow for the transfer of Captcha data to the form, and as a result, users see an empty image.
@@ -187,7 +186,7 @@ ibexa:
                     use_ajax: true
 ```
 
-### Update custom Captcha block [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+### Update custom Captcha block
 
 If you created a custom Captcha block for your site by overriding the default file (`vendor/gregwar/captcha-bundle/Resources/views/captcha.html.twig`), you must make the following changes to the custom block template file:
 
