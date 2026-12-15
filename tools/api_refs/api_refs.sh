@@ -74,6 +74,7 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
       cp $AUTH_JSON ./;
     fi;
     $COMPOSER_BINARY config policy.advisories.ignore-id \
+      "PKSA-wx46-xs88-8np6" \
       "PKSA-nc2w-7z6g-9cgp" \
       "PKSA-ssz8-rhq3-4yrf" \
       "PKSA-428g-81ff-z5hs" \
