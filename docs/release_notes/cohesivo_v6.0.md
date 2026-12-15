@@ -296,13 +296,13 @@ The following events have been added in the v5.0 release:
 
 ??? note "Translation management"
 
-    - [`TranslationAttemptSucceededEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptSucceededEvent.html)
-    - [`TranslationAttemptFailedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptFailedEvent.html)
-    - [`TranslationDraftCreationFailedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationDraftCreationFailedEvent.html)
-    - [`AutoTranslationReviewStatusUpdatedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-AutoTranslationReviewStatusUpdatedEvent.html)
-    - [`BulkTranslationJobStartedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobStartedEvent.html)
-    - [`BulkTranslationJobFinishedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobFinishedEvent.html)
-    - [`BulkTranslationJobRemovedEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobRemovedEvent.html)
+    - [`TranslationAttemptSucceededEvent`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptSucceededEvent.html)
+    - [`TranslationAttemptFailedEvent`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationAttemptFailedEvent.html)
+    - [`TranslationDraftCreationFailedEvent`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-TranslationDraftCreationFailedEvent.html)
+    - [`AutoTranslationReviewStatusUpdatedEvent`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Event-AutoTranslationReviewStatusUpdatedEvent.html)
+    - [`BulkTranslationJobStartedEvent`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobStartedEvent.html)
+    - [`BulkTranslationJobFinishedEvent`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobFinishedEvent.html)
+    - [`BulkTranslationJobRemovedEvent`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Event-BulkTranslationJobRemovedEvent.html)
 
 ??? note "Brand context"
 
@@ -322,7 +322,7 @@ This release brings other minor upgrades intended to improve the developer's exp
 
 ### Deprecations
 
-Refer to [Cohesivo v6.0 renames, deprecations and removals](https://doc.ibexa.co/en/5.0/release_notes/cohesivo_v6.0_deprecations/) for a full list of changes and how they influence your project.
+Refer to [Cohesivo v6.0 renames, deprecations and removals](https://doc.ibexa.co/en/6.0/release_notes/cohesivo_v6.0_deprecations/) for a full list of changes and how they influence your project.
 
 ### Full changelog
 
