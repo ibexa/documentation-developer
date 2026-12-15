@@ -53,12 +53,12 @@ ignoreErrors:
         hash: cd1cde6282b5bbb7d2fe03f25018ef873189c269c86be41924f6755e3c421932
         message: '~The child config "secret_key" under "ibexa_webhooks" must be configured\: Raw 32\-byte key used to encrypt webhook secrets at rest\. Keep the base64\-encoded key outside the config tree and reference it with ''%env\(base64\:WEBHOOK_SECRET_KEY\)%''\. Generate one with base64_encode\(sodium_crypto_secretbox_keygen\(\)\)\.~'
     -
-        path: docs/content_management/collaborative_editing/configure_collaborative_editing.md
+        path: docs/content_management/content_sharing/configure_content_sharing.md
         line: 50
         hash: 629d37dcc688c9b11daec8de8c601522830f3b2175ac6ac692db3f17b89a01d7
         message: '~The child config "firewalls" under "security" must be configured\.~'
     -
-        path: docs/content_management/collaborative_editing/configure_collaborative_editing.md
+        path: docs/content_management/content_sharing/configure_content_sharing.md
         line: 80
         hash: c6488fad354e039350fd0c18bdd0b6dc2a1ff7300dbae9151155490278b840a0
         message: '~Invalid type for path "ibexa\.repositories\.\<repository_name\>\.collaboration\.participants\.auto_invite"\. Expected "bool", but got "string"\.~'
