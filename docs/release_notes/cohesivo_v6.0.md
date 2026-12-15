@@ -68,12 +68,27 @@ You can extend Cohesivo further with add-ons, for example, connectors to Raptor,
 
 For more information, see [Cohesivo products](https://doc.ibexa.co/en/6.0/ibexa_products/cohesivo_products/).
 
-#### Harmonization
+#### Back office harmonization
 
-The Back Office is enhanced, made easier to use, new layout and color scheme.
-You won't be lost.
+[[= product_name =]] v6.0 brings a refreshed back office, with clearer navigation and easier access to key tools.
 
-It's also goes with a global harmonization with other Ibexa products.
+##### Product access and navigation
+
+You can use the app switcher on the login page or the dashboard to open the pages of other Ibexa products.
+
+You can expand or collapse the main menu.
+It opens expanded by default and keeps your choice as you move between sections.
+
+Navigation is organized around Content, Sites, and Products, with related configuration options grouped under each section.
+
+##### Favourites
+
+You can add items to **Favourites** or remove them with the star icon.
+
+##### Engagement
+
+The **Engagement** section shows whether the [[= product_name_engage =]] integration is active and gives access to campaign management.
+You can add campaigns to pages with the [Campaign block](https://doc.ibexa.co/en/6.0/qualifio/create_campaign/#use-campaign-block-in-page-builder) or embed them in RichText fields with the [Campaign custom tag](https://doc.ibexa.co/en/6.0/qualifio/create_campaign/#embed-campaign-in-the-rich-text-field).
 
 #### Translations hub
 
@@ -118,9 +133,21 @@ When you define a brand context, you can:
 
 For more information, see [Brand context](https://doc.ibexa.co/en/6.0/multisite/brand_context/brand_context_guide/).
 
-#### CDP Integration Revisit
+#### Audience-based personalization with [[= product_name_cdp =]]
 
-Raptor CDP integration within Cohesivo have been revisited.
+You can manage [audiences](https://doc.ibexa.co/en/6.0/personalization/audiences/audiences/) in the back office and use them to deliver tailored page content.
+When Raptor metadata is available, the **Audiences** view supports filtering by source and tags.
+
+##### Audience targeting and preview
+
+The [Audience targeting block](https://doc.ibexa.co/en/6.0/personalization/audiences/audience_targeting_block/) supports multiple audiences per content variant, and optional fallback content.
+When a visitor matches more than one variant, the block displays the first matching one in the configured order.
+Editors can also [preview how pages render for individual audiences](https://doc.ibexa.co/en/6.0/personalization/audiences/audiences/#audience-preview-in-page-builder) directly in Page Builder.
+
+##### Metadata synchronization
+
+You can [synchronize](https://doc.ibexa.co/en/6.0/personalization/raptor_cdp/raptor_cdp_activation/raptor_cdp_synchronization_schedule/) [[= product_name_cdp =]] audience metadata, including descriptions, tags, profile counts, and the author and time of the last modification, to local audience records manually or on a schedule.
+This makes the metadata available to the **Audiences** view, the Audience targeting block, and page preview without fetching it from [[= product_name_cdp =]] at request time.
 
 #### Headless Page Builder
 
