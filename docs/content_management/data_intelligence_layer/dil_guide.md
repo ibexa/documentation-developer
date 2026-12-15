@@ -20,6 +20,8 @@ Editors can also ask an AI agent connected to the [DIL MCP server](dil_mcp.md)  
 
 The DIL is included in Cohesivo 6.0 and Cohesivo SaaS.
 
+Metrics follow the repository [permissions](policies.md): users and AI agents only get the metrics of content items that they are allowed to read.
+
 ## How DIL works
 
 Some metrics are computed when content changes, for example when it's published, hidden, moved, or when a translation is removed.
@@ -45,8 +47,8 @@ Reports list content across the repository based on its metrics:
 
 ### APIs
 
-- REST API under `/data-intelligence/` (metrics, metric values, and report endpoints)
-- GraphQL API
+- REST API under `/api/ibexa/data-intelligence/` (metrics, metric values, and report endpoints)
+- GraphQL API at `/api/graphql`
 - [MCP server](dil_mcp.md) with `dil_*` tools for AI agents
 
 ## Benefits
@@ -59,7 +61,11 @@ Reports list content across the repository based on its metrics:
 
 ### Increase completeness
 
-Completeness can be used, for example, to ensure that product pages are highly detailed with each one appearing just as significant as the others so that the consumer is not influenced by any disparity in this regard.
+The field completeness backlog lists content items with empty fields, worst first.
+For example, it can identify product pages that lack a description or an image.
+Editors can fill in the missing fields, or ask an AI agent to draft suggestions for the text fields.
+
+This way DIL helps ensure that all product pages are equally significant and the customer is not influenced by gaps in product descriptions.
 
 ### Return to old content
 
