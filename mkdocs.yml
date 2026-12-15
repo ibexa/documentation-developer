@@ -785,6 +785,7 @@ nav:
         - Sort Clause reference:
             - General Sort Clauses:
                 - General Sort Clause reference: search/sort_clause_reference/sort_clause_reference.md
+                - Bookmark Id: search/sort_clause_reference/bookmark_id_sort_clause.md
                 - ContentId: search/sort_clause_reference/contentid_sort_clause.md
                 - ContentName: search/sort_clause_reference/contentname_sort_clause.md
                 - ContentTranslatedName: search/sort_clause_reference/contenttranslatedname_sort_clause.md
@@ -800,6 +801,7 @@ nav:
                 - MapLocationDistance: search/sort_clause_reference/maplocationdistance_sort_clause.md
                 - Path: search/sort_clause_reference/path_sort_clause.md
                 - Priority: search/sort_clause_reference/priority_sort_clause.md
+                - ProductSortClauseAdapter: search/sort_clause_reference/productsortclauseadapter_sort_clause.md
                 - Random: search/sort_clause_reference/random_sort_clause.md
                 - Score: search/sort_clause_reference/score_sort_clause.md
                 - SectionIdentifier: search/sort_clause_reference/sectionidentifier_sort_clause.md
@@ -813,10 +815,10 @@ nav:
                 - CreatedAt: search/sort_clause_reference/createdat_sort_clause.md
                 - CustomPrice: search/sort_clause_reference/customprice_sort_clause.md
                 - ProductAvailability: search/sort_clause_reference/productavailability_sort_clause.md
-                - ProductStock: search/criteria_reference/productstock_criterion.md
-                - ProductStockRange: search/criteria_reference/productstockrange_criterion.md
                 - ProductCode: search/sort_clause_reference/productcode_sort_clause.md
                 - ProductName: search/sort_clause_reference/productname_sort_clause.md
+                - ProductStock: search/sort_clause_reference/productstock_sort_clause.md
+                - UpdatedAt: search/sort_clause_reference/updatedat_sort_clause.md
             - Order Sort Clauses:
                 - Order Sort Clauses: search/sort_clause_reference/order_sort_clauses.md
                 - Id: search/sort_clause_reference/order_id_sort_clause.md
