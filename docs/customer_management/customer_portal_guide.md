@@ -1,6 +1,5 @@
 ---
 description: Check all the capabilities and advantages that the Customer Portal offers to the clients by reading the Customer Portal product guide.
-edition: experience
 ---
 
 # Customer Portal product guide
@@ -15,7 +14,8 @@ With this feature, your customers can self-register, edit their organization inf
 
 ## Availability
 
-Customer Portal is available in [[= product_name_exp =]]. It's also compatible with Product catalog, Commerce and [[= product_name_connect =]].
+Customer Portal is part of [[= product_name =]].
+It's also compatible with Product catalog, the [[= product_name_commerce_sdk =]], and [[= product_name_connect =]].
 
 ## How does Customer Portal work?
 
@@ -64,7 +64,7 @@ You can also set up policies for every user who has a business account by editin
 ### Members
 
 Company members aren't standard users. They belong to a separate category called Corporate Accounts.
-This category is located in **Admin** -> **Corporate** -> **Corporate Accounts**.
+This category is located in **Administration** -> **Corporate** -> **Corporate Accounts**.
 There, you can find a list of companies and their members.
 
 This feature comes with a set of new roles:

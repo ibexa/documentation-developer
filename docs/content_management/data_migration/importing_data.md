@@ -50,6 +50,8 @@ The following data migration step modes are available:
 | `action_configuration` | &#10004; | &#10004; | &#10004; |          |          |
 | `attribute`            | &#10004; | &#10004; | &#10004; |          |          |
 | `attribute_group`      | &#10004; | &#10004; | &#10004; |          |          |
+| `brand_context_attribute_definition` | &#10004; | &#10004; | &#10004; |          |          |
+| `brand_context_attribute_group`      | &#10004; | &#10004; | &#10004; |          |          |
 | `company`              | &#10004; |          |          |          |          |
 | `content_type`         | &#10004; | &#10004; | &#10004; |          |          |
 | `content_type_group`   | &#10004; | &#10004; | &#10004; |          |          |
@@ -398,6 +400,7 @@ The following example shows how to create a role.
 A role requires the `identifier` metadata key.
 
 For each policy assigned to the role, you select the module and function, with optional limitations.
+For the identifiers and values of available limitations, see [Limitation reference](limitation_reference.md).
 
 The following example shows the creation of a `Contributor` role:
 
@@ -584,7 +587,7 @@ The following example shows how to create a currency:
 [[= include_file('code_samples/data_migration/examples/create_currency.yaml') =]]
 ```
 
-### Commerce [[% include 'snippets/commerce_badge.md' %]]
+### Commerce [[% include 'snippets/commerce_sdk_badge.md' %]]
 
 #### Payment methods
 
@@ -602,7 +605,7 @@ The following example shows how to create a shipping method:
 [[= include_file('code_samples/data_migration/examples/create_shipping_method.yaml') =]]
 ```
 
-### Segments [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+### Segments
 
 The following example shows how to create a segment group and add segments in it:
 
@@ -670,6 +673,33 @@ When updating a content type, use:
 ``` yaml
 [[= include_file('code_samples/data_migration/examples/ai/action_configuration_delete.yaml') =]]
 ```
+
+### Brand context attributes
+
+You can create, update, and delete the attribute groups and attribute definitions of [brand contexts](brand_context_guide.md).
+
+- The following example creates an attribute group with an attribute definition, and adds an attribute definition to the AI Context group, so that AI actions follow it as a guideline.
+AI actions use values of all attribute types except the Content type, whose values aren't added to prompts:
+
+``` yaml
+[[= include_file('code_samples/data_migration/examples/brand_context/attribute_group_definition_create.yaml') =]]
+```
+
+- Use the `update` mode to modify an existing attribute definition.
+You only need to provide the properties that you want to change:
+
+``` yaml
+[[= include_file('code_samples/data_migration/examples/brand_context/attribute_definition_update.yaml') =]]
+```
+
+- Use the `delete` mode to delete an existing attribute definition:
+
+``` yaml
+[[= include_file('code_samples/data_migration/examples/brand_context/attribute_definition_delete.yaml') =]]
+```
+
+The attribute groups use the same `update` and `delete` steps, with the `brand_context_attribute_group` type.
+You can't change the identifier of the AI Context attribute group.
 
 ### Discounts
 

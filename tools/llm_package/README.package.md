@@ -1,13 +1,29 @@
-# Ibexa DXP documentation
+# Cohesivo documentation
 
-Official Ibexa DXP documentation as plain Markdown files.
+Official Cohesivo documentation as plain Markdown files.
 
 ## Installation
 
 Run the following command:
 
 ```bash
-composer require --dev ibexa/documentation-developer:~5.0 --no-scripts
+composer require --dev ibexa/documentation-developer:~6.0 --no-scripts
+```
+
+## Update
+
+To update the documentation, run:
+
+```bash
+composer update ibexa/documentation-developer --no-scripts
+```
+
+Or run the installation `require` with another version constraint.
+
+If the SKILL.md is not up-to-date, run:
+
+```bash
+composer sync-recipes ibexa/documentation-developer --force --reset
 ```
 
 ## Content
@@ -27,5 +43,5 @@ To use the documentation with AI agents, you can:
 - instruct the agent manually, by mentioning in the prompt:
 
 ``` text
-Ibexa DXP documentation is installed locally in vendor/ibexa/documentation-developer/
+Cohesivo documentation is installed locally in vendor/ibexa/documentation-developer/
 ```

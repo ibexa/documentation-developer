@@ -31,8 +31,11 @@ class FilterCommand extends Command
         ]);
     }
 
-    protected function execute(InputInterface $input, OutputInterface $output): int
-    {
+    #[\Override]
+    protected function execute(
+        InputInterface $input,
+        OutputInterface $output
+    ): int {
         $parentLocationId = (int)$input->getArgument('parentLocationId');
 
         $filter = new Filter();

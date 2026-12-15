@@ -8,7 +8,7 @@ month_change: false
 
 ## Favourites
 
-The following events are dispatched when adding content items to Favourites list.
+The following events are dispatched when adding content items to favourites.
 
 | Event | Dispatched by | Properties |
 |---|---|---|
@@ -71,7 +71,7 @@ For more information, see [Customizing image optimizers with an event](images.md
 |---|---|---|
 |<nobr>[`ConfigureImageOptimizersEvent`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-ImageEditor-Event-ConfigureImageOptimizersEvent.html)</nobr>|`SpatieChainOptimizer::`<br>`optimize`|`array<Spatie\ImageOptimizer\Optimizer> $optimizers`|
 
-## Form Builder [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+## Form Builder
 
 | Event | Dispatched by | Properties |
 |---|---|---|

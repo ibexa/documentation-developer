@@ -1,17 +1,19 @@
 ---
 description: Customize dashboard.
-edition: experience
 ---
 
 # Customize dashboard
 
-!!! note
-
-     The Dashboard Builder is available only in the Experience and Commerce editions.
-     The dashboard from the Headless edition can be customized using [Twig Components](components.md).
-
 You can customize the dashboard depending on your needs using Dashboard Builder.
 Customized dashboard displays a set of widgets selected by the user.
+
+## Dashboard navigation
+
+You can expand or collapse the main menu panel.
+Its state is retained while you switch between tabs and sections, and resets to default (expanded) when you log out and log in again.
+
+The app switcher (the **three dots icon**) is available beside the sidebar on the login page and the dashboard.
+Select a product icon to open that product's page.
 
 !!! tip
 
