@@ -742,6 +742,13 @@ nav:
             - ShippingMethod: search/criteria_reference/shipment_shipping_method_criterion.md
             - StatusCriterion: search/criteria_reference/shipment_status_criterion.md
             - UpdatedAtCriterion: search/criteria_reference/shipment_updatedat_criterion.md
+        - Shipping Method Search Criteria:
+            - Shipping Method Search Criteria: search/criteria_reference/shipping_method_search_criteria.md
+            - IsShippingMethodEnabledCriterion: search/criteria_reference/shipping_method_enabled_criterion.md
+            - ShippingMethodIdentifier: search/criteria_reference/shipping_method_identifier_criterion.md
+            - ShippingMethodName: search/criteria_reference/shipping_method_name_criterion.md
+            - ShippingMethodRegion: search/criteria_reference/shipping_method_region_criterion.md
+            - ShippingMethodType: search/criteria_reference/shipping_method_type_criterion.md
         - Shopping List Search Criteria: search/shopping_list_search_reference/shopping_list_criteria.md
         - URL Search Criteria:
             - URL Search Criteria: search/url_search_reference/url_search_criteria.md
