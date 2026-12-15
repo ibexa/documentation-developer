@@ -182,13 +182,13 @@ Use the [Customer Portal](customer_portal.md) and customer management capabiliti
 With the help of this feature, you can create customized areas that give users a smooth, integrated experience and provide them with access to a variety of resources, apps, and services from a single point of entry.
 Using this tool, your customers can change their organization details, invite and see members, self-register, and more.
 
-#### Segments
+#### Audiences
 
-[Segmentation](segments_admin_panel.md) allows you to split up the user base.
-By assigning users to segments, you can display specific content to selected visitors and tailor the content that they can see.
-One of the tools that you can use right out of the box is the Targeting block that is available in the Page Builder.
+[Audiences](../personalization/audiences/audiences.md) allows you to split up the user base.
+By assigning users to audiences, you can display specific content to selected visitors and tailor the content that they can see.
+One of the tools that you can use right out of the box is the [Audience targeting block](../personalization/audiences/audience_targeting_block.md) that is available in the Page Builder.
 
-![Segments](segments.png)
+![Audiences](audiences_view_cohesivo.png)
 
 ### Advanced features
 
@@ -251,7 +251,7 @@ You can extend [[= product_name =]] with [add-ons](cohesivo_products.md#add-ons)
 - [Raptor connector](raptor_connector_guide.md) allows you to recommend content to end users according to their behavior,
   or, when authenticated, by matching with their segment/group.
   You can assign users to different recommendation groups and create advanced logic with operators to provide your audience with the best recommendations.
-- [[[= product_name_cdp =]]](../raptor_cdp/raptor_cdp_guide.md) (Customer Data Platform) allows you to create complete customer profiles, including their interactions, behavior, and preferences.
+- [[[= product_name_cdp =]]](../personalization/raptor_cdp/raptor_cdp_guide.md) (Customer Data Platform) allows you to create complete customer profiles, including their interactions, behavior, and preferences.
   It helps you improve user engagement, conversion rates, and return on investment by segmenting your audience and delivering tailored campaigns and experiences.
   To use it, you must make arrangements with [[= product_name_base =]] to define the initial configuration.
 - [[[= product_name_engage =]]](../qualifio/qualifio.md) is a data collection tool.

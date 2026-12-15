@@ -185,6 +185,16 @@
         "baseline": "Regenerate all baselines (PHPStan, Deptrac, YAML) from current failures"
     },
     "config": {
-        "allow-plugins": false
+        "allow-plugins": false,
+        "policy": {
+            "advisories": {
+                "ignore-id": {
+                    "PKSA-wx46-xs88-8np6": "ibexa/connector-quable v6.0.0, must be removed in v6.0.1",
+                    "PKSA-nc2w-7z6g-9cgp": "ibexa/connector-quable v6.0.0, must be removed in v6.0.1",
+                    "PKSA-ssz8-rhq3-4yrf": "ibexa/connector-quable v6.0.0, must be removed in v6.0.1",
+                    "PKSA-428g-81ff-z5hs": "ibexa/connector-quable v6.0.0, must be removed in v6.0.1"
+                }
+            }
+        }
     }
 }
