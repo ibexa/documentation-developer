@@ -13,6 +13,11 @@ ignoreErrors:
         hash: 9d00873c2b34dc269f7846d4f4462a2a9d0308566818ca845c802d0778d91469
         message: '~Unable to parse at line 1 \(near "    App\\FormBuilder\\FieldType\\Field\\Mapper\\CheckboxWithRichtextDescriptionFieldMapper\:"\)\.~'
     -
+        path: code_samples/mcp/config/packages/mcp.dil.yaml
+        line: 0
+        hash: 823fecfa7070819a9a5147b8adb07795b2513b322244fe7f73a0a7517430eb82
+        message: '~The child config "path" under "ibexa\.repositories\.default\.mcp\.data_intelligence_layer" must be configured\: MCP server path~'
+    -
         path: code_samples/mcp/mcp.matrix.yaml
         line: 0
         hash: a175941a4e4cbbe79f633b159475487bc5afa6f345afe7f9aaac81ff4d9eae95
