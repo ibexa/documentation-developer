@@ -47,6 +47,7 @@ Without a [`SubtreeCriterion`](/api/php_api/php_api_reference/classes/Ibexa-Cont
 
 You can narrow the results with criteria from the `Ibexa\Contracts\TranslationsManagement\Analytics\Query\Criterion` namespace, for example, by subtree, content type, or publication date.
 Not every provider supports every criterion: an unsupported criterion results in an `UnsupportedCriterionException`.
+For the list of criteria and the providers that support them, see [Translation analytics Search Criteria reference](translation_analytics_criteria.md).
 
 The following example prints the translation coverage of a language and the first content items that miss a translation into it:
 
@@ -96,6 +97,7 @@ Unlike `JobServiceInterface::findJobItems()`, it includes translations that edit
 
 Pass a [`ReviewItemQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemQuery.html) with criteria from the `Ibexa\Contracts\TranslationsManagement\ReviewQueue\Values\Criterion` namespace, for example `ReviewStatusCriterion`, `TargetLanguageCriterion`, `JobIdCriterion`, or `ProviderCriterion`, and combine them with `LogicalAnd` and `LogicalOr`.
 Published translations aren't returned.
+For the list of criteria and sort fields, see [Translation review queue Search Criteria reference](review_queue_criteria.md) and [Translation review queue Sort Clauses reference](review_queue_sort_clauses.md).
 Each returned [`ReviewItem`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItem.html) contains the content ID, version number, languages, provider, review status, and, for translations from a bulk translation job, the job context.
 
 ## REST API
