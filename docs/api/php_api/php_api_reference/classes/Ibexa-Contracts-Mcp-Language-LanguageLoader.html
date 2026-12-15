@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-            <title>QualifioServiceInterface | PHP API Reference (Cohesivo Documentation)</title>
+            <title>LanguageLoader | PHP API Reference (Cohesivo Documentation)</title>
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="" />
+        <meta name="description" content="Loads the languages given to MCP tools by code, failing with one message for every tool." />
         
     <base href="../">
     <link rel="icon" href="images/favicon.png"/>
@@ -17,7 +17,7 @@
     
 
     <script>
-        window.symfonyVersion = '7.4';
+        window.symfonyVersion = '8.1';
         window.addEventListener('keyup', (event) => {
             if (event.key === '/') {
                 event.stopImmediatePropagation();
@@ -216,12 +216,16 @@
             &gt;
         </li>
             <li class="breadcrumb-item">
-            <a href="namespaces/ibexa-contracts-connectorqualifio.html">ConnectorQualifio</a>
+            <a href="namespaces/ibexa-contracts-mcp.html">Mcp</a>
+            &gt;
+        </li>
+            <li class="breadcrumb-item">
+            <a href="namespaces/ibexa-contracts-mcp-language.html">Language</a>
             &gt;
         </li>
         <li class="breadcrumb-item breadcrumb-item-current">
         <span>
-            QualifioServiceInterface
+            LanguageLoader
         </span>
     </li>
 </ul>
@@ -230,45 +234,63 @@
             <div class="pills">
                     
                     
-            </div>
-        <h1 id="QualifioServiceInterface">
-        QualifioServiceInterface            </h1>
-            <button class="content-header__copy-fqcn copy-to-clipboard" title="Ibexa\Contracts\ConnectorQualifio\QualifioServiceInterface" data-copy-value="Ibexa\Contracts\ConnectorQualifio\QualifioServiceInterface">Copy FQCN</button>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">QualifioServiceInterface.php</abbr>
+                        </div>
+        <h1 id="LanguageLoader">
+        LanguageLoader            </h1>
+            <button class="content-header__copy-fqcn copy-to-clipboard" title="Ibexa\Contracts\Mcp\Language\LanguageLoader" data-copy-value="Ibexa\Contracts\Mcp\Language\LanguageLoader">Copy FQCN</button>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/mcp/src/contracts/Language/LanguageLoader.php">
+        <abbr title="vendor/ibexa/mcp/src/contracts/Language/LanguageLoader.php">LanguageLoader.php</abbr>
                 :
-        <span title="at line 42">42</span>
+        <span title="at line 21">21</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
-            <div class="content-header__subheader">Interface</div>
-
+                        <div class="content-header__subheader">Read-only</div>
+                            <div class="content-header__subheader">Final</div>
+                
+        
+        
                 </div>
+        <p>Loads the languages given to MCP tools by code, failing with one message for every tool.</p>
+
+
+
+                                                
+    <h5 class="phpdocumentor-tag-list__heading">
+        Tags
+        <a href="classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                                <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Experimental</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                                                         
+                                    </dd>
+                                                                                    </dl>
+
+    
     
 
 
-                    
+
 
     
-    
-
-
-
-
     
     
     <h2 id="methods">
-        Methods<a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#methods" title="Permanent link">¶</a>
+        Methods<a class="headerlink" href="classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#methods" title="Permanent link">¶</a>
 </h2>
 
             <div class="content-header">
-        <h3 id="method_buildCampaignUrl">
-                <img src="./images/public.svg" alt="public" title="public" />buildCampaignUrl()
-            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_buildCampaignUrl" title="Permanent link">¶</a>
+        <h3 id="method___construct">
+                <img src="./images/public.svg" alt="public" title="public" />__construct()
+            <a class="headerlink" href="classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method___construct" title="Permanent link">¶</a>
     </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">QualifioServiceInterface.php</abbr>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/mcp/src/contracts/Language/LanguageLoader.php">
+        <abbr title="vendor/ibexa/mcp/src/contracts/Language/LanguageLoader.php">LanguageLoader.php</abbr>
                 :
-        <span title="at line 62">62</span>
+        <span title="at line 23">23</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -284,7 +306,7 @@
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">buildCampaignUrl</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$campaignId</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string|null</span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type"><a href="classes/Ibexa-Contracts-Core-Repository-LanguageService.html"><abbr title="\Ibexa\Contracts\Core\Repository\LanguageService">LanguageService</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$languageService</span></span><span>)</span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -306,10 +328,10 @@
         <tbody>
                             <tr>
                     <td>
-                        $campaignId
+                        $languageService
                     </td>
                     <td>
-                        int
+                        <a href="classes/Ibexa-Contracts-Core-Repository-LanguageService.html"><abbr title="\Ibexa\Contracts\Core\Repository\LanguageService">LanguageService</abbr></a>
                     </td>
                     <td class="empty">
                                                     -
@@ -320,19 +342,55 @@
                 </tr>
                     </tbody>
     </table>
+                    
+    
+                <div class="content-header">
+        <h3 id="method_getDefaultLanguageCode">
+                <img src="./images/public.svg" alt="public" title="public" />getDefaultLanguageCode()
+            <a class="headerlink" href="classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method_getDefaultLanguageCode" title="Permanent link">¶</a>
+    </h3>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/mcp/src/contracts/Language/LanguageLoader.php">
+        <abbr title="vendor/ibexa/mcp/src/contracts/Language/LanguageLoader.php">LanguageLoader.php</abbr>
+                :
+        <span title="at line 91">91</span>
+                <img src="./images/copy.svg" title="Copy path" />
+    </div>
+        </div>
+    <p>Code of the default language of the current SiteAccess, the first of its configured languages.</p>
+
+<div class="highlight">
+    <table class="highlighttable">
+        <tbody>
+            <tr>
+                <td class="linenos">
+                    <div class="linenodiv">
+                        <pre><span></span></pre>
+                    </div>
+                </td>
+                <td class="code">
+                    <div>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getDefaultLanguageCode</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code></pre>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="phpdocumentor-label-line">
+    </div>
     <h4>Return values</h4>
-    <p class="phpdocumentor-signature__response_type">string|null</p>
+    <p class="phpdocumentor-signature__response_type">string</p>
                         
     
                 <div class="content-header">
-        <h3 id="method_getQualifioCampaign">
-                <img src="./images/public.svg" alt="public" title="public" />getQualifioCampaign()
-            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getQualifioCampaign" title="Permanent link">¶</a>
+        <h3 id="method_load">
+                <img src="./images/public.svg" alt="public" title="public" />load()
+            <a class="headerlink" href="classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method_load" title="Permanent link">¶</a>
     </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">QualifioServiceInterface.php</abbr>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/mcp/src/contracts/Language/LanguageLoader.php">
+        <abbr title="vendor/ibexa/mcp/src/contracts/Language/LanguageLoader.php">LanguageLoader.php</abbr>
                 :
-        <span title="at line 60">60</span>
+        <span title="at line 32">32</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -348,7 +406,7 @@
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getQualifioCampaign</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$campaignId</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|null</span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">load</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$languageCode</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$argumentPath</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-Core-Repository-Values-Content-Language.html"><abbr title="\Ibexa\Contracts\Core\Repository\Values\Content\Language">Language</abbr></a></span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -370,10 +428,10 @@
         <tbody>
                             <tr>
                     <td>
-                        $campaignId
+                        $languageCode
                     </td>
                     <td>
-                        int
+                        string
                     </td>
                     <td class="empty">
                                                     -
@@ -382,14 +440,32 @@
                                                     -
                                             </td>
                 </tr>
+                            <tr>
+                    <td>
+                        $argumentPath
+                    </td>
+                    <td>
+                        string|null
+                    </td>
+                    <td>
+                                                                                    null
+                                                                        </td>
+                    <td>
+                                                        <section class="phpdocumentor-description">
+        <p>Path of the tool argument holding the code, e.g. &quot;input.names&quot;, named in the message.</p>
+
+    </section>
+
+                                            </td>
+                </tr>
                     </tbody>
     </table>
     <h4>Return values</h4>
-    <p class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;|null</p>
+    <p class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-Core-Repository-Values-Content-Language.html"><abbr title="\Ibexa\Contracts\Core\Repository\Values\Content\Language">Language</abbr></a></p>
                                                     
     <h5 class="phpdocumentor-tag-list__heading">
         Tags
-        <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getQualifioCampaign_tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method_load_tags" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h5>
     <dl class="phpdocumentor-tag-list">
@@ -397,20 +473,24 @@
                     <span class="phpdocumentor-tag__name">Throws</span>
                 </dt>
                 <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-ConnectorQualifio-Exception-QualifioException.html"><abbr title="\Ibexa\Contracts\ConnectorQualifio\Exception\QualifioException">QualifioException</abbr></a></span>
-                                                                                     
+                                                                <span class="phpdocumentor-tag-link"><abbr title="\Mcp\Exception\ToolCallException">ToolCallException</abbr></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if there is no language with exactly the given code</p>
+
+    </section>
+
                                     </dd>
                                                                                     </dl>
     
                 <div class="content-header">
-        <h3 id="method_getQualifioChannels">
-                <img src="./images/public.svg" alt="public" title="public" />getQualifioChannels()
-            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getQualifioChannels" title="Permanent link">¶</a>
+        <h3 id="method_loadEnabled">
+                <img src="./images/public.svg" alt="public" title="public" />loadEnabled()
+            <a class="headerlink" href="classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method_loadEnabled" title="Permanent link">¶</a>
     </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">QualifioServiceInterface.php</abbr>
+        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/mcp/src/contracts/Language/LanguageLoader.php">
+        <abbr title="vendor/ibexa/mcp/src/contracts/Language/LanguageLoader.php">LanguageLoader.php</abbr>
                 :
-        <span title="at line 53">53</span>
+        <span title="at line 71">71</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
         </div>
@@ -426,58 +506,7 @@
                 </td>
                 <td class="code">
                     <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getQualifioChannels</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-<div class="phpdocumentor-label-line">
-    </div>
-    <h4>Return values</h4>
-    <p class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</p>
-                                                    
-    <h5 class="phpdocumentor-tag-list__heading">
-        Tags
-        <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getQualifioChannels_tags" class="headerlink"><i class="fas fa-link"></i></a>
-
-    </h5>
-    <dl class="phpdocumentor-tag-list">
-                                                <dt class="phpdocumentor-tag-list__entry">
-                    <span class="phpdocumentor-tag__name">Throws</span>
-                </dt>
-                <dd class="phpdocumentor-tag-list__definition">
-                                                                <span class="phpdocumentor-tag-link"><a href="classes/Ibexa-Contracts-ConnectorQualifio-Exception-QualifioException.html"><abbr title="\Ibexa\Contracts\ConnectorQualifio\Exception\QualifioException">QualifioException</abbr></a></span>
-                                                                                     
-                                    </dd>
-                                                                                    </dl>
-    
-                <div class="content-header">
-        <h3 id="method_getUserToken">
-                <img src="./images/public.svg" alt="public" title="public" />getUserToken()
-            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getUserToken" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">QualifioServiceInterface.php</abbr>
-                :
-        <span title="at line 46">46</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
-
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">getUserToken</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$campaignId</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string|null</span></code></pre>
+                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">loadEnabled</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__return-type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$languageCode</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__return-type">string|null&nbsp;</span><span class="phpdocumentor-signature__argument__name">$argumentPath</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">null</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-Core-Repository-Values-Content-Language.html"><abbr title="\Ibexa\Contracts\Core\Repository\Values\Content\Language">Language</abbr></a></span></code></pre>
                     </div>
                 </td>
             </tr>
@@ -499,10 +528,10 @@
         <tbody>
                             <tr>
                     <td>
-                        $campaignId
+                        $languageCode
                     </td>
                     <td>
-                        int
+                        string
                     </td>
                     <td class="empty">
                                                     -
@@ -511,48 +540,47 @@
                                                     -
                                             </td>
                 </tr>
+                            <tr>
+                    <td>
+                        $argumentPath
+                    </td>
+                    <td>
+                        string|null
+                    </td>
+                    <td>
+                                                                                    null
+                                                                        </td>
+                    <td>
+                                                        <section class="phpdocumentor-description">
+        <p>Path of the tool argument holding the code, e.g. &quot;languageCode&quot;, named in the message.</p>
+
+    </section>
+
+                                            </td>
+                </tr>
                     </tbody>
     </table>
     <h4>Return values</h4>
-    <p class="phpdocumentor-signature__response_type">string|null</p>
-                        
-    
-                <div class="content-header">
-        <h3 id="method_isConfigured">
-                <img src="./images/public.svg" alt="public" title="public" />isConfigured()
-            <a class="headerlink" href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_isConfigured" title="Permanent link">¶</a>
-    </h3>
-        <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">
-        <abbr title="vendor/ibexa/connector-qualifio/src/contracts/QualifioServiceInterface.php">QualifioServiceInterface.php</abbr>
-                :
-        <span title="at line 44">44</span>
-                <img src="./images/copy.svg" title="Copy path" />
-    </div>
-        </div>
+    <p class="phpdocumentor-signature__response_type"><a href="classes/Ibexa-Contracts-Core-Repository-Values-Content-Language.html"><abbr title="\Ibexa\Contracts\Core\Repository\Values\Content\Language">Language</abbr></a></p>
+                                                    
+    <h5 class="phpdocumentor-tag-list__heading">
+        Tags
+        <a href="classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method_loadEnabled_tags" class="headerlink"><i class="fas fa-link"></i></a>
 
-<div class="highlight">
-    <table class="highlighttable">
-        <tbody>
-            <tr>
-                <td class="linenos">
-                    <div class="linenodiv">
-                        <pre><span></span></pre>
-                    </div>
-                </td>
-                <td class="code">
-                    <div>
-                        <pre><code><span class="phpdocumentor-signature__visibility">public </span><span class="phpdocumentor-signature__name">isConfigured</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code></pre>
-                    </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</div>
-<div class="phpdocumentor-label-line">
-    </div>
-    <h4>Return values</h4>
-    <p class="phpdocumentor-signature__response_type">bool</p>
-                        
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                                <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Throws</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                                                <span class="phpdocumentor-tag-link"><abbr title="\Mcp\Exception\ToolCallException">ToolCallException</abbr></span>
+                                                                                         <section class="phpdocumentor-description">
+        <p>if there is no language with exactly the given code, or it is disabled</p>
+
+    </section>
+
+                                    </dd>
+                                                                                    </dl>
     
                                 </div>
                     </article>
@@ -562,41 +590,36 @@
                         <div class="md-sidebar__scrollwrap">
                             <div class="md-sidebar__inner">
                                 <nav class="md-nav md-nav--secondary" aria-label="">
-                                            
-            <label class="md-nav__title" for="__toc" title="QualifioServiceInterface">
-            QualifioServiceInterface
+                                                
+            <label class="md-nav__title" for="__toc" title="LanguageLoader">
+            LanguageLoader
         </label>
     
     <ul class="md-nav__list">
-                            <li class="md-nav__item level-1 with-children">
-                <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#methods" title="Methods" class="md-nav__link">
+                                    <li class="md-nav__item level-1 with-children">
+                <a href="classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#methods" title="Methods" class="md-nav__link">
                     Methods
                 </a>
                 <nav class="md-nav">
                     <ul class="md-nav__list">
                                                     <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_buildCampaignUrl" title="buildCampaignUrl" class="md-nav__link">
-                                    buildCampaignUrl()
+                                <a href="classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method___construct" title="__construct" class="md-nav__link">
+                                    __construct()
                                 </a>
                             </li>
                                                     <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getQualifioCampaign" title="getQualifioCampaign" class="md-nav__link">
-                                    getQualifioCampaign()
+                                <a href="classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method_getDefaultLanguageCode" title="getDefaultLanguageCode" class="md-nav__link">
+                                    getDefaultLanguageCode()
                                 </a>
                             </li>
                                                     <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getQualifioChannels" title="getQualifioChannels" class="md-nav__link">
-                                    getQualifioChannels()
+                                <a href="classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method_load" title="load" class="md-nav__link">
+                                    load()
                                 </a>
                             </li>
                                                     <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_getUserToken" title="getUserToken" class="md-nav__link">
-                                    getUserToken()
-                                </a>
-                            </li>
-                                                    <li class="md-nav__item level-2">
-                                <a href="classes/Ibexa-Contracts-ConnectorQualifio-QualifioServiceInterface.html#method_isConfigured" title="isConfigured" class="md-nav__link">
-                                    isConfigured()
+                                <a href="classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method_loadEnabled" title="loadEnabled" class="md-nav__link">
+                                    loadEnabled()
                                 </a>
                             </li>
                                             </ul>
