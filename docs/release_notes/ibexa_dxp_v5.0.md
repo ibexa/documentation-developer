@@ -243,10 +243,10 @@ For more information, see [Configure translation providers](https://doc.ibexa.co
 
 ### Side-by-side translation view
 
-A [side-by-side translation view]([[= user_doc =]]/content_management/translate_content/#side-by-side-translation-view) displays the source and target text of the content item or product on one screen.
+A [side-by-side translation view]([[= user_doc =]]/translations/translate_content/#side-by-side-translation-view) displays the source and target text of the content item or product on one screen.
 Editors can translate or compare source and target content, copy all content from the source column to the target column in a single action, and use the distraction-free mode for focused editing of individual fields.
 
-For more information, see [User Documentation]([[= user_doc =]]/content_management/translate_content/#side-by-side-translation-view).
+For more information, see [User Documentation]([[= user_doc =]]/translations/translate_content/#side-by-side-translation-view).
 
 ### CLI translation command
 

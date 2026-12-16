@@ -73,6 +73,6 @@ Users can complete a tour with one of the following actions:
 For **Standard** scenario steps, users can move freely between the previous and next steps.
 For **Clickable** and **Draggable** steps, users can't go back to the previous step without restarting the scenario and starting from the beginning.
 
-At any time, users can manually restart completed tours from their [user settings]([[= user_doc =]]/getting_started/get_started/#user-settings).
+At any time, users can manually restart completed tours from their [user settings]([[= user_doc =]]/getting_started/get_started/#view-and-edit-user-settings).
 
 To start building your custom onboarding scenarios, see [Configure product tour](configure_product_tour.md).
