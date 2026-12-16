@@ -289,7 +289,7 @@ The PHP API has been expanded with the following classes and interfaces:
 
 #### Events
 
-The following events have been added in the v5.0 release:
+The following events have been added in the v6.0 release:
 
 ??? note "Translation management"
 
@@ -307,7 +307,7 @@ The following events have been added in the v5.0 release:
 
 #### Twig functions
 
-The following Twig functions have been added in the v5.0 release:
+The following Twig functions have been added in the v6.0 release:
 
 
 
