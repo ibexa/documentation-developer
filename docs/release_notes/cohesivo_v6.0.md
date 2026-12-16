@@ -316,12 +316,6 @@ The following Twig functions have been added in the v6.0 release:
 
 - [`ibexa_format_brand_context_attribute`](https://doc.ibexa.co/en/6.0/templating/twig_function_reference/site_context_twig_functions/#ibexa_format_brand_context_attribute)
 
-#### Other upgrades
-
-This release brings other minor upgrades intended to improve the developer's experience:
-
-
-
 ### Deprecations
 
 Refer to [Cohesivo v6.0 renames, deprecations and removals](https://doc.ibexa.co/en/6.0/release_notes/cohesivo_v6.0_deprecations/) for a full list of changes and how they influence your project.
