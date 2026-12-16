@@ -34,7 +34,7 @@ Cohesivo 6.0 isn't distributed in various editions like Ibexa DXP used to be.
 
 ### Match Cohesivo 6.0 requirements
 
-Your infrastructure must match the [Cohesivo 6.0 requirements](requirements.md).
+Your infrastructure must match the [Cohesivo 6.0 requirements](https://doc.ibexa.co/en/6.0/getting_started/requirements/).
 
 Most important is that PHP 8.5 is the minimum required version for Cohesivo 6.0.
 
@@ -80,7 +80,7 @@ The recipes can update the `config/bundles.php` file, but bundle declaration cou
 ### Remove Personalization
 
 The `ibexa/personalization` package is discontinued and isn't available for [[= product_name =]] 6.0.
-It is replaced by the [Raptor connector](raptor_connector_guide.md) (`ibexa/connector-raptor`). For more details on setting it up, see [Install and configure Raptor](connector_installation_configuration.md).
+It is replaced by the [Raptor connector](https://doc.ibexa.co/en/6.0/personalization/raptor_integration/raptor_connector_guide/) (`ibexa/connector-raptor`). For more details on setting it up, see [Install and configure Raptor](https://doc.ibexa.co/en/6.0/personalization/raptor_integration/connector_installation_configuration/).
 
 Raptor blocks use different identifiers (`raptor_*`) and a different configuration (feeds, product and content embeds) than Personalization blocks, which are based on scenarios.
 Existing Personalization blocks aren't migrated automatically: you need to recreate your recommendations with Raptor blocks manually.
@@ -110,12 +110,12 @@ In v6.0, it's handled as follows:
 
 ### Minimal custom code update
 
-See [Cohesivo v6.0 renames, deprecations and removals](cohesivo_v6.0_deprecations.md) for the full list of changes.
+See [Cohesivo v6.0 renames, deprecations and removals](https://doc.ibexa.co/en/6.0/release_notes/cohesivo_v6.0_deprecations/) for the full list of changes.
 
 Main goal is to allow `php bin/console` to be usable.
 You can then continue to upgrade to have a working Cohesivo 6.0 core and back office before continuing the update of your custom code.
 
-[Ibexa Rector](rector.md) can help with some of the code changes.
+[Ibexa Rector](https://doc.ibexa.co/en/6.0/resources/rector/) can help with some of the code changes.
 Update or create a `rector.php` file in your project root with `IBEXA_60`, and PHP 8.5 rule sets.
 
 ### Doctrine migrations
@@ -147,7 +147,7 @@ Delete these rows, or point them to an existing language, and run the migrations
 
 ### Empty the background task queue
 
-The message format used for [background task deduplication](cohesivo_v6.0_deprecations.md#ibexamessenger) changed between v5.0 and v6.0.
+The message format used for [background task deduplication](https://doc.ibexa.co/en/6.0/release_notes/cohesivo_v6.0_deprecations/#ibexamessenger) changed between v5.0 and v6.0.
 Before you update, process or manually remove pending messages stored in the `ibexa_messenger_messages` table, so no message in the old format remains.
 
 ### Provision
@@ -188,7 +188,7 @@ With the `--force` option, the command publishes a new version of each affected 
 Every block without a definition is removed from the page.
 The initial language of the published version is preserved.
 Drafts, archived versions, and never-published drafts aren't changed.
-Publishing a new version can remove the oldest archived version of a content item that already has the maximum number of archived versions (5 by default, see [`default_version_archive_limit`](repository_configuration.md#limit-of-archived-content-versions) and [`remove_archived_versions_on_publish`](repository_configuration.md#removing-versions-on-publication)).
+Publishing a new version can remove the oldest archived version of a content item that already has the maximum number of archived versions (5 by default, see [`default_version_archive_limit`](https://doc.ibexa.co/en/6.0/administration/configuration/repository_configuration/#limit-of-archived-content-versions) and [`remove_archived_versions_on_publish`](https://doc.ibexa.co/en/6.0/administration/configuration/repository_configuration/#removing-versions-on-publication)).
 
 ```bash
 php bin/console ibexa:page:remove-undefined-blocks --force
@@ -220,11 +220,11 @@ Notice that the `ez_` prefix has been removed from previous templates.
 php bin/console ibexa:elasticsearch:put-index-template --overwrite
 ```
 
-If you need more options, or if you have several connexions, see [Configure the search engine](configure_elasticsearch.md) for more details.
+If you need more options, or if you have several connexions, see [Configure the search engine](https://doc.ibexa.co/en/6.0/search/search_engines/elasticsearch/configure_elasticsearch/) for more details.
 
 #### Solr
 
-See [Install Solr](install_solr.md) for schema deployment instructions.
+See [Install Solr](https://doc.ibexa.co/en/6.0/search/search_engines/solr_search_engine/install_solr/) for schema deployment instructions.
 
 Notable changes in the Solr schema:
 
@@ -237,25 +237,25 @@ Continue with upgrading your own code.
 
 ### Finalize
 
-Initialize or recompute [Data Intelligence Layer](data_intelligence_layer.md) metrics:
+Initialize or recompute [Data Intelligence Layer](https://doc.ibexa.co/en/6.0/content_management/data_intelligence_layer/data_intelligence_layer/) metrics:
 
 ```bash
 php bin/console ibexa:dil:recompute-metrics
 ```
 
-If you use [GraphQL](graphql.md), regenerate the schema:
+If you use [GraphQL](https://doc.ibexa.co/en/6.0/api/graphql/graphql/), regenerate the schema:
 
 ```bash
 php bin/console ibexa:graphql:generate-schema
 ```
 
-[Reindex](reindex_search.md) the content after the [schema update](#update-search-engine-schema):
+[Reindex](https://doc.ibexa.co/en/6.0/search/reindex_search/) the content after the [schema update](#update-search-engine-schema):
 
 ```bash
 php bin/console ibexa:reindex
 ```
 
-If you use the [Commerce SDK](commerce_sdk.md), reindex the discounts:
+If you use the [Commerce SDK](https://doc.ibexa.co/en/6.0/ibexa_products/commerce_sdk/), reindex the discounts:
 
 ```bash
 php bin/console ibexa:discounts:reindex
@@ -268,7 +268,7 @@ php bin/console cache:clear
 php bin/console cache:pool:clear --all
 ```
 
-You can [purge the HTTP Cache from command line](content_aware_cache.md#purging-from-command-line) if you don't want to wait for it to expire:
+You can [purge the HTTP Cache from command line](https://doc.ibexa.co/en/6.0/infrastructure_and_maintenance/cache/http_cache/content_aware_cache/#purging-from-command-line) if you don't want to wait for it to expire:
 
 ```bash
 php bin/console fos:httpcache:invalidate:tag ez-all
