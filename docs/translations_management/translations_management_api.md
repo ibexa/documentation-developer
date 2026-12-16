@@ -31,7 +31,8 @@ To start bulk translation jobs, use the [REST API](#rest-api).
 Like the **Missing** tab, it searches the content structure and leaves out products.
 
 Pass a [`ContentDiscoveryQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryQuery.html) with the target language code.
-You can also filter the results by content type identifier and by a search phrase, and set sorting and pagination.
+You can also filter the results by content type identifier, by a search phrase, and by a scope, such as a subtree or a source language, and set sorting and pagination.
+For the list of Search Criteria and sort fields, see [Missing translation Search Criteria reference](missing_translation_criteria.md) and [Missing translation Sort Clauses reference](missing_translation_sort_clauses.md).
 The method returns a `SearchResult` with `Content` objects.
 
 ### Read translation analytics
@@ -47,6 +48,7 @@ Without a [`SubtreeCriterion`](/api/php_api/php_api_reference/classes/Ibexa-Cont
 
 You can narrow the results with criteria from the `Ibexa\Contracts\TranslationsManagement\Analytics\Query\Criterion` namespace, for example, by subtree, content type, or publication date.
 Not every provider supports every criterion: an unsupported criterion results in an `UnsupportedCriterionException`.
+For the list of criteria and the providers that support them, see [Translation analytics Search Criteria reference](translation_analytics_criteria.md).
 
 The following example prints the translation coverage of a language and the first content items that miss a translation into it:
 
@@ -58,7 +60,7 @@ The following example prints the translation coverage of a language and the firs
 
 [`JobServiceInterface`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html) gives access to the jobs listed in the **History** tab of Translations hub:
 
-- `findBulkTranslationJobs()` and `countBulkTranslationJobs()` find jobs by status, target language, creator, or title, by using a [`JobQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html)
+- `findBulkTranslationJobs()` and `countBulkTranslationJobs()` find jobs by status, target language, creator, title, or subtree, by using a [`JobQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html)
 - `getBulkTranslationJob()` loads a job by its ID
 - `findJobItems()` lists the items of a job, optionally filtered by item status, review status, target language, or content type, by using a [`JobItemQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html)
 - `reviewBulkTranslationJobItems()` approves or rejects the translations of many job items at once
@@ -68,6 +70,8 @@ The following example prints the translation coverage of a language and the firs
 - `removeBulkTranslationJob()` removes a job, or cancels it first if it's pending or in progress.
   Its `keepDrafts` argument decides whether the drafts that the job created are removed (`false`) or kept (`true`).
   You can keep the drafts only for a job that didn't create all its translations, for example, a cancelled job
+
+For the list of Search Criteria and sort fields, see [Bulk translation job Search Criteria reference](bulk_translation_job_criteria.md) and [Bulk translation job Sort Clauses reference](bulk_translation_job_sort_clauses.md).
 
 Retrying, translating again, and removing happen in the [background](configure_translations_management.md#process-bulk-translation-jobs-in-background).
 
@@ -96,6 +100,7 @@ Unlike `JobServiceInterface::findJobItems()`, it includes translations that edit
 
 Pass a [`ReviewItemQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemQuery.html) with criteria from the `Ibexa\Contracts\TranslationsManagement\ReviewQueue\Values\Criterion` namespace, for example `ReviewStatusCriterion`, `TargetLanguageCriterion`, `JobIdCriterion`, or `ProviderCriterion`, and combine them with `LogicalAnd` and `LogicalOr`.
 Published translations aren't returned.
+For the list of criteria and sort fields, see [Translation review queue Search Criteria reference](review_queue_criteria.md) and [Translation review queue Sort Clauses reference](review_queue_sort_clauses.md).
 Each returned [`ReviewItem`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItem.html) contains the content ID, version number, languages, provider, review status, and, for translations from a bulk translation job, the job context.
 
 ## REST API
@@ -125,6 +130,8 @@ Its endpoints are available under `/api/ibexa/translations-hub/bulk-translation/
 | `GET` | `/translated` | List accepted translations that aren't published yet |
 | `GET` | `/translated/filters` | List the filter choices of the accepted translations list |
 | `POST` | `/translated/bulk-delete` | Delete the drafts of many accepted translations |
+
+For request and response details, see the [REST API reference](https://doc.ibexa.co/en/6.0/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Translations-Management).
 
 To start a job, send the IDs of the content items, the source language, the target languages, and the provider identifier, for example:
 
