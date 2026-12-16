@@ -1,7 +1,7 @@
 ---
 description: Cohesivo v6.0 incorporates features brought by LTS Updates from previous versions, brings upgrades to the tech stack and improvements to developer experience.
 title: Cohesivo v6.0 LTS
-month_change: true 
+month_change: true
 ---
 
 <!-- vale Ibexa.VariablesVersion = NO -->
