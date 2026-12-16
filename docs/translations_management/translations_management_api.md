@@ -131,6 +131,8 @@ Its endpoints are available under `/api/ibexa/translations-hub/bulk-translation/
 | `GET` | `/translated/filters` | List the filter choices of the accepted translations list |
 | `POST` | `/translated/bulk-delete` | Delete the drafts of many accepted translations |
 
+For request and response details, see the [REST API reference](https://doc.ibexa.co/en/6.0/api/rest_api/rest_api_reference/rest_api_reference.html#tag/Translations-Management).
+
 To start a job, send the IDs of the content items, the source language, the target languages, and the provider identifier, for example:
 
 ``` bash
