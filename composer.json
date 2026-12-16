@@ -178,6 +178,26 @@
         "baseline": "Regenerate all baselines (PHPStan, Deptrac, YAML) from current failures"
     },
     "config": {
-        "allow-plugins": false
+        "allow-plugins": false,
+        "policy": {
+            "advisories": {
+                "ignore-id": {
+                    "PKSA-wx46-xs88-8np6": "ibexa/connector-quable v6.0.0, must be removed in v6.0.1",
+                    "PKSA-nc2w-7z6g-9cgp": "ibexa/connector-quable v6.0.0, must be removed in v6.0.1",
+                    "PKSA-ssz8-rhq3-4yrf": "ibexa/connector-quable v6.0.0, must be removed in v6.0.1",
+                    "PKSA-428g-81ff-z5hs": "ibexa/connector-quable v6.0.0, must be removed in v6.0.1",
+                    "PKSA-6qnp-f1m6-z5rd": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12",
+                    "PKSA-4tv9-q4tx-dtbw": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12",
+                    "PKSA-73fb-bh12-j3mr": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12",
+                    "PKSA-xfg8-539h-2dnq": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12",
+                    "PKSA-tmwv-kd81-1s1f": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12",
+                    "PKSA-8zrx-kb98-ks5r": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12",
+                    "PKSA-7hp8-6jmc-8rnm": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12",
+                    "PKSA-yw1m-4rb2-k62j": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12",
+                    "PKSA-8kfs-m8zw-ggzs": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12",
+                    "PKSA-3ncz-km6v-5vjr": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12"
+                }
+            }
+        }
     }
 }
