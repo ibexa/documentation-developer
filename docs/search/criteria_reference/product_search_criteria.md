@@ -24,9 +24,6 @@ To query for products coming from [[= pim_product_name =]], see [[[= pim_product
 |[AttributeName](attributename_criterion.md)|Value of product's attribute name| &#10004;| |
 |[BasePrice](baseprice_criterion.md)|Product's base price| &#10004;| |
 |[BasePriceRange](basepricerange_criterion.md)|Product's base price within a range| &#10004;| |
-|[CatalogIdentifier](catalogidentifier_criterion.md)|Catalog's identifier| &#10004;| |
-|[CatalogName](catalogname_criterion.md)|Catalog's name| &#10004;| |
-|[CatalogStatus](catalogstatus_criterion.md)|Catalog's status| &#10004;| |
 |[CheckboxAttribute](checkboxattribute_criterion.md)|Value of product's checkbox attribute| &#10004;| |
 |[ColorAttribute](colorattribute_criterion.md)|Value of product's color attribute| &#10004;| |
 |[CreatedAt](createdat_criterion.md)|Date and time when product was created| &#10004;| &#10004;|
