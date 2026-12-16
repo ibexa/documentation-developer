@@ -1,7 +1,7 @@
 ---
 description: Configure shopping list limits and the shopping list user role.
 edition: commerce
-month_change: false
+month_change: true
 ---
 
 # Configure shopping list

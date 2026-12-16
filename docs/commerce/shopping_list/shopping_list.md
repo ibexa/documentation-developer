@@ -2,7 +2,7 @@
 description: Shopping list allows users to save potential purchases, recurring product sets, and other items for future use in the cart.
 page_type: landing_page
 edition: commerce
-month_change: false
+month_change: true
 ---
 
 # Shopping list

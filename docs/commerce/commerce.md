@@ -2,7 +2,7 @@
 description: The Commerce SDK adds e-commerce capabilities to Cohesivo, such as cart, checkout, order management, payment, shipping, storefront, discounts, and shopping lists.
 page_type: landing_page
 edition: commerce
-month_change: false
+month_change: true
 ---
 
 # [[= product_name_commerce_sdk =]]

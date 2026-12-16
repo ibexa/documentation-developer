@@ -1,7 +1,7 @@
 ---
 description: Explore the key features, functionalities, and advantages of the Commerce SDK that adds e-commerce capabilities to Cohesivo.
 edition: commerce
-month_change: false
+month_change: true
 ---
 
 # [[= product_name_commerce_sdk =]] product guide
