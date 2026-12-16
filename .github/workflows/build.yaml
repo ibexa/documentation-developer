@@ -117,7 +117,11 @@ jobs:
                   unzip vale.zip -d vale
                   rm vale.zip
                   rm -rf vale/vale-styles-main/tests
-                  mv vale/vale-styles-main/* vale/vale-styles-main/.vale.ini .
+                  mv vale/vale-styles-main/* vale/vale-styles-main/.vale*.ini .
+                  # 6.0 and later, and saas: use the Cohesivo configuration, if vale-styles provides it
+                  if [[ "${{ github.base_ref }}" == 6.* || "${{ github.base_ref }}" == saas ]] && [ -f .vale-cohesivo.ini ]; then
+                      mv .vale-cohesivo.ini .vale.ini
+                  fi
 
             - name: Run Vale.sh
               uses: vale-cli/vale-action@v3
