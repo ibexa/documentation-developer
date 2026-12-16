@@ -47,13 +47,15 @@ Most important is that PHP 8.5 is the minimum required version for Cohesivo 6.0.
     - Replace `ibexa/commerce` with `ibexa/cohesivo-commerce-sdk`
 - Remove now included LTS Update package and change other Ibexa add-on packages to v6.
 
+<!-- markdownlint-disable table-column-count -->
 | Before (5.0) | After (6.0) |
-| --- | --- |
+|:--- |:--- |
 | `"php": ">=8.3"` | `"php": ">=8.5"` |
 | `"symfony\/([^"]+)": "7.4.*"` | `"symfony\/\1": "8.1.*"` |
 | `"require": "7.4.*"` | `"require": "8.1.*"` |
 | `"ibexa\/(headless|experience)": "[^"]+"` | `"ibexa\/cohesivo": "6.0.0"` |
 | `"ibexa\/commerce": "[^"]+"` | `"ibexa\/cohesivo-commerce-sdk": "6.0.0"` |
+<!-- markdownlint-enable table-column-count -->
 
 Update packages:
 
