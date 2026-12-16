@@ -305,6 +305,11 @@ The following events have been added in the v6.0 release:
 
     - [`BrandContextAttributeRenderEvent`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-SiteContext-Event-BrandContextAttributeRenderEvent.html)
 
+??? note "Miscellaneous"
+
+    - [`ResolveGuidelinesEvent`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-ConnectorAi-Events-ResolveGuidelinesEvent.html)
+    - [`EngineFailureEvent`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-ProductCatalog-Events-EngineFailureEvent.html)
+
 #### Twig functions
 
 The following Twig functions have been added in the v6.0 release:
