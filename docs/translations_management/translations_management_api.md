@@ -32,7 +32,7 @@ Like the **Missing** tab, it searches the content structure and leaves out produ
 
 Pass a [`ContentDiscoveryQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryQuery.html) with the target language code.
 You can also filter the results by content type identifier, by a search phrase, and by a scope, such as a subtree or a source language, and set sorting and pagination.
-For the list of search criteria and sort fields, see [Missing translation search criteria reference](missing_translation_criteria.md) and [Missing translation sort clauses reference](missing_translation_sort_clauses.md).
+For the list of Search Criteria and sort fields, see [Missing translation Search Criteria reference](missing_translation_criteria.md) and [Missing translation Sort Clauses reference](missing_translation_sort_clauses.md).
 The method returns a `SearchResult` with `Content` objects.
 
 ### Read translation analytics
@@ -71,7 +71,7 @@ The following example prints the translation coverage of a language and the firs
   Its `keepDrafts` argument decides whether the drafts that the job created are removed (`false`) or kept (`true`).
   You can keep the drafts only for a job that didn't create all its translations, for example, a cancelled job
 
-For the list of search criteria and sort fields, see [Bulk translation job search criteria reference](bulk_translation_job_criteria.md) and [Bulk translation job sort clauses reference](bulk_translation_job_sort_clauses.md).
+For the list of Search Criteria and sort fields, see [Bulk translation job Search Criteria reference](bulk_translation_job_criteria.md) and [Bulk translation job Sort Clauses reference](bulk_translation_job_sort_clauses.md).
 
 Retrying, translating again, and removing happen in the [background](configure_translations_management.md#process-bulk-translation-jobs-in-background).
 

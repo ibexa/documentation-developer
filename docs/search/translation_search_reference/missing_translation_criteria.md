@@ -1,17 +1,17 @@
 ---
-description: Search criteria available to find content that misses a translation in Translations management
+description: Search Criteria available to find content that misses a translation in Translations management
 month_change: true
 ---
 
-# Missing translation search criteria reference
+# Missing translation Search Criteria reference
 
 To [find content that misses translation](translations_management_api.md#find-content-that-misses-translation), [`ContentDiscoveryServiceInterface::findMissingTranslations()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryServiceInterface.html#method_findMissingTranslations) takes a [`ContentDiscoveryQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryQuery.html).
-Unlike other searches, this query doesn't take Search Criterion objects: you set the search criteria as arguments of the query.
+Unlike other searches, this query doesn't take Search Criterion objects: you set the Search Criteria as arguments of the query.
 All the arguments you set must match.
 
 The method runs a [content search](search_api.md), so its results depend on the search engine.
 
-## Missing translation search criteria
+## Missing translation Search Criteria
 
 | Argument | Description |
 |---|---|
@@ -54,4 +54,4 @@ The following example finds the articles about a launch in a subtree that have a
 [[= include_code('code_samples/translations_management/src/Command/MissingTranslationSearchCommand.php', 53, 73, remove_indent=True) =]]
 ```
 
-To sort the results, see [Missing translation sort clauses reference](missing_translation_sort_clauses.md).
+To sort the results, see [Missing translation Sort Clauses reference](missing_translation_sort_clauses.md).

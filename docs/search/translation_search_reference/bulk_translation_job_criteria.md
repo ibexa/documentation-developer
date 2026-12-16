@@ -1,17 +1,17 @@
 ---
-description: Search criteria available for bulk translation jobs and job items of Translations management
+description: Search Criteria available for bulk translation jobs and job items of Translations management
 month_change: true
 ---
 
-# Bulk translation job search criteria reference
+# Bulk translation job Search Criteria reference
 
 To [work with bulk translation jobs](translations_management_api.md#work-with-bulk-translation-jobs), [`JobServiceInterface`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html) searches for jobs and job items by using query objects.
-Unlike other searches, these queries don't take Search Criterion objects: you set the search criteria as arguments of the query.
+Unlike other searches, these queries don't take Search Criterion objects: you set the Search Criteria as arguments of the query.
 All the arguments you set must match.
 
-## Bulk translation job search criteria
+## Bulk translation job Search Criteria
 
-[`findBulkTranslationJobs()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findBulkTranslationJobs) and [`countBulkTranslationJobs()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_countBulkTranslationJobs) take a [`JobQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html) with the following search criteria:
+[`findBulkTranslationJobs()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findBulkTranslationJobs) and [`countBulkTranslationJobs()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_countBulkTranslationJobs) take a [`JobQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html) with the following Search Criteria:
 
 | Argument | Description |
 |---|---|
@@ -23,11 +23,11 @@ All the arguments you set must match.
 
 Jobs that are being removed aren't returned.
 
-To sort the jobs, see [Bulk translation job sort clauses reference](bulk_translation_job_sort_clauses.md).
+To sort the jobs, see [Bulk translation job Sort Clauses reference](bulk_translation_job_sort_clauses.md).
 
-## Bulk translation job item search criteria
+## Bulk translation job item Search Criteria
 
-[`findJobItems()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findJobItems) takes a [`JobItemQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html) with the following search criteria:
+[`findJobItems()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findJobItems) takes a [`JobItemQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobItemQuery.html) with the following Search Criteria:
 
 | Argument | Description |
 |---|---|

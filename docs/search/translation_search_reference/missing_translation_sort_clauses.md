@@ -1,9 +1,9 @@
 ---
-description: Sort clauses available to sort content that misses a translation in Translations management
+description: Sort Clauses available to sort content that misses a translation in Translations management
 month_change: true
 ---
 
-# Missing translation sort clauses reference
+# Missing translation Sort Clauses reference
 
 To sort the content items that [`ContentDiscoveryServiceInterface::findMissingTranslations()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryServiceInterface.html#method_findMissingTranslations) returns, set the following arguments of the [`ContentDiscoveryQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-ContentDiscoveryQuery.html):
 
@@ -13,7 +13,7 @@ To sort the content items that [`ContentDiscoveryServiceInterface::findMissingTr
 You can sort by one field only.
 Without `sortBy`, content items are sorted by [content ID](contentid_sort_clause.md), in the sort direction.
 
-To filter the content items, see [Missing translation search criteria reference](missing_translation_criteria.md).
+To filter the content items, see [Missing translation Search Criteria reference](missing_translation_criteria.md).
 
 ## Sort fields
 

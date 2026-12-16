@@ -1,9 +1,9 @@
 ---
-description: Sort clauses available for bulk translation jobs of Translations management
+description: Sort Clauses available for bulk translation jobs of Translations management
 month_change: true
 ---
 
-# Bulk translation job sort clauses reference
+# Bulk translation job Sort Clauses reference
 
 To sort the bulk translation jobs that [`JobServiceInterface::findBulkTranslationJobs()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-JobServiceInterface.html#method_findBulkTranslationJobs) returns, set the following arguments of the [`JobQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-BulkTranslations-Values-JobQuery.html):
 
@@ -13,7 +13,7 @@ To sort the bulk translation jobs that [`JobServiceInterface::findBulkTranslatio
 You can sort by one field only.
 Without `sortField`, jobs are sorted by creation date, newest first.
 
-To filter the jobs, see [Bulk translation job search criteria reference](bulk_translation_job_criteria.md).
+To filter the jobs, see [Bulk translation job Search Criteria reference](bulk_translation_job_criteria.md).
 Job items can't be sorted.
 
 ## Sort fields
