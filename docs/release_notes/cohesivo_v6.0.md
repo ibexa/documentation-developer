@@ -314,7 +314,7 @@ The following events have been added in the v6.0 release:
 
 The following Twig functions have been added in the v6.0 release:
 
-
+- [`ibexa_format_brand_context_attribute`](https://doc.ibexa.co/en/6.0/templating/twig_function_reference/site_context_twig_functions/#ibexa_format_brand_context_attribute)
 
 #### Other upgrades
 
