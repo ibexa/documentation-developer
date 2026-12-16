@@ -1,6 +1,6 @@
 ---
 description: Get to know Cohesivo - a content management system that combines content management, customer experience, and product catalog capabilities.
-month_change: false
+month_change: true
 ---
 
 # [[= product_name =]] product guide

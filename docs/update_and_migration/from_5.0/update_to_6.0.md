@@ -1,6 +1,6 @@
 ---
 description: Update your installation to v6.0 from the latest v5.0 version.
-month_change: false
+month_change: true
 ---
 
 # Update from v5.0 to Cohesivo v6.0

@@ -1,6 +1,7 @@
 ---
 description: Cohesivo is composed of bundles containing different parts of the application.
 page_type: reference
+month_change: true
 ---
 
 # Bundles
