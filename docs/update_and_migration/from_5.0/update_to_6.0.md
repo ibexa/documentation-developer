@@ -157,7 +157,7 @@ The provision command detects the current version and installs missing base cont
 Especially if you went from Ibexa DXP 5.0 Headless edition to Cohesivo 6.0, you need to run the provisioning command to ensure all required default content is present.
 
 ```bash
-rm src/Migrations/Ibexa/migrations/* # TODO: command can fail on some already existing migration files while it skips already executed migrations.
+rm src/Migrations/Ibexa/migrations/* # Command can fail on some already existing migration files while it properly skips already executed migrations.
 php bin/console ibexa:install:provision
 ```
 
@@ -237,9 +237,7 @@ Continue with upgrading your own code.
 
 ### Finalize
 
-TODO: Check for missing command.
-
-Initialize or recompute Data Intelligence Layer metrics: TODO: link to data_intelligence_layer.md
+Initialize or recompute [Data Intelligence Layer](data_intelligence_layer.md) metrics:
 
 ```bash
 php bin/console ibexa:dil:recompute-metrics
