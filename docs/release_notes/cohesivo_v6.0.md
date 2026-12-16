@@ -99,7 +99,7 @@ It extends [[= product_name =]]'s existing translation capabilities with transla
 
 The **Analytics** screen helps understand your current situation with regard to content translation by showing translation coverage per language, outdated translations, translations that wait for review, the status of bulk translation jobs, and statistics for each translation provider and model.
 
-For more information, see [Translation analytics](https://doc.ibexa.co/en/5.0/multisite/translations_management/translations_management_guide/#translation-data-and-analytics).
+For more information, see [Translation analytics](https://doc.ibexa.co/en/6.0/translations_management/translations_management_guide/#translation-data-and-analytics).
 
 ##### Bulk translations
 
@@ -111,7 +111,7 @@ Here, you can:
 - approve or reject many machine translations at once
 - follow the status of each job
 
-For more information, see [Bulk translations](https://doc.ibexa.co/en/5.0/multisite/translations_management/translations_management_guide/#bulk-translation-jobs)
+For more information, see [Bulk translations](https://doc.ibexa.co/en/6.0/translations_management/translations_management_guide/#bulk-translation-jobs)
 
 #### Data Intelligence Layer
 
