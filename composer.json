@@ -115,7 +115,9 @@
                     "PKSA-7hp8-6jmc-8rnm": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12",
                     "PKSA-yw1m-4rb2-k62j": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12",
                     "PKSA-8kfs-m8zw-ggzs": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12",
-                    "PKSA-3ncz-km6v-5vjr": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12"
+                    "PKSA-3ncz-km6v-5vjr": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12",
+                    "PKSA-q25n-5mw6-kn7b": "ibexa/oauth2-server v4.6.33, must be removed in v4.6.34",
+                    "PKSA-ybnc-wbff-gtp5": "ibexa/oauth2-server v4.6.33, must be removed in v4.6.34"
                 }
             }
         }
