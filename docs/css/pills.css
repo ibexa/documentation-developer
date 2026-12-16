@@ -7,6 +7,13 @@
   margin-right: 8px;
   color: #A32768;
 }
+.pill--cohesivo {
+  color: #4e24a5;
+  border-color: #4e24a5;
+}
+.pill--cohesivo::after {
+  content: "Cohesivo";
+}
 .pill--headless {
   color: #C4234A;
   border-color: #C4234A;
@@ -27,6 +34,13 @@
 }
 .pill--commerce::after {
   content: "Commerce";
+}
+.pill--commerce-sdk {
+  color: #19628f;
+  border-color: #19628f;
+}
+.pill--commerce-sdk::after {
+  content: "Commerce SDK";
 }
 .pill--lts-update {
   color: #5DA7C0;
