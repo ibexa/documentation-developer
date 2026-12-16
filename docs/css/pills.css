@@ -14,12 +14,26 @@
 .pill--cohesivo::after {
   content: "Cohesivo";
 }
+.pill--headless {
+  color: var(--cohesivo-error-80);
+  border-color: var(--cohesivo-error-80);
+}
+.pill--headless::after {
+  content: "Headless";
+}
+.pill--experience {
+  color: var(--cohesivo-warning-110);
+  border-color: var(--cohesivo-warning-110);
+}
+.pill--experience::after {
+  content: "Experience";
+}
 .pill--commerce {
-  color: var(--cohesivo-info-80);
-  border-color: var(--cohesivo-info-80);
+  color: var(--cohesivo-primary-80);
+  border-color: var(--cohesivo-primary-80);
 }
 .pill--commerce::after {
-  content: "Commerce SDK";
+  content: "Commerce";
 }
 .pill--commerce-sdk {
   color: var(--cohesivo-info-80);
