@@ -75,7 +75,7 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
   else
     stability=""
   fi;
-  COMPOSER_AUTH="$(tr -d '\n' < $AUTH_JSON)" $COMPOSER_BINARY create-project ibexa/website-skeleton:$DXP_VERSION . --no-interaction --ignore-platform-reqs --no-scripts $stability;
+  COMPOSER_AUTH="$(tr -d '\n' < $AUTH_JSON)" $COMPOSER_BINARY create-project ibexa/cohesivo-skeleton:$DXP_VERSION . --no-interaction --ignore-platform-reqs --no-scripts $stability;
   cp $AUTH_JSON ./;
   $COMPOSER_BINARY config policy.advisories.ignore-id \
     "PKSA-wx46-xs88-8np6" \
