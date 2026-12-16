@@ -11,7 +11,6 @@ Translations are created per version of the item, so each version of the content
 
 A version always has at least one translation which by default is the *initial/main* translation.
 Further versions can be added, but only for languages that have previously been [added to the global translation list](#adding-available-languages), that is a list of all languages available in the system.
-The maximum number of languages in the system is 62.
 
 Different translations of the same content item can be edited separately.
 This means that different users can work on translations into different languages at the same time.
@@ -22,7 +21,7 @@ However, even if work on a draft takes time and other translations are updated i
 ### Adding available languages
 
 The multilanguage system operates based on a global translation list that contains all languages available in the installation.
-Languages can be [added to this list from the **Admin** panel]([[= user_doc =]]/content_management/translate_content/) in the back office.
+Languages can be [added to this list from the **Administration** panel]([[= user_doc =]]/translations/translate_content/) in the back office.
 After adding a language be sure to dump all assets to the file system:
 
 ```bash
@@ -200,7 +199,7 @@ When this SiteAccess is used, the system goes through this list.
 If a content item is unavailable in the first (prioritized) language, it attempts to use the next language in the list, and more.
 Thanks to this you can have a fallback in case of a lacking translation.
 
-You can also assign a Default content availability flag to content types (available in the **Admin** panel).
+You can also assign a Default content availability flag to content types (available in the **Administration** panel).
 When this flag is assigned, content items of this type are available even when they don't have a language version in any of the languages configured for the current SiteAccess.
 
 If a language isn't provided in the list of prioritized languages and it's not the content item's first language, the URL alias for this content in this language isn't generated.

@@ -243,10 +243,10 @@ For more information, see [Configure translation providers](https://doc.ibexa.co
 
 ### Side-by-side translation view
 
-A [side-by-side translation view]([[= user_doc =]]/content_management/translate_content/#side-by-side-translation-view) displays the source and target text of the content item or product on one screen.
+A [side-by-side translation view]([[= user_doc =]]/translations/translate_content/#side-by-side-translation-view) displays the source and target text of the content item or product on one screen.
 Editors can translate or compare source and target content, copy all content from the source column to the target column in a single action, and use the distraction-free mode for focused editing of individual fields.
 
-For more information, see [User Documentation]([[= user_doc =]]/content_management/translate_content/#side-by-side-translation-view).
+For more information, see [User Documentation]([[= user_doc =]]/translations/translate_content/#side-by-side-translation-view).
 
 ### CLI translation command
 
@@ -885,8 +885,6 @@ It helps editors, store managers, and developers to quickly access relevant cont
 
 The default help menu can be modified to include links to internal editorial guidelines, custom tutorials, or support pages.
 
-![Integrated help menu](../administration/back_office/img/5_0_integrated_help_menu.png)
-
 For more information, see [Integrated help](https://doc.ibexa.co/en/5.0/administration/back_office/integrated_help/).
 
 [[= release_note_entry_end() =]]
@@ -1311,7 +1309,7 @@ With performance, coding safety and security in mind, with this version, Ibexa D
 
 #### OpenAPI support
 
-Adding support for generating the [OpenAPI](https://www.openapis.org/) specification for our REST API makes future changes more manageable, and helps our partners automatically generate REST API clients.
+Adding support for generating the [OpenAPI](https://openapis.org/ ) specification for our REST API makes future changes more manageable, and helps our partners automatically generate REST API clients.
 
 For more information, see [REST API usage](https://doc.ibexa.co/en/5.0/api/rest_api/rest_api_usage/rest_api_usage/#openapi-support).
 

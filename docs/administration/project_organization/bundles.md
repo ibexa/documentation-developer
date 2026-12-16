@@ -10,8 +10,8 @@ You can [create bundles yourself](package_structure.md) or make use of available
 You can also reuse the bundles you create in other projects or share them with the community.
 
 Many [[= product_name =]] functionalities are provided through separate bundles included in the installation.
-You can see the bundles that are automatically installed with [[= product_name =]] in the respective `composer.json` files.
-For example, for [[= product_name =]], see the [JSON file on GitHub](https://github.com/ibexa/cohesivo/blob/6.0/composer.json).
+You can see the bundles that are enabled in your project in the `config/bundles.php` file.
+You can list all the installed bundles with the command `composer show`.
 
 ## Working with bundles
 
@@ -127,7 +127,7 @@ The following [add-ons](cohesivo_products.md#add-ons) are optional and can be in
 |Bundle|Description|
 |---------|-----------|
 |ibexa/async-content-publishing|Asynchronous content publishing|
-|ibexa/cdp|Integration with [[[= product_name_cdp =]]](../../raptor_cdp/raptor_cdp.md)|
+|ibexa/cdp|Integration with [[[= product_name_cdp =]]](/personalization/raptor_cdp/raptor_cdp.md)|
 |[ibexa/cloud](https://github.com/ibexa/cloud)|Integration with [[[= product_name_cloud =]]](/ibexa_cloud/ibexa_cloud.md)|
 |ibexa/connector-actito|[Transactional emails](transactional_emails.md) through Actito|
 |ibexa/connector-quable|Integration with [[[= pim_product_name =]]](../../product_catalog/quable/quable.md)|

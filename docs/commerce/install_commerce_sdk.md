@@ -61,6 +61,14 @@ Some [[= product_name_commerce_sdk =]] features require additional configuration
 - [Configure discounts](configure_discounts.md)
 - [Configure shopping list](configure_shopping_list.md)
 
+## Add base content
+
+The following command add the default content for Commerce SDK features:
+
+```bash
+php bin/console ibexa:install:provision ibexa-cohesivo-commerce-sdk
+```
+
 ## Add transactional emails
 
 You can further extend [[= product_name_commerce_sdk =]] with transactional emails, by installing the Actito connector [add-on](cohesivo_products.md#add-ons).

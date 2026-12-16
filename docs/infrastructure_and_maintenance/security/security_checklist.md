@@ -106,7 +106,7 @@ You can choose to respect it or ignore it in your code.
 It isn't permission-based, and doesn't restrict read access to content.
 Hidden content can be read through other means, like the REST API or GraphQL.
 
-If you need to restrict read access to a given content item, you could create a role that grants read access for a given [**Section**](sections.md) or [**Object State**](object_states.md), and set a different section or object State for the given content.
+If you need to restrict read access to a given content item, you could create a role that grants read access for a given [**Section**](sections.md) or [**Object state**](object_states.md), and set a different section or object State for the given content.
 Or use other permission-based [**Limitations**](limitations.md).
 
 ### Minimize exposure
@@ -137,7 +137,7 @@ This doesn't expose anything that couldn't be detected through other means, but 
 
 ### Limit access to Code blocks
 
-The [Code block]([[= user_doc =]]/content_management/block_reference/#code-block) in Page Builder is designed to accept any HTML, which includes embedded JavaScript.
+The [Custom code block]([[= user_doc =]]/content_management/block_reference/#custom-code-block) in Page Builder is designed to accept any HTML, which includes embedded JavaScript.
 This means that editors who have access to Code blocks could add malicious JS including [cross site scripting (XSS)](https://en.wikipedia.org/wiki/Cross-site_scripting).
 As site administrator, be aware of this when giving editors access to the Page Builder features, and limit that access only to trusted editors.
 You can [limit access to specific blocks per content type]([[= user_doc =]]/content_management/configure_ct_field_settings/#default-configuration-of-pages) by defining which page blocks are available to editors.

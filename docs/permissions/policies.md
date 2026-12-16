@@ -41,6 +41,17 @@ To limit access granted to users through policies, you can use [limitations](lim
 |                                     | <nobr>`delete`</nobr>  | delete an AI action    |                      |
 |                                     | <nobr>`execute`</nobr> | execute an AI action   |                      |
 
+#### Brand context
+
+| Module                                        | Function              | Effect                                              | Possible limitations                                              |
+|-----------------------------------------------|-----------------------|-----------------------------------------------------|-------------------------------------------------------------------|
+| <nobr>`brand_context`</nobr>                  | <nobr>`view`</nobr>   | view brand contexts                                 | [Brand Context](limitation_reference.md#brand-context-limitation) |
+|                                               | <nobr>`create`</nobr> | create brand contexts                               |                                                                   |
+|                                               | <nobr>`edit`</nobr>   | edit brand contexts and their translations          | [Brand Context](limitation_reference.md#brand-context-limitation) |
+|                                               | <nobr>`delete`</nobr> | delete brand contexts                               | [Brand Context](limitation_reference.md#brand-context-limitation) |
+|                                               | <nobr>`assign`</nobr> | assign websites to brand contexts and unassign them | [Brand Context](limitation_reference.md#brand-context-limitation) |
+| <nobr>`brand_context_attributes_config`</nobr> | <nobr>`manage`</nobr> | manage attribute groups and attribute definitions   |                                                                   |
+
 #### Customer groups
 
 | Module                        | Function              | Effect                  | Possible limitations |
@@ -236,12 +247,11 @@ The [discount](discounts.md) policies decide which actions can be executed by gi
 |                        | <nobr>`versionremove`</nobr>      | remove archived content versions                                                                                                        | [Content type](limitation_reference.md#content-type-limitation)<br>[Section](limitation_reference.md#section-limitation)<br>[Owner](limitation_reference.md#owner-limitation)<br>Status<br>[Location](limitation_reference.md#location-limitation)<br>[Subtree](limitation_reference.md#subtree-limitation)<br>[Object State](limitation_reference.md#object-state-limitation)                                                                                                                                                                                                                                                                                                                                                                                                                    |
 |                        | <nobr>`view_embed`</nobr>         | view content embedded in another content item (even when the User isn't allowed to view it as an individual content item)              | [Content type](limitation_reference.md#content-type-limitation)<br>[Section](limitation_reference.md#section-limitation)<br>[Owner](limitation_reference.md#owner-limitation)<br>[Location](limitation_reference.md#location-limitation)<br>[Subtree](limitation_reference.md#subtree-limitation)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
-#### Content collaborative editing
+#### Content sharing
 
 | Module               | Function              | Effect                                                                   | Possible limitations |
 |----------------------|-----------------------|--------------------------------------------------------------------------|----------------------|
-| <nobr>`content`</nobr> | <nobr>`share`</nobr> | share content drafts with internal and external users through [collaborative editing](collaborative_editing.md)    |[Owner](limitation_reference.md#collaborative-editing-owner-limitation)<br>[PublicLink](limitation_reference.md#collaborative-editing-publiclink-limitation)<br>[Scope](limitation_reference.md#collaborative-editing-scope-limitation) |
-| <nobr>`rte`</nobr> | <nobr>`edit`</nobr> | use [Real-time editing](collaborative_editing_guide.md#real-time-editing)    |                      |
+| <nobr>`content`</nobr> | <nobr>`share`</nobr> | share content drafts with internal and external users through [Content sharing](content_sharing.md)    |[Owner](limitation_reference.md#content-sharing-owner-limitation)<br>[PublicLink](limitation_reference.md#content-sharing-publiclink-limitation)<br>[Scope](limitation_reference.md#content-sharing-scope-limitation) |
 
 #### Content types
 
@@ -281,6 +291,16 @@ The [discount](discounts.md) policies decide which actions can be executed by gi
 | <nobr>`comparison`</nobr> | <nobr>`view`</nobr>         | view version comparison                |                                                                               |
 | <nobr>`workflow`</nobr>   | <nobr>`change_stage`</nobr> | change stage in the specified workflow | [Workflow Transition](limitation_reference.md#workflow-transition-limitation) |
 
+#### Webhooks
+
+| Module                 | Function              | Effect                                                                                                    | Possible limitations |
+|------------------------|-----------------------|-----------------------------------------------------------------------------------------------------------|----------------------|
+| <nobr>`webhook`</nobr> | <nobr>`create`</nobr> | create [webhooks](webhooks_guide.md)                                                                      |                      |
+|                        | <nobr>`delete`</nobr> | delete webhooks together with their delivery log                                                          |                      |
+|                        | <nobr>`read`</nobr>   | view the **Webhooks** item in the **Admin** menu, the webhook list, webhook details, and the delivery log |                      |
+|                        | <nobr>`test`</nobr>   | send test deliveries                                                                                      |                      |
+|                        | <nobr>`update`</nobr> | edit, enable, and disable webhooks, regenerate signing secrets, and re-send deliveries                    |                      |
+
 ### Product catalog
 
 #### Catalogs
@@ -305,11 +325,11 @@ The [discount](discounts.md) policies decide which actions can be executed by gi
 
     The `ProductType` limitation can't be used when using [[[= pim_product_name =]]](/product_catalog/quable/quable.md).
 
-#### Product collaborative editing
+#### Product sharing
 
 | Module               | Function              | Effect                                                                   | Possible limitations |
 |----------------------|-----------------------|--------------------------------------------------------------------------|----------------------|
-| <nobr>`product`</nobr> | <nobr>`share`</nobr> | share products with internal and external users through [collaborative editing](collaborative_editing.md)    |[Owner](limitation_reference.md#collaborative-editing-owner-limitation)<br>[PublicLink](limitation_reference.md#collaborative-editing-publiclink-limitation)<br>[Scope](limitation_reference.md#collaborative-editing-scope-limitation) |
+| <nobr>`product`</nobr> | <nobr>`share`</nobr> | share products with internal and external users through [Content sharing](content_sharing.md)    |[Owner](limitation_reference.md#content-sharing-owner-limitation)<br>[PublicLink](limitation_reference.md#content-sharing-publiclink-limitation)<br>[Scope](limitation_reference.md#content-sharing-scope-limitation) |
 
 #### Product types
 
