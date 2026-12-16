@@ -86,7 +86,9 @@ Existing Personalization blocks aren't migrated automatically: you need to recre
 To make `php bin/console` work again, remove everything that relies on the Personalization package from your project:
 
 - custom code and templates
-- configuration, including the `ibexa_personalization` configuration keys
+- the `IbexaPersonalizationBundle` entry in `config/bundles.php`
+- configuration, including the `ibexa.system.<scope>.personalization` settings
+- the `PERSONALIZATION_CUSTOMER_ID`, `PERSONALIZATION_LICENSE_KEY`, and `PERSONALIZATION_HOST_URI` environment variables
 - routes, for example `config/routes/ibexa_personalization.yaml`
 - tracking scripts
 
