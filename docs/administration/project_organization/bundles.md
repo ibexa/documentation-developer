@@ -10,8 +10,7 @@ You can [create bundles yourself](package_structure.md) or make use of available
 You can also reuse the bundles you create in other projects or share them with the community.
 
 Many [[= product_name =]] functionalities are provided through separate bundles included in the installation.
-You can see the bundles that are automatically installed with [[= product_name =]] in the respective `composer.json` files.
-For example, for [[= product_name =]], see the [JSON file on GitHub](https://github.com/ibexa/cohesivo/blob/6.0/composer.json).
+You can see the bundles that are enabled in your project in the `config/bundles.php` file.
 
 ## Working with bundles
 
