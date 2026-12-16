@@ -266,7 +266,7 @@ For a description of the side-by-side view and its functions from the editor's p
 
 ### User settings
 
-The Translations management package adds preferences that editors can configure under their [user settings]([[= user_doc =]]/getting_started/get_started/#user-settings).
+The Translations management package adds preferences that editors can configure under their [user settings]([[= user_doc =]]/getting_started/get_started/#view-and-edit-user-settings).
 Each editor can configure them independently, and they don't affect other users.
 
 For example, editors can choose whether the target language column appears on the left or right in the side-by-side translation view.
