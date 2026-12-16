@@ -21,9 +21,9 @@ Job items can't be sorted.
 | Sort field | Sorting based on |
 |---|---|
 | `CREATED_AT` | Creation date of the job |
-| `CREATOR` | Name of the user who created the job, ordered as the search engine orders content names. Jobs whose creator doesn't exist anymore or can't be read by the current user come last in both directions |
+| `CREATOR` | Name of the user who created the job, ordered as the search engine orders content names. Jobs whose creator doesn't exist anymore come last in both directions |
 | `STATUS` | Status of the job, in the order of the job lifecycle: `pending`, `in_progress`, `for_review`, `completed`, `failed`, `cancelled` |
-| `TARGET_LANGUAGE` | Name of the target language, case-insensitive. For a job with several target languages, the first name in alphabetical order |
+| `TARGET_LANGUAGE` | Name of the target language, case-insensitive. For a job with several target languages, the first name in alphabetical order. Jobs without items come last in both directions |
 | `TITLE` | Title of the job, case-insensitive. Untitled jobs come first in ascending order |
 
 Text fields follow the database collation for accents and locale ordering.

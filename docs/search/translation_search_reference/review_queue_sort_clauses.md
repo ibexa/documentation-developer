@@ -20,7 +20,7 @@ Translations that are equal for all of them are ordered by creation, oldest firs
 
 | Sort field | Sorting based on |
 |---|---|
-| `JOB_CREATOR` | Name of the user who created the bulk translation job, ordered as the search engine orders content names. Individual translations, and translations whose job creator doesn't exist anymore or can't be read by the current user, come last in both directions |
+| `JOB_CREATOR` | Name of the user who created the bulk translation job, ordered as the search engine orders content names. Individual translations, and translations whose job creator doesn't exist anymore, come last in both directions |
 | `NAME` | Content name, case-insensitive: the source language name of the published version, or the main language name if there is none. Accents and locale ordering follow the database collation |
 | `PROVIDER` | Identifier of the translation provider |
 | `REVIEW_STATUS` | Review status |

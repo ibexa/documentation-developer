@@ -29,7 +29,7 @@ Not every provider supports every Criterion:
 | [ContentTypeCriterion](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-ContentTypeCriterion.html) | Find content items of any of the given content types, identified by content type identifier | &#10004; | &#10004; | &#10004; |
 | [LogicalAnd](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-LogicalAnd.html) | Composite criterion to group multiple criteria using the AND condition | &#10004; | &#10004; | &#10004; |
 | [PublishedSinceCriterion](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-PublishedSinceCriterion.html) | Count only content item and language pairs whose translation or source was published at or after the given date | &#10004; | | |
-| [SubtreeCriterion](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-SubtreeCriterion.html) | Find content items located in any of the given subtrees, identified by location path string, for example, `/1/2/` | &#10004; | &#10004; | &#10004; |
+| [SubtreeCriterion](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-Analytics-Query-Criterion-SubtreeCriterion.html) | Find content items located in any of the given subtrees, identified by location path string, for example, `/1/2/`. `TranslationCoverageProviderInterface` accepts only one location path string | &#10004; | &#10004; | &#10004; |
 
 Translation analytics Search Criteria follow these rules:
 
@@ -52,6 +52,8 @@ Instead, `TranslationBacklogQuery` takes the following sorting arguments:
 - `sortDirection` - [`SortDirection::ASC`, `SortDirection::DESC`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-CoreSearch-Values-Query-SortDirection.html), or `null` (default) for the natural order of the sort field: highest drift first, or names from A to Z
 
 Ties are ordered by content ID and language code.
+
+Missing translations always come after the outdated ones, ordered by content ID and language code, whatever the sorting arguments.
 
 `TranslationBacklogQuery` accepts several language codes only with a `BacklogActionCriterion` that contains `TranslationBacklogAction::Update` alone.
 

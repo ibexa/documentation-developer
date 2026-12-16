@@ -32,12 +32,12 @@ A [`ContentDiscoveryScope`](/api/php_api/php_api_reference/classes/Ibexa-Contrac
 
 | Argument | Description |
 |---|---|
-| `sourceLanguageCode` | Find content items that have a translation in the language with the given code, to translate from it |
 | `sourceContentId` | Find the content item with the given ID |
 | `sourceLocationId` | Find the content item at the location with the given ID |
-| `includeSubtree` | With `true`, `sourceLocationId` finds the content items in the subtree of the location, including the location itself. The default is `false` |
+| `sourceLanguageCode` | Find content items that have a translation in the language with the given code, to translate from it |
 | `contentIds` | Find the content items with any of the given IDs |
 | `locationIds` | Find the content items at any of the locations with the given IDs |
+| `includeSubtree` | With `true`, `sourceLocationId` finds the content items in the subtree of the location, including the location itself. The default is `false` |
 
 A content item must match at least one of `sourceContentId`, `sourceLocationId`, `contentIds`, and `locationIds`, if you set any.
 If you set `sourceLanguageCode`, it must match too.

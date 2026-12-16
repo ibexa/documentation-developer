@@ -41,7 +41,7 @@ Job items can't be sorted: they're returned in the order of their creation.
 
 ## Example
 
-The following example finds the jobs from the content tree that have "launch" in their title and translate into a language, newest first.
+The following example finds the jobs from the content tree that have "launch" in their title, translate into a language, and wait for review or are completed, newest first.
 For each job, it counts the articles whose translation waits for review:
 
 ``` php

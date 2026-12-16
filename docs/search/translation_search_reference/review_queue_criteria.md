@@ -9,13 +9,14 @@ Translation review queue Search Criteria are found in the [`Ibexa\Contracts\Tran
 Use them to [find machine translations by review status](translations_management_api.md#find-translations-by-review-status) with the following methods of [`ReviewItemServiceInterface`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html):
 
 - [`findReviewItems()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findReviewItems), with the Criterion as the first argument of a [`ReviewItemQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-ReviewItemQuery.html).
-  To sort the results, see [Translation review queue Sort Clauses reference](review_queue_sort_clauses.md)
-- [`findDistinctContentTypeIdentifiers()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findDistinctContentTypeIdentifiers), [`findDistinctTargetLanguageIds()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findDistinctTargetLanguageIds), and [`findDistinctCreatorIds()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findDistinctCreatorIds), with the Criterion as argument, to list the values available among the matching translations, for example, to build filters
+  To sort the results, see [Translation review queue Sort Clauses reference](review_queue_sort_clauses.md).
+- [`findNewestJobTitles()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findNewestJobTitles), [`findDistinctContentTypeIdentifiers()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findDistinctContentTypeIdentifiers), [`findDistinctTargetLanguageIds()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findDistinctTargetLanguageIds), and [`findDistinctCreatorIds()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-ReviewItemServiceInterface.html#method_findDistinctCreatorIds), with the Criterion as an optional argument, to list the values available among the matching translations, for example, to build filters
 
 ## Translation review queue Search Criteria
 
 Translation review queue Search Criteria implement the [`CriterionInterface`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-TranslationsManagement-ReviewQueue-Values-Criterion-CriterionInterface.html) interface.
 Only the Criteria from this namespace are supported: you can't create custom ones.
+`LogicalAnd` and `LogicalOr` are the only composite Criteria: there is no `LogicalNot`.
 
 | Criterion | Description |
 |---|---|
@@ -39,6 +40,7 @@ Only the Criteria from this namespace are supported: you can't create custom one
 The following example finds the translations into a language that wait for review, and that nobody reviewed yet or that wait for more than a week:
 
 ``` php
+[[= include_code('code_samples/translations_management/src/Command/TranslationsSearchCommand.php', 7, 7) =]]
 [[= include_code('code_samples/translations_management/src/Command/TranslationsSearchCommand.php', 15, 18) =]]
 
 // ...
