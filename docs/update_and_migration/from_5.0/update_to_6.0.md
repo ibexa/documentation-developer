@@ -78,7 +78,7 @@ The recipes can update the `config/bundles.php` file, but bundle declaration cou
 ### Remove Personalization
 
 The `ibexa/personalization` package is discontinued and isn't available for [[= product_name =]] 6.0.
-It is replaced by the [Raptor connector](raptor_connector_guide.md) (`ibexa/connector-raptor`), and by the [Raptor CDP](raptor_cdp_guide.md) for customer data.
+It is replaced by the [Raptor connector](raptor_connector_guide.md) (`ibexa/connector-raptor`).
 
 Raptor blocks use different identifiers (`raptor_*`) and a different configuration (feeds, product and content embeds) than Personalization blocks, which are based on scenarios.
 Existing Personalization blocks aren't migrated automatically: you need to recreate your recommendations with Raptor blocks manually.
