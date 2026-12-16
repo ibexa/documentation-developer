@@ -1,6 +1,7 @@
 ---
 description: Learn about Cohesivo, the Commerce SDK, LTS Updates, and add-ons, and the features that each of them brings.
 page_type: landing_page
+month_change: true
 ---
 
 # [[= product_name =]] products
