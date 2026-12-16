@@ -660,6 +660,8 @@ plugins:
 
             'administration/admin_panel/segments_admin_panel.md': 'personalization/audiences/audiences.md'
 
+            'release_notes/ibexa_dxp_v6.0.md': 'release_notes/cohesivo_v6.0.md'
+
     - llmstxt:
         preprocess: llmstxt_preprocess.py
         # The "> " prefix renders the description as a blockquote summary,
