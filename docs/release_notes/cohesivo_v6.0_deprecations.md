@@ -27,12 +27,12 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 ## Removed packages
 
 - The `ibexa/app-switcher` package, and its `IbexaAppSwitcherBundle`, is no longer part of the 6.0.
-- The `ibexa/automated-translation` package is no longer available as an opt-in. Use [Translations management](configure_translations_management.md) instead.
+- The `ibexa/automated-translation` package is no longer available as an opt-in. Use [Translations management](https://doc.ibexa.co/en/6.0/translations_management/configure_translations_management/) instead.
 - The `ibexa/personalization` package is discontinued and isn't available for 6.0.
-  Use the [Raptor connector](raptor_connector_guide.md) (`ibexa/connector-raptor`) instead.
+  Use the [Raptor connector](https://doc.ibexa.co/en/6.0/personalization/raptor_integration/raptor_connector_guide/) (`ibexa/connector-raptor`) instead.
   Existing Personalization blocks aren't migrated automatically.
-  See [Remove Personalization](update_to_6.0.md#remove-personalization) for the upgrade steps.
-- The `ibexa/fieldtype-richtext-rte` and `ibexa/ckeditor-premium` packages are removed, because real-time collaborative editing is discontinued. Content can only be shared for preview with [Content sharing](content_sharing.md). Remove the `rte/edit` policy from your roles.
+  See [Remove Personalization](https://doc.ibexa.co/en/6.0/update_and_migration/from_5.0/update_to_6.0/#remove-personalization) for the upgrade steps.
+- The `ibexa/fieldtype-richtext-rte` and `ibexa/ckeditor-premium` packages are removed, because real-time collaborative editing is discontinued. Content can only be shared for preview with [Content sharing](https://doc.ibexa.co/en/6.0/content_management/content_sharing/content_sharing/). Remove the `rte/edit` policy from your roles.
 
 ## PHP API changes
 
@@ -46,7 +46,7 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 
 | Deprecated since | Entity                                                                   | Change                                                                                                                                                                                                    |
 | --- |---------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| v5.0.10 | `\Ibexa\Contracts\AutomatedTranslation`  | The `ibexa/automated-translation` package is replaced by `ibexa/translations-management`. For Translations management API, see [`Ibexa\Contracts\TranslationsManagement`](/api/php_api/php_api_reference/namespaces/ibexa-contracts-translationsmanagement.html). |
+| v5.0.10 | `\Ibexa\Contracts\AutomatedTranslation`  | The `ibexa/automated-translation` package is replaced by `ibexa/translations-management`. For Translations management API, see [`Ibexa\Contracts\TranslationsManagement`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/namespaces/ibexa-contracts-translationsmanagement.html). |
 
 ### ibexa/content-forms
 
@@ -58,9 +58,9 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 
 | Deprecated since | Entity                                                                   | Change                                                                                                                                                                                                    |
 | --- |---------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| N/A | `\Ibexa\HttpCache\ResponseTagger\Delegator\DispatcherTagger`  | With `kernel.debug` enabled, [`DispatcherTagger`](content_aware_cache.md#dispatchertagger) will throw an exception when you pass an unsupported value instead of silently ignoring it. |
-| v5.0.7 | [`ResponseTagger::supports`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-HttpCache-ResponseTagger-ResponseTagger.html#) | Method added to the interface. All implementations must specify [the value they support for tagging](content_aware_cache.md#delegator-and-value-taggers). |
-| v1.12 | `X-Location-Id` response header | No longer translated into cache tags, and no longer removed from the response. `XLocationIdResponseSubscriber` is removed. Tag responses in custom controllers with [`ResponseTagger` or `ContentTagInterface`](content_aware_cache.md#response-tagging-in-controllers) instead. |
+| N/A | `\Ibexa\HttpCache\ResponseTagger\Delegator\DispatcherTagger`  | With `kernel.debug` enabled, [`DispatcherTagger`](https://doc.ibexa.co/en/6.0/infrastructure_and_maintenance/cache/http_cache/content_aware_cache/#dispatchertagger) will throw an exception when you pass an unsupported value instead of silently ignoring it. |
+| v5.0.7 | [`ResponseTagger::supports`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-HttpCache-ResponseTagger-ResponseTagger.html#method_supports) | Method added to the interface. All implementations must specify [the value they support for tagging](https://doc.ibexa.co/en/6.0/infrastructure_and_maintenance/cache/http_cache/content_aware_cache/#delegator-and-value-taggers). |
+| v1.12 | `X-Location-Id` response header | No longer translated into cache tags, and no longer removed from the response. `XLocationIdResponseSubscriber` is removed. Tag responses in custom controllers with [`ResponseTagger` or `ContentTagInterface`](https://doc.ibexa.co/en/6.0/infrastructure_and_maintenance/cache/http_cache/content_aware_cache/#response-tagging-in-controllers) instead. |
 
 ### ibexa/collaboration
 
@@ -72,7 +72,7 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 
 | Deprecated since | Entity                                                                                                                                                      | Change                                                                                                                                                          |
 | --- |-------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| N/A | <nobr>[`ValidationError::getTranslatableMessage`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-FieldType-ValidationError.html#method_getTranslatableMessage)</nobr> | Return type narrowed from [`Translation`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-Values-Translation.html) to [`Message`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-Values-Translation-Message.html) \| [`Plural`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-Values-Translation-Plural.html). Custom `ValidationError` implementations must update their return type. |
+| N/A | <nobr>[`ValidationError::getTranslatableMessage`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-FieldType-ValidationError.html#method_getTranslatableMessage)</nobr> | Return type narrowed from [`Translation`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-Values-Translation.html) to [`Message`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-Values-Translation-Message.html) \| [`Plural`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-Values-Translation-Plural.html). Custom `ValidationError` implementations must update their return type. |
 | N/A | `\Ibexa\Core\Persistence\Legacy\Content\Language\MaskGenerator` | Removed. Content items, versions, URL aliases, content types, and object states no longer store their languages in a language bitmask, which removes the limit of 62 languages. Language IDs are no longer powers of two. To convert between language codes and IDs, use `\Ibexa\Contracts\Core\Persistence\Content\Language\Handler`, for example, `loadByLanguageCode()` or `loadList()`. To get the languages of content items or versions, use `\Ibexa\Core\Persistence\Legacy\Content\Gateway::loadContentTranslations()` and `loadVersionTranslations()`, or the public API, for example, `VersionInfo::getLanguageCodes()`. |
 | N/A | `\Ibexa\Core\Persistence\Legacy\SharedGateway\Gateway::getSetNameLanguageMaskSubQuery` | Removed, with no replacement. Content languages are stored in the `ibexa_content_translation` and `ibexa_content_version_translation` tables. |
 | N/A | `\Ibexa\Core\Persistence\Legacy\Content\Gateway` | New abstract methods: `loadContentTranslations()` and `loadVersionTranslations()`. Classes that extend the gateway directly must implement them. |
@@ -85,14 +85,14 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 | N/A | `\Ibexa\Core\Search\Legacy\Content\Common\Gateway\CriterionHandler\FieldBase::__construct`, and the constructors of the `Field` and `FieldEmpty` criterion handlers and of `\Ibexa\Core\Search\Legacy\Content\Common\Gateway\SortClauseHandler\Field` | New required last argument: `\Ibexa\Core\Search\Legacy\Content\Common\Gateway\LanguagePriorityConditionBuilder`. The three criterion handlers also take a new `\Ibexa\Core\Persistence\Doctrine\JoinedTablesTracker` argument before it. Custom Search Criterion handlers for the Legacy search engine that extend these classes must pass them to the parent constructor. |
 | N/A | Constructors of other Legacy storage and Legacy search services that took `MaskGenerator`, for example, `\Ibexa\Core\Persistence\Legacy\Content\UrlAlias\Handler`, `\Ibexa\Core\Persistence\Legacy\Filter\Gateway\Content\Mapper\DoctrineGatewayDataMapper`, the `DoctrineDatabase` gateways, and the `FullText` and `LanguageCode` criterion handlers | The `MaskGenerator` argument is removed, or replaced with `\Ibexa\Contracts\Core\Persistence\Content\Language\Handler` or `LanguagePriorityConditionBuilder`. If you extend or decorate these services, update your code and service definitions. |
 | N/A | `\Ibexa\Core\Search\Legacy\Content\Handler::extractMatchedLanguage` | Protected method. Takes a single language ID, or `null`, instead of a language mask, main language ID, and language settings, and returns `?string`. Subclasses that override it must update its signature. |
-| eZ Platform v2.5 | <nobr>[`\Ibexa\Contracts\Core\FieldType\FieldType`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-FieldType-FieldType.html)</nobr> | Implements [`Comparable`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-FieldType-Comparable.html). Custom field types extending this class directly must implement `valuesEqual(Value $value1, Value $value2): bool`. `ContentService` no longer falls back to comparing `toHash()` results for field types that don't implement it. Field types extending `\Ibexa\Core\FieldType\FieldType` or `\Ibexa\Contracts\Core\FieldType\Generic\Type` already inherit an implementation. |
+| eZ Platform v2.5 | <nobr>[`\Ibexa\Contracts\Core\FieldType\FieldType`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-FieldType-FieldType.html)</nobr> | Implements [`Comparable`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-FieldType-Comparable.html). Custom field types extending this class directly must implement `valuesEqual(Value $value1, Value $value2): bool`. `ContentService` no longer falls back to comparing `toHash()` results for field types that don't implement it. Field types extending `\Ibexa\Core\FieldType\FieldType` or `\Ibexa\Contracts\Core\FieldType\Generic\Type` already inherit an implementation. |
 
 ### ibexa/messenger
 
 | Deprecated since | Entity                                                                          | Change                                              |
 | --- |------------------------------------------------------------------------------------|-----------------------------------------------------------|
-| v5.0.9 | [`\Ibexa\Contracts\Messenger\Stamp\SudoStamp`](background_tasks.md#sudostamp)     | No longer attached automatically to every dispatched message. For messages that should be processed without taking permissions into account, always attach the SudoStamp manually.                                             |
-| v5.0.9 | <nobr>`\Ibexa\Bundle\Messenger\Stamp\DeduplicateStamp`</nobr>                                     | Moved to `\Ibexa\Contracts\Messenger\Stamp\DeduplicateStamp`. Covered by [[[= product_name_base =]] Rector](../resources/rector.md) refactoring rules. |
+| v5.0.9 | [`\Ibexa\Contracts\Messenger\Stamp\SudoStamp`](https://doc.ibexa.co/en/6.0/infrastructure_and_maintenance/background_tasks/#sudostamp)     | No longer attached automatically to every dispatched message. For messages that should be processed without taking permissions into account, always attach the SudoStamp manually.                                             |
+| v5.0.9 | <nobr>`\Ibexa\Bundle\Messenger\Stamp\DeduplicateStamp`</nobr>                                     | Moved to `\Ibexa\Contracts\Messenger\Stamp\DeduplicateStamp`. Covered by [[[= product_name_base =]] Rector](https://doc.ibexa.co/en/6.0/resources/rector/) refactoring rules. |
 | v5.0.10 | <nobr>[`\Ibexa\Contracts\Messenger\Stamp\DeduplicateStamp`](https://doc.ibexa.co/en/5.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Messenger-Stamp-DeduplicateStamp.html)</nobr>                               | Replaced in v6.0 with [`\Symfony\Component\Messenger\Stamp\DeduplicateStamp`]([[= symfony_doc =]]/messenger.html#message-deduplication). A Rector rule will be available for the Cohesivo 6.0 upgrade. Until then, keep using the deprecated `\Ibexa\Contracts\Messenger\Stamp\DeduplicateStamp`, as Ibexa DXP 5.0 doesn't handle the native Symfony stamp. |
 
 ### ibexa/product-catalog
@@ -130,7 +130,7 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 
 | Deprecated since | Entity | Change |
 | --- | --- | --- |
-| v4.5 | [`\Ibexa\Contracts\Taxonomy\Search\Query\Criterion\TaxonomyEntryId`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Taxonomy-Search-Query-Criterion-TaxonomyEntryId.html) | The `$taxonomyIdentifier` constructor argument is required. See [TaxonomyEntryId Criterion](taxonomy_entry_id.md). |
+| v4.5 | [`\Ibexa\Contracts\Taxonomy\Search\Query\Criterion\TaxonomyEntryId`](https://doc.ibexa.co/en/6.0/api/php_api/php_api_reference/classes/Ibexa-Contracts-Taxonomy-Search-Query-Criterion-TaxonomyEntryId.html) | The `$taxonomyIdentifier` constructor argument is required. See [TaxonomyEntryId Criterion](https://doc.ibexa.co/en/6.0/search/criteria_reference/taxonomy_entry_id/). |
 
 ### ibexa/translations-management
 
@@ -142,8 +142,8 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 
 | Deprecated since | Entity                                                    | Change                                                                                                                       |
 | --- |----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| N/A | `\Ibexa\User\UserSetting\Group\LocationGroup`                   | Renamed to `\Ibexa\User\UserSetting\Group\LocaleGroup`. The [user setting](add_user_setting.md) group identifier `location` is renamed to `locale`. Custom settings registered under the `location` identifier must be updated to use `locale` instead. |
-| v4.6 | `ibexa_user_get_current()` Twig function | Removed. Use [`ibexa_current_user()`](user_twig_functions.md#ibexa_current_user) instead. |
+| N/A | `\Ibexa\User\UserSetting\Group\LocationGroup`                   | Renamed to `\Ibexa\User\UserSetting\Group\LocaleGroup`. The [user setting](https://doc.ibexa.co/en/6.0/administration/back_office/add_user_setting/) group identifier `location` is renamed to `locale`. Custom settings registered under the `location` identifier must be updated to use `locale` instead. |
+| v4.6 | `ibexa_user_get_current()` Twig function | Removed. Use [`ibexa_current_user()`](https://doc.ibexa.co/en/6.0/templating/twig_function_reference/user_twig_functions/#ibexa_current_user) instead. |
 | N/A | `\Ibexa\User\Form\Data\UserPasswordResetData` | The content type constructor argument, `getContentType()` and `setContentType()` are removed. Pass the content type to `\Ibexa\User\Form\Factory\FormFactory::resetUserPassword()`, which now requires it, or as the `content_type` option of `UserPasswordResetType`. |
 
 ## Database schema
@@ -156,13 +156,13 @@ Custom SQL queries and custom Search Criterion handlers for the Legacy search en
 
 | Old name | New name / Comment |
 | --- | --- |
-| `ibexa_system_info.system_info.powered_by.release` | Removed. See [X-Powered-By header](devops.md#x-powered-by-header) for how the header works in Cohesivo v6.0. |
+| `ibexa_system_info.system_info.powered_by.release` | Removed. See [X-Powered-By header](https://doc.ibexa.co/en/6.0/infrastructure_and_maintenance/devops/#x-powered-by-header) for how the header works in Cohesivo v6.0. |
 
 ## Console commands
 
 | Command | Comment |
 | --- | --- |
-| `ibexa:migrate:flex-workflow` | Removed. The command migrated Flex Workflow data from eZ Platform v2.5 to the Quick Review workflow. If you still have Flex Workflow data, migrate it as described in [Update workflow](6_update_workflow.md) before you upgrade to v6.0. |
+| `ibexa:migrate:flex-workflow` | Removed. The command migrated Flex Workflow data from eZ Platform v2.5 to the Quick Review workflow. If you still have Flex Workflow data, migrate it as described in [Update workflow](https://doc.ibexa.co/en/6.0/update_and_migration/from_2.5/update_code/6_update_workflow/) before you upgrade to v6.0. |
 
 ## Back office label renames
 
