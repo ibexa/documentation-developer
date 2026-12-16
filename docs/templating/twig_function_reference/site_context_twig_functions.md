@@ -2,6 +2,7 @@
 description: Site context Twig functions return the website selected in the back office, determine if a location is site context-aware, and render brand context attribute values.
 edition: experience
 page_type: reference
+month_change: true
 ---
 
 # Site context Twig functions
