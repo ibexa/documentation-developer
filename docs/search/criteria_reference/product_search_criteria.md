@@ -56,3 +56,54 @@ To query for products coming from [[= pim_product_name =]], see [[[= pim_product
 |[SymbolAttribute](symbolattribute_criterion.md)|Value of product's symbol attribute| &#10004;| |
 |[UpdatedAt](updated_at_criterion.md)|Product modification date| &#10004;| &#10004;|
 |[UpdatedAtRange](updated_at_range_criterion.md)|Product modification date range| &#10004;| |
+
+## Combine Product and Catalog Search Criteria
+
+No product Search Criterion matches products based on the catalog they belong to.
+A catalog doesn't contain a list of products: it stores product Search Criteria, and its products are the ones that match them.
+To get those Criteria, use [`CatalogInterface::getQuery()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-ProductCatalog-Values-CatalogInterface.html#method_getQuery).
+
+To search for products within a catalog, combine the catalog's Criteria with your own by using the `LogicalAnd` Criterion.
+For an example with a single catalog, see [Get products in catalog](catalog_api.md#get-products-in-catalog).
+
+To search for products within several catalogs, first find the catalogs with [Catalog Search Criteria](catalog_search_criteria.md).
+Then, combine their Criteria with the `LogicalOr` Criterion.
+If no catalog matches, don't run the product search: a `LogicalOr` Criterion with no Criteria isn't supported.
+
+The following example finds the products whose name starts with "Standing" in published catalogs whose name starts with "Acme":
+
+```php
+use Ibexa\Contracts\CoreSearch\Values\Query\Criterion\FieldValueCriterion;
+use Ibexa\Contracts\CoreSearch\Values\Query\Criterion\LogicalAnd;
+use Ibexa\Contracts\ProductCatalog\Values\Catalog\CatalogQuery;
+use Ibexa\Contracts\ProductCatalog\Values\Catalog\Query\Criterion\CatalogName;
+use Ibexa\Contracts\ProductCatalog\Values\Catalog\Query\Criterion\CatalogStatus;
+use Ibexa\Contracts\ProductCatalog\Values\Product\ProductQuery;
+use Ibexa\Contracts\ProductCatalog\Values\Product\Query\Criterion;
+
+// ...
+
+$catalogs = $this->catalogService->findCatalogs(new CatalogQuery(
+    new LogicalAnd(
+        new CatalogStatus('published'),
+        new CatalogName('Acme', FieldValueCriterion::COMPARISON_STARTS_WITH)
+    )
+));
+
+$catalogCriteria = [];
+foreach ($catalogs as $catalog) {
+    $catalogCriteria[] = $catalog->getQuery();
+}
+
+if ($catalogCriteria !== []) {
+    $products = $this->productService->findProducts(new ProductQuery(
+        null,
+        new Criterion\LogicalAnd([
+            new Criterion\LogicalOr($catalogCriteria),
+            new Criterion\ProductName('Standing*'),
+        ])
+    ));
+}
+```
+
+Notice that the [`ProductQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-ProductCatalog-Values-Product-ProductQuery.html#method___construct) doesn't use a filter (first argument) but a query (second argument).
