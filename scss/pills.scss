@@ -10,11 +10,13 @@
     color: var(--cohesivo-primary-80);
 
     $types: (
+        "cohesivo": (var(--cohesivo-primary-80), "Cohesivo"),
         /*
         "headless": (var(--cohesivo-error-80), "Headless"),
         "experience": (var(--cohesivo-warning-110), "Experience"),
          */
-        "commerce": (var(--cohesivo-primary-80), "Commerce SDK"),
+        "commerce": (var(--cohesivo-info-80), "Commerce SDK"),
+        "commerce-sdk": (var(--cohesivo-info-80), "Commerce SDK"),
         "lts-update": (var(--cohesivo-info-80), "LTS Update"),
         "new-feature": (var(--cohesivo-success-100), "New feature"),
         "first-release": (var(--cohesivo-success-100), "First release")
