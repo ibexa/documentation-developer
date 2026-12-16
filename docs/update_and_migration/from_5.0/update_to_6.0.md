@@ -78,7 +78,7 @@ The recipes can update the `config/bundles.php` file, but bundle declaration cou
 ### Remove Personalization
 
 The `ibexa/personalization` package is discontinued and isn't available for [[= product_name =]] 6.0.
-It is replaced by the [Raptor connector](raptor_connector_guide.md) (`ibexa/connector-raptor`).
+It is replaced by the [Raptor connector](raptor_connector_guide.md) (`ibexa/connector-raptor`). For more details on setting it up, see [Install and configure Raptor](connector_installation_configuration.md).
 
 Raptor blocks use different identifiers (`raptor_*`) and a different configuration (feeds, product and content embeds) than Personalization blocks, which are based on scenarios.
 Existing Personalization blocks aren't migrated automatically: you need to recreate your recommendations with Raptor blocks manually.
@@ -149,7 +149,7 @@ If you plan to reimplement some of the Personalization blocks under the same ide
 A block that has a definition is never removed.
 
 ```bash
-php bin/console ibexa:page:remove-undefined-blocks [--force] [--user=admin]
+php bin/console ibexa:page:remove-undefined-blocks
 ```
 
 By default, the command is a dry run and changes nothing.
@@ -157,17 +157,17 @@ It lists:
 
 - the block types without a definition, with the number of blocks and of content items that contain them
 - the published content items that would be published again
-- the content types whose available blocks list these block types
+- the content types whose available blocks list block types without a definition
 - the never-published drafts, which aren't changed
 - the number of draft and archived versions of these content items, which aren't changed
 
-Content types whose list of available blocks would become empty are flagged and skipped.
+Content types whose list of available blocks would become empty are flagged as skipped.
 
 With the `--force` option, the command publishes a new version of each affected published content item through the public API.
 Every block without a definition is removed from the page.
 The initial language of the published version is preserved.
 Drafts, archived versions, and never-published drafts aren't changed.
-Publishing a new version can remove the oldest archived version of a content item that already has the maximum number of archived versions (see `remove_archived_versions_on_publish`).
+Publishing a new version can remove the oldest archived version of a content item that already has the maximum number of archived versions (5 by default, see [`default_version_archive_limit`](repository_configuration.md#limit-of-archived-content-versions) and [`remove_archived_versions_on_publish`](repository_configuration.md#removing-versions-on-publication)).
 
 ```bash
 php bin/console ibexa:page:remove-undefined-blocks --force
@@ -178,10 +178,11 @@ A content type is skipped when it has a draft: publish or discard the draft, and
 A content type is also skipped when its list would become empty, because an empty list means that no block is allowed: set the allowed blocks first.
 
 Use the `--user` option to set the login of the user that makes the changes (`admin` by default).
-An unknown login stops the command.
+This user needs permissions to edit and publish the affected content items and to update their content types.
+An unknown login stops the command with code 1.
 
 The command exits with code 0 for a dry run or a fully successful run.
-It exits with code 1 when the options are invalid, or when any item failed or was skipped.
+It exits with code 1 when the options are invalid, or when, with `--force`, any item failed or was skipped.
 The other items are still processed, and the failures are listed.
 
 ### Update search engine schema
