@@ -11,7 +11,7 @@ month_change: true
 <div class="release-notes" markdown="1">
 
 [[% set version = 'v6.0.0' %]]
-[[% set date = '2026-12-TODO' %]]
+[[% set date = '2026-12-16' %]]
 
 [[= release_note_entry_begin(
     'Commerce SDK ' + version,
