@@ -11,6 +11,7 @@ You can also reuse the bundles you create in other projects or share them with t
 
 Many [[= product_name =]] functionalities are provided through separate bundles included in the installation.
 You can see the bundles that are enabled in your project in the `config/bundles.php` file.
+You can list all the installed bundles with the command `composer show`.
 
 ## Working with bundles
 
