@@ -1,6 +1,6 @@
 ---
 description: Create custom capabilities for your MCP servers and test them.
-month_change: true
+month_change: false
 ---
 
 # Work with MCP servers

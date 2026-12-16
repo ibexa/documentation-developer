@@ -1,7 +1,7 @@
 ---
 description: Install the Commerce SDK on top of Cohesivo to add e-commerce capabilities to your project.
 edition: commerce
-month_change: false
+month_change: true
 ---
 
 # Install [[= product_name_commerce_sdk =]]

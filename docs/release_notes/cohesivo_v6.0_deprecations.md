@@ -28,6 +28,10 @@ This page lists backwards compatibility breaks introduced in Cohesivo v6.0.
 
 - The `ibexa/app-switcher` package, and its `IbexaAppSwitcherBundle`, is no longer part of the 6.0.
 - The `ibexa/automated-translation` package is no longer available as an opt-in. Use [Translations management](configure_translations_management.md) instead.
+- The `ibexa/personalization` package is discontinued and isn't available for 6.0.
+  Use the [Raptor connector](raptor_connector_guide.md) (`ibexa/connector-raptor`) instead.
+  Existing Personalization blocks aren't migrated automatically.
+  See [Remove Personalization](update_to_6.0.md#remove-personalization) for the upgrade steps.
 - The `ibexa/fieldtype-richtext-rte` and `ibexa/ckeditor-premium` packages are removed, because real-time collaborative editing is discontinued. Content can only be shared for preview with [Content sharing](content_sharing.md). Remove the `rte/edit` policy from your roles.
 
 ## PHP API changes
