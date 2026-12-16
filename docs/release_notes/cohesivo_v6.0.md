@@ -52,7 +52,7 @@ For more information, see [Cohesivo products](https://doc.ibexa.co/en/6.0/ibexa_
 
 <!-- markdownlint-disable-next-line heading-increment -->
 ### Notable changes
-¶
+
 This repackaged version incorporates into the product numerous features brought by LTS Updates from previous versions, brings upgrades to the tech stack and improvements to developer experience.
 
 #### New packaging
