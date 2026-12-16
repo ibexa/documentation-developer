@@ -280,7 +280,12 @@ The PHP API has been expanded with the following classes and interfaces:
 
 #### Search Criteria
 
-Segment search criteria have been added in the v6.0 release. [See the Segment Search Criteria reference](https://doc.ibexa.co/en/6.0/search/segmentation_search_reference/segment_criteria/).
+- Segment search has been added, [see the Segment Search Criteria reference](https://doc.ibexa.co/en/6.0/search/segmentation_search_reference/segment_criteria/).
+- Translation Management searches have been added, see the related references:
+    - [Translation Analytics Search Criteria reference](https://doc.ibexa.co/en/6.0/search/translation_search_reference/translation_analytics_criteria/)
+    - [Translation Review Queue Search Criteria reference](https://doc.ibexa.co/en/6.0/search/translation_search_reference/review_queue_criteria/)
+    - [Bulk Translation Job Search Criteria reference](https://doc.ibexa.co/en/6.0/search/translation_search_reference/bulk_translation_job_criteria/)
+    - [Missing Translation Search Criteria reference](https://doc.ibexa.co/en/6.0/search/translation_search_reference/missing_translation_criteria/)
 
 #### Events
 
