@@ -681,6 +681,13 @@ nav:
             - CatalogIdentifier: search/criteria_reference/catalogidentifier_criterion.md
             - CatalogName: search/criteria_reference/catalogname_criterion.md
             - CatalogStatus: search/criteria_reference/catalogstatus_criterion.md
+        - Corporate Account Search Criteria:
+            - Corporate Account Search Criteria: search/criteria_reference/corporate_account_search_criteria.md
+            - ApplicationEmail: search/criteria_reference/corporate_account_application_email_criterion.md
+            - ApplicationName: search/criteria_reference/corporate_account_application_name_criterion.md
+            - ApplicationState: search/criteria_reference/corporate_account_application_state_criterion.md
+            - CompanyName: search/criteria_reference/corporate_account_company_name_criterion.md
+            - CompanyStatus: search/criteria_reference/corporate_account_company_status_criterion.md
         - Currency Search Criteria:
             - Currency Search Criteria: search/criteria_reference/currency_search_criteria.md
             - CurrencyCodeCriterion: search/criteria_reference/currencycode_criterion.md
