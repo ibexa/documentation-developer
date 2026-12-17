@@ -592,7 +592,6 @@ nav:
             - ContentTypeGroupId: search/criteria_reference/contenttypegroupid_criterion.md
             - ContentTypeId: search/criteria_reference/contenttypeid_criterion.md
             - ContentTypeIdentifier: search/criteria_reference/contenttypeidentifier_criterion.md
-            - CurrencyCode: search/criteria_reference/currencycode_criterion.md
             - CustomField: search/criteria_reference/customfield_criterion.md
             - CustomerGroupId: search/criteria_reference/customergroupid_criterion.md
             - DateMetadata: search/criteria_reference/datemetadata_criterion.md
@@ -609,7 +608,6 @@ nav:
             - ImageWidth: search/criteria_reference/imagewidth_criterion.md
             - IsBookmarked: search/criteria_reference/isbookmarked_criterion.md
             - IsContainer: search/criteria_reference/iscontainer_criterion.md
-            - IsCurrencyEnabled: search/criteria_reference/iscurrencyenabled_criterion.md
             - IsFieldEmpty: search/criteria_reference/isfieldempty_criterion.md
             - IsMainLocation: search/criteria_reference/ismainlocation_criterion.md
             - IsProductBased: search/criteria_reference/isproductbased_criterion.md
@@ -625,7 +623,9 @@ nav:
             - ObjectStateIdentifier: search/criteria_reference/objectstateidentifier_criterion.md
             - ParentLocationId: search/criteria_reference/parentlocationid_criterion.md
             - ParentLocationRemoteId: search/criteria_reference/parentlocationremoteId_criterion.md
+            - Pinned: search/criteria_reference/pinned_criterion.md
             - Priority: search/criteria_reference/priority_criterion.md
+            - ProductCriterionAdapter: search/criteria_reference/productcriterionadapter_criterion.md
             - RemoteId: search/criteria_reference/remoteid_criterion.md
             - SectionId: search/criteria_reference/sectionid_criterion.md
             - SectionIdentifier: search/criteria_reference/sectionidentifier_criterion.md
@@ -648,9 +648,7 @@ nav:
             - AttributeName: search/criteria_reference/attributename_criterion.md
             - AttributeGroupIdentifier: search/criteria_reference/attributegroupidentifier_criterion.md
             - BasePrice: search/criteria_reference/baseprice_criterion.md
-            - CatalogIdentifier: search/criteria_reference/catalogidentifier_criterion.md
-            - CatalogName: search/criteria_reference/catalogname_criterion.md
-            - CatalogStatus: search/criteria_reference/catalogstatus_criterion.md
+            - BasePriceRange: search/criteria_reference/basepricerange_criterion.md
             - CheckboxAttribute: search/criteria_reference/checkboxattribute_criterion.md
             - ColorAttribute: search/criteria_reference/colorattribute_criterion.md
             - CreatedAt: search/criteria_reference/createdat_criterion.md
@@ -678,14 +676,37 @@ nav:
             - SymbolAttribute: search/criteria_reference/symbolattribute_criterion.md
             - UpdatedAt: search/criteria_reference/updated_at_criterion.md
             - UpdatedAtRange: search/criteria_reference/updated_at_range_criterion.md
+        - Catalog Search Criteria:
+            - Catalog Search Criteria: search/criteria_reference/catalog_search_criteria.md
+            - CatalogIdentifier: search/criteria_reference/catalogidentifier_criterion.md
+            - CatalogName: search/criteria_reference/catalogname_criterion.md
+            - CatalogStatus: search/criteria_reference/catalogstatus_criterion.md
+        - Corporate Account Search Criteria:
+            - Corporate Account Search Criteria: search/criteria_reference/corporate_account_search_criteria.md
+            - ApplicationEmail: search/criteria_reference/corporate_account_application_email_criterion.md
+            - ApplicationName: search/criteria_reference/corporate_account_application_name_criterion.md
+            - ApplicationState: search/criteria_reference/corporate_account_application_state_criterion.md
+            - CompanyName: search/criteria_reference/corporate_account_company_name_criterion.md
+            - CompanyStatus: search/criteria_reference/corporate_account_company_status_criterion.md
+        - Currency Search Criteria:
+            - Currency Search Criteria: search/criteria_reference/currency_search_criteria.md
+            - CurrencyCodeCriterion: search/criteria_reference/currencycode_criterion.md
+            - IsCurrencyEnabledCriterion: search/criteria_reference/iscurrencyenabled_criterion.md
+        - Customer Group Search Criteria:
+            - Customer Group Search Criteria: search/criteria_reference/customer_group_search_criteria.md
+            - CustomerGroupIdentifier: search/criteria_reference/customer_group_identifier_criterion.md
+            - CustomerGroupName: search/criteria_reference/customer_group_name_criterion.md
         - Order Search Criteria:
             - Order Search Criteria: search/criteria_reference/order_search_criteria.md
+            - CompanyId: search/criteria_reference/order_company_id_criterion.md
             - CompanyName: search/criteria_reference/order_company_name_criterion.md
             - CreatedAt: search/criteria_reference/order_created_criterion.md
             - CurrencyCode: search/criteria_reference/order_currency_code_criterion.md
             - CustomerName: search/criteria_reference/order_customer_name_criterion.md
             - Identifier: search/criteria_reference/order_identifier_criterion.md
             - IsCompanyAssociated: search/criteria_reference/order_company_associated_criterion.md
+            - LogicalAnd: search/criteria_reference/order_logicaland_criterion.md
+            - LogicalOr: search/criteria_reference/order_logicalor_criterion.md
             - Owner: search/criteria_reference/order_owner_criterion.md
             - Price: search/criteria_reference/order_price_criterion.md
             - Source: search/criteria_reference/order_source_criterion.md
@@ -699,6 +720,7 @@ nav:
             - LogicalAnd: search/criteria_reference/payment_logicaland_criterion.md
             - LogicalOr: search/criteria_reference/payment_logicalor_criterion.md
             - Order: search/criteria_reference/payment_order_criterion.md
+            - Owner: search/criteria_reference/payment_owner_criterion.md
             - PaymentMethod: search/criteria_reference/payment_payment_method_criterion.md
             - Status: search/criteria_reference/payment_status_criterion.md
             - UpdatedAt: search/criteria_reference/payment_updatedat_criterion.md
@@ -722,6 +744,9 @@ nav:
             - LogicalAnd: search/criteria_reference/price_logicaland_criterion.md
             - LogicalOr: search/criteria_reference/price_logicalor_criterion.md
             - Product: search/criteria_reference/price_product_criterion.md
+        - Region Search Criteria:
+            - Region Search Criteria: search/criteria_reference/region_search_criteria.md
+            - RegionIdentifierCriterion: search/criteria_reference/regionidentifier_criterion.md
         - Shipment Search Criteria:
             - Shipment Search Criteria: search/criteria_reference/shipment_search_criteria.md
             - CreatedAt: search/criteria_reference/shipment_createdat_criterion.md
@@ -730,11 +755,26 @@ nav:
             - Identifier: search/criteria_reference/shipment_identifier_criterion.md
             - LogicalAnd: search/criteria_reference/shipment_logicaland_criterion.md
             - LogicalOr: search/criteria_reference/shipment_logicalor_criterion.md
+            - Order: search/criteria_reference/shipment_order_criterion.md
             - Owner: search/criteria_reference/shipment_owner_criterion.md
             - ShippingMethod: search/criteria_reference/shipment_shipping_method_criterion.md
             - StatusCriterion: search/criteria_reference/shipment_status_criterion.md
             - UpdatedAtCriterion: search/criteria_reference/shipment_updatedat_criterion.md
+        - Shipping Method Search Criteria:
+            - Shipping Method Search Criteria: search/criteria_reference/shipping_method_search_criteria.md
+            - IsShippingMethodEnabledCriterion: search/criteria_reference/shipping_method_enabled_criterion.md
+            - ShippingMethodIdentifier: search/criteria_reference/shipping_method_identifier_criterion.md
+            - ShippingMethodName: search/criteria_reference/shipping_method_name_criterion.md
+            - ShippingMethodRegion: search/criteria_reference/shipping_method_region_criterion.md
+            - ShippingMethodType: search/criteria_reference/shipping_method_type_criterion.md
         - Shopping List Search Criteria: search/shopping_list_search_reference/shopping_list_criteria.md
+        - Site Factory Search Criteria:
+            - Site Factory Search Criteria: search/site_factory_search_reference/site_factory_search_criteria.md
+            - LogicalAnd: search/site_factory_search_reference/logicaland_site_factory_criterion.md
+            - MatchAll: search/site_factory_search_reference/matchall_site_factory_criterion.md
+            - MatchLanguages: search/site_factory_search_reference/matchlanguages_site_factory_criterion.md
+            - MatchName: search/site_factory_search_reference/matchname_site_factory_criterion.md
+            - MatchTreeRootLocationIds: search/site_factory_search_reference/matchtreerootlocationids_site_factory_criterion.md
         - URL Search Criteria:
             - URL Search Criteria: search/url_search_reference/url_search_criteria.md
             - MatchAll Criterion: search/url_search_reference/matchall_url_criterion.md
@@ -747,6 +787,16 @@ nav:
             - LogicalAnd Criterion: search/url_search_reference/logicaland_url_criterion.md
             - LogicalNot Criterion: search/url_search_reference/logicalnot_url_criterion.md
             - LogicalOr Criterion: search/url_search_reference/logicalor_url_criterion.md
+        - URL Wildcard Search Criteria:
+            - URL Wildcard Search Criteria: search/url_wildcards_search_reference/url_wildcard_search_criteria.md
+            - DestinationUrl Criterion: search/url_wildcards_search_reference/destinationurl_url_wildcard_criterion.md
+            - LogicalAnd Criterion: search/url_wildcards_search_reference/logicaland_url_wildcard_criterion.md
+            - LogicalNot Criterion: search/url_wildcards_search_reference/logicalnot_url_wildcard_criterion.md
+            - LogicalOr Criterion: search/url_wildcards_search_reference/logicalor_url_wildcard_criterion.md
+            - MatchAll Criterion: search/url_wildcards_search_reference/matchall_url_wildcard_criterion.md
+            - MatchNone Criterion: search/url_wildcards_search_reference/matchnone_url_wildcard_criterion.md
+            - SourceUrl Criterion: search/url_wildcards_search_reference/sourceurl_url_wildcard_criterion.md
+            - Type Criterion: search/url_wildcards_search_reference/type_url_wildcard_criterion.md
         - Activity Log Search Criteria:
             - Activity Log Search Criteria: search/activity_log_search_reference/activity_log_criteria.md
             - ActionCriterion: search/activity_log_search_reference/action_criterion.md
@@ -771,6 +821,7 @@ nav:
         - Sort Clause reference:
             - General Sort Clauses:
                 - General Sort Clause reference: search/sort_clause_reference/sort_clause_reference.md
+                - Bookmark Id: search/sort_clause_reference/bookmark_id_sort_clause.md
                 - ContentId: search/sort_clause_reference/contentid_sort_clause.md
                 - ContentName: search/sort_clause_reference/contentname_sort_clause.md
                 - ContentTranslatedName: search/sort_clause_reference/contenttranslatedname_sort_clause.md
@@ -786,6 +837,7 @@ nav:
                 - MapLocationDistance: search/sort_clause_reference/maplocationdistance_sort_clause.md
                 - Path: search/sort_clause_reference/path_sort_clause.md
                 - Priority: search/sort_clause_reference/priority_sort_clause.md
+                - ProductSortClauseAdapter: search/sort_clause_reference/productsortclauseadapter_sort_clause.md
                 - Random: search/sort_clause_reference/random_sort_clause.md
                 - Score: search/sort_clause_reference/score_sort_clause.md
                 - SectionIdentifier: search/sort_clause_reference/sectionidentifier_sort_clause.md
@@ -799,10 +851,16 @@ nav:
                 - CreatedAt: search/sort_clause_reference/createdat_sort_clause.md
                 - CustomPrice: search/sort_clause_reference/customprice_sort_clause.md
                 - ProductAvailability: search/sort_clause_reference/productavailability_sort_clause.md
-                - ProductStock: search/criteria_reference/productstock_criterion.md
-                - ProductStockRange: search/criteria_reference/productstockrange_criterion.md
                 - ProductCode: search/sort_clause_reference/productcode_sort_clause.md
                 - ProductName: search/sort_clause_reference/productname_sort_clause.md
+                - ProductStock: search/sort_clause_reference/productstock_sort_clause.md
+                - UpdatedAt: search/sort_clause_reference/updatedat_sort_clause.md
+            - Catalog Sort Clauses:
+                - Catalog Sort Clauses: search/sort_clause_reference/catalog_sort_clauses.md
+                - CatalogId: search/sort_clause_reference/catalog_id_sort_clause.md
+            - Currency Sort Clauses:
+                - Currency Sort Clauses: search/sort_clause_reference/currency_sort_clauses.md
+                - CurrencyCode: search/sort_clause_reference/currency_code_sort_clause.md
             - Order Sort Clauses:
                 - Order Sort Clauses: search/sort_clause_reference/order_sort_clauses.md
                 - Id: search/sort_clause_reference/order_id_sort_clause.md
@@ -835,6 +893,10 @@ nav:
                 - URL Sort Clauses: search/url_search_reference/url_search_sort_clauses.md
                 - Id Sort Clause: search/url_search_reference/id_url_sort_clause.md
                 - Url Sort Clause: search/url_search_reference/url_url_sort_clause.md
+            - URL Wildcard Sort Clauses:
+                - URL Wildcard Sort Clauses: search/url_wildcards_search_reference/url_wildcard_search_sort_clauses.md
+                - DestinationUrl Sort Clause: search/url_wildcards_search_reference/destinationurl_url_wildcard_sort_clause.md
+                - Id Sort Clause: search/url_wildcards_search_reference/id_url_wildcard_sort_clause.md
             - Activity Log Sort Clauses: search/activity_log_search_reference/activity_log_sort_clauses.md
             - Collaboration Sort Clauses: search/collaboration_search_reference/collaboration_sort_clauses.md
             - Translations Management Sort Clauses:
