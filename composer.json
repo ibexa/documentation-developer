@@ -159,6 +159,7 @@
                     "PKSA-wwb1-81rc-pd65": "twig/twig 3.11.3 for PHP 7.4",
                     "PKSA-dpx1-78wg-1kqs": "twig/twig 3.11.3 for PHP 7.4",
                     "PKSA-2rbx-bjdx-4d4d": "twig/intl-extra 3.11.0 for PHP 7.4",
+                    "PKSA-fs5b-x5k4-1h39": "twig/cssinliner-extra 3.11.0 for PHP 7.4",
                     "PKSA-w9tt-7782-78jx": "league/flysystem 2.5.0 for PHP 7.4"
                 }
             }
