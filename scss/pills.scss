@@ -11,9 +11,11 @@
     color: variables.$color-primary-main;
 
     $types: (
+        "cohesivo": (variables.$color-cohesivo-primary-80, "Cohesivo"),
         "headless": (variables.$color-headless, "Headless"),
         "experience": (variables.$color-experience, "Experience"),
         "commerce": (variables.$color-commerce, "Commerce"),
+        "commerce-sdk": (variables.$color-cohesivo-info-80, "Commerce SDK"),
         "lts-update": (variables.$color-lts-update, "LTS Update"),
         "new-feature": (variables.$color-new-feature, "New feature"),
         "first-release": (variables.$color-first-release, "First release")
