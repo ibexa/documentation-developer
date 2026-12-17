@@ -737,6 +737,9 @@ nav:
             - LogicalAnd: search/criteria_reference/price_logicaland_criterion.md
             - LogicalOr: search/criteria_reference/price_logicalor_criterion.md
             - Product: search/criteria_reference/price_product_criterion.md
+        - Region Search Criteria:
+            - Region Search Criteria: search/criteria_reference/region_search_criteria.md
+            - RegionIdentifierCriterion: search/criteria_reference/regionidentifier_criterion.md
         - Shipment Search Criteria:
             - Shipment Search Criteria: search/criteria_reference/shipment_search_criteria.md
             - CreatedAt: search/criteria_reference/shipment_createdat_criterion.md

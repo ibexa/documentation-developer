@@ -91,23 +91,38 @@ To resolve a price of a product in the currency for the current context, use eit
 [[= include_code('code_samples/api/product_catalog/src/Command/ProductPriceCommand.php', 100, 103) =]]
 ```
 
+## Regions
+
+Regions are defined in [configuration](product_catalog_configuration.md#vat-rates), with their VAT rates.
+To get a region object by its identifier, use [`RegionServiceInterface::getRegion()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-ProductCatalog-RegionServiceInterface.html#method_getRegion).
+
+To get a list of regions, use [`RegionServiceInterface::findRegions()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-ProductCatalog-RegionServiceInterface.html#method_findRegions).
+To filter them, pass a [`RegionQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-ProductCatalog-Values-Region-RegionQuery.html) with [Region Search Criteria](region_search_criteria.md):
+
+``` php
+[[= include_code('code_samples/api/product_catalog/src/Command/VatCommand.php', 7, 7) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/VatCommand.php', 9, 10) =]]
+// ...
+[[= include_code('code_samples/api/product_catalog/src/Command/VatCommand.php', 48, 55, remove_indent=True) =]]
+```
+
 ## VAT
 
 To get information about the VAT categories and rates configured in the system, use [`VatServiceInterface`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-ProductCatalog-VatServiceInterface.html).
 VAT is configured per region, so you also need to use [`RegionServiceInterface`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-ProductCatalog-RegionServiceInterface.html) to get the relevant region object.
 
 ``` php
-[[= include_code('code_samples/api/product_catalog/src/Command/VatCommand.php', 45, 45, remove_indent=True) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/VatCommand.php', 57, 57, remove_indent=True) =]]
 ```
 
 To get information about all VAT categories configured for the selected region, use `VatServiceInterface::getVatCategories()`:
 
 ``` php
-[[= include_code('code_samples/api/product_catalog/src/Command/VatCommand.php', 47, 51, remove_indent=True) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/VatCommand.php', 59, 63, remove_indent=True) =]]
 ```
 
 To get a single VAT category, use `VatServiceInterface::getVatCategoryByIdentifier()` and provide it with the region object and the identifier of the VAT category:
 
 ``` php
-[[= include_code('code_samples/api/product_catalog/src/Command/VatCommand.php', 53, 53, remove_indent=True) =]]
+[[= include_code('code_samples/api/product_catalog/src/Command/VatCommand.php', 65, 65, remove_indent=True) =]]
 ```
