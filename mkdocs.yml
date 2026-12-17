@@ -768,6 +768,13 @@ nav:
             - ShippingMethodRegion: search/criteria_reference/shipping_method_region_criterion.md
             - ShippingMethodType: search/criteria_reference/shipping_method_type_criterion.md
         - Shopping List Search Criteria: search/shopping_list_search_reference/shopping_list_criteria.md
+        - Site Factory Search Criteria:
+            - Site Factory Search Criteria: search/site_factory_search_reference/site_factory_search_criteria.md
+            - LogicalAnd: search/site_factory_search_reference/logicaland_site_factory_criterion.md
+            - MatchAll: search/site_factory_search_reference/matchall_site_factory_criterion.md
+            - MatchLanguages: search/site_factory_search_reference/matchlanguages_site_factory_criterion.md
+            - MatchName: search/site_factory_search_reference/matchname_site_factory_criterion.md
+            - MatchTreeRootLocationIds: search/site_factory_search_reference/matchtreerootlocationids_site_factory_criterion.md
         - URL Search Criteria:
             - URL Search Criteria: search/url_search_reference/url_search_criteria.md
             - MatchAll Criterion: search/url_search_reference/matchall_url_criterion.md
