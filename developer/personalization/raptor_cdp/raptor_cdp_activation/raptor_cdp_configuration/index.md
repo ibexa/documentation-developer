@@ -1,0 +1,140 @@
+# Configure Raptor CDP
+
+Step-by-step configuration procedure of Raptor CDP.
+
+To configure Raptor CDP, use the `ibexa.system.<scope>.cdp` [configuration key](../../../../administration/configuration/configuration/index.md#configuration-files):
+
+```yaml
+ibexa:
+    system:
+        default:
+            cdp:
+                account_number: 123456
+                api_base_url: 'https://cdp-api.raptorsmartadvisor.com'
+                control_panel_url: 'https://controlpanel.raptorsmartadvisor.com'
+                data_export:
+                    user_data:
+                        transport: stream_file
+                        stream_file:
+                            stream_id: 00000000-00000000-00000000-00000000
+                    content_data:
+                        transport: stream_file
+                        stream_file:
+                            stream_id: 00000000-00000000-00000000-00000000
+                    product_data:
+                        transport: stream_file
+                        stream_file:
+                            stream_id: 00000000-00000000-00000000-00000000
+                activations:
+                    -
+                        client_id: '%env(CDP_ACTIVATION_CLIENT_ID)%'
+                        client_secret: '%env(CDP_ACTIVATION_CLIENT_SECRET)%'
+                        segment_group_identifier: example_segment_group_identifier
+                membership: # For anonymous user segmentation
+                    activation_id: '%env(CDP_MEMBERSHIP_ACTIVATION_ID)%'
+                    api_key: '%env(CDP_MEMBERSHIP_API_KEY)%'
+                    timeout: 5
+                management_api:
+                    api_key: '%env(CDP_MANAGEMENT_API_KEY)%'
+                    timeout: 10
+ibexa_cdp:
+    segment_metadata_sync:
+        schedule:
+            -
+                interval: '0 * * * *'
+                options: '--siteaccess=site'
+```
+
+- `account_number` - a [number](#account-number) obtained from Accounts settings in Raptor CDP dashboard
+- `api_base_url` - optional common address, default: `https://cdp-api.raptorsmartadvisor.com`. It's a single base URL for the Raptor CDP API, used by both the Management API (metadata synchronization) and the Membership API (anonymous user segmentation). Check [API base URL key](#api_base_url-key) for more details.
+- `control_panel_url` - link to an audience in the Raptor CDP Control Panel. Cohesivo uses this base URL to generate direct edit links for specific audiences in the `{control_panel_url}/cdp/tnt/audience/edit/{audience_ID}` format. Key: `ibexa.system.<scope>.cdp.control_panel_url`, default: `https://controlpanel.raptorsmartadvisor.com` (manual configuration is typically not required)
+- `stream_id` - stream ID generated when importing data from the stream file in Data Manage
+- `activations` - activation details. You can configure multiple activations. They have to be of type `Ibexa` in Cohesivo dashboard
+- `client_id` and `client_secret` - client credentials are used to authenticate against the Webhook endpoint. Make sure they're random and secure
+- `segment_group_identifier` - a location to which CDP data is imported
+- `membership` - configuration that enables support for [anonymous user segmentation](#anonymous-user-segmentation)
+- `membership.activation_id` and `membership.api_key` - credentials for the CDP Membership API, required for [anonymous user segmentation](#anonymous-user-segmentation)
+- `membership.timeout` - timeout in seconds for Membership API requests (default: `5`)
+- `management_api.api_key` - a key used to authenticate with Raptor CDP when fetching metadata for the audiences list. In Raptor CDP, this key is named `cdp-management-api` and must be obtained directly from Raptor CDP.
+- `management_api.timeout` - timeout in seconds for Management API requests (default: `10`, minimum: `1`)
+- `ibexa_cdp.segment_metadata_sync.schedule` - a list of schedules defining when the synchronization command should run automatically. Check [synchronization schedule](../raptor_cdp_synchronization_schedule/index.md) for more details.
+  - `interval` - sets the frequency of the command invoke, for example, `'*/30 * * * *'` means "every 30 minutes", `'0 */12 * * *'` means "every 12th hour". It uses a standard `crontab` format, see [examples](https://crontab.guru/examples.html).
+  - `options`- allows you to add arguments that have to be passed to the command.
+
+## Account number
+
+Now, fill in the account number. Log in to Raptor CDP and in the top right corner, select available accounts.
+
+![List of available accounts](https://doc.ibexa.co/en/6.0/personalization/raptor_cdp/img/raptor_cdp_accounts.png)
+
+A pop-up window displays a list of all available accounts and their numbers.
+
+![Account number](https://doc.ibexa.co/en/6.0/personalization/raptor_cdp/img/raptor_cdp_account_number.png)
+
+## `api_base_url` key
+
+Depending on which base URL options are configured, requests for the Management and Membership APIs are routed in the following ways:
+
+1. You don't configure anything (typical installation):
+
+   - both APIs point to the default `https://cdp-api.raptorsmartadvisor.com` URL. No warning is shown.
+
+2. You only set `api_base_url`, for example, `https://raptor.example`
+
+   - both APIs point to `https://raptor.example` (recommended setup).
+
+3. You only set `membership.base_url`, for example, when working with previous version configuration:
+
+   - The Membership API points to the URL from `membership.base_url`.
+   - The Management API falls back to the default `https://cdp-api.raptorsmartadvisor.com`, as the legacy key does not apply to it.
+   - Symfony displays a deprecation warning.
+
+4. You set both options with different values:
+
+   - The Membership API points to `membership.base_url` (the legacy key takes precedence).
+   - The Management API points to `api_base_url`.
+   - A deprecation warning is displayed.
+
+## Audience group
+
+Create an audience group in the back office. It serves as a container for all audience data generated by Raptor CDP. Go to **Personalization** -> **Audiences** and select **Create**. Fill in name and identifier for an audience group. Choose wisely, as once connected to CDP it cannot be changed.
+
+> **Caution: Raptor CDP segment group**
+>
+> After you create the audience group in the back office and connect it to Raptor CDP, you cannot change it in any way, including edit its name.
+
+![Creating a new audience group](https://doc.ibexa.co/en/6.0/personalization/raptor_cdp/img/raptor_cdp_create_audience_group.png)
+
+Next, add an audience group identifier to the configuration.
+
+## Anonymous user segmentation
+
+To set up [segmentation for anonymous users](../../raptor_cdp_guide/index.md#anonymous-user-segmentation), take the following steps:
+
+### Set up CDP API activation
+
+Create an activation of type "CDP API" in the Raptor dashboard. For instructions, see [CDP API activations](https://content.raptorservices.com/help-center/cdp/activations/cdp-api) in Raptor documentation.
+
+### Configure website tracking dataflow
+
+Set up a "Website tracking" dataflow with `coid` (cookie ID) as the person identifier so that Raptor can use the tracking data in the CDP.
+
+For more information, see [Website tracking dataflow](https://content.raptorservices.com/help-center/tools/datamanager/introduction-to-the-data-manager) in Raptor documentation.
+
+### Configuration
+
+Add the `membership.activation_id` and `membership.api_key` credentials to your [`ibexa.system.<scope>.cdp` configuration](#configuration), using the credentials for [CDP API activation](#set-up-cdp-api-activation). To control for how long resolved segment memberships are cached per visitor, use the `ibexa_segmentation.anonymous.cache` configuration key:
+
+```yaml
+# config/packages/ibexa_segmentation.yaml
+ibexa_segmentation:
+    anonymous:
+        cache:
+            enabled: true            # default; set to false to disable
+            ttl: 300                 # cache lifetime in seconds, default 300 (5 minutes)
+            pool: 'ibexa.cache_pool' # Symfony cache pool service ID, default ibexa.cache_pool
+```
+
+- `enabled` - whether to cache CDP segment results per visitor cookie. Disabling this causes an additional API call to Raptor on every request
+- `ttl` - how long resolved segment results are cached per visitor (in seconds)
+- `pool` - the Symfony cache pool used to store the results
