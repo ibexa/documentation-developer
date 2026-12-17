@@ -117,7 +117,26 @@
                     "PKSA-8kfs-m8zw-ggzs": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12",
                     "PKSA-3ncz-km6v-5vjr": "ibexa/connector-ai v5.0.11, must be removed in v5.0.12",
                     "PKSA-q25n-5mw6-kn7b": "ibexa/oauth2-server v4.6.33, must be removed in v4.6.34",
-                    "PKSA-ybnc-wbff-gtp5": "ibexa/oauth2-server v4.6.33, must be removed in v4.6.34"
+                    "PKSA-ybnc-wbff-gtp5": "ibexa/oauth2-server v4.6.33, must be removed in v4.6.34",
+                    "PKSA-v6ry-d7gg-9dnc": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-szz8-81wy-3x8z": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-tfq6-ydd8-dhbf": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-hjpc-r7p2-zyfx": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-hs2m-ms65-2zgg": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-fbvq-z33h-r2np": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-xx6c-6d96-db2w": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-1tmc-rt7x-12w6": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-g9zw-qxh8-pq8w": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-yd6k-t2gh-1m43": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-gw7n-z4yx-7xjt": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-kvv6-36cr-fkzb": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-sjvz-tbbr-vwth": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-h8hf-ytnd-5t9q": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-21g2-dzjv-sky5": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-n14z-jjjg-g8vd": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-3mcc-k66d-pydb": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-wwb1-81rc-pd65": "twig/twig 3.11.3 for PHP 7.4",
+                    "PKSA-dpx1-78wg-1kqs": "twig/twig 3.11.3 for PHP 7.4"
                 }
             }
         }
