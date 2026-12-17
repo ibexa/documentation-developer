@@ -228,3 +228,32 @@ $repository->sudo(static function ($repository) use ($urlWildcardService, $sourc
 
 If `$redirect` is set to `true`, the redirection changes the URL address.
 If it's `false`, the old URL address is be used, with the new content.
+
+#### Find URL wildcards
+
+To find URL wildcards, use [`URLWildcardService::findUrlWildcards()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-URLWildcardService.html#method_findUrlWildcards) with a [`URLWildcardQuery`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-Values-Content-URLWildcard-URLWildcardQuery.html).
+Set its `filter` with [URL wildcard Search Criteria](url_wildcard_search_criteria.md), and its `sortClauses` with [URL wildcard Sort Clauses](url_wildcard_search_sort_clauses.md):
+
+``` php
+use Ibexa\Contracts\Core\Repository\URLWildcardService;
+use Ibexa\Contracts\Core\Repository\Values\Content\URLWildcard\Query\Criterion;
+use Ibexa\Contracts\Core\Repository\Values\Content\URLWildcard\Query\SortClause;
+use Ibexa\Contracts\Core\Repository\Values\Content\URLWildcard\URLWildcardQuery;
+
+/** @var URLWildcardService $urlWildcardService */
+$query = new URLWildcardQuery();
+$query->filter = new Criterion\LogicalAnd([
+    new Criterion\SourceUrl('pictures/'),
+    new Criterion\Type(true),
+]);
+$query->sortClauses = [new SortClause\DestinationUrl()];
+$query->limit = 10;
+
+$result = $urlWildcardService->findUrlWildcards($query);
+
+foreach ($result as $urlWildcard) {
+    echo $urlWildcard->sourceUrl . ' => ' . $urlWildcard->destinationUrl . PHP_EOL;
+}
+```
+
+The result is a [`SearchResult`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-Values-Content-URLWildcard-SearchResult.html) with the found URL wildcards in `items`, and their total number in `totalCount`.

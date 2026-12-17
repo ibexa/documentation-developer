@@ -780,6 +780,16 @@ nav:
             - LogicalAnd Criterion: search/url_search_reference/logicaland_url_criterion.md
             - LogicalNot Criterion: search/url_search_reference/logicalnot_url_criterion.md
             - LogicalOr Criterion: search/url_search_reference/logicalor_url_criterion.md
+        - URL Wildcard Search Criteria:
+            - URL Wildcard Search Criteria: search/url_wildcards_search_reference/url_wildcard_search_criteria.md
+            - DestinationUrl Criterion: search/url_wildcards_search_reference/destinationurl_url_wildcard_criterion.md
+            - LogicalAnd Criterion: search/url_wildcards_search_reference/logicaland_url_wildcard_criterion.md
+            - LogicalNot Criterion: search/url_wildcards_search_reference/logicalnot_url_wildcard_criterion.md
+            - LogicalOr Criterion: search/url_wildcards_search_reference/logicalor_url_wildcard_criterion.md
+            - MatchAll Criterion: search/url_wildcards_search_reference/matchall_url_wildcard_criterion.md
+            - MatchNone Criterion: search/url_wildcards_search_reference/matchnone_url_wildcard_criterion.md
+            - SourceUrl Criterion: search/url_wildcards_search_reference/sourceurl_url_wildcard_criterion.md
+            - Type Criterion: search/url_wildcards_search_reference/type_url_wildcard_criterion.md
         - Activity Log Search Criteria:
             - Activity Log Search Criteria: search/activity_log_search_reference/activity_log_criteria.md
             - ActionCriterion: search/activity_log_search_reference/action_criterion.md
@@ -876,6 +886,10 @@ nav:
                 - URL Sort Clauses: search/url_search_reference/url_search_sort_clauses.md
                 - Id Sort Clause: search/url_search_reference/id_url_sort_clause.md
                 - Url Sort Clause: search/url_search_reference/url_url_sort_clause.md
+            - URL Wildcard Sort Clauses:
+                - URL Wildcard Sort Clauses: search/url_wildcards_search_reference/url_wildcard_search_sort_clauses.md
+                - DestinationUrl Sort Clause: search/url_wildcards_search_reference/destinationurl_url_wildcard_sort_clause.md
+                - Id Sort Clause: search/url_wildcards_search_reference/id_url_wildcard_sort_clause.md
             - Activity Log Sort Clauses: search/activity_log_search_reference/activity_log_sort_clauses.md
             - Collaboration Sort Clauses: search/collaboration_search_reference/collaboration_sort_clauses.md
             - Translations Management Sort Clauses:
