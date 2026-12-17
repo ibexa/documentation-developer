@@ -481,7 +481,7 @@ No additional steps needed for Ibexa DXP, but the [MCP Servers LTS Update requir
 
 ## v5.0.10
 
-No additional steps needed for [[= product_name =]].
+No additional steps needed for Ibexa DXP.
 
 !!! note "Database upgrade scripts"
 
@@ -500,7 +500,7 @@ Update node.js to version 24 or higher to avoid issues with asset management.
 
 With v5.0.11, [[= product_name_base =]] introduces Doctrine migrations to manage database schema changes.
 With [[= product_name_base =]] Doctrine migrations, you no longer have to manually run the SQL upgrade scripts.
-The `ibexa/doctrine-migrations` package is installed automatically as a dependency of [[= product_name =]]'s packages, so no separate installation step is required.
+The `ibexa/doctrine-migrations` package is installed automatically as a dependency of Ibexa DXP's packages, so no separate installation step is required.
 
 [[= product_name_base =]] Doctrine migrations cover every SQL upgrade script previously listed in this guide.
 
@@ -524,7 +524,7 @@ php bin/console ibexa:doctrine:migrations:migrate
 
 [[% include 'snippets/update/db/doctrine_migration_multi_repository.md' %]]
 
-[[= product_name_base =]] Doctrine migrations only manage [[= product_name =]]'s own database tables.
+[[= product_name_base =]] Doctrine migrations only manage Ibexa DXP's own database tables.
 Your custom tables are not affected, even if you manage them with standard Doctrine migrations.
 
 !!! caution "Command scope"
@@ -539,7 +539,7 @@ Your custom tables are not affected, even if you manage them with standard Doctr
 
 ### Flysystem 3 support
 
-[[= product_name =]] 5.0 requires PHP 8.3 or later, therefore, as of v.5.0.11, `league/flysystem` installs as 3.36 or later by default.
+Ibexa DXP 5.0 requires PHP 8.3 or later, therefore, as of v.5.0.11, `league/flysystem` installs as 3.36 or later by default.
 However, Flysystem 2.5 is also supported to provide backward compatibility.
 
 !!! note "Custom and local adapters"
@@ -553,11 +553,11 @@ However, Flysystem 2.5 is also supported to provide backward compatibility.
     - If you use Flysystem's `local` adapter type as an IO handler, it only accepts `mimeTypeDetector` as a string, so a detector service can't be configured through it directly.
     Flysystem 3.x's default detector returns no MIME type for ambiguous files, such as extensionless text or empty files, which can cause downloads to fail.
     To preserve the previous behavior, define your own service for `League\Flysystem\Local\LocalFilesystemAdapter` with `$mimeTypeDetector` set to `League\MimeTypeDetection\FinfoMimeTypeDetector`, then configure it as a `custom` adapter pointing to that service instead of `local`.
-    [[= product_name =]]'s own adapters already do this.
+    Ibexa DXP's own adapters already do this.
 
 ### [[= product_name_cloud =]] VCL update
 
-On [[= product_name_cloud =]], [[= product_name =]] now detects requests that come from Fastly and automatically trusts the proxy headers set by the router.
+On [[= product_name_cloud =]], Ibexa DXP now detects requests that come from Fastly and automatically trusts the proxy headers set by the router.
 This works only if `framework.trusted_proxies` isn't empty (`TRUSTED_PROXIES` defaults to `127.0.0.1` in `.env`).
 
 If you're using [[= product_name_cloud =]], regenerate your cloud configuration to get the latest VCL files:

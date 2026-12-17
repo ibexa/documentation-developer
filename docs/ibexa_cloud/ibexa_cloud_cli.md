@@ -1,6 +1,6 @@
 ---
 description: Use the [[= product_name_cloud =]] CLI to manage your I[[= product_name_cloud =]] projects from the command line.
-month_change: true
+month_change: false
 ---
 
 # [[= product_name_cloud =]] CLI

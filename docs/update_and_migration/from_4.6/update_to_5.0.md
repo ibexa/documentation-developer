@@ -1,6 +1,6 @@
 ---
 description: Update your installation to v5.0 from the latest v4.6 version.
-month_change: true
+month_change: false
 ---
 
 # Update from v4.6 to v5.0
@@ -334,7 +334,7 @@ php bin/console ibexa:doctrine:migrations:migrate
 
 [[% include 'snippets/update/db/doctrine_migration_multi_repository.md' %]]
 
-Doctrine migrations only manage [[= product_name =]]'s own database tables.
+Doctrine migrations only manage Ibexa DXP's own database tables.
 Your custom tables are not affected, even if you also manage them with standard Doctrine migrations.
 
 !!! caution "Command scope"

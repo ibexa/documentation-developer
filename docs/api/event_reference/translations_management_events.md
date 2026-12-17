@@ -1,6 +1,7 @@
 ---
 description: Events that are triggered when working with translations management.
 page_type: reference
+month_change: true
 ---
 
 # Translations management events

@@ -174,7 +174,7 @@ ibexa_connector_quable:
 
 !!! caution
 
-    [[[= pim_product_name =]] uses dynamic IP addresses](https://faq.quable.com/en/articles/8250056-what-are-the-ip-addresses-of-quable-to-add-to-the-whitelist) to connect to [[= product_name =]].
+    [[[= pim_product_name =]] uses dynamic IP addresses](https://intercom.help/quable-faq/en/articles/8250056-what-are-the-ip-addresses-of-quable-to-add-to-the-whitelist) to connect to [[= product_name =]].
     If your [[= product_name =]] instance is protected by a firewall, make sure your configuration allows connections from changing IP addresses.
 
 ### Configure background task
