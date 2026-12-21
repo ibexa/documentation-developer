@@ -126,8 +126,8 @@ To do this, place the following `holidays.json` file in `src/Calendar/Holidays`:
 
 Next, import this file in `src/Calendar/Holidays/EventSourceFactory.php`:
 
-``` php hl_lines="4-7"
-[[= include_code('code_samples/back_office/calendar/src/Calendar/Holidays/EventSourceFactory.php', 17, 27, remove_indent=True) =]]
+``` php hl_lines="6-9"
+[[= include_code('code_samples/back_office/calendar/src/Calendar/Holidays/EventSourceFactory.php', 15, 28, remove_indent=True) =]]
 ```
 
 The calendar now displays the events listed in the JSON file.
