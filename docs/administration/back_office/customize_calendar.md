@@ -23,15 +23,26 @@ The setting is SiteAccess-aware.
 To customize the appearance settings, use the `ibexa.system.<scope>.calendar.event_types` [configuration key](configuration.md#configuration-files):
 
 ``` yaml hl_lines="6"
-[[= include_file('code_samples/back_office/calendar/config/packages/calendar.yaml') =]]
+[[= include_code('code_samples/back_office/calendar/config/packages/calendar.yaml') =]]
 ```
 
-Line 6 contains the name of the event type, either a built-in custom one.
+Line 6 contains the identifier of the event type, either a built-in or a custom one.
 
-`color` defines the color in which events of this type are displayed in the calendar.
-`icon` is the icon used for a button with the relevant event action.
+You can set the following keys for each event type:
 
-![Bank holiday with custom color](extending_calendar_view.png)
+- `color`: defines the accent color of the events of this type, used for the bar on the left of each event and for the type's checkbox in the **Types** filter (default: `#6E7173`)
+- `background_color`: defines the background color of the events of this type (default: a mix of 15% of `color` and 85% of white)
+- `hover_background_color`: defines the background color of the events of this type when you hover over them (default: a mix of 35% of `color` and 65% of white)
+- `actions.<action>.icon`: defines the icon used for a button with the relevant event action
+
+Built-in event types have their own default colors.
+
+The following actions are available for the built-in `future_publication` and `future_hide` event types:
+
+- `reschedule`: changes the date of the scheduled publication or hiding
+- `unschedule`: cancels the scheduled publication or hiding
+
+![Scheduled publication with custom colors](extending_calendar_view.png)
 
 ## Configure custom events
 
@@ -56,7 +67,7 @@ You can use the identifier defined in lines 20-23 to configure [event colors](#c
 Complete the procedure by registering the new event type as a service:
 
 ``` yaml
-[[= include_file('code_samples/back_office/calendar/config/custom_services.yaml', 0, 6) =]]
+[[= include_code('code_samples/back_office/calendar/config/custom_services.yaml', 1, 6) =]]
 ```
 
 ## Configure event sources
@@ -69,9 +80,9 @@ One such built-in implementation is `InMemoryEventSource`.
 To add an in-memory collection as an event source, create `src/Calendar/Holidays/EventSourceFactory.php`:
 
 ``` php
-[[= include_file('code_samples/back_office/calendar/src/Calendar/Holidays/EventSourceFactory.php', 0, 20) =]]
-[[= include_file('code_samples/back_office/calendar/src/Calendar/Holidays/EventSourceFactory.php', 26, 36) =]]
+[[= include_code('code_samples/back_office/calendar/src/Calendar/Holidays/EventSourceFactory.php', 1, 19) =]]
 
+[[= include_code('code_samples/back_office/calendar/src/Calendar/Holidays/EventSourceFactory.php', 25, 36) =]]
 ```
 
 !!! note
@@ -87,8 +98,8 @@ To add an in-memory collection as an event source, create `src/Calendar/Holidays
 
     /** @var EventType $eventType */
     $collection = new EventCollection([
-        new Event('Event 1', new DateTime('2024-01-01'), $eventType),
-        new Event('Event 2', new DateTime('2024-01-02'), $eventType),
+        new Event('Event 1', new DateTime('2026-12-01'), $eventType),
+        new Event('Event 2', new DateTime('2026-12-02'), $eventType),
         // ...
     ]);
     ```
@@ -96,7 +107,8 @@ To add an in-memory collection as an event source, create `src/Calendar/Holidays
 Next, register the event source as a service:
 
 ``` yaml
-[[= include_file('code_samples/back_office/calendar/config/custom_services.yaml', 0, 1) =]][[= include_file('code_samples/back_office/calendar/config/custom_services.yaml', 7, 16) =]]
+[[= include_code('code_samples/back_office/calendar/config/custom_services.yaml', 1, 1) =]]
+[[= include_code('code_samples/back_office/calendar/config/custom_services.yaml', 8, 16) =]]
 ```
 
 Now you can go to the **Calendar** tab and see the configured holiday.
@@ -114,8 +126,8 @@ To do this, place the following `holidays.json` file in `src/Calendar/Holidays`:
 
 Next, import this file in `src/Calendar/Holidays/EventSourceFactory.php`:
 
-``` php hl_lines="6-9"
-[[= include_code('code_samples/back_office/calendar/src/Calendar/Holidays/EventSourceFactory.php', 17, 30, remove_indent=True) =]]
+``` php hl_lines="4-7"
+[[= include_code('code_samples/back_office/calendar/src/Calendar/Holidays/EventSourceFactory.php', 17, 27, remove_indent=True) =]]
 ```
 
 The calendar now displays the events listed in the JSON file.
