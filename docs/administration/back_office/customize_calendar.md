@@ -85,7 +85,7 @@ One such built-in implementation is [`InMemoryEventSource`](/api/php_api/php_api
 To add an in-memory collection as an event source, create `src/Calendar/Holidays/EventSourceFactory.php`:
 
 ``` php
-[[= include_code('code_samples/back_office/calendar/src/Calendar/Holidays/EventSourceFactory.php', 1, 19) =]]
+[[= include_code('code_samples/back_office/calendar/src/Calendar/Holidays/EventSourceFactory.php', 1, 18) =]]
 
 [[= include_code('code_samples/back_office/calendar/src/Calendar/Holidays/EventSourceFactory.php', 25, 36) =]]
 ```
