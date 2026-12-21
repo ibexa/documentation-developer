@@ -15,7 +15,7 @@ class EventSourceFactory
     public function createEventSource(): EventSourceInterface
     {
         $eventCollectionArray = [];
-        $eventCollectionArray[] = $this->createEvent('April Fools', new DateTime('2024-04-01'));
+        $eventCollectionArray[] = $this->createEvent('Easter Monday', new DateTime('2027-03-29'));
 
         $items = json_decode(file_get_contents(__DIR__ . \DIRECTORY_SEPARATOR . 'holidays.json'), true);
         foreach ($items as $item) {

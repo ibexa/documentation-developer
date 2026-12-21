@@ -5,6 +5,8 @@ ibexa:
                 event_types:
                     future_publication:
                         color: '#19628F'
+                        background_color: '#EDF2F7'
+                        hover_background_color: '#E7E7E8'
                         actions:
                             reschedule:
                                 icon: '/bundles/ibexaadminuiassets/vendors/ids-assets/dist/img/all-icons.svg#alert-error'
