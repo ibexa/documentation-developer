@@ -66,7 +66,7 @@ The event type implements [`EventTypeInterface`](/api/php_api/php_api_reference/
 
 You can use the identifier returned by [`getTypeIdentifier()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Calendar-EventType-EventTypeInterface.html#method_getTypeIdentifier) to configure [event colors](#customize-colors-and-icons).
 
-The [`getTypeLabel()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Calendar-EventType-EventTypeInterface.html#method_getTypeLabel) method, in lines 25-28, returns the label of the event type.
+The [`getTypeLabel()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Calendar-EventType-EventTypeInterface.html#method_getTypeLabel) method returns the label of the event type.
 The calendar displays it in the **Types** filter, and as a badge on the events in the list view.
 
 Complete the procedure by registering the new event type as a service:
