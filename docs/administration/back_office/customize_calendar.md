@@ -54,15 +54,20 @@ First, create a new event in `src/Calendar/Holidays/Event.php`:
 [[= include_code('code_samples/back_office/calendar/src/Calendar/Holidays/Event.php') =]]
 ```
 
-Here, you define a new class for your event based on `Ibexa\Contracts\Calendar\Event`.
+Here, you define a new class for your event based on [`Ibexa\Contracts\Calendar\Event`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Calendar-Event.html).
 
 Next, create `src/Calendar/Holidays/EventType.php`:
 
-``` php hl_lines="20-23"
+``` php hl_lines="20-23 25-28"
 [[= include_code('code_samples/back_office/calendar/src/Calendar/Holidays/EventType.php') =]]
 ```
 
-You can use the identifier defined in lines 20-23 to configure [event colors](#customize-colors-and-icons).
+The event type implements [`EventTypeInterface`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Calendar-EventType-EventTypeInterface.html).
+
+You can use the identifier returned by [`getTypeIdentifier()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Calendar-EventType-EventTypeInterface.html#method_getTypeIdentifier) to configure [event colors](#customize-colors-and-icons).
+
+The [`getTypeLabel()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Calendar-EventType-EventTypeInterface.html#method_getTypeLabel) method, in lines 25-28, returns the label of the event type.
+The calendar displays it in the **Types** filter, and as a badge on the events in the list view.
 
 Complete the procedure by registering the new event type as a service:
 
@@ -74,9 +79,9 @@ Complete the procedure by registering the new event type as a service:
 
 To add specific events to your calendar, you need to create an event source.
 
-An event source must implement `Ibexa\Contracts\Calendar\EventSource\EventSourceInterface`.
+An event source must implement [`Ibexa\Contracts\Calendar\EventSource\EventSourceInterface`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Calendar-EventSource-EventSourceInterface.html).
 
-One such built-in implementation is `InMemoryEventSource`.
+One such built-in implementation is [`InMemoryEventSource`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Calendar-EventSource-InMemoryEventSource.html).
 To add an in-memory collection as an event source, create `src/Calendar/Holidays/EventSourceFactory.php`:
 
 ``` php
