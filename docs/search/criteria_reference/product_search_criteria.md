@@ -75,6 +75,8 @@ The following example finds the products whose name starts with "Standing" in pu
 ```php
 use Ibexa\Contracts\CoreSearch\Values\Query\Criterion\FieldValueCriterion;
 use Ibexa\Contracts\CoreSearch\Values\Query\Criterion\LogicalAnd;
+use Ibexa\Contracts\ProductCatalog\CatalogServiceInterface;
+use Ibexa\Contracts\ProductCatalog\ProductServiceInterface;
 use Ibexa\Contracts\ProductCatalog\Values\Catalog\CatalogQuery;
 use Ibexa\Contracts\ProductCatalog\Values\Catalog\Query\Criterion\CatalogName;
 use Ibexa\Contracts\ProductCatalog\Values\Catalog\Query\Criterion\CatalogStatus;
@@ -83,7 +85,8 @@ use Ibexa\Contracts\ProductCatalog\Values\Product\Query\Criterion;
 
 // ...
 
-$catalogs = $this->catalogService->findCatalogs(new CatalogQuery(
+/** @var CatalogServiceInterface $catalogService */
+$catalogs = $catalogService->findCatalogs(new CatalogQuery(
     new LogicalAnd(
         new CatalogStatus('published'),
         new CatalogName('Acme', FieldValueCriterion::COMPARISON_STARTS_WITH)
@@ -96,7 +99,8 @@ foreach ($catalogs as $catalog) {
 }
 
 if ($catalogCriteria !== []) {
-    $products = $this->productService->findProducts(new ProductQuery(
+    /** @var ProductServiceInterface $productService */
+    $products = $productService->findProducts(new ProductQuery(
         null,
         new Criterion\LogicalAnd([
             new Criterion\LogicalOr($catalogCriteria),

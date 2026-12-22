@@ -23,6 +23,7 @@ The `Location\Bookmark\Id` Sort Clause is only available in [Repository filterin
 The following example returns the current user's bookmarked locations, the most recently bookmarked first:
 
 ``` php
+use Ibexa\Contracts\Core\Repository\LocationService;
 use Ibexa\Contracts\Core\Repository\Values\Content\Query;
 use Ibexa\Contracts\Core\Repository\Values\Content\Query\Criterion\Location\IsBookmarked;
 use Ibexa\Contracts\Core\Repository\Values\Content\Query\SortClause\Location\Bookmark\Id;
@@ -33,5 +34,6 @@ $filter
     ->withCriterion(new IsBookmarked())
     ->withSortClause(new Id(Query::SORT_DESC));
 
+/** @var LocationService $locationService */
 $locations = $locationService->find($filter);
 ```
