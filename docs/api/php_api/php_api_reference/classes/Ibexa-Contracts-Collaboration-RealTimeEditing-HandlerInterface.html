@@ -241,7 +241,7 @@
         <div class="content-header__found-in copy-to-clipboard" data-copy-value="vendor/ibexa/collaboration/src/contracts/RealTimeEditing/HandlerInterface.php">
         <abbr title="vendor/ibexa/collaboration/src/contracts/RealTimeEditing/HandlerInterface.php">HandlerInterface.php</abbr>
                 :
-        <span title="at line 25">25</span>
+        <span title="at line 19">19</span>
                 <img src="./images/copy.svg" title="Copy path" />
     </div>
             <div class="content-header__subheader">Interface</div>
@@ -249,20 +249,39 @@
                 </div>
         <p>Marker interface for field types supporting real-time editing.</p>
 
+            <div class="phpdocumentor-admonition">
+        <svg class="phpdocumentor-admonition__icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+            <article>
+                <p>The &quot;HandlerInterface&quot; interface is deprecated, will be removed in 6.0.0. Real-time collaborative editing is discontinued.</p>
 
+            </article>
+        </div>
+    
     <section class="phpdocumentor-description">
-        <p>Register Handler implementation with tag ibexa.collaboration.rte.handler and alias &lt;field_type_identifier&gt;</p>
-<p>Example:</p>
-<pre class="prettyprint"><code class="prettyprint">App/RealTimeEditing/&lt;FieldTypeIdentifier&gt;Handler:
-    tags:
-        -
-            name: ibexa.collaboration.rte.handler
-            alias: field_type_identifier
-</code></pre>
+        <p>Real-time collaborative editing is discontinued: implementing this interface or tagging a service
+with &quot;ibexa.collaboration.rte.handler&quot; has no effect.</p>
 
     </section>
 
-                    
+                                                
+    <h5 class="phpdocumentor-tag-list__heading">
+        Tags
+        <a href="classes/Ibexa-Contracts-Collaboration-RealTimeEditing-HandlerInterface.html#tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                                                <dt class="phpdocumentor-tag-list__entry">
+                    <span class="phpdocumentor-tag__name">Deprecated</span>
+                </dt>
+                <dd class="phpdocumentor-tag-list__definition">
+                                            <span class="phpdocumentor-tag-link">4.6.34</span>
+                                                                                                             <section class="phpdocumentor-description">
+        <p>The &quot;HandlerInterface&quot; interface is deprecated, will be removed in 6.0.0. Real-time collaborative editing is discontinued.</p>
+
+    </section>
+
+                                    </dd>
+                                                                                    </dl>
 
     
     

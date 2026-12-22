@@ -2191,6 +2191,11 @@ Search.appendIndex(
             "summary": "Slices\u0020collection\u0020of\u0020events.",
             "url": "classes/Ibexa-Contracts-Calendar-EventCollection.html#method_slice"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventCollection\u003A\u003AsortByEventOrder\u0028\u0029",
+            "name": "sortByEventOrder",
+            "summary": "Returns\u0020collection\u0020of\u0020events\u0020sorted\u0020as\u0020defined\u0020by\u0020\u007B\u0040see\u0020EventOrder\u007D,\u0020keeping\u0020the\u0020order\u0020of\u0020equal\u0020events.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventCollection.html#method_sortByEventOrder"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventCollection\u003A\u003AgetIterator\u0028\u0029",
             "name": "getIterator",
             "summary": "",
@@ -2296,6 +2301,26 @@ Search.appendIndex(
             "summary": "Creates\u0020empty\u0020event\u0020list.",
             "url": "classes/Ibexa-Contracts-Calendar-EventList.html#method_createEmpty"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventOrder",
+            "name": "EventOrder",
+            "summary": "Orders\u0020events\u0020by\u0020second,\u0020then\u0020by\u0020type\u0020identifier\u003B\u0020events\u0020of\u0020the\u0020same\u0020second\u0020and\u0020type\u0020keep\u0020their\u0020source\u0027s\u0020order.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventOrder.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventOrder\u003A\u003Acompare\u0028\u0029",
+            "name": "compare",
+            "summary": "Returns\u00200\u0020for\u0020events\u0020of\u0020the\u0020same\u0020second\u0020and\u0020type,\u0020as\u0020their\u0020event\u0020source\u0020defines\u0020their\u0020order.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventOrder.html#method_compare"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventOrder\u003A\u003AcompareWithCursor\u0028\u0029",
+            "name": "compareWithCursor",
+            "summary": "Compares\u0020an\u0020event\u0020with\u0020the\u0020event\u0020pointed\u0020by\u0020the\u0020cursor,\u0020like\u0020\u007B\u0040see\u0020compare\u0028\u0029\u007D.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventOrder.html#method_compareWithCursor"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventOrder\u003A\u003AcompareEventTypes\u0028\u0029",
+            "name": "compareEventTypes",
+            "summary": "Returns\u0020a\u0020negative\u0020number\u0020if\u0020events\u0020of\u0020type\u0020\u0024a\u0020come\u0020before\u0020events\u0020of\u0020type\u0020\u0024b\u0020scheduled\u0020at\u0020the\u0020same\u0020second.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventOrder.html#method_compareEventTypes"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventQuery",
             "name": "EventQuery",
             "summary": "Defines\u0020parameters\u0020used\u0020to\u0020fetch\u0020events.",
@@ -2386,9 +2411,34 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-Calendar-EventQueryBuilder.html#method_fromQuery"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventSource\\CursorDateRange",
+            "name": "CursorDateRange",
+            "summary": "Date\u0020range\u0020of\u0020events\u0020after\u0020the\u0020query\u0020cursor,\u0020for\u0020event\u0020sources\u0020ordering\u0020events\u0020of\u0020the\u0020same\u0020second\u0020by\u0020integer\u0020id.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventSource-CursorDateRange.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventSource\\CursorDateRange\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Calendar-EventSource-CursorDateRange.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventSource\\CursorDateRange\u003A\u003AgetDateRange\u0028\u0029",
+            "name": "getDateRange",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Calendar-EventSource-CursorDateRange.html#method_getDateRange"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventSource\\CursorDateRange\u003A\u003AgetSinceId\u0028\u0029",
+            "name": "getSinceId",
+            "summary": "Returns\u0020the\u0020id\u0020after\u0020which\u0020events\u0020scheduled\u0020at\u0020the\u0020start\u0020of\u0020the\u0020date\u0020range\u0020are\u0020taken\u0020into\u0020account,\u0020or\u0020null.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventSource-CursorDateRange.html#method_getSinceId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventSource\\CursorDateRange\u003A\u003AfromQuery\u0028\u0029",
+            "name": "fromQuery",
+            "summary": "Returns\u0020the\u0020date\u0020range\u0020of\u0020events\u0020of\u0020the\u0020given\u0020type\u0020which\u0020come\u0020after\u0020the\u0020query\u0020cursor.",
+            "url": "classes/Ibexa-Contracts-Calendar-EventSource-CursorDateRange.html#method_fromQuery"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventSource\\EventSourceInterface",
             "name": "EventSourceInterface",
-            "summary": "",
+            "summary": "Events\u0020of\u0020a\u0020given\u0020type\u0020have\u0020to\u0020be\u0020provided\u0020by\u0020a\u0020single\u0020event\u0020source,\u0020ordered\u0020as\u0020defined\u0020by\u0020\u007B\u0040see\u0020EventOrder\u007D.",
             "url": "classes/Ibexa-Contracts-Calendar-EventSource-EventSourceInterface.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Calendar\\EventSource\\EventSourceInterface\u003A\u003AloadEvents\u0028\u0029",
@@ -44276,6 +44326,31 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-Mcp-Attribute-McpTool.html#property_outputSchema"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Language\\LanguageLoader",
+            "name": "LanguageLoader",
+            "summary": "Loads\u0020the\u0020languages\u0020given\u0020to\u0020MCP\u0020tools\u0020by\u0020code,\u0020failing\u0020with\u0020one\u0020message\u0020for\u0020every\u0020tool.",
+            "url": "classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Language\\LanguageLoader\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Language\\LanguageLoader\u003A\u003Aload\u0028\u0029",
+            "name": "load",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method_load"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Language\\LanguageLoader\u003A\u003AloadEnabled\u0028\u0029",
+            "name": "loadEnabled",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method_loadEnabled"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Language\\LanguageLoader\u003A\u003AgetDefaultLanguageCode\u0028\u0029",
+            "name": "getDefaultLanguageCode",
+            "summary": "Code\u0020of\u0020the\u0020default\u0020language\u0020of\u0020the\u0020current\u0020SiteAccess,\u0020the\u0020first\u0020of\u0020its\u0020configured\u0020languages.",
+            "url": "classes/Ibexa-Contracts-Mcp-Language-LanguageLoader.html#method_getDefaultLanguageCode"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Mcp\\McpCapabilityInterface",
             "name": "McpCapabilityInterface",
             "summary": "Marker\u0020interface\u0020for\u0020classes\u0020containing\u0020MCP\u0020capabilities\u0020\u0028tools,\u0020prompts,\u0020resources\u0029.",
@@ -48958,7 +49033,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\CatalogServiceDecorator\u003A\u003AfindCatalogs\u0028\u0029",
             "name": "findCatalogs",
-            "summary": "",
+            "summary": "Catalogs\u0020are\u0020sorted\u0020by\u0020the\u0020query\u0027s\u0020sort\u0020clauses,\u0020by\u0020ID\u0020ascending\u0020when\u0020the\u0020query\u0020has\u0020none.",
             "url": "classes/Ibexa-Contracts-ProductCatalog-CatalogServiceDecorator.html#method_findCatalogs"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\CatalogServiceDecorator\u003A\u003AgetCatalogByIdentifier\u0028\u0029",
@@ -49008,7 +49083,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\CatalogServiceInterface\u003A\u003AfindCatalogs\u0028\u0029",
             "name": "findCatalogs",
-            "summary": "",
+            "summary": "Catalogs\u0020are\u0020sorted\u0020by\u0020the\u0020query\u0027s\u0020sort\u0020clauses,\u0020by\u0020ID\u0020ascending\u0020when\u0020the\u0020query\u0020has\u0020none.",
             "url": "classes/Ibexa-Contracts-ProductCatalog-CatalogServiceInterface.html#method_findCatalogs"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\CatalogServiceInterface\u003A\u003AgetCatalogByIdentifier\u0028\u0029",
@@ -54231,6 +54306,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Catalog-Query-Criterion-CatalogStatus.html#method___construct"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Catalog\\Query\\SortClause\\CatalogId",
+            "name": "CatalogId",
+            "summary": "Sorts\u0020catalogs\u0020by\u0020their\u0020ID.\u0020Catalog\u0020queries\u0020without\u0020sort\u0020clauses\u0020are\u0020sorted\u0020by\u0020ID\u0020ascending.",
+            "url": "classes/Ibexa-Contracts-ProductCatalog-Values-Catalog-Query-SortClause-CatalogId.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Catalog\\Query\\SortClause",
             "name": "SortClause",
             "summary": "This\u0020class\u0020is\u0020the\u0020base\u0020for\u0020SortClause\u0020classes,\u0020used\u0020to\u0020set\u0020sorting\u0020of\u0020catalog\u0020queries.",
@@ -57723,7 +57803,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Scheduler\\Repository\\DateBasedEntriesListInterface\u003A\u003AgetScheduledEntriesInDateRange\u0028\u0029",
             "name": "getScheduledEntriesInDateRange",
-            "summary": "",
+            "summary": "Return\u0020scheduled\u0020entries\u0020for\u0020given\u0020date\u0020range,\u0020skipping\u0020the\u0020ones\u0020scheduled\u0020at\u0020\u0024start\u0020up\u0020to\u0020the\u0020given\u0020\u0024sinceId.",
             "url": "classes/Ibexa-Contracts-Scheduler-Repository-DateBasedEntriesListInterface.html#method_getScheduledEntriesInDateRange"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Scheduler\\Repository\\DateBasedEntriesListInterface\u003A\u003AcountScheduledEntries\u0028\u0029",
@@ -57738,7 +57818,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Scheduler\\Repository\\DateBasedEntriesListInterface\u003A\u003AcountScheduledEntriesInDateRange\u0028\u0029",
             "name": "countScheduledEntriesInDateRange",
-            "summary": "",
+            "summary": "Return\u0020number\u0020of\u0020scheduled\u0020entries\u0020for\u0020given\u0020date\u0020range,\u0020skipping\u0020the\u0020ones\u0020at\u0020\u0024start\u0020up\u0020to\u0020the\u0020given\u0020\u0024sinceId.",
             "url": "classes/Ibexa-Contracts-Scheduler-Repository-DateBasedEntriesListInterface.html#method_countScheduledEntriesInDateRange"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Scheduler\\Repository\\DateBasedHideServiceInterface",
@@ -64381,6 +64461,16 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-LanguageNormalizerNotFoundException.html#method___construct"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\NothingToTranslateException",
+            "name": "NothingToTranslateException",
+            "summary": "Thrown\u0020when\u0020the\u0020source\u0020content\u0020has\u0020no\u0020field\u0020that\u0020can\u0020be\u0020translated,\u0020so\u0020nothing\u0020is\u0020sent\u0020to\u0020the\u0020provider.",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-NothingToTranslateException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\NothingToTranslateException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Exception-NothingToTranslateException.html#method___construct"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Exception\\SourceLanguageTranslationMissingException",
             "name": "SourceLanguageTranslationMissingException",
             "summary": "",
@@ -64628,7 +64718,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\FieldValueTransformerInterface\u003A\u003Aencode\u0028\u0029",
             "name": "encode",
-            "summary": "",
+            "summary": "An\u0020empty\u0020encoded\u0020value\u0020means\u0020the\u0020field\u0020has\u0020nothing\u0020to\u0020translate\u003A\u0020it\u0020is\u0020not\u0020sent\u0020to\u0020the\u0020provider\nand\u0020the\u0020translation\u0020keeps\u0020the\u0020source\u0020value.",
             "url": "classes/Ibexa-Contracts-TranslationsManagement-AutoTranslate-Transformer-Field-FieldValueTransformerInterface.html#method_encode"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\TranslationsManagement\\AutoTranslate\\Transformer\\Field\\FieldValueTransformerInterface\u003A\u003Adecode\u0028\u0029",
@@ -66005,6 +66095,536 @@ Search.appendIndex(
             "name": "getIterator",
             "summary": "",
             "url": "classes/Ibexa-Contracts-VersionComparison-VersionDiff.html#method_getIterator"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Event\\WebhookEventType",
+            "name": "WebhookEventType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Event-WebhookEventType.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Event\\WebhookEventType\u003A\u003AgetIdentifier\u0028\u0029",
+            "name": "getIdentifier",
+            "summary": "Machine\u002Dreadable\u0020identifier,\u0020e.g.\u0020\u0027content.published\u0027.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Event-WebhookEventType.html#method_getIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Event\\WebhookEventType\u003A\u003AgetLabel\u0028\u0029",
+            "name": "getLabel",
+            "summary": "Human\u002Dreadable\u0020label,\u0020e.g.\u0020\u0027Content\u0020published\u0027.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Event-WebhookEventType.html#method_getLabel"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Event\\WebhookEventType\u003A\u003AgetGroup\u0028\u0029",
+            "name": "getGroup",
+            "summary": "Group\u0020name\u0020for\u0020display\u0020grouping,\u0020e.g.\u0020\u0027Content\u0027.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Event-WebhookEventType.html#method_getGroup"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Event\\WebhookEventType\u003A\u003AgetEventClass\u0028\u0029",
+            "name": "getEventClass",
+            "summary": "Fully\u002Dqualified\u0020class\u0020name\u0020of\u0020the\u0020domain\u0020AfterEvent\u0020this\u0020type\u0020maps\u0020to.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Event-WebhookEventType.html#method_getEventClass"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Event\\WebhookEventType\u003A\u003AgetExtractor\u0028\u0029",
+            "name": "getExtractor",
+            "summary": "Optional\u0020service\u0020id\u0020of\u0020an\u0020ExtractorInterface\u0020implementation.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Event-WebhookEventType.html#method_getExtractor"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Event\\WebhookEventTypeRegistryInterface",
+            "name": "WebhookEventTypeRegistryInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Event\\WebhookEventTypeRegistryInterface\u003A\u003Ahas\u0028\u0029",
+            "name": "has",
+            "summary": "Returns\u0020true\u0020if\u0020a\u0020WebhookEventType\u0020is\u0020registered\u0020for\u0020the\u0020given\u0020event\u0020class\u0020FQCN.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#method_has"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Event\\WebhookEventTypeRegistryInterface\u003A\u003AgetByEventClass\u0028\u0029",
+            "name": "getByEventClass",
+            "summary": "Returns\u0020the\u0020WebhookEventType\u0020registered\u0020for\u0020the\u0020given\u0020event\u0020class\u0020FQCN.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#method_getByEventClass"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Event\\WebhookEventTypeRegistryInterface\u003A\u003AgetByIdentifier\u0028\u0029",
+            "name": "getByIdentifier",
+            "summary": "Returns\u0020the\u0020WebhookEventType\u0020registered\u0020under\u0020the\u0020given\u0020identifier\u0020\u0028e.g.\u0020\u0027content.published\u0027\u0029.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#method_getByIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Event\\WebhookEventTypeRegistryInterface\u003A\u003AallByGroup\u0028\u0029",
+            "name": "allByGroup",
+            "summary": "Returns\u0020all\u0020registered\u0020entries\u0020grouped\u0020by\u0020their\u0020group\u0020name.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Event-WebhookEventTypeRegistryInterface.html#method_allByGroup"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Exception\\DeliveryNotFoundException",
+            "name": "DeliveryNotFoundException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Exception-DeliveryNotFoundException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Exception\\DeliveryNotFoundException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Exception-DeliveryNotFoundException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Exception\\InvalidWebhookException",
+            "name": "InvalidWebhookException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Exception-InvalidWebhookException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Exception\\InvalidWebhookException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Exception-InvalidWebhookException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Exception\\WebhookConfigurationException",
+            "name": "WebhookConfigurationException",
+            "summary": "Thrown\u0020when\u0020an\u0020operation\u0020needs\u0020a\u0020webhooks\u0020setting\u0020\u0028e.g.\u0020the\u0020secret\u0020key\u0029\u0020that\u0020is\u0020missing\u0020or\u0020invalid.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Exception-WebhookConfigurationException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Exception\\WebhookConfigurationException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Exception-WebhookConfigurationException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Exception\\WebhookDeliveryFailedException",
+            "name": "WebhookDeliveryFailedException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Exception-WebhookDeliveryFailedException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Exception\\WebhookDeliveryFailedException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Exception-WebhookDeliveryFailedException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Exception\\WebhookDeliveryFailedException\u003A\u003AgetStatusCode\u0028\u0029",
+            "name": "getStatusCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Exception-WebhookDeliveryFailedException.html#method_getStatusCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Exception\\WebhookEventTypeNotFoundException",
+            "name": "WebhookEventTypeNotFoundException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Exception-WebhookEventTypeNotFoundException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Exception\\WebhookEventTypeNotFoundException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Exception-WebhookEventTypeNotFoundException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Exception\\WebhookNotFoundException",
+            "name": "WebhookNotFoundException",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Exception-WebhookNotFoundException.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Exception\\WebhookNotFoundException\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Exception-WebhookNotFoundException.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\SecretEncrypterInterface",
+            "name": "SecretEncrypterInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-SecretEncrypterInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\SecretEncrypterInterface\u003A\u003Aencrypt\u0028\u0029",
+            "name": "encrypt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-SecretEncrypterInterface.html#method_encrypt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\SecretEncrypterInterface\u003A\u003Adecrypt\u0028\u0029",
+            "name": "decrypt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-SecretEncrypterInterface.html#method_decrypt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\WebhookServiceInterface",
+            "name": "WebhookServiceInterface",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-WebhookServiceInterface.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\WebhookServiceInterface\u003A\u003AcreateWebhook\u0028\u0029",
+            "name": "createWebhook",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-WebhookServiceInterface.html#method_createWebhook"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\WebhookServiceInterface\u003A\u003AloadWebhook\u0028\u0029",
+            "name": "loadWebhook",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-WebhookServiceInterface.html#method_loadWebhook"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\WebhookServiceInterface\u003A\u003AloadWebhooks\u0028\u0029",
+            "name": "loadWebhooks",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-WebhookServiceInterface.html#method_loadWebhooks"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\WebhookServiceInterface\u003A\u003AcountWebhooks\u0028\u0029",
+            "name": "countWebhooks",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-WebhookServiceInterface.html#method_countWebhooks"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\WebhookServiceInterface\u003A\u003AupdateWebhook\u0028\u0029",
+            "name": "updateWebhook",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-WebhookServiceInterface.html#method_updateWebhook"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\WebhookServiceInterface\u003A\u003AdeleteWebhook\u0028\u0029",
+            "name": "deleteWebhook",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-WebhookServiceInterface.html#method_deleteWebhook"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\WebhookServiceInterface\u003A\u003AregenerateSecret\u0028\u0029",
+            "name": "regenerateSecret",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-WebhookServiceInterface.html#method_regenerateSecret"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\WebhookServiceInterface\u003A\u003AloadDeliveries\u0028\u0029",
+            "name": "loadDeliveries",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-WebhookServiceInterface.html#method_loadDeliveries"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\WebhookServiceInterface\u003A\u003AcountDeliveries\u0028\u0029",
+            "name": "countDeliveries",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-WebhookServiceInterface.html#method_countDeliveries"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\WebhookServiceInterface\u003A\u003AloadDelivery\u0028\u0029",
+            "name": "loadDelivery",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-WebhookServiceInterface.html#method_loadDelivery"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\WebhookServiceInterface\u003A\u003AsendTest\u0028\u0029",
+            "name": "sendTest",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-WebhookServiceInterface.html#method_sendTest"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service\\WebhookServiceInterface\u003A\u003AresendDelivery\u0028\u0029",
+            "name": "resendDelivery",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Service-WebhookServiceInterface.html#method_resendDelivery"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\DeliveryStatus",
+            "name": "DeliveryStatus",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-DeliveryStatus.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\DeliveryStatus\u003A\u003APending",
+            "name": "Pending",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-DeliveryStatus.html#enumcase_Pending"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\DeliveryStatus\u003A\u003ASuccess",
+            "name": "Success",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-DeliveryStatus.html#enumcase_Success"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\DeliveryStatus\u003A\u003AFailed",
+            "name": "Failed",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-DeliveryStatus.html#enumcase_Failed"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\DeliveryStatus\u003A\u003ASkipped",
+            "name": "Skipped",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-DeliveryStatus.html#enumcase_Skipped"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\DomainEvent",
+            "name": "DomainEvent",
+            "summary": "Immutable\u0020value\u0020object\u0020representing\u0020a\u0020normalized\u0020repository\u0020domain\u0020event.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-DomainEvent.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\DomainEvent\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-DomainEvent.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\DomainEvent\u003A\u003A\u0024type",
+            "name": "type",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-DomainEvent.html#property_type"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\DomainEvent\u003A\u003A\u0024occurredAt",
+            "name": "occurredAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-DomainEvent.html#property_occurredAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\DomainEvent\u003A\u003A\u0024actorId",
+            "name": "actorId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-DomainEvent.html#property_actorId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\DomainEvent\u003A\u003A\u0024identifiers",
+            "name": "identifiers",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-DomainEvent.html#property_identifiers"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\DomainEvent\u003A\u003A\u0024matchContexts",
+            "name": "matchContexts",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-DomainEvent.html#property_matchContexts"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\MatchContext",
+            "name": "MatchContext",
+            "summary": "Value\u0020object\u0020carrying\u0020the\u0020attributes\u0020of\u0020a\u0020single\u0020event\u0020subject\u0020\u0028content\u0020item\u0029\u0020that\nwebhook\u0020filters\u0020match\u0020against.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\MatchContext\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\MatchContext\u003A\u003A\u0024contentTypeIdentifier",
+            "name": "contentTypeIdentifier",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#property_contentTypeIdentifier"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\MatchContext\u003A\u003A\u0024sectionId",
+            "name": "sectionId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#property_sectionId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\MatchContext\u003A\u003A\u0024locationPathStrings",
+            "name": "locationPathStrings",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-MatchContext.html#property_locationPathStrings"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook",
+            "name": "Webhook",
+            "summary": "Immutable\u0020value\u0020object\u0020representing\u0020a\u0020configured\u0020webhook.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook\u003A\u003ANAME_MAX_LENGTH",
+            "name": "NAME_MAX_LENGTH",
+            "summary": "Maximum\u0020length\u0020of\u0020a\u0020webhook\u0020name,\u0020in\u0020characters\u0020\u0028bounded\u0020by\u0020the\u0020storage\u0020column\u0020length\u0029.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html#constant_NAME_MAX_LENGTH"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook\u003A\u003A\u0024id",
+            "name": "id",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html#property_id"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook\u003A\u003A\u0024name",
+            "name": "name",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html#property_name"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook\u003A\u003A\u0024url",
+            "name": "url",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html#property_url"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook\u003A\u003A\u0024secret",
+            "name": "secret",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html#property_secret"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook\u003A\u003A\u0024enabled",
+            "name": "enabled",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html#property_enabled"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook\u003A\u003A\u0024eventTypes",
+            "name": "eventTypes",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html#property_eventTypes"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook\u003A\u003A\u0024filters",
+            "name": "filters",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html#property_filters"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook\u003A\u003A\u0024ownerId",
+            "name": "ownerId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html#property_ownerId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook\u003A\u003A\u0024consecutiveFailures",
+            "name": "consecutiveFailures",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html#property_consecutiveFailures"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook\u003A\u003A\u0024disabledReason",
+            "name": "disabledReason",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html#property_disabledReason"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook\u003A\u003A\u0024disabledAt",
+            "name": "disabledAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html#property_disabledAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook\u003A\u003A\u0024createdAt",
+            "name": "createdAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html#property_createdAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\Webhook\u003A\u003A\u0024modifiedAt",
+            "name": "modifiedAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-Webhook.html#property_modifiedAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookCreateStruct",
+            "name": "WebhookCreateStruct",
+            "summary": "Mutable\u0020struct\u0020for\u0020creating\u0020a\u0020new\u0020webhook.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookCreateStruct.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookCreateStruct\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookCreateStruct.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookCreateStruct\u003A\u003A\u0024name",
+            "name": "name",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookCreateStruct.html#property_name"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookCreateStruct\u003A\u003A\u0024url",
+            "name": "url",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookCreateStruct.html#property_url"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookCreateStruct\u003A\u003A\u0024enabled",
+            "name": "enabled",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookCreateStruct.html#property_enabled"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookCreateStruct\u003A\u003A\u0024eventTypes",
+            "name": "eventTypes",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookCreateStruct.html#property_eventTypes"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookCreateStruct\u003A\u003A\u0024filters",
+            "name": "filters",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookCreateStruct.html#property_filters"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookDelivery",
+            "name": "WebhookDelivery",
+            "summary": "Immutable\u0020value\u0020object\u0020representing\u0020a\u0020single\u0020webhook\u0020delivery\u0020attempt.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookDelivery.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookDelivery\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookDelivery.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookDelivery\u003A\u003A\u0024id",
+            "name": "id",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookDelivery.html#property_id"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookDelivery\u003A\u003A\u0024webhookId",
+            "name": "webhookId",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookDelivery.html#property_webhookId"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookDelivery\u003A\u003A\u0024eventType",
+            "name": "eventType",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookDelivery.html#property_eventType"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookDelivery\u003A\u003A\u0024status",
+            "name": "status",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookDelivery.html#property_status"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookDelivery\u003A\u003A\u0024attempt",
+            "name": "attempt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookDelivery.html#property_attempt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookDelivery\u003A\u003A\u0024responseCode",
+            "name": "responseCode",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookDelivery.html#property_responseCode"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookDelivery\u003A\u003A\u0024durationMs",
+            "name": "durationMs",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookDelivery.html#property_durationMs"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookDelivery\u003A\u003A\u0024error",
+            "name": "error",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookDelivery.html#property_error"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookDelivery\u003A\u003A\u0024requestPayload",
+            "name": "requestPayload",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookDelivery.html#property_requestPayload"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookDelivery\u003A\u003A\u0024isTest",
+            "name": "isTest",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookDelivery.html#property_isTest"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookDelivery\u003A\u003A\u0024createdAt",
+            "name": "createdAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookDelivery.html#property_createdAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookDelivery\u003A\u003A\u0024deliveredAt",
+            "name": "deliveredAt",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookDelivery.html#property_deliveredAt"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookFilters",
+            "name": "WebhookFilters",
+            "summary": "Immutable\u0020value\u0020object\u0020holding\u0020the\u0020delivery\u0020filters\u0020of\u0020a\u0020webhook.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookFilters.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookFilters\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookFilters.html#method___construct"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookFilters\u003A\u003AMAX_VALUES",
+            "name": "MAX_VALUES",
+            "summary": "Maximum\u0020number\u0020of\u0020values\u0020of\u0020a\u0020single\u0020filter\u0020dimension\u0020\u0028each\u0020value\u0020is\u0020looked\u0020up\u0020on\u0020validation\u0029.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookFilters.html#constant_MAX_VALUES"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookFilters\u003A\u003A\u0024contentTypeIdentifiers",
+            "name": "contentTypeIdentifiers",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookFilters.html#property_contentTypeIdentifiers"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookFilters\u003A\u003A\u0024sectionIds",
+            "name": "sectionIds",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookFilters.html#property_sectionIds"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookFilters\u003A\u003A\u0024subtreePathStrings",
+            "name": "subtreePathStrings",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookFilters.html#property_subtreePathStrings"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookUpdateStruct",
+            "name": "WebhookUpdateStruct",
+            "summary": "Mutable\u0020struct\u0020for\u0020partially\u0020updating\u0020an\u0020existing\u0020webhook.",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookUpdateStruct.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookUpdateStruct\u003A\u003A\u0024name",
+            "name": "name",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookUpdateStruct.html#property_name"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookUpdateStruct\u003A\u003A\u0024url",
+            "name": "url",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookUpdateStruct.html#property_url"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookUpdateStruct\u003A\u003A\u0024enabled",
+            "name": "enabled",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookUpdateStruct.html#property_enabled"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookUpdateStruct\u003A\u003A\u0024eventTypes",
+            "name": "eventTypes",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookUpdateStruct.html#property_eventTypes"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value\\WebhookUpdateStruct\u003A\u003A\u0024filters",
+            "name": "filters",
+            "summary": "",
+            "url": "classes/Ibexa-Contracts-Webhooks-Value-WebhookUpdateStruct.html#property_filters"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Workflow\\Event\\Action\\AbstractConditionalWorkflowActionListener",
             "name": "AbstractConditionalWorkflowActionListener",
@@ -68881,6 +69501,11 @@ Search.appendIndex(
             "summary": "",
             "url": "namespaces/ibexa-contracts-mcp-attribute.html"
         },                {
+            "fqsen": "\\Ibexa\\Contracts\\Mcp\\Language",
+            "name": "Language",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-mcp-language.html"
+        },                {
             "fqsen": "\\Ibexa\\Contracts\\Mcp",
             "name": "Mcp",
             "summary": "",
@@ -69525,6 +70150,11 @@ Search.appendIndex(
             "name": "Criterion",
             "summary": "",
             "url": "namespaces/ibexa-contracts-productcatalog-values-catalog-query-criterion.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Catalog\\Query\\SortClause",
+            "name": "SortClause",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-productcatalog-values-catalog-query-sortclause.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\ProductCatalog\\Values\\Catalog\\Query",
             "name": "Query",
@@ -70550,6 +71180,31 @@ Search.appendIndex(
             "name": "Service",
             "summary": "",
             "url": "namespaces/ibexa-contracts-versioncomparison-service.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Event",
+            "name": "Event",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-webhooks-event.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks",
+            "name": "Webhooks",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-webhooks.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Exception",
+            "name": "Exception",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-webhooks-exception.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Service",
+            "name": "Service",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-webhooks-service.html"
+        },                {
+            "fqsen": "\\Ibexa\\Contracts\\Webhooks\\Value",
+            "name": "Value",
+            "summary": "",
+            "url": "namespaces/ibexa-contracts-webhooks-value.html"
         },                {
             "fqsen": "\\Ibexa\\Contracts\\Workflow\\Event\\Action",
             "name": "Action",
