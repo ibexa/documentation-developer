@@ -252,6 +252,7 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
 fi;
 
 echo 'Dump REST OpenAPI schema… ';
+$PHP_BINARY bin/console ibexa:openapi -vvv --yaml;
 $PHP_BINARY bin/console ibexa:openapi --yaml \
   | sed "s@info:@info:\n  x-logo:\n    url: 'https://doc.ibexa.co/en/latest/images/ibexa-dxp-logo.png'@" \
 > openapi.yaml;
