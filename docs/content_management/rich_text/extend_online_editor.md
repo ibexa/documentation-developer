@@ -472,34 +472,25 @@ For a full list of standard buttons, see the RichText module's [configuration fi
 
 ## Add CKEditor plugins
 
-Regular CKEditor plugins can be added to the Online Editor.
-This procedure is illustrated with the addition of the [Special characters plugin](https://ckeditor.com/docs/ckeditor5/latest/features/special-characters.html).
+You can add CKEditor plugins to the Online Editor.
+This procedure is illustrated with the addition of the [Find and replace plugin](https://ckeditor.com/docs/ckeditor5/latest/features/find-and-replace.html).
 
-You can install a CKEditor plugin locally by using `yarn add` or `npm install`, and deploy it by committing the `yarn.lock` file.
-A local installation looks like:
-
-```bash
-yarn add @ckeditor/ckeditor5-special-characters@40.2.0
-```
-
-Make sure to specify a version range compatible with the CKEditor's version used in [[= product_name =]].
+The CKEditor used by the Online Editor is provided by the `ibexa/admin-ui-assets` package.
+The `ckeditor5` import path is an alias pointing at this CKEditor, so you can import its plugins without installing anything.
+To check the CKEditor version, see the `version` property in `public/bundles/ibexaadminuiassets/vendors/ckeditor5/package.json`.
+If you install a plugin from another package, for example with `yarn add`, make sure it's compatible with this version.
 
 The CKEditor plugin must be added to the `ibexa.richText.CKEditor.extraPlugins` array.
-For this purpose, create an `assets/js/richtext.ckeditor-plugins.js` to import the plugin elements and add them to the array using `ibexa.addConfig` :
+For this purpose, create an `assets/js/richtext.ckeditor-plugins.js` file that imports the plugin and adds it to the array by using `ibexa.addConfig`:
 
 ```js
-// The plugin itself
-import SpecialCharacters from '../../node_modules/@ckeditor/ckeditor5-special-characters/src/specialcharacters';
-// The character list that will be used by the plugin
-import SpecialCharactersEssentials from '../../node_modules/@ckeditor/ckeditor5-special-characters/src/specialcharactersessentials';
-ibexa.addConfig('richText.CKEditor.extraPlugins', [ SpecialCharacters, SpecialCharactersEssentials ], true);
+import { FindAndReplace } from 'ckeditor5';
+
+ibexa.addConfig('richText.CKEditor.extraPlugins', [ FindAndReplace ], true);
 ```
 
-The plugin is imported from `../../node_modules/@ckeditor` path and not directly from `@ckeditor` alias because this alias points at `./public/bundles/ibexaadminuiassets/vendors/@ckeditor`.
-
-Add the previous file to `ibexa-richtext-onlineeditor-js` Webpack Encore entry.
-
-Create the following `encore/ibexa.richtext.config.manager.js` file:
+Then, add this file to the `ibexa-richtext-onlineeditor-js` Webpack Encore entry, which builds the Online Editor,
+by creating the following `encore/ibexa.richtext.config.manager.js` file:
 
 ```js
 const path = require('path');
@@ -515,9 +506,8 @@ module.exports = (ibexaConfig, ibexaConfigManager) => {
 
 See [Importing assets from a bundle](importing_assets_from_bundle.md) for alternative ways to add files to Webpack Encore entries.
 
-Add the plugin button to the RichText toolbar config (under `ibexa.system.<scope>.fieldtypes.ibexa_richtext.toolbar`).
-
-A new button group is defined in `config/packages/ibexa_admin_ui.yaml` with [the `specialcharacters` button exposed by the plugin API](https://ckeditor.com/docs/ckeditor5/latest/features/special-characters.html#common-api):
+Add the plugin button to the RichText toolbar configuration, under `ibexa.system.<scope>.fieldtypes.ibexa_richtext.toolbar`.
+For example, in `config/packages/ibexa_admin_ui.yaml`, add a new button group with [the `findAndReplace` button exposed by the plugin](https://ckeditor.com/docs/ckeditor5/latest/features/find-and-replace.html#common-api):
 
 ```yaml
 ibexa:
@@ -531,32 +521,73 @@ ibexa:
                         my_group:
                             priority: 25
                             buttons:
-                                specialCharacters:
+                                findAndReplace:
                                     priority: 10
 ```
 
-Build the assets and clear the cache by running `composer run-script auto-scripts`.
+Clear the cache, so that the new `encore/ibexa.richtext.config.manager.js` file is taken into account, and build the assets, by running:
+
+```bash
+composer run-script auto-scripts
+```
+
+The **Find and replace** button is now available in the Online Editor toolbar:
+
+![CKEditor Find and replace: toolbar button and Find and replace panel with two matches highlighted in the text](ckeditor_find_and_replace.png)
 
 For more information, see [CKEditor plugins documentation](https://ckeditor.com/docs/ckeditor5/latest/framework/architecture/plugins.html).
+
+## Reconfigure a CKEditor plugin
+
+The Online Editor comes with CKEditor plugins already enabled, and you can change their configuration.
+This procedure is illustrated with the [Special characters plugin](https://ckeditor.com/docs/ckeditor5/latest/features/special-characters.html),
+available through the **Special characters** (Ω) button of the Online Editor toolbar.
+The example moves the `Arrows` category on [top of the category list](https://ckeditor.com/docs/ckeditor5/latest/features/special-characters.html#ordering-categories).
+
+The plugin configuration is a property of the CKEditor configuration, which you can add or override in the `ibexa.richText.CKEditor.extraConfig` object.
+Create an `assets/js/richtext.ckeditor-config.js` file that adds the `specialCharacters` property to this object by using `ibexa.addConfig`:
+
+```js
+ibexa.addConfig('richText.CKEditor.extraConfig', { specialCharacters: { order: ['Arrows'] } }, true);
+```
+
+Add this file to the `ibexa-richtext-onlineeditor-js` Webpack Encore entry in the `encore/ibexa.richtext.config.manager.js` file
+as in [Add CKEditor plugins](#add-ckeditor-plugins).
+If you already created this file, add the new file to its `newItems` array:
+
+```js hl_lines="9"
+const path = require('path');
+
+module.exports = (ibexaConfig, ibexaConfigManager) => {
+    ibexaConfigManager.add({
+        ibexaConfig,
+        entryName: 'ibexa-richtext-onlineeditor-js',
+        newItems: [
+            path.resolve(__dirname, '../assets/js/richtext.ckeditor-plugins.js'),
+            path.resolve(__dirname, '../assets/js/richtext.ckeditor-config.js'),
+        ],
+    });
+};
+```
+
+Clear the cache and build the assets by running `composer run-script auto-scripts`.
+
+The `Arrows` category is now the first one after `All`:
+
+![CKEditor Special characters: Arrows category on top of the category list](ckeditor-special-characters_arrows-on-top.png)
+
+For more information about the CKEditor plugins and their configuration, see [CKEditor features documentation](https://ckeditor.com/docs/ckeditor5/latest/features/index.html).
 
 ## Change CKEditor configuration
 
 You can add or override CKEditor configuration to set one of the [available properties](https://ckeditor.com/docs/ckeditor5/latest/api/module_core_editor_editorconfig-EditorConfig.html).
 
 To do it, add a custom config object to the `window.ibexa.richText.CKEditor.extraConfig` key
-by using the `addConfig` method:
+by using the `addConfig` method, as in [Reconfigure a CKEditor plugin](#reconfigure-a-ckeditor-plugin):
 
 ```js
 window.ibexa.addConfig('richText.CKEditor.extraConfig', {your_custom_config_object}, true);
 ```
-
-To have `Arrows` category from [previously added Special characters plugin](#add-ckeditor-plugins) on [top of the filter menu](https://ckeditor.com/docs/ckeditor5/latest/features/special-characters.html#ordering-categories):
-
-```js
-ibexa.addConfig('richText.CKEditor.extraConfig', { specialCharacters: { order: ['Arrows'] } }, true);
-```
-
-![CKEditor Special characters: Arrows category on top of the character filter](ckeditor-special-characters_arrows-on-top.png)
 
 You can also use custom functions to modify the plugin configuration.
 The following example adds two ways to add a non-breaking space character:
@@ -573,5 +604,5 @@ function SpecialCharactersNbsp( editor ) {
         stop();
     } );
 }
-ibexa.addConfig('richText.CKEditor.extraPlugins', [ SpecialCharacters, SpecialCharactersEssentials, SpecialCharactersNbsp ], true);
+ibexa.addConfig('richText.CKEditor.extraPlugins', [ SpecialCharactersNbsp ], true);
 ```

@@ -77,7 +77,7 @@ For more information, see [Extend Online Editor](extend_online_editor.md#custom-
 
 ### Plugins
 
-Online Editor is based on CKEditor 5, and you can use CKEditor's capabilities to [create plugins](extend_online_editor.md#add-ckeditor-plugins) for the editor.
+Online Editor is based on CKEditor 5, and you can use CKEditor's capabilities to [add plugins](extend_online_editor.md#add-ckeditor-plugins) to the editor or [reconfigure them](extend_online_editor.md#reconfigure-a-ckeditor-plugin).
 
 ## Benefits
 
