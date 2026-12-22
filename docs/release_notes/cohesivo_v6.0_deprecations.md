@@ -10,13 +10,7 @@ month_change: true
 
 ## Cohesivo v6.0
 
-!!! note "Cohesivo v6.0 isn't released yet"
-
-    This page is published ahead of the Cohesivo v6.0 release to give you time to prepare your code for the upcoming changes.
-
-    As the work on Cohesivo 6.0 is in progress, this page **isn't exhaustive and will evolve with time**.
-
-As announced during Ibexa Summit 2026, [Ibexa DXP will be renamed to Cohesivo](https://ibexa.ai/en/blog/redefining-the-dxp-from-execution-to-orchestration) to support the new [orchestration platform approach](https://ibexa.ai/en/blog/the-orchestration-era).
+As announced during Ibexa Summit 2026, [Ibexa DXP is renamed to Cohesivo](https://ibexa.ai/en/blog/redefining-the-dxp-from-execution-to-orchestration) to support the new [orchestration platform approach](https://ibexa.ai/en/blog/the-orchestration-era).
 
 To learn more about the new brand, visit the [Cohesivo official site](https://cohesivo.com).
 
