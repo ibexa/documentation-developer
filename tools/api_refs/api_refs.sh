@@ -9,9 +9,9 @@ REST_API_OUTPUT_FILE=${3:-./docs/api/rest_api/rest_api_reference/rest_api_refere
 REST_API_OPENAPI_FILE_YAML=${4:-./docs/api/rest_api/rest_api_reference/openapi.yaml}; # Path to the REST API OpenAPI spec file
 REST_API_OPENAPI_FILE_JSON=${5:-./docs/api/rest_api/rest_api_reference/openapi.json}; # Path to the REST API OpenAPI spec file
 
-DXP_EDITION='cohesivo'; # Edition from and for which the Reference is built
-DXP_VERSION="${DXP_VERSION:-6.0.*}"; # Version from and for which the Reference is built; can be overridden by the DXP_VERSION env var (e.g. v5.0.x-dev for a dev build)
-DXP_ADD_ONS=(cohesivo-commerce-sdk rector connector-anthropic connector-gemini cdp connector-raptor connector-quable); # Packages not included in $DXP_EDITION but added to the Reference, listed without their vendor "ibexa"
+CMS_EDITION='cohesivo'; # Edition from and for which the Reference is built
+CMS_VERSION="${CMS_VERSION:-6.0.*}"; # Version from and for which the Reference is built; can be overridden by the CMS_VERSION env var (e.g. v5.0.x-dev for a dev build)
+CMS_ADD_ONS=(cohesivo-commerce-sdk rector connector-anthropic connector-gemini cdp connector-raptor connector-quable); # Packages not included in $CMS_EDITION but added to the Reference, listed without their vendor "ibexa"
 SF_VERSION='8.1'; # Symfony version used by Cohesivo
 PHPDOC_VERSION='3.10.0'; # Version of phpDocumentor used to build the Reference
 PHPDOC_CONF="$(pwd)/tools/api_refs/phpdoc.dist.xml"; # Absolute path to phpDocumentor configuration file
@@ -25,10 +25,10 @@ OPENAPI_FIX="$(pwd)/tools/api_refs/openapi.php"; # A script editing and fixing f
 
 PHP_BINARY="php -d error_reporting=`php -r 'echo E_ALL & ~E_DEPRECATED;'`"; # Avoid depreciation messages from phpDocumentor/Reflection/issues/529 when using PHP 8.2 or higher
 COMPOSER_BINARY='composer';
-TMP_DXP_DIR=/tmp/ibexa-dxp-phpdoc; # Absolute path of the temporary directory in which Cohesivo will be installed and the PHP API Reference built
-FORCE_DXP_INSTALL=1; # If 1, empty the temporary directory, install DXP from scratch, build, remove temporary directory; if 0, potentially reuse the DXP already installed in temporary directory, keep temporary directory for future uses.
-BASE_DXP_BRANCH="${BASE_DXP_BRANCH:-}"; # Branch from and for which the Reference is built when using a dev branch as version; can be overridden by the BASE_DXP_BRANCH env var
-VIRTUAL_DXP_VERSION="${VIRTUAL_DXP_VERSION:-}"; # Version for which the reference is supposedly built when using dev branch as version; can be overridden by the VIRTUAL_DXP_VERSION env var
+TMP_CMS_DIR=/tmp/ibexa-cohesivo-api-refs; # Absolute path of the temporary directory in which Cohesivo will be installed and the PHP API Reference built
+FORCE_CMS_INSTALL=1; # If 1, empty the temporary directory, install CMS from scratch, build, remove temporary directory; if 0, potentially reuse the CMS already installed in temporary directory, keep temporary directory for future uses.
+BASE_CMS_BRANCH="${BASE_CMS_BRANCH:-}"; # Branch from and for which the Reference is built when using a dev branch as version; can be overridden by the BASE_CMS_BRANCH env var
+VIRTUAL_CMS_VERSION="${VIRTUAL_CMS_VERSION:-}"; # Version for which the reference is supposedly built when using dev branch as version; can be overridden by the VIRTUAL_CMS_VERSION env var
 
 if [ ! -d $PHP_API_OUTPUT_DIR ]; then
   echo -n "Creating ${PHP_API_OUTPUT_DIR}… ";
@@ -44,38 +44,38 @@ REST_API_OUTPUT_FILE=$(realpath $REST_API_OUTPUT_FILE); # Transform into absolut
 REST_API_OPENAPI_FILE_YAML=$(realpath $REST_API_OPENAPI_FILE_YAML); # Transform into absolute path before changing the working directory
 REST_API_OPENAPI_FILE_JSON=$(realpath $REST_API_OPENAPI_FILE_JSON); # Transform into absolute path before changing the working directory
 
-if [ 1 -eq $FORCE_DXP_INSTALL ]; then
+if [ 1 -eq $FORCE_CMS_INSTALL ]; then
   echo 'Remove temporary directory…';
-  rm -rf $TMP_DXP_DIR;
+  rm -rf $TMP_CMS_DIR;
 fi;
-if [ -e $TMP_DXP_DIR ]; then
+if [ -e $TMP_CMS_DIR ]; then
   echo 'Temporary directory already exists.';
-  DXP_ALREADY_EXISTS=1;
+  CMS_ALREADY_EXISTS=1;
 else
   echo 'Create temporary directory…';
-  DXP_ALREADY_EXISTS=0;
-  mkdir -p $TMP_DXP_DIR;
+  CMS_ALREADY_EXISTS=0;
+  mkdir -p $TMP_CMS_DIR;
   if [ $? -ne 0 ]; then
     exit 2;
   fi;
 fi;
-cd $TMP_DXP_DIR; # /!\ Change working directory (reason why all paths must be absolute)
+cd $TMP_CMS_DIR; # /!\ Change working directory (reason why all paths must be absolute)
 
-if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
+if [ 0 -eq $CMS_ALREADY_EXISTS ]; then
   if [ ! -f $AUTH_JSON ]; then
     echo "Credentials file ${AUTH_JSON} doesn't exist.";
     exit 3;
   fi;
 
-  echo "Creating ibexa/$DXP_EDITION-skeleton:$DXP_VERSION project in ${TMP_DXP_DIR}…";
-  if [[ "$DXP_VERSION" == *".x-dev" ]]; then
+  echo "Creating ibexa/$CMS_EDITION-skeleton:$CMS_VERSION project in ${TMP_CMS_DIR}…";
+  if [[ "$CMS_VERSION" == *".x-dev" ]]; then
     stability="--stability=dev"
-  elif [[ "$DXP_VERSION" == *"-rc"* ]]; then
+  elif [[ "$CMS_VERSION" == *"-rc"* ]]; then
     stability="--stability=rc"
   else
     stability=""
   fi;
-  COMPOSER_AUTH="$(tr -d '\n' < $AUTH_JSON)" $COMPOSER_BINARY create-project ibexa/cohesivo-skeleton:$DXP_VERSION . --no-interaction --ignore-platform-reqs --no-scripts $stability;
+  COMPOSER_AUTH="$(tr -d '\n' < $AUTH_JSON)" $COMPOSER_BINARY create-project ibexa/cohesivo-skeleton:$CMS_VERSION . --no-interaction --ignore-platform-reqs --no-scripts $stability;
   cp $AUTH_JSON ./;
   $COMPOSER_BINARY config policy.advisories.ignore-id \
     "PKSA-wx46-xs88-8np6" \
@@ -84,36 +84,36 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
     "PKSA-428g-81ff-z5hs" \
   ;
   $COMPOSER_BINARY config repositories.ibexa composer https://updates.ibexa.co;
-  if [[ "$DXP_VERSION" == *".x-dev" ]]; then
+  if [[ "$CMS_VERSION" == *".x-dev" ]]; then
     $COMPOSER_BINARY config extra.symfony.endpoint "https://api.github.com/repos/ibexa/recipes-dev/contents/index.json?ref=flex/main";
   fi
-  $COMPOSER_BINARY require ibexa/$DXP_EDITION:$DXP_VERSION --no-interaction --update-with-all-dependencies --no-install --ignore-platform-reqs --no-scripts;
+  $COMPOSER_BINARY require ibexa/$CMS_EDITION:$CMS_VERSION --no-interaction --update-with-all-dependencies --no-install --ignore-platform-reqs --no-scripts;
   $COMPOSER_BINARY install --no-interaction --ignore-platform-reqs --no-scripts;
 fi;
 
-if [[ "$DXP_VERSION" == *".*"* ]]; then
+if [[ "$CMS_VERSION" == *".*"* ]]; then
   export COMPOSER_ROOT_VERSION=0.0.0;
-  DXP_VERSION=$($COMPOSER_BINARY -n show ibexa/$DXP_EDITION | grep -E "^version" | cut -d 'v' -f 3);
-  echo "Obtained version: $DXP_VERSION";
+  CMS_VERSION=$($COMPOSER_BINARY -n show ibexa/$CMS_EDITION | grep -E "^version" | cut -d 'v' -f 3);
+  echo "Obtained version: $CMS_VERSION";
 fi;
 
-export COMPOSER_ROOT_VERSION=$DXP_VERSION;
+export COMPOSER_ROOT_VERSION=$CMS_VERSION;
 
-if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
-  for additional_package in "${DXP_ADD_ONS[@]}"; do
-    $COMPOSER_BINARY require --no-interaction --ignore-platform-reqs --no-scripts --with-all-dependencies ibexa/$additional_package:$DXP_VERSION;
+if [ 0 -eq $CMS_ALREADY_EXISTS ]; then
+  for additional_package in "${CMS_ADD_ONS[@]}"; do
+    $COMPOSER_BINARY require --no-interaction --ignore-platform-reqs --no-scripts --with-all-dependencies ibexa/$additional_package:$CMS_VERSION;
   done;
 fi;
 
-if [[ "$DXP_VERSION" == *".x-dev" ]]; then
-  GIT_REF=$BASE_DXP_BRANCH;
-elif [[ "$DXP_VERSION" == "v"* ]]; then
-  GIT_REF="$DXP_VERSION";
+if [[ "$CMS_VERSION" == *".x-dev" ]]; then
+  GIT_REF=$BASE_CMS_BRANCH;
+elif [[ "$CMS_VERSION" == "v"* ]]; then
+  GIT_REF="$CMS_VERSION";
 else
-  GIT_REF="v$DXP_VERSION";
+  GIT_REF="v$CMS_VERSION";
 fi
 
-if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
+if [ 0 -eq $CMS_ALREADY_EXISTS ]; then
   packages=$(find vendor/ibexa -type d -a -mindepth 1 -a -maxdepth 1 | sed -E 's/vendor\/(.*)/\1/' | sort);
   cohesivoPackages=$(( \
       $COMPOSER_BINARY show ibexa/cohesivo --format=json | jq .requires | grep ibexa | sed -E 's/ *"(.*)":.*/\1/'; \
@@ -143,7 +143,7 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
   echo 'OK';
 
   echo -n 'Building namespace→edition map… ';
-  for package in "${DXP_ADD_ONS[@]}"; do
+  for package in "${CMS_ADD_ONS[@]}"; do
     NAMESPACES=$($COMPOSER_BINARY show "ibexa/$package" --available --format=json | \
       jq -r --arg PACKAGE "ibexa/$package" '"'\''\(.autoload | ."psr-4" | try to_entries[] catch empty | .key[:-1] | sub("\\\\";"\\\\\\";"g"))'\'': '\''\($PACKAGE)'\'',"');
     NAMESPACE_MAP="$NAMESPACE_MAP\n$NAMESPACES";
@@ -165,12 +165,12 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
   echo 'OK';
 fi;
 
-if [[ "$DXP_VERSION" == *".x-dev" ]]; then
-  DXP_VERSION=$VIRTUAL_DXP_VERSION;
+if [[ "$CMS_VERSION" == *".x-dev" ]]; then
+  CMS_VERSION=$VIRTUAL_CMS_VERSION;
 fi;
 
 echo 'Set up phpDocumentor…';
-sed "s/version number=\".*\"/version number=\"$DXP_VERSION\"/" $PHPDOC_CONF > ./phpdoc.dist.xml;
+sed "s/version number=\".*\"/version number=\"$CMS_VERSION\"/" $PHPDOC_CONF > ./phpdoc.dist.xml;
 mkdir .phpdoc;
 
 if [ "$PHPDOC_VERSION" != "$PHPDOC_TEMPLATE_VERSION" ]; then
@@ -227,10 +227,10 @@ else
   exit 3;
 fi;
 
-if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
-  echo 'Set up DXP recipes…';
+if [ 0 -eq $CMS_ALREADY_EXISTS ]; then
+  echo 'Set up CMS recipes…';
   git init -b main && git add . && git commit -m "Installed Ibexa Commerce" > /dev/null;
-  $COMPOSER_BINARY recipes:install ibexa/$DXP_EDITION --force --reset --no-interaction;
+  $COMPOSER_BINARY recipes:install ibexa/$CMS_EDITION --force --reset --no-interaction;
 fi;
 
 echo 'Dump REST OpenAPI schema… ';
@@ -245,16 +245,16 @@ $PHP_BINARY $OPENAPI_FIX;
 echo 'Build REST Reference… ';
 echo 'Generate Redocly config from template… ';
 # Replace version with the base branch
-BRANCH_VERSION=$(echo $DXP_VERSION | sed 's/^v*\([^v.]*\.[^.]*\).*/\1/');
+BRANCH_VERSION=$(echo $CMS_VERSION | sed 's/^v*\([^v.]*\.[^.]*\).*/\1/');
 sed "s/\$VERSION/$BRANCH_VERSION/g" $REDOCLY_CONFIG_TEMPLATE > $REDOCLY_CONFIG;
 redocly build-docs openapi.yaml --output $REST_API_OUTPUT_FILE --config $REDOCLY_CONFIG --template $REDOCLY_TEMPLATE;
 echo 'Copy OpenAPI spec to documentation… ';
 cp openapi.yaml $REST_API_OPENAPI_FILE_YAML;
 cp openapi.json $REST_API_OPENAPI_FILE_JSON;
 
-if [ 1 -eq $FORCE_DXP_INSTALL ]; then
+if [ 1 -eq $FORCE_CMS_INSTALL ]; then
   echo 'Remove temporary directory…';
-  rm -rf $TMP_DXP_DIR;
+  rm -rf $TMP_CMS_DIR;
 fi;
 
 echo 'Done.';
