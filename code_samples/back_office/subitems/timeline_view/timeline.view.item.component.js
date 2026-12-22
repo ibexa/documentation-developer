@@ -5,20 +5,20 @@ import Icon from '@ibexa-admin-ui-modules/common/icon/icon';
 const { ibexa } = window;
 
 const TimelineViewItemComponent = ({ item, generateLink }) => {
-    const { content } = item;
-    const contentTypeIdentifier = content._info.contentType.identifier;
+    const { id: locationId, contentInfo, contentType } = item;
+    const contentTypeIdentifier = contentType.ContentType.identifier;
     const contentTypeIconUrl = ibexa.helpers.contentType.getContentTypeIconUrl(contentTypeIdentifier);
-    const time = new Date(content._info.modificationDate.timestamp * 1000).toLocaleTimeString();
+    const time = new Date(contentInfo.ContentInfo.modificationDate * 1000).toLocaleTimeString();
 
     return (
-        <a className="app-timeline-view-item" href={generateLink(item.id, content._info.id)}>
+        <a className="app-timeline-view-item" href={generateLink(locationId, contentInfo.ContentInfo.id)}>
             <div className="app-timeline-view-item__time">{time}</div>
             <div className="app-timeline-view-item__content">
                 <div className="app-timeline-view-item__info">
-                    <div className="app-timeline-view-item__name">{content._name}</div>
+                    <div className="app-timeline-view-item__name">{contentInfo.ContentInfo.name}</div>
                     <div className="app-timeline-view-item__type">
                         <Icon customPath={contentTypeIconUrl} extraClasses="ibexa-icon--small" />
-                        <span className="app-timeline-view-item__type-name">{content._info.contentType.name}</span>
+                        <span className="app-timeline-view-item__type-name">{contentType.ContentType.name}</span>
                     </div>
                 </div>
             </div>

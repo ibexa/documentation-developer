@@ -51,32 +51,11 @@ Create a file called `assets/js/registerTimelineView.js`:
 ```
 
 And include it into the back office using Webpack Encore, together with your custom styles.
-See [configuring assets from main project files](importing_assets_from_bundle.md#configuration-from-main-project-files) to learn more about this mechanism.
+To do so, create an `encore/ibexa.config.manager.js` file in the root directory of your project.
+See [importing assets from a bundle](importing_assets_from_bundle.md#configuration-from-a-bundle) to learn more about this mechanism.
 
 ``` js
-const ibexaConfigManager = require('@ibexa/frontend-config/webpack-config/manager');
-const getIbexaConfig = require('@ibexa/frontend-config/webpack-config/ibexa');
-const ibexaConfig = getIbexaConfig();
-
-//…
-
-ibexaConfigManager.add({
-    ibexaConfig,
-    entryName: 'ibexa-admin-ui-layout-js',
-    newItems: [
-        path.resolve(__dirname, './assets/js/registerTimelineView.js')
-    ],
-});
-
-ibexaConfigManager.add({
-    ibexaConfig,
-    entryName: 'ibexa-admin-ui-layout-css',
-    newItems: [
-        path.resolve(__dirname, './assets/scss/timeline.view.scss'),
-    ],
-});
-
-module.exports = [ibexaConfig, ...customConfigs, projectConfig];
+[[= include_code('code_samples/back_office/subitems/timeline_view/encore/ibexa.config.manager.js') =]]
 ```
 
 Complete the task by running `composer run post-install-cmd`.
