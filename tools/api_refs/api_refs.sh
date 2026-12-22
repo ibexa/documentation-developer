@@ -76,7 +76,7 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
     fi;
     $COMPOSER_BINARY config policy.advisories.block false; # TMP ⚠ dangerous
     $COMPOSER_BINARY config repositories.ibexa composer https://updates.ibexa.co;
-    $COMPOSER_BINARY config extra.symfony.endpoint "https://api.github.com/repos/ibexa/recipes-dev/contents/index.json?ref=flex/main";
+    $COMPOSER_BINARY config extra.symfony.endpoint "https://api.github.com/repos/ibexa/recipes-dev/contents/index.json?ref=flex/pull-305"; # TMP
     $COMPOSER_BINARY require ibexa/$DXP_EDITION:$DXP_VERSION --no-interaction --update-with-all-dependencies --no-install --ignore-platform-reqs --no-scripts;
 
     ### <TMP>
