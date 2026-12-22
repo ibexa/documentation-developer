@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-set +x;
+set -x;
 set -e;
 
 AUTH_JSON=$(realpath ${1:-~/.composer/auth.json}); # Path to an auth.json file allowing to install the targeted edition and version
