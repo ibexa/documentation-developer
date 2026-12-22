@@ -81,23 +81,25 @@ if [ 0 -eq $DXP_ALREADY_EXISTS ]; then
 
     ### <TMP>
     $COMPOSER_BINARY require --no-interaction --ignore-platform-reqs --no-scripts --with-all-dependencies --no-install \
-      "ibexa/product-catalog:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
-      "ibexa/taxonomy:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
-      "ibexa/calendar:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
       "ibexa/activity-log:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
+      "ibexa/calendar:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
       "ibexa/cart:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
-      "ibexa/shipping:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
-      "ibexa/shopping-list:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
-      "ibexa/order-management:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
-      "ibexa/payment:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
-      "ibexa/corporate-account:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
-      "ibexa/segmentation:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
-      "ibexa/discounts-codes:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
-      "ibexa/page-builder:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
-      "ibexa/rest:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
       "ibexa/collaboration:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
       "ibexa/connector-ai:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
-      "ibexa/discounts:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION";
+      "ibexa/corporate-account:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
+      "ibexa/discounts-codes:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
+      "ibexa/discounts:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
+      "ibexa/order-management:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
+      "ibexa/page-builder:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
+      "ibexa/payment:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
+      "ibexa/product-catalog:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
+      "ibexa/rest:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
+      "ibexa/segmentation:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
+      "ibexa/shipping:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
+      "ibexa/shopping-list:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
+      "ibexa/taxonomy:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
+      "ibexa/webhooks:dev-IBX-13348-api-platform-5.1 as $DXP_VERSION" \
+    ;
     ### </TMP>
 
   elif [[ "$DXP_VERSION" == *"-rc"* ]]; then
