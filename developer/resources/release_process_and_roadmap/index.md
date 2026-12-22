@@ -1,0 +1,46 @@
+# Cohesivo release process and roadmap
+
+Cohesivo releases new versions periodically, following a Long Term Support release model.
+
+## Release process
+
+### Products
+
+Cohesivo is a multichannel content management system that you can use in a headful or headless way. You can extend it with the Commerce SDK, which adds commerce capabilities, and with optional LTS Updates and add-ons.
+
+For more information, see [Cohesivo products](../../ibexa_products/cohesivo_products/index.md).
+
+### Long Term Support releases
+
+Ibexa manages the release of Cohesivo by using an agile iterative process and a continuous software development model, which is why we provide Long Term Support releases (LTS) of Cohesivo releases.
+
+Long Term Support releases (LTS) are supported by Ibexa for a long period of time. They're suitable for highly stable enterprise rollouts.
+
+LTS releases provide you with:
+
+- **Reliability and stability**, as they go through extensive testing to ensure they are free from major bugs and issues.
+- **Long-term security**, as a result of updates and security patches.
+- **Predictability** that comes from following an established release plan.
+- **Reduced maintenance**, because you avoid the frequent upgrade cycles.
+
+### LTS Updates
+
+With LTS Updates customers can maintain their competitiveness by incorporating cutting-edge technologies into their LTS releases without losing stability. LTS Updates are intended to improve the current platform by providing new features. What's important, you are not required to switch to a newer version of Cohesivo to use LTS Updates. You can install them whenever you choose, and you can be sure that the next LTS release will include them by default. You won't have to manually install or configure them after upgrading, so you can make the switch smoothly when the time comes.
+
+## Versioning conventions
+
+Cohesivo, the Commerce SDK and all other opt-in packages use [semantic versioning](https://semver.org/).
+
+The version number of Cohesivo and all its internal components follows the semantic versioning conventions: vX.Y.Z.
+
+- Changes to X indicate breaking changes. They usually concern mostly internal things, but developers should check in our change logs if they need to adjust their code to continue using the API or features. If there are larger breaks, this is announced well in advance of the upcoming release.
+- Y represents new features and functionalities.
+- Z represents patches, bug fixes, or smaller improvements.
+
+The distribution file of Cohesivo is as follows:
+
+- `ibexa-cohesivo-vX.Y.Z.tar.gz`
+
+Ibexa's support and maintenance services specific to each release are only available from a given start date until an end date. The time in between the start and end dates is what Ibexa calls the product's **Service Life**.
+
+You can find the specific dates of service life for each release on Ibexa [service life page](https://support.ibexa.co/Public/Service-Life).
