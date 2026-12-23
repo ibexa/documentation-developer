@@ -589,17 +589,31 @@ The `Arrows` category is now the first one after `All`:
 You can also use custom functions to modify the plugin configuration.
 The following example adds two ways to add a non-breaking space character:
 
+- an entry in the special characters table using [`addItems`](https://ckeditor.com/docs/ckeditor5/latest/api/module_special-characters_specialcharacters-SpecialCharacters.html#function-addItems)
+- a [keyboard shortcut](https://ckeditor.com/docs/ckeditor5/latest/framework/tutorials/crash-course/keystrokes.html#adding-keyboard-shortcuts)
+
+Create or edit `assets/js/richtext.ckeditor-plugins.js`, and add the following:
+
 ```js
 function SpecialCharactersNbsp( editor ) {
     // add non-breaking space to the SpecialCharacters plugin
     editor.plugins.get( 'SpecialCharacters' ).addItems( 'Text', [
         { title: 'Non-Breaking Space', character: '\u00a0' }
     ] );
-    // add a keyboard shortcut
-    editor.keystrokes.set( 'Ctrl+space', ( key, stop ) => {
+    // add a keyboard shortcut, Ctrl.Shit+space on Windows, Cmd+Shift+space on Mac
+    editor.keystrokes.set( 'Ctrl+Shift+space', ( key, stop ) => {
         editor.execute( 'input', { text: '\u00a0' } );
         stop();
     } );
 }
 ibexa.addConfig('richText.CKEditor.extraPlugins', [ SpecialCharactersNbsp ], true);
 ```
+
+Add this file to the `ibexa-richtext-onlineeditor-js` Webpack Encore entry in the `encore/ibexa.richtext.config.manager.js` file
+as in [Add CKEditor plugins](#add-ckeditor-plugins).
+
+Clear the cache and build the assets by running `composer run-script auto-scripts`.
+
+The non-breaking space character is now available in the Special characters table and can be inserted with the keyboard shortcut.
+
+![CKEditor Special characters: Non-Breaking Space available in the Text category](ckeditor-special-characters_non-breaking-space.png)
