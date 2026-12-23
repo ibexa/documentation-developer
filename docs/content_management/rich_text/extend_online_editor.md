@@ -533,8 +533,7 @@ composer run-script auto-scripts
 
 The **Find and replace** button is now available in the Online Editor toolbar:
 
-![CKEditor Find and replace: toolbar button and Find and replace panel with two matches highlighted in the text](ckeditor_find-and-
-replace.png)
+![CKEditor Find and replace: toolbar button and Find and replace panel with two matches highlighted in the text](ckeditor_find-and-replace.png)
 
 For more information, see [CKEditor plugins documentation](https://ckeditor.com/docs/ckeditor5/latest/framework/architecture/plugins.html).
 
