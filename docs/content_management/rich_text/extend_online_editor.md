@@ -537,9 +537,17 @@ The **Find and replace** button is now available in the Online Editor toolbar:
 
 For more information, see [CKEditor plugins documentation](https://ckeditor.com/docs/ckeditor5/latest/framework/architecture/plugins.html).
 
-## Reconfigure a CKEditor plugin
+## Change CKEditor configuration
 
-The Online Editor comes with CKEditor plugins already enabled, and you can change their configuration.
+To change the configuration of CKEditor, you can use
+
+- [`extraConfig`](#extraconfig) to change properties values
+- [`extraPlugins`](#extraplugins) to add functions which reconfigure the editor or interact with other plugins
+
+### `extraConfig`
+
+You can add or override CKEditor configuration to set one of the [available properties](https://ckeditor.com/docs/ckeditor5/latest/api/module_core_editor_editorconfig-EditorConfig.html#properties).
+
 This procedure is illustrated with the [Special characters plugin](https://ckeditor.com/docs/ckeditor5/latest/features/special-characters.html),
 available through the **Special characters** (Ω) button of the Online Editor toolbar.
 The example moves the `Arrows` category on [top of the category list](https://ckeditor.com/docs/ckeditor5/latest/features/special-characters.html#ordering-categories).
@@ -576,18 +584,7 @@ The `Arrows` category is now the first one after `All`:
 
 ![CKEditor Special characters: Arrows category on top of the category list](ckeditor-special-characters_arrows-on-top.png)
 
-For more information about the CKEditor plugins and their configuration, see [CKEditor features documentation](https://ckeditor.com/docs/ckeditor5/latest/features/index.html).
-
-## Change CKEditor configuration
-
-You can add or override CKEditor configuration to set one of the [available properties](https://ckeditor.com/docs/ckeditor5/latest/api/module_core_editor_editorconfig-EditorConfig.html).
-
-To do it, add a custom config object to the `window.ibexa.richText.CKEditor.extraConfig` key
-by using the `addConfig` method, as in [Reconfigure a CKEditor plugin](#reconfigure-a-ckeditor-plugin):
-
-```js
-window.ibexa.addConfig('richText.CKEditor.extraConfig', {your_custom_config_object}, true);
-```
+### `extraPlugins`
 
 You can also use custom functions to modify the plugin configuration.
 The following example adds two ways to add a non-breaking space character:
