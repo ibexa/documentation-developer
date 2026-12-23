@@ -143,16 +143,16 @@
             padding: 2,
             templates: {
                 first: `<svg class="tile-icon" width="16" height="16">
-                    <use fill="var(--cohesivo-neutral-240)" xlink:href="../images/ez-icons.svg#caret-double-back"></use>
+                    <use fill="var(--cohesivo-neutral-240)" xlink:href="../images/all-icons.svg#arrow-double-left"></use>
                 </svg>`,
                 previous: `<svg class="tile-icon" width="20" height="20">
-                    <use fill="var(--cohesivo-neutral-240)" xlink:href="../images/ez-icons.svg#caret-back"></use>
+                    <use fill="var(--cohesivo-neutral-240)" xlink:href="../images/all-icons.svg#arrow-chevron-left"></use>
                 </svg>`,
                 next: `<svg class="tile-icon" width="20" height="20">
-                    <use fill="var(--cohesivo-neutral-240)" xlink:href="../images/ez-icons.svg#caret-next"></use>
+                    <use fill="var(--cohesivo-neutral-240)" xlink:href="../images/all-icons.svg#arrow-chevron-right"></use>
                 </svg>`,
                 last: `<svg class="tile-icon" width="16" height="16">
-                    <use fill="var(--cohesivo-neutral-240)" xlink:href="../images/ez-icons.svg#caret-double-next"></use>
+                    <use fill="var(--cohesivo-neutral-240)" xlink:href="../images/all-icons.svg#arrow-double-right"></use>
                 </svg>`,
             },
         }),
