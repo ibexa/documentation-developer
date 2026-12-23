@@ -533,7 +533,8 @@ composer run-script auto-scripts
 
 The **Find and replace** button is now available in the Online Editor toolbar:
 
-![CKEditor Find and replace: toolbar button and Find and replace panel with two matches highlighted in the text](ckeditor_find_and_replace.png)
+![CKEditor Find and replace: toolbar button and Find and replace panel with two matches highlighted in the text](ckeditor_find-and-
+replace.png)
 
 For more information, see [CKEditor plugins documentation](https://ckeditor.com/docs/ckeditor5/latest/framework/architecture/plugins.html).
 
@@ -582,7 +583,7 @@ Clear the cache and build the assets by running `composer run-script auto-script
 
 The `Arrows` category is now the first one after `All`:
 
-![CKEditor Special characters: Arrows category on top of the category list](ckeditor-special-characters_arrows-on-top.png)
+![CKEditor Special characters: Arrows category on top of the category list](ckeditor_special-characters_arrows-on-top.png)
 
 ### `extraPlugins`
 
@@ -617,4 +618,4 @@ Clear the cache and build the assets by running `composer run-script auto-script
 
 The non-breaking space character is now available in the Special characters table and can be inserted with the keyboard shortcut.
 
-![CKEditor Special characters: Non-Breaking Space available in the Text category](ckeditor-special-characters_non-breaking-space.png)
+![CKEditor Special characters: Non-Breaking Space available in the Text category](ckeditor_special-characters_non-breaking-space.png)
