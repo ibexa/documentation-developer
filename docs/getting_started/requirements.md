@@ -212,7 +212,7 @@ For production setups it's recommended that you use Varnish/Fastly, Redis/Valkey
 
     |Name|Version|
     |---|---|
-    |Solr|9.8.1+ or 10.0.0+|
+    |Solr|10.0.0+|
     |Elasticsearch|8.19+ or 9.x|
 
     If you see a "+" next to the product version, it indicates a recommended version or higher within the same major release.
