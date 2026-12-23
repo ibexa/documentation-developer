@@ -542,7 +542,7 @@ For more information, see [CKEditor plugins documentation](https://ckeditor.com/
 To change the configuration of CKEditor, you can use
 
 - [`extraConfig`](#extraconfig) to change properties values
-- [`extraPlugins`](#extraplugins) to add functions which reconfigure the editor or interact with other plugins
+- [`extraPlugins`](#extraplugins) to add functions as plugins which reconfigure the editor or interact with other plugins
 
 ### `extraConfig`
 
@@ -586,17 +586,18 @@ The `Arrows` category is now the first one after `All`:
 
 ### `extraPlugins`
 
-You can also use custom functions to modify the plugin configuration.
-The following example adds two ways to add a non-breaking space character:
+`extraPlugins` also accepts functions as plugins.
+CKEditor calls each of them with the editor instance, so they can reconfigure the editor or interact with other plugins.
+The following example adds two ways to insert a non-breaking space character:
 
-- an entry in the special characters table using [`addItems`](https://ckeditor.com/docs/ckeditor5/latest/api/module_special-characters_specialcharacters-SpecialCharacters.html#function-addItems)
+- a categorized entry in the special characters table using [`addItems`](https://ckeditor.com/docs/ckeditor5/latest/api/module_special-characters_specialcharacters-SpecialCharacters.html#function-addItems)
 - a [keyboard shortcut](https://ckeditor.com/docs/ckeditor5/latest/framework/tutorials/crash-course/keystrokes.html#adding-keyboard-shortcuts)
 
 Create or edit `assets/js/richtext.ckeditor-plugins.js`, and add the following:
 
 ```js
 function SpecialCharactersNbsp( editor ) {
-    // add non-breaking space to the SpecialCharacters plugin
+    // add non-breaking space to the SpecialCharacters plugin in the Text category
     editor.plugins.get( 'SpecialCharacters' ).addItems( 'Text', [
         { title: 'Non-Breaking Space', character: '\u00a0' }
     ] );
@@ -609,7 +610,7 @@ function SpecialCharactersNbsp( editor ) {
 ibexa.addConfig('richText.CKEditor.extraPlugins', [ SpecialCharactersNbsp ], true);
 ```
 
-Add this file to the `ibexa-richtext-onlineeditor-js` Webpack Encore entry in the `encore/ibexa.richtext.config.manager.js` file
+If not done yet, add this file to the `ibexa-richtext-onlineeditor-js` Webpack Encore entry in the `encore/ibexa.richtext.config.manager.js` file
 as in [Add CKEditor plugins](#add-ckeditor-plugins).
 
 Clear the cache and build the assets by running `composer run-script auto-scripts`.
