@@ -5,7 +5,7 @@ ibexa:
                 ibexa_richtext:                            
                     classes:
                         paragraph:
-                            choices: [regular, special, tip_box, warning_box]
+                            choices: [regular, tip_box, warning_box]
                             default_value: regular
                             required: false
                             multiple: false
