@@ -552,8 +552,8 @@ This procedure is illustrated with the [Special characters plugin](https://ckedi
 available through the **Special characters** (Ω) button of the Online Editor toolbar.
 The example moves the `Arrows` category on [top of the category list](https://ckeditor.com/docs/ckeditor5/latest/features/special-characters.html#ordering-categories).
 
-The plugin configuration is a property of the CKEditor configuration, which you can add or override in the `ibexa.richText.CKEditor.extraConfig` object.
-Create an `assets/js/richtext.ckeditor-config.js` file that adds the `specialCharacters` property to this object by using `ibexa.addConfig`:
+The Special characters plugin configuration is the `specialCharacters` property of the CKEditor configuration.
+Create an `assets/js/richtext.ckeditor-config.js` file that adds the `specialCharacters` property to the `ibexa.richText.CKEditor.extraConfig` object by using `ibexa.addConfig`:
 
 ```js
 ibexa.addConfig('richText.CKEditor.extraConfig', { specialCharacters: { order: ['Arrows'] } }, true);
