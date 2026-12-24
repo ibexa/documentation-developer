@@ -42,9 +42,13 @@ The templates for the forms should look as follows:
 
 - `templates/bundles/IbexaFormBuilderBundle/fields/config/form_fields.html.twig`:
 
-``` html+twig
-[[= include_file('code_samples/forms/custom_form_attribute/templates/bundles/IbexaFormBuilderBundle/fields/config/form_fields.html.twig') =]]
+``` html+twig hl_lines="16-28"
+[[= include_code('code_samples/forms/custom_form_attribute/templates/bundles/IbexaFormBuilderBundle/fields/config/form_fields.html.twig') =]]
 ```
+
+The highlighted blocks are needed by the Rich Text editor in the attribute settings.
+The `field_configuration_attribute_richtext_widget` block passes the `udw_context` variable, which the Rich Text widget requires, to the `value` field of the attribute.
+The `richtext_extra_config` block outputs the configuration of the AI Assistant's text refining, which the Rich Text editor's AI plugin requires.
 
 - `templates/themes/<your-theme>/formtheme/formbuilder_checkbox_with_richtext_description.html.twig`:
 
@@ -69,9 +73,11 @@ Provide the required script in a new `assets/js/formbuilder-richtext-checkbox.js
 [[= include_file('code_samples/forms/custom_form_attribute/assets/js/formbuilder-richtext-checkbox.js') =]]
 ```
 
-Then, paste the highlighted part of the code into the `webpack.config.js` file:
+Then, add this script to the `ibexa-form-builder-fields-config-js` entry, which the Form Builder loads with the field settings.
+To do it, add the highlighted lines to the `webpack.config.js` file.
+See [configuring assets from main project files](importing_assets_from_bundle.md#configuration-from-main-project-files) to learn more about this mechanism.
 
-``` js hl_lines="46"
+``` js hl_lines="6-8 48-56"
 [[= include_code('code_samples/forms/custom_form_attribute/webpack.config.js') =]]
 ```
 

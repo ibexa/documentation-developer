@@ -3,6 +3,9 @@ const path = require('path');
 const Encore = require('@symfony/webpack-encore');
 const getWebpackConfigs = require('@ibexa/frontend-config/webpack-config/get-configs');
 const customConfigsPaths = require('./var/encore/ibexa.webpack.custom.config.js');
+const ibexaConfigManager = require('@ibexa/frontend-config/webpack-config/manager');
+const getIbexaConfig = require('@ibexa/frontend-config/webpack-config/ibexa');
+const ibexaConfig = getIbexaConfig();
 
 const customConfigs = getWebpackConfigs(Encore, customConfigsPaths);
 const isReactBlockPathCreated = fs.existsSync('./assets/page-builder/react/blocks');
@@ -19,7 +22,7 @@ Encore
     .copyFiles({
         from: './assets/images',
         to: 'images/[path][name].[ext]',
-        pattern: /\.(png|svg)$/,
+        pattern: /\.(png|svg|webp)$/,
     })
     .configureBabelPresetEnv((config) => {
         config.useBuiltIns = 'usage';
@@ -31,11 +34,6 @@ Encore.addEntry('welcome-page-css', [
     path.resolve(__dirname, './assets/scss/welcome-page.scss'),
 ]);
 
-// Welcome page javascripts
-Encore.addEntry('welcome-page-js', [
-    path.resolve(__dirname, './assets/js/welcome.page.js'),
-]);
-
 if (isReactBlockPathCreated) {
     // React Blocks javascript
     Encore.addEntry('react-blocks-js', './assets/js/react.blocks.js');
@@ -43,10 +41,16 @@ if (isReactBlockPathCreated) {
 
 Encore.addEntry('app', './assets/app.js');
 
-Encore.addEntry('formbuilder-richtext-checkbox-js', './assets/js/formbuilder-richtext-checkbox.js');
-
 const projectConfig = Encore.getWebpackConfig();
 
 projectConfig.name = 'app';
 
-module.exports = [...customConfigs, projectConfig];
+ibexaConfigManager.add({
+    ibexaConfig,
+    entryName: 'ibexa-form-builder-fields-config-js',
+    newItems: [
+        path.resolve(__dirname, './assets/js/formbuilder-richtext-checkbox.js'),
+    ],
+});
+
+module.exports = [ibexaConfig, ...customConfigs, projectConfig];

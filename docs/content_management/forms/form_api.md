@@ -6,7 +6,7 @@ description: You can use PHP API to get, create and delete form submissions.
 
 ## Form submissions
 
-To manage form submissions created in the [Form Builder](form_builder_guide.md), use `FormSubmissionServiceInterface`.
+To manage form submissions created in the [Form Builder](form_builder_guide.md), use [`FormSubmissionServiceInterface`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-FormBuilder-FormSubmission-FormSubmissionServiceInterface.html).
 
 !!! tip "Restricting access to form submissions"
 
@@ -16,21 +16,21 @@ To manage form submissions created in the [Form Builder](form_builder_guide.md),
 
 ### Getting form submissions
 
-To get existing form submissions, use `FormSubmissionServiceInterface::loadByContent()` (which takes a `ContentInfo` object as parameter), or `FormSubmissionServiceInterface::loadById()`.
+To get existing form submissions, use [`FormSubmissionServiceInterface::loadByContent()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-FormBuilder-FormSubmission-FormSubmissionServiceInterface.html#method_loadByContent) (which takes a [`ContentInfo`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Core-Repository-Values-Content-ContentInfo.html) object as parameter), or [`FormSubmissionServiceInterface::loadById()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-FormBuilder-FormSubmission-FormSubmissionServiceInterface.html#method_loadById).
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/FormSubmissionCommand.php', 51, 51, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/FormSubmissionCommand.php', 53, 53, remove_indent=True) =]]
 ```
 
-Through this object, you can get information about submissions, such as their total number, and submission contents.
+Through this [`FormSubmissionList`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-FormBuilder-FieldType-Model-FormSubmissionList.html) object, you can get information about submissions, such as their total number, and submission contents.
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/FormSubmissionCommand.php', 53, 61, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/FormSubmissionCommand.php', 55, 63, remove_indent=True) =]]
 ```
 
 ### Creating form submissions
 
-To create a form submission, use the `FormSubmissionServiceInterface::create()` method.
+To create a form submission, use the [`FormSubmissionServiceInterface::create()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-FormBuilder-FormSubmission-FormSubmissionServiceInterface.html#method_create) method.
 
 This method takes:
 
@@ -40,13 +40,13 @@ This method takes:
 - the array of form field values
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/FormSubmissionCommand.php', 37, 49, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/FormSubmissionCommand.php', 39, 51, remove_indent=True) =]]
 ```
 
 ### Deleting form submissions
 
-You can delete a form submission by using the `FormSubmissionServiceInterface::delete()` method.
+You can delete a form submission by using the [`FormSubmissionServiceInterface::delete()`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-FormBuilder-FormSubmission-FormSubmissionServiceInterface.html#method_delete) method.
 
 ``` php
-[[= include_code('code_samples/api/public_php_api/src/Command/FormSubmissionCommand.php', 63, 64, remove_indent=True) =]]
+[[= include_code('code_samples/api/public_php_api/src/Command/FormSubmissionCommand.php', 65, 66, remove_indent=True) =]]
 ```

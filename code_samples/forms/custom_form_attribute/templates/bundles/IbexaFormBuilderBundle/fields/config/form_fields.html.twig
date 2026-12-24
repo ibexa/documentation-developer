@@ -10,7 +10,19 @@
         <div class="hidden" data-udw-config-name="richtext_embed_image" data-udw-config="{{ ibexa_udw_config('richtext_embed_image', udw_context) }}"></div>
 
         {{ form_row(form) }}
-
-        {{ encore_entry_script_tags('formbuilder-richtext-checkbox-js') }}
     </fieldset>
+{% endblock %}
+
+{# Pass udw_context to the rich text widget #}
+{% block field_configuration_attribute_richtext_widget %}
+    {{ form_widget(form, {
+        'udw_context': {
+            'languageCode': 'en',
+        },
+    }) }}
+{% endblock %}
+
+{# Add the AI action config element #}
+{% block richtext_extra_config %}
+    <div class="hidden" data-ai-config-name="refine_text" data-ai-config="{{ ibexa_ai_config('refine_text')|json_encode }}"></div>
 {% endblock %}
