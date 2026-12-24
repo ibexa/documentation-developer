@@ -110,7 +110,7 @@ To provide the translations with the custom tag configuration, specify the `labe
 
 To make use of them, create a new service with `Ibexa\FieldTypeRichText\Translation\Extractor\CustomTagExtractor` as the class.
 
-If it has `choice` attributes, add an additional service with `Ibexa\FieldTypeRichText\Translation\Extractor\ChoiceAttributeExtractor` as the class.
+If it has `choice` attributes, add a service with `Ibexa\FieldTypeRichText\Translation\Extractor\ChoiceAttributeExtractor` as the class.
 
 In both cases, add your custom tag's identifier to the `allowlist` argument:
 
@@ -127,7 +127,7 @@ Then, create your own translation extraction configuration, and specify the Symf
 Run the translation extraction:
 
 ```bash
-php bin/console translation:extract -c app_translation_config
+php bin/console jms:translation:extract -c app_translation_config --domain=custom_tags --keep --force
 ```
 
 This updates `translations/custom_tags.en.yaml` with the source texts taken from the configuration.
@@ -233,7 +233,7 @@ Inline styles apply to the selected portion of text only, while block styles app
 
 Start creating a custom style by providing configuration:
 
-- a global list of custom styles, defined under the node `ibexa_richtext.custom_styles`,
+- a global list of custom styles, defined under the node `ibexa_fieldtype_richtext.custom_styles`,
 - a list of enabled custom styles for a given `admin` SiteAccess or `admin_group` SiteAccess group, located under the node `ibexa.system.<scope>.fieldtypes.ibexa_richtext.custom_styles`
 
 A sample configuration could look as follows:
@@ -316,7 +316,7 @@ ibexa_richtext.custom_styles.note_box.label: 'Note box'
 
 !!! tip
 
-    You can also create a similar note box with [custom classes](#note-box_1).
+    You can also create a similar note box with [custom classes](#use-case-note-boxes).
 
 #### Text highlight
 
@@ -391,7 +391,7 @@ You can add custom data attributes and CSS classes to the following elements in 
 
 ### Custom data attributes
 
-You configure custom data attributes under the `fieldtypes.ibexa_fieldtype_richtext.attributes` key.
+You configure custom data attributes under the `fieldtypes.ibexa_richtext.attributes` key.
 The configuration is SiteAccess-aware.
 
 A custom data attribute can belong to one of the following types: `choice`, `boolean`, `string`, or `number`.
@@ -415,15 +415,11 @@ Here, the resulting values are `data-ezattribute-custom-attribute="false"` and `
 You configure custom CSS classes under the `fieldtypes.ibexa_richtext.classes` key.
 The configuration is SiteAccess-aware.
 
-You must provide the available `choices`.
+You must provide the available `choices` as an array.
 You can also set the values for `required`, `default_value` and `multiple`.
 `multiple` is set to true by default.
 
-Use the example below to add a class choice to the Paragraph element in the `admin_group` SiteAccess:
-
-``` yaml
-[[= include_file('code_samples/back_office/online_editor/config/packages/custom_classes.yaml') =]]
-```
+See the ["Note boxes" use case below](#use-case-note-boxes).
 
 !!! note "Label translations"
 
@@ -432,27 +428,44 @@ Use the example below to add a class choice to the Paragraph element in the `adm
     For example:
 
     ``` bash
-    php ./bin/console jms:translation:extract --enable-extractor=ez_online_editor_attributes \
-    --dir=./templates --output-dir=./translations/ --output-format=yaml
+    php bin/console jms:translation:extract --enable-extractor=ez_online_editor_attributes \
+    --domain=online_editor --dir=templates --output-dir=translations --output-format=yaml
     ```
 
-### Use cases
-
-#### Note box
+### Use case: Note boxes
 
 You can create a custom class that enables you to place a paragraph element in a note box:
 
-![Example of a note box custom style](oe_custom_style_note_box.png)
+![Example of tip box and warning box custom classes](oe_custom_class_note_boxes.png)
 
 ``` yaml
-[[= include_file('code_samples/back_office/online_editor/config/packages/custom_classes.yaml', 0, 8) =]] [[= include_file('code_samples/back_office/online_editor/config/packages/custom_classes.yaml', 14, 18) =]]
-
+[[= include_file('code_samples/back_office/online_editor/config/packages/custom_classes.yaml') =]]
 ```
 
 With this class you can choose one of the following classes for each paragraph element: `regular`, `tip_box`, or `warning_box`.
-You can then style the class by using CSS.
+You can then style the classes by using CSS, for example:
 
-![Selecting a custom style for a paragraph](oe_custom_class_note_box_select.png)
+``` css
+.warning_box {
+    color: white;
+    background: #dc8004;
+    border-color: #8c3f00;
+    border-style: solid;
+    border-width: 1px 1px 1px 3px;
+    padding: 1px 3px;
+}
+
+.tip_box {
+    color: white;
+    background: #19628f;
+    border-color: #003f63;
+    border-style: solid;
+    border-width: 1px 1px 1px 3px;
+    padding: 1px 3px;
+}
+```
+
+![Selecting a custom class for a paragraph](oe_custom_class_note_box_select.png)
 
 !!! tip
 
@@ -472,34 +485,25 @@ For a full list of standard buttons, see the RichText module's [configuration fi
 
 ## Add CKEditor plugins
 
-Regular CKEditor plugins can be added to the Online Editor.
-This procedure is illustrated with the addition of the [Special characters plugin](https://ckeditor.com/docs/ckeditor5/latest/features/special-characters.html).
+You can add CKEditor plugins to the Online Editor.
+This procedure is illustrated with the addition of the [Find and replace plugin](https://ckeditor.com/docs/ckeditor5/latest/features/find-and-replace.html).
 
-You can install a CKEditor plugin locally by using `yarn add` or `npm install`, and deploy it by committing the `yarn.lock` file.
-A local installation looks like:
-
-```bash
-yarn add @ckeditor/ckeditor5-special-characters@40.2.0
-```
-
-Make sure to specify a version range compatible with the CKEditor's version used in [[= product_name =]].
+The CKEditor used by the Online Editor is provided by the `ibexa/admin-ui-assets` package.
+The `ckeditor5` import path is an alias pointing at this CKEditor, so you can import its plugins without installing anything.
+To check the CKEditor version, see the `version` property in `public/bundles/ibexaadminuiassets/vendors/ckeditor5/package.json`.
+If you install a plugin from another package, for example with `yarn add`, make sure it's compatible with this version.
 
 The CKEditor plugin must be added to the `ibexa.richText.CKEditor.extraPlugins` array.
-For this purpose, create an `assets/js/richtext.ckeditor-plugins.js` to import the plugin elements and add them to the array using `ibexa.addConfig` :
+For this purpose, create an `assets/js/richtext.ckeditor-plugins.js` file that imports the plugin and adds it to the array by using `ibexa.addConfig`:
 
 ```js
-// The plugin itself
-import SpecialCharacters from '../../node_modules/@ckeditor/ckeditor5-special-characters/src/specialcharacters';
-// The character list that will be used by the plugin
-import SpecialCharactersEssentials from '../../node_modules/@ckeditor/ckeditor5-special-characters/src/specialcharactersessentials';
-ibexa.addConfig('richText.CKEditor.extraPlugins', [ SpecialCharacters, SpecialCharactersEssentials ], true);
+import { FindAndReplace } from 'ckeditor5';
+
+ibexa.addConfig('richText.CKEditor.extraPlugins', [ FindAndReplace ], true);
 ```
 
-The plugin is imported from `../../node_modules/@ckeditor` path and not directly from `@ckeditor` alias because this alias points at `./public/bundles/ibexaadminuiassets/vendors/@ckeditor`.
-
-Add the previous file to `ibexa-richtext-onlineeditor-js` Webpack Encore entry.
-
-Create the following `encore/ibexa.richtext.config.manager.js` file:
+Then, add this file to the `ibexa-richtext-onlineeditor-js` Webpack Encore entry, which builds the Online Editor,
+by creating the following `encore/ibexa.richtext.config.manager.js` file:
 
 ```js
 const path = require('path');
@@ -515,9 +519,8 @@ module.exports = (ibexaConfig, ibexaConfigManager) => {
 
 See [Importing assets from a bundle](importing_assets_from_bundle.md) for alternative ways to add files to Webpack Encore entries.
 
-Add the plugin button to the RichText toolbar config (under `ibexa.system.<scope>.fieldtypes.ibexa_richtext.toolbar`).
-
-A new button group is defined in `config/packages/ibexa_admin_ui.yaml` with [the `specialcharacters` button exposed by the plugin API](https://ckeditor.com/docs/ckeditor5/latest/features/special-characters.html#common-api):
+Add the plugin button to the RichText toolbar configuration, under `ibexa.system.<scope>.fieldtypes.ibexa_richtext.toolbar`.
+For example, in `config/packages/ibexa_admin_ui.yaml`, add a new button group with [the `findAndReplace` button exposed by the plugin](https://ckeditor.com/docs/ckeditor5/latest/features/find-and-replace.html#common-api):
 
 ```yaml
 ibexa:
@@ -531,47 +534,100 @@ ibexa:
                         my_group:
                             priority: 25
                             buttons:
-                                specialCharacters:
+                                findAndReplace:
                                     priority: 10
 ```
 
-Build the assets and clear the cache by running `composer run-script auto-scripts`.
+Clear the cache, so that the new `encore/ibexa.richtext.config.manager.js` file is taken into account, and build the assets, by running:
+
+```bash
+composer run-script auto-scripts
+```
+
+The **Find and replace** button is now available in the Online Editor toolbar:
+
+![CKEditor Find and replace: toolbar button and Find and replace panel with two matches highlighted in the text](ckeditor_find-and-replace.png)
 
 For more information, see [CKEditor plugins documentation](https://ckeditor.com/docs/ckeditor5/latest/framework/architecture/plugins.html).
 
 ## Change CKEditor configuration
 
-You can add or override CKEditor configuration to set one of the [available properties](https://ckeditor.com/docs/ckeditor5/latest/api/module_core_editor_editorconfig-EditorConfig.html).
+To change the configuration of CKEditor, you can use
 
-To do it, add a custom config object to the `window.ibexa.richText.CKEditor.extraConfig` key
-by using the `addConfig` method:
+- [`extraConfig`](#extraconfig) to change properties values
+- [`extraPlugins`](#extraplugins) to add functions as plugins which reconfigure the editor or interact with other plugins
 
-```js
-window.ibexa.addConfig('richText.CKEditor.extraConfig', {your_custom_config_object}, true);
-```
+### `extraConfig`
 
-To have `Arrows` category from [previously added Special characters plugin](#add-ckeditor-plugins) on [top of the filter menu](https://ckeditor.com/docs/ckeditor5/latest/features/special-characters.html#ordering-categories):
+You can add or override CKEditor configuration to set one of the [available properties](https://ckeditor.com/docs/ckeditor5/latest/api/module_core_editor_editorconfig-EditorConfig.html#properties).
+
+This procedure is illustrated with the [Special characters plugin](https://ckeditor.com/docs/ckeditor5/latest/features/special-characters.html),
+available through the **Special characters** (Ω) button of the Online Editor toolbar.
+The example moves the `Arrows` category on [top of the category list](https://ckeditor.com/docs/ckeditor5/latest/features/special-characters.html#ordering-categories).
+
+The Special characters plugin configuration is the `specialCharacters` property of the CKEditor configuration.
+Create an `assets/js/richtext.ckeditor-config.js` file that adds the `specialCharacters` property to the `ibexa.richText.CKEditor.extraConfig` object by using `ibexa.addConfig`:
 
 ```js
 ibexa.addConfig('richText.CKEditor.extraConfig', { specialCharacters: { order: ['Arrows'] } }, true);
 ```
 
-![CKEditor Special characters: Arrows category on top of the character filter](ckeditor-special-characters_arrows-on-top.png)
+Add this file to the `ibexa-richtext-onlineeditor-js` Webpack Encore entry in the `encore/ibexa.richtext.config.manager.js` file
+as in [Add CKEditor plugins](#add-ckeditor-plugins).
+If you already created this file, add the new file to its `newItems` array:
 
-You can also use custom functions to modify the plugin configuration.
-The following example adds two ways to add a non-breaking space character:
+```js hl_lines="9"
+const path = require('path');
+
+module.exports = (ibexaConfig, ibexaConfigManager) => {
+    ibexaConfigManager.add({
+        ibexaConfig,
+        entryName: 'ibexa-richtext-onlineeditor-js',
+        newItems: [
+            path.resolve(__dirname, '../assets/js/richtext.ckeditor-plugins.js'),
+            path.resolve(__dirname, '../assets/js/richtext.ckeditor-config.js'),
+        ],
+    });
+};
+```
+
+Clear the cache and build the assets by running `composer run-script auto-scripts`.
+
+The `Arrows` category is now the first one after `All`:
+
+![CKEditor Special characters: Arrows category on top of the category list](ckeditor_special-characters_arrows-on-top.png)
+
+### `extraPlugins`
+
+`extraPlugins` also accepts functions as plugins.
+CKEditor calls each of them with the editor instance, so they can reconfigure the editor or interact with other plugins.
+The following example adds two ways to insert a non-breaking space character:
+
+- a categorized entry in the special characters table using [`addItems`](https://ckeditor.com/docs/ckeditor5/latest/api/module_special-characters_specialcharacters-SpecialCharacters.html#function-addItems)
+- a [keyboard shortcut](https://ckeditor.com/docs/ckeditor5/latest/framework/tutorials/crash-course/keystrokes.html#adding-keyboard-shortcuts)
+
+Create or edit `assets/js/richtext.ckeditor-plugins.js`, and add the following:
 
 ```js
 function SpecialCharactersNbsp( editor ) {
-    // add non-breaking space to the SpecialCharacters plugin
+    // add non-breaking space to the SpecialCharacters plugin in the Text category
     editor.plugins.get( 'SpecialCharacters' ).addItems( 'Text', [
         { title: 'Non-Breaking Space', character: '\u00a0' }
     ] );
-    // add a keyboard shortcut
-    editor.keystrokes.set( 'Ctrl+space', ( key, stop ) => {
+    // add a keyboard shortcut, Ctrl.Shit+space on Windows, Cmd+Shift+space on Mac
+    editor.keystrokes.set( 'Ctrl+Shift+space', ( key, stop ) => {
         editor.execute( 'input', { text: '\u00a0' } );
         stop();
     } );
 }
-ibexa.addConfig('richText.CKEditor.extraPlugins', [ SpecialCharacters, SpecialCharactersEssentials, SpecialCharactersNbsp ], true);
+ibexa.addConfig('richText.CKEditor.extraPlugins', [ SpecialCharactersNbsp ], true);
 ```
+
+If not done yet, add this file to the `ibexa-richtext-onlineeditor-js` Webpack Encore entry in the `encore/ibexa.richtext.config.manager.js` file
+as in [Add CKEditor plugins](#add-ckeditor-plugins).
+
+Clear the cache and build the assets by running `composer run-script auto-scripts`.
+
+The non-breaking space character is now available in the Special characters table and can be inserted with the keyboard shortcut.
+
+![CKEditor Special characters: Non-Breaking Space available in the Text category](ckeditor_special-characters_non-breaking-space.png)
