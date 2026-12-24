@@ -166,13 +166,13 @@ You can set options with the following configuration:
 ```yaml
 ibexa_fieldtype_page:
     blocks:
-        block_name:
+        <block_name>:
             attributes:
-                attribute_name:
+                <attribute_name>:
                     options:
                         help:
                             text: 'Some example text'
-                            html: true|false
+                            html: <true|false>
                             attr:
                                 class: 'class1 class2'
 ```
@@ -189,7 +189,7 @@ You can set the options for root or nested attribute, see the example configurat
 [[= include_file('code_samples/page/custom_attribute/config/packages/help_messages.yaml') =]]
 ```
 
-![Help message](../img/page_block_help_message.png "Help message")
+![Help message](page_block_help_message.png "Help message")
 
 ## Configure checkbox appearance
 
