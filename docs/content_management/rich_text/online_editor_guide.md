@@ -102,15 +102,12 @@ More extensive customization is available via custom tags:
 
 ## Use cases
 
-### Customizable Call to action buttons
+### Customizable clickable elements
 
-Online Editor extensibility offers a simple way to create custom elements such as Call to action (CTA) buttons.
-Creating a CTA custom tag lets you use a template to construct a button element.
-Then, you can add a link attribute to provide target for the button, and a style attribute with different presets to style its look.
+Online Editor extensibility offers a simple way to create custom elements calling to action like buttons.
+You can create a custom tag that render as button with label, styling, and action or link attributes.
 
-![Call to action buttons](img/call_to_action_buttons.png)
-
-Refer to [Extend Online Editor](extend_online_editor.md#link-tag) for a similar use case.
+Refer to [Extend Online Editor's Link tag example](extend_online_editor.md#link-tag) for a similar use case.
 
 ### Product marketing campaigns
 

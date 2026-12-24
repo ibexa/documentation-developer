@@ -164,7 +164,6 @@ treated as a block tag.
 #### Link tag
 
 You can configure a custom tag with a `link` attribute that offers a basic UI with text input.
-It's useful when migrating from eZ Publish to [[= product_name =]].
 
 The configuration is:
 
