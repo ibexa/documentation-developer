@@ -316,7 +316,7 @@ ibexa_richtext.custom_styles.note_box.label: 'Note box'
 
 !!! tip
 
-    You can also create a similar note box with [custom classes](#note-box_1).
+    You can also create a similar note box with [custom classes](#use-case-note-boxes).
 
 #### Text highlight
 
@@ -419,7 +419,7 @@ You must provide the available `choices` as an array.
 You can also set the values for `required`, `default_value` and `multiple`.
 `multiple` is set to true by default.
 
-See the ["Note box" example below](#note-box_1).
+See the ["Note boxes" use case below](#use-case-note-boxes).
 
 !!! note "Label translations"
 
@@ -432,9 +432,7 @@ See the ["Note box" example below](#note-box_1).
     --domain=online_editor --dir=templates --output-dir=translations --output-format=yaml
     ```
 
-### Use cases
-
-#### Note box
+### Use case: Note boxes
 
 You can create a custom class that enables you to place a paragraph element in a note box:
 
