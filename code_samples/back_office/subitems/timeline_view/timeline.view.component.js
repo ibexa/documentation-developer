@@ -5,7 +5,7 @@ import TimelineViewItemComponent from './timeline.view.item.component';
 const TimelineViewComponent = ({ items, generateLink }) => {
     const groupByDate = (items) => {
         return items.reduce((groups, item) => {
-            const date = new Date(item.content._info.modificationDate.timestamp * 1000);
+            const date = new Date(item.contentInfo.ContentInfo.modificationDate * 1000);
             const dateKey = date.toISOString().split('T')[0];
 
             if (!groups[dateKey]) {
