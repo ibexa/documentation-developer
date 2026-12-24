@@ -110,7 +110,7 @@ To provide the translations with the custom tag configuration, specify the `labe
 
 To make use of them, create a new service with `Ibexa\FieldTypeRichText\Translation\Extractor\CustomTagExtractor` as the class.
 
-If it has `choice` attributes, add an additional service with `Ibexa\FieldTypeRichText\Translation\Extractor\ChoiceAttributeExtractor` as the class.
+If it has `choice` attributes, add a service with `Ibexa\FieldTypeRichText\Translation\Extractor\ChoiceAttributeExtractor` as the class.
 
 In both cases, add your custom tag's identifier to the `allowlist` argument:
 
