@@ -1,4 +1,4 @@
-.ibexa-custom-tag[data-ezelement="eztemplateinline"][data-ezname="linktag"] {
+.ibexa-custom-tag[data-ezelement='eztemplateinline'][data-ezname='linktag'] {
     &::before {
         content: 'Link Tag';
         text-decoration: underline;
