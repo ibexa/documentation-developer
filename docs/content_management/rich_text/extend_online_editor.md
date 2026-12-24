@@ -127,7 +127,7 @@ Then, create your own translation extraction configuration, and specify the Symf
 Run the translation extraction:
 
 ```bash
-php bin/console translation:extract -c app_translation_config
+php bin/console jms:translation:extract -c app_translation_config --domain=custom_tags --keep --force
 ```
 
 This updates `translations/custom_tags.en.yaml` with the source texts taken from the configuration.
@@ -428,8 +428,8 @@ See the ["Note box" example below](#note-box-1).
     For example:
 
     ``` bash
-    php ./bin/console jms:translation:extract --enable-extractor=ez_online_editor_attributes \
-    --dir=./templates --output-dir=./translations/ --output-format=yaml
+    php bin/console jms:translation:extract --enable-extractor=ez_online_editor_attributes \
+    --domain=online_editor --dir=templates --output-dir=translations --output-format=yaml
     ```
 
 ### Use cases
