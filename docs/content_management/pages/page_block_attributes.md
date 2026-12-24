@@ -14,10 +14,10 @@ Each block can have the following properties:
 | Attribute    | Description                                                                                                  |
 |--------------|--------------------------------------------------------------------------------------------------------------|
 | `type`       | Attribute type.                                                                                              |
-| `name`       | (Optional) The displayed name for the attribute. You can omit it, block identifier is then used as the name. Translatable using the `ibexa_page_builder_block_config` translation domain. |
+| `name`       | (Optional) The displayed name for the attribute. You can omit it, attribute identifier is then used as the name. Translatable using the `ibexa_page_builder_block_config` translation domain. Like the [block `name`](page_blocks.md#block-name-and-help-text), also accepts `text` and `help` keys, `help` adding a helper text under the attribute form field. |
 | `value`      | (Optional) The default value for the attribute.                                                              |
 | `category`   | (Optional) The tab where the attribute is displayed in the block edit modal.                                 |
-| `validators` | (Optional) [Validators](page_block_validators.md) checking the attribute value.                              |
+| <nobr>`validators`</nobr> | (Optional) [Validators](page_block_validators.md) checking the attribute value.                              |
 | `options`    | (Optional) Additional options, dependent on the attribute type.                                              |
 
 ## Block attribute types
@@ -180,6 +180,10 @@ ibexa_fieldtype_page:
 - `help.text` - defines a help message which is rendered below the field (maps to [`help`]([[= symfony_doc =]]/reference/forms/types/form.html#help))
 - `help.attr` - sets the HTML attributes for the element which displays the help message (maps to [`help_attr`]([[= symfony_doc =]]/reference/forms/types/form.html#help-attr))
 - `help.html` - enable (default) / disable (set to `true`) escaping the contents of the `help.text` option when rendering in the template (maps to [`help_html`]([[= symfony_doc =]]/reference/forms/types/form.html#help-html))
+
+You can also set a help message with the `help` key of the attribute `name`, as for the [block name](page_blocks.md#block-name-and-help-text).
+When both are set, `name.help` replaces `options.help.text`.
+This isn't available for attributes in a `nested_attribute` group, whose `name` must be a string.
 
 ### Help message in nested attributes
 
