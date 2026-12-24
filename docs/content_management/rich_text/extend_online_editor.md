@@ -110,7 +110,7 @@ To provide the translations with the custom tag configuration, specify the `labe
 
 To make use of them, create a new service with `Ibexa\FieldTypeRichText\Translation\Extractor\CustomTagExtractor` as the class.
 
-If it has `choice` attributes, add an additional service with `Ibexa\FieldTypeRichText\Translation\Extractor\ChoiceAttributeExtractor` as the class.
+If it has `choice` attributes, add a service with `Ibexa\FieldTypeRichText\Translation\Extractor\ChoiceAttributeExtractor` as the class.
 
 In both cases, add your custom tag's identifier to the `allowlist` argument:
 
@@ -127,7 +127,7 @@ Then, create your own translation extraction configuration, and specify the Symf
 Run the translation extraction:
 
 ```bash
-php bin/console translation:extract -c app_translation_config
+php bin/console jms:translation:extract -c app_translation_config --domain=custom_tags --keep --force
 ```
 
 This updates `translations/custom_tags.en.yaml` with the source texts taken from the configuration.
@@ -233,7 +233,7 @@ Inline styles apply to the selected portion of text only, while block styles app
 
 Start creating a custom style by providing configuration:
 
-- a global list of custom styles, defined under the node `ibexa_richtext.custom_styles`,
+- a global list of custom styles, defined under the node `ibexa_fieldtype_richtext.custom_styles`,
 - a list of enabled custom styles for a given `admin` SiteAccess or `admin_group` SiteAccess group, located under the node `ibexa.system.<scope>.fieldtypes.ibexa_richtext.custom_styles`
 
 A sample configuration could look as follows:
@@ -316,7 +316,7 @@ ibexa_richtext.custom_styles.note_box.label: 'Note box'
 
 !!! tip
 
-    You can also create a similar note box with [custom classes](#note-box_1).
+    You can also create a similar note box with [custom classes](#use-case-note-boxes).
 
 #### Text highlight
 
@@ -391,7 +391,7 @@ You can add custom data attributes and CSS classes to the following elements in 
 
 ### Custom data attributes
 
-You configure custom data attributes under the `fieldtypes.ibexa_fieldtype_richtext.attributes` key.
+You configure custom data attributes under the `fieldtypes.ibexa_richtext.attributes` key.
 The configuration is SiteAccess-aware.
 
 A custom data attribute can belong to one of the following types: `choice`, `boolean`, `string`, or `number`.
@@ -415,15 +415,11 @@ Here, the resulting values are `data-ezattribute-custom-attribute="false"` and `
 You configure custom CSS classes under the `fieldtypes.ibexa_richtext.classes` key.
 The configuration is SiteAccess-aware.
 
-You must provide the available `choices`.
+You must provide the available `choices` as an array.
 You can also set the values for `required`, `default_value` and `multiple`.
 `multiple` is set to true by default.
 
-Use the example below to add a class choice to the Paragraph element in the `admin_group` SiteAccess:
-
-``` yaml
-[[= include_file('code_samples/back_office/online_editor/config/packages/custom_classes.yaml') =]]
-```
+See the ["Note boxes" use case below](#use-case-note-boxes).
 
 !!! note "Label translations"
 
@@ -432,27 +428,44 @@ Use the example below to add a class choice to the Paragraph element in the `adm
     For example:
 
     ``` bash
-    php ./bin/console jms:translation:extract --enable-extractor=ez_online_editor_attributes \
-    --dir=./templates --output-dir=./translations/ --output-format=yaml
+    php bin/console jms:translation:extract --enable-extractor=ez_online_editor_attributes \
+    --domain=online_editor --dir=templates --output-dir=translations --output-format=yaml
     ```
 
-### Use cases
-
-#### Note box
+### Use case: Note boxes
 
 You can create a custom class that enables you to place a paragraph element in a note box:
 
-![Example of a note box custom style](oe_custom_style_note_box.png)
+![Example of tip box and warning box custom classes](oe_custom_class_note_boxes.png)
 
 ``` yaml
-[[= include_file('code_samples/back_office/online_editor/config/packages/custom_classes.yaml', 0, 8) =]] [[= include_file('code_samples/back_office/online_editor/config/packages/custom_classes.yaml', 14, 18) =]]
-
+[[= include_file('code_samples/back_office/online_editor/config/packages/custom_classes.yaml') =]]
 ```
 
 With this class you can choose one of the following classes for each paragraph element: `regular`, `tip_box`, or `warning_box`.
-You can then style the class by using CSS.
+You can then style the classes by using CSS, for example:
 
-![Selecting a custom style for a paragraph](oe_custom_class_note_box_select.png)
+``` css
+.warning_box {
+    color: white;
+    background: #dc8004;
+    border-color: #8c3f00;
+    border-style: solid;
+    border-width: 1px 1px 1px 3px;
+    padding: 1px 3px;
+}
+
+.tip_box {
+    color: white;
+    background: #19628f;
+    border-color: #003f63;
+    border-style: solid;
+    border-width: 1px 1px 1px 3px;
+    padding: 1px 3px;
+}
+```
+
+![Selecting a custom class for a paragraph](oe_custom_class_note_box_select.png)
 
 !!! tip
 
