@@ -419,7 +419,7 @@ You must provide the available `choices` as an array.
 You can also set the values for `required`, `default_value` and `multiple`.
 `multiple` is set to true by default.
 
-See the ["Note box" example below](#note-box-1).
+See the ["Note box" example below](#note-box_1).
 
 !!! note "Label translations"
 
