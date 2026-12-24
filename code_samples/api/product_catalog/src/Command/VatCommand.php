@@ -4,7 +4,10 @@ namespace App\Command;
 
 use Ibexa\Contracts\Core\Repository\PermissionResolver;
 use Ibexa\Contracts\Core\Repository\UserService;
+use Ibexa\Contracts\CoreSearch\Values\Query\Criterion\FieldValueCriterion;
 use Ibexa\Contracts\ProductCatalog\RegionServiceInterface;
+use Ibexa\Contracts\ProductCatalog\Values\Region\Query\Criterion\RegionIdentifierCriterion;
+use Ibexa\Contracts\ProductCatalog\Values\Region\RegionQuery;
 use Ibexa\Contracts\ProductCatalog\VatServiceInterface;
 use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Command\Command;
@@ -41,6 +44,15 @@ final class VatCommand extends Command
     ): int {
         $user = $this->userService->loadUserByLogin('admin');
         $this->permissionResolver->setCurrentUserReference($user);
+
+        $regionQuery = new RegionQuery(
+            new RegionIdentifierCriterion(['poland', 'germany'], FieldValueCriterion::COMPARISON_IN)
+        );
+        $regions = $this->regionService->findRegions($regionQuery);
+
+        foreach ($regions as $foundRegion) {
+            $output->writeln($foundRegion->getIdentifier());
+        }
 
         $region = $this->regionService->getRegion('poland');
 

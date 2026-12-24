@@ -49,12 +49,6 @@ final class CurrencyCommand extends Command
         $currency = $this->currencyService->getCurrencyByCode($currencyCode);
         $output->writeln('Currency ID: ' . $currency->getId());
 
-        $currencies = $this->currencyService->findCurrencies();
-
-        foreach ($currencies as $currency) {
-            $output->writeln('Currency ' . $currency->getId() . ' with code ' . $currency->getCode());
-        }
-
         $currencyUpdateStruct = new CurrencyUpdateStruct();
         $currencyUpdateStruct->setCode('MOD');
         $currencyUpdateStruct->setSubunits(4);
@@ -64,6 +58,12 @@ final class CurrencyCommand extends Command
         $currencyCreateStruct = new CurrencyCreateStruct($newCurrencyCode, 2, true);
 
         $this->currencyService->createCurrency($currencyCreateStruct);
+
+        $currencies = $this->currencyService->findCurrencies();
+
+        foreach ($currencies as $currency) {
+            $output->writeln('Currency ' . $currency->getId() . ' with code ' . $currency->getCode());
+        }
 
         return self::SUCCESS;
     }

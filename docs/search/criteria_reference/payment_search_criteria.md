@@ -21,6 +21,7 @@ With these Criteria you can filter payments by their payment identifier, payment
 |[LogicalAnd](payment_logicaland_criterion.md)|Logical AND criterion that matches if all the provided Criteria match|
 |[LogicalOr](payment_logicalor_criterion.md)|Logical OR criterion that matches if at least one of the provided Criteria matches|
 |[Order](payment_order_criterion.md)|ID of an associated order|
+|[Owner](payment_owner_criterion.md)|Owner based on the user reference|
 |[PaymentMethod](payment_payment_method_criterion.md)|Payment method applied to the payment|
 |[Status](payment_status_criterion.md)|Status of the payment|
 |[UpdatedAt](payment_updatedat_criterion.md)|Date and time when payment status was updated|

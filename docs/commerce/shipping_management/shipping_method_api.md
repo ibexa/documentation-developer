@@ -5,7 +5,7 @@ edition: commerce
 
 # Shipping method API
 
-To get shipping methods and manage them, use the `Ibexa\Contracts\Shipping\ShippingMethodServiceInterface` interface.
+To get shipping methods and manage them, use the [`Ibexa\Contracts\Shipping\ShippingMethodServiceInterface` interface](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Shipping-ShippingMethodServiceInterface.html).
 
 Shipping methods are referenced with identifiers defined manually at method creation stage in user interface.
 
@@ -13,29 +13,29 @@ Shipping methods are referenced with identifiers defined manually at method crea
 
 ### Get shipping method by identifier
 
-To access a shipping method by using its identifier, use the `ShippingMethodServiceInterface::getShippingMethod` method.
+To access a shipping method by using its identifier, use the [`ShippingMethodServiceInterface::getShippingMethod` method](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Shipping-ShippingMethodServiceInterface.html#method_getShippingMethod).
 The method takes a string as `$identifier` parameter and uses a prioritized language from SiteAccess settings unless you pass another language as `forcedLanguage`.
 
 ``` php
-[[= include_code('code_samples/api/commerce/src/Command/ShippingMethodCommand.php', 56, 65, remove_indent=True) =]]
+[[= include_file('code_samples/api/commerce/src/Command/ShippingMethodCommand.php', 57, 65, remove_indent=True) =]]
 ```
 
 ### Get shipping method by ID
 
-To access a shipping method by using its ID, use the `ShippingMethodServiceInterface::getShippingMethod` method.
+To access a shipping method by using its ID, use the [`ShippingMethodServiceInterface::getShippingMethodById`](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Shipping-ShippingMethodServiceInterface.html#method_getShippingMethodById) method.
 The method takes a string as `$id` parameter and uses a prioritized language from SiteAccess settings unless you pass another language as `forcedLanguage`.
 
 ``` php
-[[= include_code('code_samples/api/commerce/src/Command/ShippingMethodCommand.php', 44, 53, remove_indent=True) =]]
+[[= include_file('code_samples/api/commerce/src/Command/ShippingMethodCommand.php', 45, 53, remove_indent=True) =]]
 ```
 
 ## Get multiple shipping methods
 
-To fetch multiple shipping methods, use the `ShippingMethodServiceInterface::getShippingMethod` method.
+To fetch multiple shipping methods, use the [`ShippingMethodServiceInterface::findShippingMethods` method](/api/php_api/php_api_reference/classes/Ibexa-Contracts-Shipping-ShippingMethodServiceInterface.html#method_findShippingMethods).
 It follows the same search query pattern as other APIs:
 
 ``` php
-[[= include_code('code_samples/api/commerce/src/Command/ShippingMethodCommand.php', 68, 85, remove_indent=True) =]]
+[[= include_file('code_samples/api/commerce/src/Command/ShippingMethodCommand.php', 67, 85, remove_indent=True) =]]
 ```
 
 ## Create shipping method

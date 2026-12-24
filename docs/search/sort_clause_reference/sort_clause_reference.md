@@ -19,6 +19,7 @@ All Sort Clauses can take the following optional argument:
 
 | Sort Clause                                                   | Sorting based on                                                                           | Content Search | Location Search | Filtering | Trash    |
 |---------------------------------------------------------------|--------------------------------------------------------------------------------------------|----------------|-----------------|-----------|----------|
+| [Bookmark\Id](bookmark_id_sort_clause.md)                     | Order in which the current user bookmarked locations                                       |                |                 | &#10004;  |          |
 | [ContentId](contentid_sort_clause.md)                         | Content items' ID                                                                          | &#10004;       | &#10004;        | &#10004;  |          |
 | [ContentName](contentname_sort_clause.md)                     | Content names                                                                              | &#10004;       | &#10004;        | &#10004;  | &#10004; |
 | [ContentTranslatedName](contenttranslatedname_sort_clause.md) | Translated content names                                                                   | &#10004;       | &#10004;        |           |          |
@@ -34,6 +35,7 @@ All Sort Clauses can take the following optional argument:
 | [MapLocationDistance](maplocationdistance_sort_clause.md)     | Distance between the location contained in a MapLocation field and the provided coordinates | &#10004;       | &#10004;        |           |          |
 | [Path](path_sort_clause.md)                                   | PathString of the Location                                                                 |                | &#10004;        | &#10004;  | &#10004; |
 | [Priority](priority_sort_clause.md)                           | Location priority                                                                          |                | &#10004;        | &#10004;  | &#10004; |
+| [ProductSortClauseAdapter](productsortclauseadapter_sort_clause.md) | Product Sort Clause applied to content items representing products                         | &#10004;       | &#10004;        |           |          |
 | [Random](random_sort_clause.md)                               | Random seed                                                                                | &#10004;       | &#10004;        |           |          |
 | [Score](score_sort_clause.md)                                 | Score of the search result                                                                 | &#10004;       | &#10004;        |           |          |
 | [SectionIdentifier](sectionidentifier_sort_clause.md)         | ID of the Section content is assigned to                                                   | &#10004;       | &#10004;        | &#10004;  |          |
