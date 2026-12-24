@@ -86,7 +86,7 @@ Clear the cache and regenerate the assets by running the following commands:
 ``` bash
 php bin/console cache:clear
 php bin/console assets:install
-yarn encore dev
+php bin/console ibexa:encore:compile
 ```
 
 ## Implement field
