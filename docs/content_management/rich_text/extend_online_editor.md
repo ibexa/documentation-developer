@@ -164,7 +164,6 @@ treated as a block tag.
 #### Link tag
 
 You can configure a custom tag with a `link` attribute that offers a basic UI with text input.
-It's useful when migrating from eZ Publish to [[= product_name =]].
 
 The configuration is:
 
@@ -195,6 +194,28 @@ In the back office, create or edit a content item that has a RichText field type
 In the Online Editor's toolbar, click **Show more items**, and from the list of available tags select the Link tag icon.
 
 ![Link Tag](custom_tag_link.png "Link Tag in the Online Editor")
+
+The Twig template renders the tag on the front end only.
+In the Online Editor, an inline custom tag is displayed as a generic box.
+You can style it with CSS, by targeting its `data-ezname` attribute, which contains the tag identifier.
+For example, to display the Link tag as an underlined "Link Tag" text, like a conventional link, create the following `assets/scss/linktag.scss` file:
+
+``` scss
+[[= include_code('code_samples/back_office/online_editor/custom_tags/linktag/assets/scss/linktag.scss') =]]
+```
+
+Then, add it to the back office stylesheets in the `webpack.config.js` file.
+See [configuring assets from main project files](importing_assets_from_bundle.md#configuration-from-main-project-files) to learn more about this mechanism.
+
+``` js
+[[= include_code('code_samples/back_office/online_editor/custom_tags/linktag/webpack.config.js') =]]
+```
+
+Regenerate the assets by running the following command:
+
+``` bash
+php bin/console ibexa:encore:compile
+```
 
 #### Acronym
 
